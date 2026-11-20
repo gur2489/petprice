@@ -1,0 +1,15 @@
+import type { MetadataRoute } from "next";
+import { CATEGORIES, PAGE_SIZE, getCategoryProducts, getProducts, type CategoryKey } from "@/lib/data";
+import { SITE_URL } from "@/lib/format";
+
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const urls: MetadataRoute.Sitemap = [{ url: `${SITE_URL}/` }, { url: `${SITE_URL}/about/` }];
+  for (const key of Object.keys(CATEGORIES) as CategoryKey[]) {
+    const pages = Math.ceil(getCategoryProducts(key).length / PAGE_SIZE);
+    for (let n = 1; n <= pages; n++) urls.push({ url: `${SITE_URL}/c/${key}/${n === 1 ? "" : `${n}/`}` });
+  }
+  for (const p of getProducts()) urls.push({ url: `${SITE_URL}/p/${p.id}/`, lastModified: p.stats.current.date });
+  return urls;
+}

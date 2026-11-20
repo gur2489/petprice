@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f0f2f5;
+  --border: #e3e6eb;
+  --text: #15181d;
+  --muted: #687080;
+  --accent: #2f6fed;
+  --low: #e5484d;
+  --low-bg: #fdecec;
+  --high: #2f6fed;
+  --high-bg: #e8f0fe;
+  --normal: #12a150;
+  --normal-bg: #e6f6ec;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1013;
+    --surface: #171a1f;
+    --surface-2: #1f232a;
+    --border: #2a2f37;
+    --text: #eef0f3;
+    --muted: #9aa3b2;
+    --accent: #6b9bff;
+    --low: #ff6b6f;
+    --low-bg: #3a1d1f;
+    --high: #6b9bff;
+    --high-bg: #1b2740;
+    --normal: #3ccf7f;
+    --normal-bg: #16301f;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-low: var(--low);
+  --color-low-bg: var(--low-bg);
+  --color-high: var(--high);
+  --color-high-bg: var(--high-bg);
+  --color-normal: var(--normal);
+  --color-normal-bg: var(--normal-bg);
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  word-break: keep-all;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
