@@ -58,7 +58,16 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         {items.length ? (
           <ProductList products={items} />
         ) : (
-          <p className="rounded-2xl bg-surface p-6 text-center text-sm text-muted">아직 이 조건에 맞는 상품이 없어요.</p>
+          <div className="rounded-2xl bg-surface p-6 text-center text-sm text-muted">
+            {sortedCategoryProducts(category, "popular").length
+              ? "아직 이 조건에 맞는 상품이 없어요."
+              : `${CATEGORIES[category].name}는 준비 중이에요. 곧 상품을 추가할게요.`}
+            <div className="mt-4">
+              <Link href="/c/dog-food/" className="rounded-full bg-brand px-4 py-2 font-bold text-white">
+                강아지 사료 보러 가기
+              </Link>
+            </div>
+          </div>
         )}
 
         {coupang && (

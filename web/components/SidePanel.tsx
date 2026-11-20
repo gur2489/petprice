@@ -13,12 +13,12 @@ export function SidePanel() {
       </Link>
       <div>
         <p className="text-3xl leading-snug font-medium">
-          우리 아이 사료,
+          이 사료, 성분은
           <br />
-          <b className="font-extrabold">성분부터 비교</b>해 보세요
+          <b className="font-extrabold text-brand">정말 괜찮을까?</b>
         </p>
         <p className="mt-3 text-muted">
-          쿠팡 사료·영양제의 단백질·지방·탄수화물과 원료를 한눈에 비교해요.
+          수분을 뺀 같은 기준으로 단백질·지방·탄수화물을 계산해 사료를 나란히 비교해 드려요.
         </p>
       </div>
       <SearchBox size="lg" placeholder="어떤 사료를 찾으세요?" />

@@ -30,4 +30,4 @@ export function coupangBanner() {
 }
 
 export const COUPANG_DISCLOSURE =
-  "이 사이트의 쿠팡 링크를 통해 구매하시면 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다. 구매 금액에는 차이가 없습니다.";
+  "이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.";

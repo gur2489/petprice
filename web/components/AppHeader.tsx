@@ -12,7 +12,7 @@ const TABS = [
   { href: "/c/cat-supplement/", label: "고양이 영양제" },
 ];
 
-export function AppHeader() {
+export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
   const path = usePathname() ?? "/";
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
   return (
@@ -29,7 +29,7 @@ export function AppHeader() {
         </Link>
       </div>
       <nav className="rail flex gap-5 overflow-x-auto px-4 text-[15px] whitespace-nowrap">
-        {TABS.map((t) => (
+        {TABS.filter((t) => !hidden.includes(t.href)).map((t) => (
           <Link
             key={t.href}
             href={t.href}

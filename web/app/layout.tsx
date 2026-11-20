@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/format";
 import { COUPANG_DISCLOSURE } from "@/lib/coupang";
+import { CATEGORIES, getCategoryProducts, type CategoryKey } from "@/lib/data";
 import { CoupangBanner } from "@/components/CoupangBanner";
 import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
@@ -21,6 +22,10 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#ff6b3d" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  // 상품이 아직 없는 분류는 상단 탭에서 숨긴다
+  const emptyCategoryHrefs = (Object.keys(CATEGORIES) as CategoryKey[])
+    .filter((k) => getCategoryProducts(k).length === 0)
+    .map((k) => `/c/${k}/`);
   return (
     <html lang="ko">
       <head>
@@ -33,8 +38,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="mx-auto flex max-w-[960px] justify-center">
           <SidePanel />
           <div className="relative flex min-h-screen w-full max-w-[480px] flex-col bg-bg shadow-[0_0_40px_rgba(0,0,0,0.08)]">
-            <AppHeader />
-            <p className="bg-surface-2 px-4 py-1.5 text-[11px] leading-snug text-muted">{COUPANG_DISCLOSURE}</p>
+            <AppHeader hidden={emptyCategoryHrefs} />
+            <p className="border-b border-line bg-surface px-4 py-1 text-[10.5px] leading-snug text-muted/80">{COUPANG_DISCLOSURE}</p>
             <main className="flex-1">{children}</main>
             <CoupangBanner />
             <footer className="space-y-2 bg-surface-2 px-4 py-6 text-xs text-muted">
