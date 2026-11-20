@@ -1,8 +1,8 @@
-"""쿠팡 상품의 성분표를 자동으로 채운다.
+"""쿠팡 상품의 성분표와 이미지를 자동으로 채운다.
 
 같은 사료는 어느 쇼핑몰에서 팔든 성분표가 같다. 그래서 data/products.json 의 쿠팡 상품 중 성분표가 비어 있는 상품을
-어바웃펫(브랜드가 등록한 성분표를 표로 제공)에서 같은 제품을 이름으로 찾아 성분표만 가져온다.
-가격·상품 정보는 가져오지 않는다.
+어바웃펫(브랜드가 등록한 성분표를 표로 제공)에서 같은 제품을 이름으로 찾아 성분표와 썸네일 주소를 가져온다.
+가격은 가져오지 않는다. 이미지는 파일을 복사하지 않고 주소만 저장한다.
 
 사용법:
     python tools/fill_ingredients.py            # 비어 있는 상품을 채우고 저장
@@ -75,7 +75,9 @@ def fetch(url: str, form: dict | None = None) -> str:
 
 def load_catalog() -> list[dict]:
     if CACHE.exists() and time.time() - CACHE.stat().st_mtime < CACHE_DAYS * 86400:
-        return json.loads(CACHE.read_text(encoding="utf-8"))
+        cached = json.loads(CACHE.read_text(encoding="utf-8"))
+        if cached and "image" in cached[0]:  # 이미지 주소가 없던 예전 캐시는 다시 받는다
+            return cached
     items: dict[str, dict] = {}
     for large, mid, leaf in LEAVES:
         offset, total = 0, None
@@ -86,16 +88,21 @@ def load_catalog() -> list[dict]:
             m = re.search(r"var goodsCount = '(\d+)'", page)
             total = int(m.group(1)) if m else 0
             found = 0
-            for tag in re.findall(r'<div class="gd-item[^"]*"([^>]*)>', page):
-                a = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', tag))
+            blocks = list(re.finditer(r'<div class="gd-item[^"]*"([^>]*)>', page))
+            for i, m_item in enumerate(blocks):
+                a = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', m_item.group(1)))
                 if a.get("goodsid"):
                     found += 1
+                    # 이 상품 칸(다음 상품 칸 전까지) 안의 썸네일 주소
+                    end = blocks[i + 1].start() if i + 1 < len(blocks) else len(page)
+                    thumb = re.search(r'<img class="thumb-img" src="([^"]+)"', page[m_item.end():end])
                     items.setdefault(a["goodsid"], {
                         "id": a["goodsid"],
                         "name": html.unescape(a.get("productname", "")),
                         "brand": html.unescape(a.get("brandname", "")),
                         "reviews": int(a.get("scorecnt") or 0),
                         "species": "dog" if large == DOG else "cat",
+                        "image": html.unescape(thumb.group(1)) if thumb else None,
                     })
             if not found:
                 break
@@ -114,9 +121,19 @@ GENERIC = set("""
 """.split())
 
 
+# 쇼핑몰마다 다르게 쓰는 표기를 하나로 맞춘다
+SPELLING = {"오리지날": "오리지널", "로얄캐닌": "로얄캐닌", "로열캐닌": "로얄캐닌", "피트 앤 트림": "피트앤트림", "피트&트림": "피트앤트림"}
+
+
+def unify(name: str) -> str:
+    for a, b in SPELLING.items():
+        name = name.replace(a, b)
+    return name
+
+
 def tokens(name: str) -> list[str]:
     # "본품 + 덴탈껌 + 소분세트" 같은 덤 구성은 빼고 본품 이름만 본다
-    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", name.split("+")[0])
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", unify(name).split("+")[0])
     s = re.sub(r"\d+(?:\.\d+)?\s*(?:kg|g|ml|개입|개|p)\b", " ", s, flags=re.I)
     s = re.sub(r"[,/+·)(\]\[]", " ", s)
     return [t for t in s.split() if t and t.lower() not in GENERIC and t not in GENERIC]
@@ -135,7 +152,7 @@ def match(product: dict, catalog: list[dict], limit: int = 4) -> list[dict]:
     for c in catalog:
         if c["species"] != species:
             continue
-        hay = c["name"].replace(" ", "").lower()
+        hay = unify(c["name"]).replace(" ", "").lower()
         if brand and brand.lower() not in hay and brand.lower() not in c["brand"].replace(" ", "").lower():
             continue
         if re.search(r"모음|BEST|샘플|체험", c["name"]):
@@ -226,12 +243,25 @@ def main() -> int:
 
     doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
     todo = [p for p in doc["products"] if not p.get("nutrition") and not p.get("ingredients")]
-    if not todo:
-        print("성분표가 비어 있는 상품이 없습니다.")
+    need_image = [p for p in doc["products"] if not p.get("image")]
+    if not todo and not need_image:
+        print("성분표와 이미지가 비어 있는 상품이 없습니다.")
         return 0
     try:
         catalog = load_catalog()
-        print(f"어바웃펫 상품 {len(catalog)}개에서 찾습니다. 대상 {len(todo)}개")
+        print(f"어바웃펫 상품 {len(catalog)}개에서 찾습니다. 성분표 대상 {len(todo)}개, 이미지 대상 {len(need_image)}개")
+
+        # 이미지: 가장 잘 맞는 같은 제품의 썸네일 주소 (파일은 복사하지 않고 주소만 저장)
+        for p in need_image:
+            c = next((x for x in match(p, catalog) if x.get("image")), None)
+            if not c:
+                print(f"✗ 이미지 못 찾음  {p['name']}")
+                continue
+            print(f"🖼 {p['name']}\n    = {c['name']} ({c['id']})")
+            if not args.dry_run:
+                p["image"] = c["image"]
+                p["imageSource"] = {"site": "aboutpet", "id": c["id"], "name": c["name"]}
+
         cache: dict[str, tuple[str, dict] | None] = {}
         for p in todo:
             candidates = match(p, catalog)

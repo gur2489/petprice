@@ -39,7 +39,7 @@
       "brand": "오리젠",
       "name": "오리젠 강아지 전연령 피트앤트림 건식사료",
       "link": "https://link.coupang.com/a/iPhXwAjecC",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025583/5d54d68f-8b27-4d21-b385-884678f9c1ae.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 42,
@@ -64,6 +64,11 @@
         "site": "aboutpet",
         "id": "GI251025583",
         "name": "[최대2만원쿠폰] 오리젠 독 피트앤트림 6kg"
+      },
+      "imageSource": {
+        "site": "aboutpet",
+        "id": "GI251025583",
+        "name": "[최대2만원쿠폰] 오리젠 독 피트앤트림 6kg"
       }
     },
     {
@@ -72,7 +77,7 @@
       "brand": "오리젠",
       "name": "오리젠 강아지 오리지날 건식사료",
       "link": "https://link.coupang.com/a/iPhYGwftsG",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025577/d89d2f54-36b2-43a3-afeb-69af7a8fbe13.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 38,
@@ -92,7 +97,12 @@
       "additives": "첨가제(kg당) 기술학적 첨가물: 야채유에서 추출된 토코페롤 121mg, 시트르산 40mg. 오감 첨가제: 로즈마리 추출물 80mg. 자연적인 첨가물: 아미노산 킬레이트 아연(3b606) 105mg, 아미노산 킬레이트 구리(3b406) 11mg, 비타민 B1(3a821) 10mg, 비타민 A(3a672a) 3750 IU, 비타민 D3(3a671) 500 IU, 비타민 E(3a700) 80 IU. 축산학적 첨가물: 엔테로코커스패슘(4b1707) NCIMB 10415 1.0×10⁹ CFU.",
       "kcal": 3860,
       "sizes": "340g / 1kg / 2kg / 6kg / 11.4kg",
-      "widget": null
+      "widget": null,
+      "imageSource": {
+        "site": "aboutpet",
+        "id": "GI251025577",
+        "name": "[최대2만원쿠폰] 오리젠 독 오리지널 6kg"
+      }
     },
     {
       "id": "iPhZGkBgCy",
@@ -100,7 +110,7 @@
       "brand": "오리젠",
       "name": "오리젠 과체중 반려견용 피트 앤 트림 독 사료",
       "link": "https://link.coupang.com/a/iPhZGkBgCy",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025583/5d54d68f-8b27-4d21-b385-884678f9c1ae.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 42,
@@ -125,6 +135,11 @@
         "site": "aboutpet",
         "id": "GI251025583",
         "name": "[최대2만원쿠폰] 오리젠 독 피트앤트림 6kg"
+      },
+      "imageSource": {
+        "site": "aboutpet",
+        "id": "GI251025583",
+        "name": "[최대2만원쿠폰] 오리젠 독 피트앤트림 6kg"
       }
     },
     {
@@ -133,7 +148,7 @@
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 건식사료 포메라니안 어덜트",
       "link": "https://link.coupang.com/a/iPh0zD3p7c",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 24,
@@ -158,6 +173,11 @@
         "site": "aboutpet",
         "id": "GI251034776",
         "name": "[최대 5천원 쿠폰] 로얄캐닌 독 포메라니안 어덜트 1.5kg 관절건강"
+      },
+      "imageSource": {
+        "site": "aboutpet",
+        "id": "GI251025380",
+        "name": "[최대 5천원 쿠폰] 로얄캐닌 독 포메라니안 어덜트 500g 관절건강"
       }
     },
     {
@@ -166,7 +186,7 @@
       "brand": "로얄캐닌",
       "name": "로얄캐닌 독 포메라니안 어덜트사료 500g",
       "link": "https://link.coupang.com/a/iPh1uSaytg",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 24,
@@ -191,6 +211,11 @@
         "site": "aboutpet",
         "id": "GI251034776",
         "name": "[최대 5천원 쿠폰] 로얄캐닌 독 포메라니안 어덜트 1.5kg 관절건강"
+      },
+      "imageSource": {
+        "site": "aboutpet",
+        "id": "GI251025380",
+        "name": "[최대 5천원 쿠폰] 로얄캐닌 독 포메라니안 어덜트 500g 관절건강"
       }
     },
     {
@@ -199,7 +224,7 @@
       "brand": "로얄캐닌",
       "name": "로얄캐닌 포메라니안 어덜트 강아지 사료 (랜덤 간식 증정)",
       "link": "https://link.coupang.com/a/iPh2sOHl4m",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 24,
@@ -224,6 +249,11 @@
         "site": "aboutpet",
         "id": "GI251034776",
         "name": "[최대 5천원 쿠폰] 로얄캐닌 독 포메라니안 어덜트 1.5kg 관절건강"
+      },
+      "imageSource": {
+        "site": "aboutpet",
+        "id": "GI251025380",
+        "name": "[최대 5천원 쿠폰] 로얄캐닌 독 포메라니안 어덜트 500g 관절건강"
       }
     },
     {
@@ -232,7 +262,7 @@
       "brand": "오리젠",
       "name": "오리젠 피트앤트림 독 + 덴탈껌 3P + 소분 세트",
       "link": "https://link.coupang.com/a/iPh3BQFQ9k",
-      "image": null,
+      "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025583/5d54d68f-8b27-4d21-b385-884678f9c1ae.jpg?type=f&w=288&h=288&quality=90&align=4",
       "coupangProductId": null,
       "nutrition": {
         "protein": 42,
@@ -254,6 +284,11 @@
       "sizes": null,
       "widget": null,
       "ingredientSource": {
+        "site": "aboutpet",
+        "id": "GI251025583",
+        "name": "[최대2만원쿠폰] 오리젠 독 피트앤트림 6kg"
+      },
+      "imageSource": {
         "site": "aboutpet",
         "id": "GI251025583",
         "name": "[최대2만원쿠폰] 오리젠 독 피트앤트림 6kg"

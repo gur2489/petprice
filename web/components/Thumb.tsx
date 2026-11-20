@@ -24,10 +24,16 @@ type Props = {
   size: "sm" | "md" | "lg";
 };
 
-/** 쿠팡 썸네일 주소는 크기를 바꿔 요청할 수 있다 (예: .../thumbnails/remote/212x212ex/...) */
+/**
+ * 이미지 서버가 지원하는 크기로 바꿔 요청한다.
+ * - 쿠팡: .../thumbnails/remote/212x212ex/...  (230, 492 사용)
+ * - 어바웃펫: ...?type=f&w=288&h=288...  (150·288·500만 허용)
+ */
 function sized(image: string, size: Props["size"]): string {
-  const px = size === "lg" ? "492x492ex" : "230x230ex";
-  return image.replace(/\/thumbnails\/remote\/\d+x\d+ex\//, `/thumbnails/remote/${px}/`);
+  const lg = size === "lg";
+  return image
+    .replace(/\/thumbnails\/remote\/\d+x\d+ex\//, `/thumbnails/remote/${lg ? "492x492ex" : "230x230ex"}/`)
+    .replace(/([?&])w=\d+&h=\d+/, `$1w=${lg ? 500 : 288}&h=${lg ? 500 : 288}`);
 }
 
 export function Thumb({ image, alt, brand, category, size }: Props) {
