@@ -133,7 +133,7 @@ def save_prices(products: dict[str, dict], seller: str, day: str) -> Path:
         for pid, p in sorted(products.items())
     ]
     with path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=PRICE_FIELDS)
+        writer = csv.DictWriter(f, fieldnames=PRICE_FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(kept + new_rows)
     return path
