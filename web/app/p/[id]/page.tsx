@@ -112,7 +112,6 @@ export default async function ProductPage({ params }: Props) {
         </div>
       </div>
 
-      {ing && <div className="px-4"><CompareBoard /></div>}
 
       {p.widget && (
         <Card title="쿠팡 판매 정보" sub="쿠팡이 제공하는 상품 정보예요 (쿠팡 파트너스)">
@@ -219,6 +218,13 @@ export default async function ProductPage({ params }: Props) {
           </ul>
           {p.grainFree && <p className="mt-3 text-xs text-muted">원료 목록에 쌀·밀·옥수수 같은 곡물이 없어 그레인프리로 표시했어요 (추정).</p>}
         </Card>
+      )}
+
+      {/* 비교함에 담은 상품이 있을 때만 나타난다. 이 상품의 성분을 먼저 보도록 성분 정보 아래에 둔다 */}
+      {ing && (
+        <div className="px-4 py-2">
+          <CompareBoard />
+        </div>
       )}
 
       {sameBrand.length > 0 && (

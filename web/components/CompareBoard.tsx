@@ -108,7 +108,7 @@ export function CompareBoard({ full = false }: { full?: boolean }) {
               <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
                 {row?.image && (
                   // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                  <img src={sizedImage(row.image, "sm")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
+                  <img src={sizedImage(row.image, "xs")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
                 )}
               </div>
               <div className="min-w-0 pr-4">

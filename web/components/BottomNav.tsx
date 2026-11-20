@@ -58,11 +58,25 @@ const ITEMS = [
   },
 ];
 
-export function BottomNav() {
+const ABOUT = {
+  href: "/about/",
+  label: "비교 기준",
+  match: "/about",
+  icon: (
+    <>
+      <path d="M4 19V5M4 19h16" />
+      <path d="m7 15 4-4 3 2 5-6" />
+    </>
+  ),
+};
+
+export function BottomNav({ hideCat = false }: { hideCat?: boolean }) {
   const path = usePathname() ?? "/";
+  // 고양이 상품이 아직 없으면 빈 페이지 대신 비교 기준 안내로 보낸다
+  const items = hideCat ? ITEMS.map((it) => (it.label === "고양이" ? ABOUT : it)) : ITEMS;
   return (
     <nav className="sticky bottom-0 z-20 grid grid-cols-5 border-t border-line bg-surface/95 backdrop-blur pb-[env(safe-area-inset-bottom)]">
-      {ITEMS.map((it) => {
+      {items.map((it) => {
         const on = it.href === "/" ? path === "/" : path.startsWith(it.match ?? it.href);
         return (
           <Link key={it.href} href={it.href} className={`flex flex-col items-center gap-0.5 py-2 text-[11px] ${on ? "text-brand font-bold" : "text-muted"}`}>

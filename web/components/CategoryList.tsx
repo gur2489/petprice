@@ -3,6 +3,7 @@ import { CATEGORIES, PAGE_SIZE, SORTS, sortedCategoryProducts, type CategoryKey,
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductList } from "./ProductRow";
 import { CompareBoard } from "./CompareBoard";
+import { DragRail } from "./DragRail";
 
 export function categoryHref(category: CategoryKey, sort: SortKey, page = 1): string {
   const base = sort === "popular" ? `/c/${category}/` : `/c/${category}/s/${sort}/`;
@@ -36,7 +37,8 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         <p className="text-sm text-muted">{all.length.toLocaleString()}개 상품</p>
       </div>
 
-      <div className="rail sticky top-[101px] z-10 flex gap-2 overflow-x-auto border-b border-line bg-surface px-4 py-2.5">
+      <div className="sticky top-[97px] z-10 border-b border-line bg-surface">
+        <DragRail className="flex gap-2 overflow-x-auto px-4 py-2.5">
         {(Object.keys(SORTS) as SortKey[]).map((s) => (
           <Link
             key={s}
@@ -46,6 +48,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
             {SORTS[s]}
           </Link>
         ))}
+        </DragRail>
       </div>
 
       <div className="space-y-4 px-4 py-4">

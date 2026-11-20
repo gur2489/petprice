@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { CATEGORIES, getCategoryProducts, getProducts, type CategoryKey, type Product } from "@/lib/data";
@@ -19,6 +20,8 @@ import {
   ProteinIcon,
   SpeedIcon,
 } from "@/components/Icons";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const CATEGORY_CARDS: { key: CategoryKey; icon: React.ReactNode; tint: string; fg: string }[] = [
   { key: "dog-food", icon: <DogIcon className="h-7 w-7" />, tint: "#fff1ea", fg: "#ff6b3d" },

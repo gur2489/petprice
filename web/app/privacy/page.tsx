@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_NAME } from "@/lib/format";
 
-export const metadata: Metadata = { title: "개인정보처리방침" };
+export const metadata: Metadata = { alternates: { canonical: "/privacy/" }, title: "개인정보처리방침" };
 
 export default function PrivacyPage() {
   return (

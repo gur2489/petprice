@@ -39,6 +39,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: page > 1 ? `${base} ${page}페이지` : base,
     description: `${c.name}의 단백질·지방·탄수화물 함량과 주원료를 비교하세요.`,
     robots: page > 1 || sort !== "popular" ? { index: false } : undefined,
+    // 정렬만 다른 페이지는 기본(추천순) 페이지를 대표 주소로 둔다
+    alternates: { canonical: sort === "popular" && page > 1 ? `/c/${category}/${page}/` : `/c/${category}/` },
   };
 }
 

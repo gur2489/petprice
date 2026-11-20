@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "./Logo";
+import { DragRail } from "./DragRail";
 
 const TABS = [
   { href: "/", label: "홈" },
@@ -28,16 +29,19 @@ export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
           </svg>
         </Link>
       </div>
-      <nav className="rail flex gap-5 overflow-x-auto px-4 text-[15px] whitespace-nowrap">
-        {TABS.filter((t) => !hidden.includes(t.href)).map((t) => (
-          <Link
-            key={t.href}
-            href={t.href}
-            className={`border-b-2 pb-2.5 pt-1 ${active(t.href) ? "border-ink font-bold text-ink" : "border-transparent text-muted"}`}
-          >
-            {t.label}
-          </Link>
-        ))}
+      {/* 높이를 고정한다 (h-14 + h-10 + 테두리 1px = 97px). 분류 페이지의 정렬 바가 이 아래에 붙는다 */}
+      <nav aria-label="분류">
+        <DragRail className="flex h-10 gap-5 overflow-x-auto px-4 text-[15px] whitespace-nowrap">
+          {TABS.filter((t) => !hidden.includes(t.href)).map((t) => (
+            <Link
+              key={t.href}
+              href={t.href}
+              className={`flex items-end border-b-2 pb-2.5 ${active(t.href) ? "border-ink font-bold text-ink" : "border-transparent text-muted"}`}
+            >
+              {t.label}
+            </Link>
+          ))}
+        </DragRail>
       </nav>
     </header>
   );

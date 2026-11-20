@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_NAME } from "@/lib/format";
 
-export const metadata: Metadata = { title: "서비스 소개" };
+export const metadata: Metadata = { alternates: { canonical: "/about/" }, title: "서비스 소개" };
 
 export default function AboutPage() {
   return (

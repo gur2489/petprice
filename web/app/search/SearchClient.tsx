@@ -73,10 +73,26 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
       )}
 
       {rows === null && q.trim() && <p className="text-sm text-muted">상품 목록을 불러오는 중…</p>}
-      {rows && q.trim() && (
+      {rows && q.trim() && results.length > 0 && (
         <p className="text-sm text-muted">
           {results.length}개 결과{results.length === 100 ? " (상위 100개)" : ""}
         </p>
+      )}
+      {rows && q.trim() && results.length === 0 && (
+        <div className="rounded-2xl bg-surface-2 p-5 text-center">
+          <p className="font-bold">&lsquo;{q.trim()}&rsquo;에 맞는 상품을 찾지 못했어요</p>
+          <p className="mt-1 text-sm text-muted">브랜드 이름이나 짧은 단어로 다시 검색해 보세요.</p>
+          <div className="mt-3 flex flex-wrap justify-center gap-2">
+            {suggestions.slice(0, 6).map((s) => (
+              <button key={s} onClick={() => setQ(s)} className="rounded-full bg-surface px-3.5 py-1.5 text-sm ring-1 ring-line">
+                {s}
+              </button>
+            ))}
+          </div>
+          <Link href="/c/dog-food/" className="mt-4 inline-block rounded-full bg-brand px-4 py-2 text-sm font-bold text-white">
+            강아지 사료 전체 보기
+          </Link>
+        </div>
       )}
       <ul className="divide-y divide-line">
         {results.map((r) => (

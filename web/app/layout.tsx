@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   },
   description:
     "강아지·고양이 사료와 영양제의 단백질·지방·탄수화물 함량과 원료 구성을 한눈에 보고 나란히 비교하세요.",
+  openGraph: { type: "website", siteName: SITE_NAME, locale: "ko_KR" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = { themeColor: "#ff6b3d" };
@@ -53,7 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               </p>
               <p>© {SITE_NAME}</p>
             </footer>
-            <BottomNav />
+            <BottomNav hideCat={emptyCategoryHrefs.includes("/c/cat-food/")} />
           </div>
         </div>
       </body>
