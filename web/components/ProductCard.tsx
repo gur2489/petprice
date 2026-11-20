@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
+import { DragRail } from "./DragRail";
 
 /** 성분 요약 한 줄: 단백질·지방 (수분 제외 기준) */
 export function NutrientChips({ p, size = "sm" }: { p: Product; size?: "sm" | "md" }) {
@@ -51,13 +52,13 @@ export function ProductCard({ p, rank }: { p: Product; rank?: number }) {
 /** 가로로 넘기는 상품 줄 */
 export function ProductRail({ products, ranked }: { products: Product[]; ranked?: boolean }) {
   return (
-    <div className="rail -mx-4 flex gap-3 overflow-x-auto px-4 pb-2">
+    <DragRail className="-mx-4 flex gap-3 overflow-x-auto px-4 pb-2">
       {products.map((p, i) => (
         <div key={p.id} className="w-[38%] shrink-0">
           <ProductCard p={p} rank={ranked ? i + 1 : undefined} />
         </div>
       ))}
-    </div>
+    </DragRail>
   );
 }
 

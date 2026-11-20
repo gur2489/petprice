@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { CATEGORIES, getCategoryProducts, getProducts, ingredientCoverage, type CategoryKey } from "@/lib/data";
-import { ProductRail } from "@/components/ProductCard";
+import { ProductList } from "@/components/ProductRow";
+import { CompareBoard } from "@/components/CompareBoard";
 import { HeroCarousel, type Slide } from "@/components/HeroCarousel";
 
 const MENU = [
@@ -47,7 +48,7 @@ export default function Home() {
   ];
 
   const sections = (Object.keys(CATEGORIES) as CategoryKey[])
-    .map((key) => ({ key, items: getCategoryProducts(key).slice(0, 10) }))
+    .map((key) => ({ key, items: getCategoryProducts(key).slice(0, 6) }))
     .filter((s) => s.items.length > 0);
 
   return (
@@ -65,17 +66,21 @@ export default function Home() {
         ))}
       </section>
 
-      {sections.map(({ key, items }) => (
-        <section key={key} className="bg-surface px-4 py-6">
-          <div className="mb-4 flex items-end justify-between">
-            <h2 className="text-lg font-extrabold">{CATEGORIES[key].name}</h2>
-            <Link href={`/c/${key}/`} className="text-sm text-muted hover:text-ink">
-              전체보기 ›
-            </Link>
-          </div>
-          <ProductRail products={items} />
-        </section>
-      ))}
+      <div className="space-y-4 px-4 py-4">
+        <CompareBoard />
+        {sections.map(({ key, items }) => (
+          <section key={key}>
+            <div className="flex items-end justify-between">
+              <h2 className="text-lg font-extrabold">{CATEGORIES[key].name}</h2>
+              <Link href={`/c/${key}/`} className="text-sm text-muted hover:text-ink">
+                전체보기 ›
+              </Link>
+            </div>
+            <p className="mb-2 text-xs text-muted">⇄ 비교담기를 누르면 위에서 바로 성분을 비교할 수 있어요</p>
+            <ProductList products={items} />
+          </section>
+        ))}
+      </div>
 
       <section className="bg-surface px-4 py-5">
         <h2 className="text-lg font-extrabold">쿠팡에서 둘러보기</h2>

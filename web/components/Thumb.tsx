@@ -1,5 +1,6 @@
 // 상품 썸네일. 이미지 주소가 있으면 그 이미지를, 없으면 분류·브랜드로 만든 그래픽을 보여 준다.
 import type { CategoryKey } from "@/lib/data";
+import { sizedImage } from "@/lib/image";
 
 const PALETTES = [
   ["#ffe8dc", "#ff8a5c"],
@@ -24,22 +25,10 @@ type Props = {
   size: "sm" | "md" | "lg";
 };
 
-/**
- * 이미지 서버가 지원하는 크기로 바꿔 요청한다.
- * - 쿠팡: .../thumbnails/remote/212x212ex/...  (230, 492 사용)
- * - 어바웃펫: ...?type=f&w=288&h=288...  (150·288·500만 허용)
- */
-function sized(image: string, size: Props["size"]): string {
-  const lg = size === "lg";
-  return image
-    .replace(/\/thumbnails\/remote\/\d+x\d+ex\//, `/thumbnails/remote/${lg ? "492x492ex" : "230x230ex"}/`)
-    .replace(/([?&])w=\d+&h=\d+/, `$1w=${lg ? 500 : 288}&h=${lg ? 500 : 288}`);
-}
-
 export function Thumb({ image, alt, brand, category, size }: Props) {
   const radius = size === "lg" ? "rounded-none sm:rounded-2xl" : size === "sm" ? "rounded-lg" : "rounded-xl";
   if (image) {
-    image = sized(image, size);
+    image = sizedImage(image, size);
     return (
       <div className={`relative w-full aspect-square overflow-hidden bg-white ${radius}`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다 */}

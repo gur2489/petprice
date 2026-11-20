@@ -90,6 +90,14 @@ export function normalizeIngredients(raw: Raw | undefined): Ingredients | null {
       dryMatter[k] = round((asFed[k]! / (100 - moisture)) * 100);
     }
   }
+  // 제품 표기 기준 탄수화물(추정) = 100 - 단백질 - 지방 - 섬유 - 회분 - 수분
+  if (asFed.carbs === undefined) {
+    const parts = [asFed.protein, asFed.fat, asFed.fiber, asFed.ash, asFed.moisture];
+    if (parts.every((v) => v !== undefined)) {
+      const carbs = 100 - parts.reduce((a, b) => a! + b!, 0)!;
+      if (carbs >= 0) asFed.carbs = round(carbs);
+    }
+  }
   if (dryMatter.carbs === undefined) {
     const parts = [dryMatter.protein, dryMatter.fat, dryMatter.fiber, dryMatter.ash];
     if (parts.every((v) => v !== undefined)) {

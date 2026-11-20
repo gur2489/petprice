@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { DragRail } from "./DragRail";
 
 export type Slide = { href: string; eyebrow: string; title: string; sub: string; bg: string; emoji: string };
 
@@ -27,7 +28,7 @@ export function HeroCarousel({ slides }: { slides: Slide[] }) {
 
   return (
     <div className="relative">
-      <div ref={ref} className="rail flex overflow-x-auto">
+      <DragRail railRef={ref} className="flex overflow-x-auto">
         {slides.map((s) => (
           <Link
             key={s.title}
@@ -41,7 +42,7 @@ export function HeroCarousel({ slides }: { slides: Slide[] }) {
             <p className="mt-3 text-sm font-medium opacity-90">{s.sub}</p>
           </Link>
         ))}
-      </div>
+      </DragRail>
       <span className="absolute bottom-3 right-4 rounded-full bg-black/35 px-2.5 py-0.5 text-xs font-semibold text-white tabular">
         {index + 1} / {slides.length}
       </span>

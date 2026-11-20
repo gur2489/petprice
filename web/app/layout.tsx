@@ -6,7 +6,6 @@ import { CoupangBanner } from "@/components/CoupangBanner";
 import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
 import { SidePanel } from "@/components/SidePanel";
-import { CompareBar } from "@/components/CompareButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -38,7 +37,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <p className="bg-surface-2 px-4 py-1.5 text-[11px] leading-snug text-muted">{COUPANG_DISCLOSURE}</p>
             <main className="flex-1">{children}</main>
             <CoupangBanner />
-            <CompareBar />
             <footer className="space-y-2 bg-surface-2 px-4 py-6 text-xs text-muted">
               <p>
                 성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.

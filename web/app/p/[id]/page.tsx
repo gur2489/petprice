@@ -5,7 +5,10 @@ import { CATEGORIES, getCategoryProducts, getProduct, getProducts, type Product 
 import { ProductRail, NutrientChips } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
-import { CompareButton } from "@/components/CompareButton";
+import { CompareToggle } from "@/components/CompareButton";
+import { CompareBoard } from "@/components/CompareBoard";
+import { NutritionGlance } from "@/components/NutritionGlance";
+import { ProductGrid } from "@/components/ProductCard";
 
 export const dynamicParams = false;
 
@@ -71,7 +74,8 @@ export default async function ProductPage({ params }: Props) {
   const ing = p.ing;
   const avg = categoryAverage(p);
   const top = ing?.ingredients.slice(0, 5) ?? [];
-  const others = getCategoryProducts(p.category).filter((q) => q.id !== p.id).slice(0, 10);
+  const sameBrand = getCategoryProducts(p.category).filter((q) => q.id !== p.id && q.brand === p.brand).slice(0, 6);
+  const others = getCategoryProducts(p.category).filter((q) => q.id !== p.id && q.brand !== p.brand).slice(0, 10);
 
   return (
     <article className="space-y-2 pb-4">
@@ -104,13 +108,11 @@ export default async function ProductPage({ params }: Props) {
               </dl>
             ) : null;
           })()}
-          <div className="flex gap-2 pt-1">
-            {ing && <CompareButton id={p.id} />}
-            <CoupangButton href={p.link} className="flex-1" />
-          </div>
-          <p className="text-[11px] text-muted">쿠팡 파트너스 링크입니다. 가격 변동 그래프는 준비 중이에요.</p>
+          <p className="text-[11px] text-muted">쿠팡 파트너스 링크입니다. 쿠팡 가격 변동 그래프는 준비 중이에요.</p>
         </div>
       </div>
+
+      {ing && <div className="px-4"><CompareBoard /></div>}
 
       {p.widget && (
         <Card title="쿠팡 판매 정보" sub="쿠팡이 제공하는 상품 정보예요 (쿠팡 파트너스)">
@@ -130,8 +132,11 @@ export default async function ProductPage({ params }: Props) {
       )}
 
       {ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
-        <Card title="영양 성분" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">
-          <MacroBar ing={ing} />
+        <Card title="영양성분 한눈에" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">
+          <NutritionGlance asFed={ing.asFed} dryMatter={ing.dryMatter} moisture={ing.asFed.moisture} />
+          <div className="mt-5">
+            <MacroBar ing={ing} />
+          </div>
           <div className="mt-4">
             <NutritionTable ing={ing} />
           </div>
@@ -216,8 +221,14 @@ export default async function ProductPage({ params }: Props) {
         </Card>
       )}
 
+      {sameBrand.length > 0 && (
+        <Card title="같은 브랜드 제품">
+          <ProductGrid products={sameBrand} />
+        </Card>
+      )}
+
       {others.length > 0 && (
-        <Card title={`다른 ${cat.name}`}>
+        <Card title={`다른 ${cat.name}`} sub="옆으로 넘겨 보세요">
           <ProductRail products={others} />
         </Card>
       )}
@@ -227,8 +238,9 @@ export default async function ProductPage({ params }: Props) {
         정확한 내용은 제품 포장을 확인하세요. 반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
       </p>
 
-      <div className="sticky bottom-[60px] z-10 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
-        <CoupangButton href={p.link} />
+      <div className="sticky bottom-[60px] z-10 flex gap-2 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
+        {ing && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
+        <CoupangButton href={p.link} className="flex-1" />
       </div>
     </article>
   );
