@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { coupangCategoryLink } from "@/lib/coupang";
 import {
+  CATEGORIES,
   NOT_FOR_PICKS,
   byPopularity,
   getCategoryProducts,
@@ -58,6 +60,10 @@ export default function Home() {
     .sort((a, b) => b.discount - a.discount || byPopularity(a, b))
     .slice(0, 12);
 
+  const coupangLinks = (Object.keys(CATEGORIES) as CategoryKey[])
+    .map((key) => ({ key, href: coupangCategoryLink(key) }))
+    .filter((x): x is { key: CategoryKey; href: string } => !!x.href);
+
   const slides: Slide[] = [
     {
       href: "/about/",
@@ -107,6 +113,28 @@ export default function Home() {
           </Link>
         ))}
       </section>
+
+      {coupangLinks.length > 0 && (
+        <section className="bg-surface px-4 py-5">
+          <h2 className="text-lg font-extrabold">쿠팡 로켓배송으로 바로 사기</h2>
+          <p className="text-sm text-muted">오늘 주문하면 내일 도착하는 상품을 쿠팡에서 확인하세요</p>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            {coupangLinks.map(({ key, href }) => (
+              <a
+                key={key}
+                href={href}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+                className="flex items-center justify-between rounded-xl bg-[#e52528] px-3.5 py-3 text-sm font-bold text-white"
+              >
+                {CATEGORIES[key].name}
+                <span aria-hidden>›</span>
+              </a>
+            ))}
+          </div>
+          <p className="mt-2 text-[11px] text-muted">쿠팡 파트너스 링크입니다.</p>
+        </section>
+      )}
 
       {lows.length > 0 && (
         <Section title="🔥 지금 저점인 상품" sub="최근 3개월 중 가장 싼 구간이에요">

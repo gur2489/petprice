@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CATEGORIES, SELLERS, getProduct, getProducts, byPopularity } from "@/lib/data";
 import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
 import { shortDate, won } from "@/lib/format";
-import { coupangProductLink } from "@/lib/coupang";
+import { coupangFor } from "@/lib/coupang";
 import { PriceChart } from "@/components/PriceChart";
 import { ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
@@ -46,7 +46,7 @@ export default async function ProductPage({ params }: Props) {
   const cat = CATEGORIES[p.category];
   const seller = SELLERS[p.seller];
   const sellerUrl = seller.productUrl(p.sellerProductId);
-  const coupang = coupangProductLink(p.id);
+  const coupang = coupangFor(p);
   const related = getProducts()
     .filter((q) => q.id !== p.id && q.category === p.category && q.brand && q.brand === p.brand && !q.stats.current.soldOut)
     .sort(byPopularity)
@@ -96,7 +96,7 @@ export default async function ProductPage({ params }: Props) {
             </p>
             {p.isOption && <p className="text-xs text-muted">여러 용량·맛 중 가장 싼 옵션 기준이에요.</p>}
             <p className="mt-1 text-xs text-muted">
-              {shortDate(s.current.date)} 기준 · {seller.name} 판매가
+              {shortDate(s.current.date)} 기준 참고 가격 ({seller.name})
             </p>
           </div>
 
@@ -150,28 +150,38 @@ export default async function ProductPage({ params }: Props) {
         <p className="mt-2 text-xs text-muted">기록 시작 {shortDate(p.history[0].date)} · 매일 새벽 업데이트</p>
       </Card>
 
-      <Card title="판매처별 가격">
-        <ul className="divide-y divide-line">
-          <li className="flex items-center gap-3 py-3">
-            <span className="flex-1 font-semibold">{seller.name}</span>
-            <b className="tabular">{won(s.current.price)}</b>
-            <a href={sellerUrl} target="_blank" rel="nofollow noopener noreferrer" className="rounded-lg bg-ink px-3 py-1.5 text-sm font-semibold text-bg">
-              보러 가기
-            </a>
-          </li>
-          {coupang && (
-            <li className="flex items-center gap-3 py-3">
-              <span className="flex-1 font-semibold">쿠팡</span>
-              <span className="text-sm text-muted">쿠팡에서 확인</span>
-              <a href={coupang} target="_blank" rel="sponsored nofollow noopener" className="rounded-lg bg-[#e52528] px-3 py-1.5 text-sm font-semibold text-white">
-                쿠팡에서 보기
-              </a>
-            </li>
-          )}
-        </ul>
-        <p className="mt-2 text-xs text-muted">
-          {coupang && "쿠팡 링크는 쿠팡 파트너스 링크이며, 쿠팡 상품은 용량·구성이 다를 수 있어요. "}
-          다른 쇼핑몰 가격 비교는 준비 중이에요.
+      {coupang && (
+        <Card title="쿠팡에서 사기">
+          <a
+            href={coupang.href}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            className="flex items-center justify-between rounded-2xl bg-[#e52528] px-5 py-4 text-white"
+          >
+            <span>
+              <span className="block text-xs opacity-90">로켓배송·와우 할인은 쿠팡에서 확인</span>
+              <span className="text-lg font-extrabold">{coupang.label}</span>
+            </span>
+            <span className="text-2xl" aria-hidden>
+              ›
+            </span>
+          </a>
+          <p className="mt-2 text-xs text-muted">
+            쿠팡 파트너스 링크입니다.
+            {coupang.exact
+              ? " 쿠팡 상품은 용량·구성이 다를 수 있으니 쿠팡에서 확인하세요."
+              : " 쿠팡 검색 결과로 이동해요. 같은 용량인지 확인하고 구매하세요."}
+          </p>
+        </Card>
+      )}
+
+      <Card title="가격 기록 출처">
+        <p className="text-sm text-muted">
+          이 페이지의 가격과 그래프는{" "}
+          <a href={sellerUrl} target="_blank" rel="nofollow noopener noreferrer" className="underline">
+            {seller.name}
+          </a>{" "}
+          판매가를 매일 기록한 값이에요. 다른 쇼핑몰 가격 비교는 준비 중이에요.
         </p>
       </Card>
 
@@ -185,17 +195,18 @@ export default async function ProductPage({ params }: Props) {
         </Card>
       )}
 
-      <div className="sticky bottom-[60px] z-10 flex gap-2 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
-        {coupang && (
-          <a href={coupang} target="_blank" rel="sponsored nofollow noopener" className="flex-1 rounded-xl bg-[#e52528] py-3.5 text-center font-bold text-white">
-            쿠팡에서 보기
+      {coupang && (
+        <div className="sticky bottom-[60px] z-10 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
+          <a
+            href={coupang.href}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            className="block rounded-xl bg-[#e52528] py-3.5 text-center font-bold text-white"
+          >
+            {coupang.label}
           </a>
-        )}
-        <a href={sellerUrl} target="_blank" rel="nofollow noopener noreferrer" className="flex-1 rounded-xl bg-brand py-3.5 text-center font-bold text-white">
-          {seller.name}에서 {won(s.current.price)}
-          {p.isOption ? "~" : ""}
-        </a>
-      </div>
+        </div>
+      )}
     </article>
   );
 }
