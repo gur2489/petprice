@@ -156,7 +156,10 @@ export default async function ProductPage({ params }: Props) {
           </tbody>
         </table>
         <p className="mt-2 text-xs text-muted">
-          {coupang ? "쿠팡 링크는 쿠팡 파트너스 링크입니다. " : ""}다른 쇼핑몰 가격 비교는 준비 중이에요.
+          {coupang
+            ? "쿠팡 링크는 쿠팡 파트너스 링크입니다. 쿠팡 상품은 용량·구성이 다를 수 있으니 쿠팡에서 확인하세요. "
+            : ""}
+          다른 쇼핑몰 가격 비교는 준비 중이에요.
         </p>
       </section>
 
