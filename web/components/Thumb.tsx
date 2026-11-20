@@ -24,9 +24,16 @@ type Props = {
   size: "sm" | "md" | "lg";
 };
 
+/** 쿠팡 썸네일 주소는 크기를 바꿔 요청할 수 있다 (예: .../thumbnails/remote/212x212ex/...) */
+function sized(image: string, size: Props["size"]): string {
+  const px = size === "lg" ? "492x492ex" : "230x230ex";
+  return image.replace(/\/thumbnails\/remote\/\d+x\d+ex\//, `/thumbnails/remote/${px}/`);
+}
+
 export function Thumb({ image, alt, brand, category, size }: Props) {
   const radius = size === "lg" ? "rounded-none sm:rounded-2xl" : size === "sm" ? "rounded-lg" : "rounded-xl";
   if (image) {
+    image = sized(image, size);
     return (
       <div className={`relative w-full aspect-square overflow-hidden bg-white ${radius}`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다 */}
