@@ -73,7 +73,7 @@ export function displayTitle(title: string): string {
 
 /** 여러 용량·맛 중에서 고르는 상품. 표시 가격은 가장 싼 옵션 기준이다. */
 export function isOptionProduct(title: string): boolean {
-  return /모아보기|골라담기|택\s*1|\([^)]*\d[^)]*[,/][^)]*\)/.test(title);
+  return /모아보기|골라담기|택\s*1|\d+\s*종\s*모음|BEST|\([^)]*\d[^)]*[,/][^)]*\)/.test(title);
 }
 
 function readPrices(): Map<string, { points: PricePoint[]; listPrice: number | null }> {

@@ -8,6 +8,7 @@ import { PriceChart } from "@/components/PriceChart";
 import { ProductCard } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { VerdictBadge } from "@/components/Verdict";
+import { coupangProductLink } from "@/lib/coupang";
 
 export const dynamicParams = false;
 
@@ -34,6 +35,7 @@ export default async function ProductPage({ params }: Props) {
   const s = p.stats;
   const cat = CATEGORIES[p.category];
   const seller = SELLERS[p.seller];
+  const coupang = coupangProductLink(p.id);
   const related = getProducts()
     .filter((q) => q.id !== p.id && q.category === p.category && q.brand && q.brand === p.brand)
     .sort(byPopularity)
@@ -135,9 +137,27 @@ export default async function ProductPage({ params }: Props) {
                 </a>
               </td>
             </tr>
+            {coupang && (
+              <tr className="border-t border-line">
+                <td className="py-2">쿠팡</td>
+                <td className="py-2 text-right text-muted">쿠팡에서 확인</td>
+                <td className="py-2 text-right">
+                  <a
+                    href={coupang}
+                    target="_blank"
+                    rel="sponsored nofollow noopener"
+                    className="rounded-lg bg-[#e52528] px-3 py-1.5 text-white font-semibold"
+                  >
+                    쿠팡에서 보기
+                  </a>
+                </td>
+              </tr>
+            )}
           </tbody>
         </table>
-        <p className="mt-2 text-xs text-muted">다른 쇼핑몰 가격 비교는 준비 중이에요.</p>
+        <p className="mt-2 text-xs text-muted">
+          {coupang ? "쿠팡 링크는 쿠팡 파트너스 링크입니다. " : ""}다른 쇼핑몰 가격 비교는 준비 중이에요.
+        </p>
       </section>
 
       <section className="rounded-xl border border-line bg-surface p-4">

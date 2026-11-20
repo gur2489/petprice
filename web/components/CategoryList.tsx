@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { CATEGORIES, PAGE_SIZE, getCategoryProducts, type CategoryKey } from "@/lib/data";
 import { ProductCard } from "./ProductCard";
+import { coupangCategoryLink } from "@/lib/coupang";
 
 export function CategoryList({ category, page }: { category: CategoryKey; page: number }) {
   const all = getCategoryProducts(category);
   const pages = Math.ceil(all.length / PAGE_SIZE);
   const items = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const coupang = coupangCategoryLink(category);
   const href = (n: number) => (n === 1 ? `/c/${category}/` : `/c/${category}/${n}/`);
 
   return (
@@ -16,6 +18,16 @@ export function CategoryList({ category, page }: { category: CategoryKey; page: 
           {all.length.toLocaleString()}개 · 리뷰 많은 순
         </span>
       </div>
+      {coupang && (
+        <a
+          href={coupang}
+          target="_blank"
+          rel="sponsored nofollow noopener"
+          className="block rounded-xl bg-[#e52528] px-4 py-3 text-center text-white font-semibold"
+        >
+          쿠팡에서 {CATEGORIES[category].name} 둘러보기
+        </a>
+      )}
       <div className="grid gap-3 sm:grid-cols-2">
         {items.map((p) => (
           <ProductCard key={p.id} p={p} />

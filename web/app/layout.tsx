@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/data";
 import { SITE_NAME, SITE_URL } from "@/lib/format";
+import { COUPANG_DISCLOSURE, coupangEnabled } from "@/lib/coupang";
+import { CoupangBanner } from "@/components/CoupangBanner";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -41,7 +43,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </Link>
           </div>
         </header>
+        {coupangEnabled() && (
+          <div className="bg-surface-2 text-muted text-xs">
+            <div className="mx-auto max-w-5xl px-4 py-2">{COUPANG_DISCLOSURE}</div>
+          </div>
+        )}
         <main className="flex-1 mx-auto w-full max-w-5xl px-4 py-6">{children}</main>
+        <CoupangBanner />
         <footer className="border-t border-line text-xs text-muted">
           <div className="mx-auto max-w-5xl px-4 py-6 space-y-2">
             <p>
