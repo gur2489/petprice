@@ -19,5 +19,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function CategoryPage({ params }: Props) {
-  return <CategoryList category={(await params).category as CategoryKey} page={1} />;
+  return <CategoryList category={(await params).category as CategoryKey} sort="popular" page={1} />;
 }

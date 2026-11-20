@@ -32,7 +32,11 @@ var goodsCount = '2';
      data-idx="0" data-goodsid="GP000000001" data-productname="테스트 사료 &amp; 3kg"
      data-brandid="1" data-brandname="브랜드A" data-price="30000" data-discountprice="24000"
      data-soldoutyn="N" data-scorecnt="12" data-goodsstarsavgcnt="9.2">
-  <a class="gd-link" href="/goods/indexGoodsDetail?goodsId=GP000000001"></a>
+  <a class="gd-link" href="/goods/indexGoodsDetail?goodsId=GP000000001">
+    <div class="gd-thumb">
+      <img class="thumb-img" src="https://img.example.com/goods/GP000000001/a.jpg?type=f&amp;w=288" alt="">
+    </div>
+  </a>
 </div>
 <div class="gd-item  amplitudeMainData airbridge"
      data-idx="1" data-goodsid="GI000000002" data-productname="테스트 영양제"
@@ -78,6 +82,9 @@ class ParseListTest(unittest.TestCase):
         self.assertIs(a["sold_out"], False)
         self.assertEqual(a["review_count"], 12)
         self.assertEqual(a["rating"], 4.6)
+        self.assertEqual(a["image"], "https://img.example.com/goods/GP000000001/a.jpg?type=f&w=288")
+        # 다음 상품의 이미지를 잘못 가져오지 않는다
+        self.assertIsNone(b["image"])
         # 할인가가 비어 있으면 정가를 판매가로 쓴다
         self.assertEqual(b["price"], 15000)
         self.assertIsNone(b["brand"])

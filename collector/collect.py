@@ -154,6 +154,7 @@ def save_catalog(products: dict[str, dict], seller: str, day: str) -> Path:
             category=p["category"],
             review_count=p["review_count"],
             rating=p["rating"],
+            image=p.get("image"),
             last_seen=day,
         )
         catalog[pid] = entry

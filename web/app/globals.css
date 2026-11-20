@@ -1,36 +1,42 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #f6f7f9;
+  --bg: #f5f6f8;
   --surface: #ffffff;
-  --surface-2: #f0f2f5;
-  --border: #e3e6eb;
-  --text: #15181d;
-  --muted: #687080;
+  --surface-2: #f1f3f6;
+  --border: #e6e8ec;
+  --text: #191c21;
+  --muted: #7a818e;
+  --brand: #ff6b3d;
+  --brand-soft: #fff1ec;
   --accent: #2f6fed;
-  --low: #e5484d;
-  --low-bg: #fdecec;
+  --low: #f0443c;
+  --low-bg: #ffeceb;
   --high: #2f6fed;
-  --high-bg: #e8f0fe;
-  --normal: #12a150;
-  --normal-bg: #e6f6ec;
+  --high-bg: #e9f0fe;
+  --normal: #0fa968;
+  --normal-bg: #e5f7ef;
+  --star: #ffb020;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0e1013;
-    --surface: #171a1f;
-    --surface-2: #1f232a;
-    --border: #2a2f37;
+    --bg: #0f1114;
+    --surface: #181b20;
+    --surface-2: #20242b;
+    --border: #2b3038;
     --text: #eef0f3;
     --muted: #9aa3b2;
+    --brand: #ff7f57;
+    --brand-soft: #3a2119;
     --accent: #6b9bff;
-    --low: #ff6b6f;
-    --low-bg: #3a1d1f;
+    --low: #ff6b63;
+    --low-bg: #3d1d1b;
     --high: #6b9bff;
     --high-bg: #1b2740;
-    --normal: #3ccf7f;
-    --normal-bg: #16301f;
+    --normal: #34d399;
+    --normal-bg: #133126;
+    --star: #ffc04d;
   }
 }
 
@@ -41,6 +47,8 @@
   --color-line: var(--border);
   --color-ink: var(--text);
   --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
   --color-accent: var(--accent);
   --color-low: var(--low);
   --color-low-bg: var(--low-bg);
@@ -48,16 +56,40 @@
   --color-high-bg: var(--high-bg);
   --color-normal: var(--normal);
   --color-normal-bg: var(--normal-bg);
-  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --color-star: var(--star);
+  --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Malgun Gothic", "Noto Sans KR", sans-serif;
 }
 
 body {
-  background: var(--bg);
+  /* PC에서 앱 화면 바깥에 보이는 배경 */
+  background: linear-gradient(160deg, #ffe9df 0%, #fff6ef 45%, #dff3ee 100%) fixed;
   color: var(--text);
   font-family: var(--font-sans);
   word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(160deg, #2a1a14 0%, #121418 50%, #10231e 100%) fixed;
+  }
 }
 
 .tabular {
   font-variant-numeric: tabular-nums;
+}
+
+/* 가로 스크롤 상품 줄: 스크롤바 숨김 */
+.rail {
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  /* 첫 항목이 좌우 여백(1rem) 안쪽에 맞춰지도록 */
+  scroll-padding-inline: 1rem;
+}
+.rail::-webkit-scrollbar {
+  display: none;
+}
+.rail > * {
+  scroll-snap-align: start;
 }

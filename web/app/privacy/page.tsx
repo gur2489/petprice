@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "개인정보처리방침" };
 
 export default function PrivacyPage() {
   return (
-    <article className="space-y-4 max-w-2xl leading-relaxed text-sm">
+    <article className="min-h-full space-y-4 bg-surface px-4 py-6 leading-relaxed text-sm">
       <h1 className="text-xl font-bold">개인정보처리방침</h1>
       <p>
         {SITE_NAME}(이하 “사이트”)는 회원가입 없이 이용할 수 있으며, 이름·연락처 같은 개인정보를 직접 수집하지 않습니다.

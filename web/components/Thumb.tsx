@@ -1,5 +1,14 @@
-// 쇼핑몰 이미지를 복제하지 않기 위해, 브랜드 이름 첫 글자로 만든 자리표시 썸네일을 쓴다.
-const COLORS = ["#f4a261", "#2a9d8f", "#e76f51", "#6d597a", "#457b9d", "#e9c46a", "#8ab17d", "#b56576"];
+// 상품 썸네일. 쇼핑몰 썸네일 주소가 있으면 그 이미지를, 없으면 분류·브랜드로 만든 그래픽을 보여 준다.
+import type { CategoryKey } from "@/lib/data";
+
+const PALETTES = [
+  ["#ffe8dc", "#ff8a5c"],
+  ["#e3f4ee", "#2fa67a"],
+  ["#e6eefc", "#4f7fe0"],
+  ["#f6e9fb", "#a35dc8"],
+  ["#fff4d6", "#d99a00"],
+  ["#e5f5f9", "#2b9bb8"],
+];
 
 function hash(s: string): number {
   let h = 0;
@@ -7,17 +16,46 @@ function hash(s: string): number {
   return h;
 }
 
-export function Thumb({ brand, title, size }: { brand: string | null; title: string; size: "sm" | "lg" }) {
-  const label = (brand ?? title).replace(/\[[^\]]*\]/g, "").trim().slice(0, 2);
-  const color = COLORS[hash(brand ?? title) % COLORS.length];
-  const box = size === "sm" ? "w-16 h-16 text-lg rounded-lg" : "w-full aspect-square max-w-60 text-5xl rounded-2xl";
+type Props = {
+  image: string | null;
+  alt: string;
+  brand: string | null;
+  category: CategoryKey;
+  size: "sm" | "md" | "lg";
+};
+
+export function Thumb({ image, alt, brand, category, size }: Props) {
+  const radius = size === "lg" ? "rounded-none sm:rounded-2xl" : size === "sm" ? "rounded-lg" : "rounded-xl";
+  if (image) {
+    return (
+      <div className={`relative w-full aspect-square overflow-hidden bg-white ${radius}`}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다 */}
+        <img
+          // 어바웃펫 이미지 서버는 150·288·500 크기만 허용한다
+          src={size === "lg" ? image.replace(/w=\d+&h=\d+/, "w=500&h=500") : image}
+          alt={alt}
+          loading={size === "lg" ? "eager" : "lazy"}
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-contain"
+        />
+        <div className={`pointer-events-none absolute inset-0 ring-1 ring-inset ring-black/5 ${radius}`} />
+      </div>
+    );
+  }
+  const [bg, fg] = PALETTES[hash(brand ?? category) % PALETTES.length];
+  const icon = category.endsWith("food") ? (category.startsWith("dog") ? "🐶" : "🐱") : "💊";
   return (
     <div
       aria-hidden
-      className={`${box} shrink-0 flex items-center justify-center font-bold text-white`}
-      style={{ background: color }}
+      className={`relative flex w-full aspect-square flex-col items-center justify-center gap-1 overflow-hidden ${radius}`}
+      style={{ background: bg }}
     >
-      {label}
+      <span className={size === "lg" ? "text-7xl" : size === "sm" ? "text-2xl" : "text-5xl"}>{icon}</span>
+      {size !== "sm" && (
+        <span className="max-w-[85%] truncate text-sm font-extrabold" style={{ color: fg }}>
+          {brand}
+        </span>
+      )}
     </div>
   );
 }

@@ -45,6 +45,8 @@ export type Product = {
   name: string;
   /** 옵션 상품 여부. 가격은 가장 싼 옵션 기준 */
   isOption: boolean;
+  /** 쇼핑몰 썸네일 주소 (복사하지 않고 원본 주소로 표시) */
+  image: string | null;
 };
 
 type CatalogEntry = {
@@ -53,6 +55,7 @@ type CatalogEntry = {
   category: CategoryKey;
   review_count: number | null;
   rating: number | null;
+  image?: string | null;
   first_seen: string;
   last_seen: string;
 };
@@ -136,6 +139,7 @@ export function getProducts(): Product[] {
         discount: p.listPrice && p.listPrice > price ? Math.round((1 - price / p.listPrice) * 100) : 0,
         name: displayTitle(c.title),
         isOption: isOptionProduct(c.title),
+        image: c.image ?? null,
       });
     }
   }
@@ -162,4 +166,38 @@ export function lastUpdated(): string {
   return getProducts().reduce((max, p) => (p.stats.current.date > max ? p.stats.current.date : max), "");
 }
 
-export const PAGE_SIZE = 48;
+export const PAGE_SIZE = 40;
+
+export const SORTS = {
+  popular: "인기순",
+  discount: "할인율순",
+  unit: "kg당 가격순",
+  price: "낮은 가격순",
+} as const;
+export type SortKey = keyof typeof SORTS;
+
+/** 정렬된 분류 상품. 품절은 항상 뒤로. kg당 가격순은 용량을 아는 상품만. */
+export function sortedCategoryProducts(category: CategoryKey, sort: SortKey): Product[] {
+  const list = getCategoryProducts(category);
+  const soldLast = (a: Product, b: Product) => Number(a.stats.current.soldOut) - Number(b.stats.current.soldOut);
+  switch (sort) {
+    case "popular":
+      return list;
+    case "discount":
+      return [...list].sort((a, b) => soldLast(a, b) || b.discount - a.discount || byPopularity(a, b));
+    case "unit":
+      return list.filter((p) => p.unit).sort((a, b) => soldLast(a, b) || a.unit!.per100g - b.unit!.per100g);
+    case "price":
+      return [...list].sort((a, b) => soldLast(a, b) || a.stats.current.price - b.stats.current.price);
+  }
+}
+
+/** 리뷰 수 합계가 큰 브랜드 (인기 검색어 칩에 쓴다) */
+export function topBrands(n: number): string[] {
+  const score = new Map<string, number>();
+  for (const p of getProducts()) {
+    if (!p.brand) continue;
+    score.set(p.brand, (score.get(p.brand) ?? 0) + (p.reviewCount ?? 0));
+  }
+  return [...score.entries()].sort((a, b) => b[1] - a[1]).slice(0, n).map(([b]) => b);
+}

@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "서비스 소개" };
 
 export default function AboutPage() {
   return (
-    <article className="prose-sm space-y-4 max-w-2xl leading-relaxed">
+    <article className="min-h-full space-y-4 bg-surface px-4 py-6 leading-relaxed">
       <h1 className="text-xl font-bold">{SITE_NAME} 소개</h1>
       <p>
         {SITE_NAME}는 강아지·고양이 사료와 영양제의 가격을 매일 기록해, 지금 가격이 평소보다 싼지 비싼지 알려 주는

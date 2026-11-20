@@ -3,13 +3,27 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 
-type Row = [id: string, title: string, brand: string, category: string, price: number, soldOut: 0 | 1, reviews: number];
+type Row = [
+  id: string,
+  title: string,
+  brand: string,
+  category: string,
+  price: number,
+  soldOut: 0 | 1,
+  reviews: number,
+  image: string,
+];
 
-export function SearchClient() {
+export function SearchClient({ suggestions }: { suggestions: string[] }) {
   const [rows, setRows] = useState<Row[] | null>(null);
   const [q, setQ] = useState("");
 
   useEffect(() => {
+    // 홈 검색 상자나 키워드 칩에서 넘어온 검색어 (?q=)
+    // 정적 HTML에는 검색어가 없으므로 마운트 후 주소에서 한 번 읽는다
+    const initial = new URLSearchParams(window.location.search).get("q");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- 주소의 검색어를 처음 한 번만 반영
+    if (initial) setQ(initial);
     fetch("/search-index.json")
       .then((r) => r.json())
       .then(setRows)
@@ -30,27 +44,58 @@ export function SearchClient() {
 
   return (
     <div className="space-y-4">
-      <input
-        autoFocus
-        value={q}
-        onChange={(e) => setQ(e.target.value)}
-        placeholder="브랜드나 상품명 (예: 로얄캐닌 미니, 관절, 연어)"
-        className="w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none focus:border-accent"
-      />
-      {rows === null && <p className="text-sm text-muted">상품 목록을 불러오는 중…</p>}
-      {rows && q.trim() && <p className="text-sm text-muted">{results.length}개 결과{results.length === 100 ? " (상위 100개)" : ""}</p>}
-      <ul className="divide-y divide-line rounded-xl border border-line bg-surface">
+      <div className="relative">
+        <input
+          autoFocus
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder="브랜드나 상품명 (예: 로얄캐닌 미니, 관절, 연어)"
+          className="w-full rounded-full bg-surface-2 py-3 pl-5 pr-12 outline-none focus:ring-2 focus:ring-brand"
+        />
+        {q && (
+          <button onClick={() => setQ("")} aria-label="지우기" className="absolute right-3 top-1/2 -translate-y-1/2 h-7 w-7 rounded-full bg-muted/30 text-sm">
+            ✕
+          </button>
+        )}
+      </div>
+
+      {!q.trim() && (
+        <div>
+          <p className="mb-2 text-sm font-bold">인기 브랜드</p>
+          <div className="flex flex-wrap gap-2">
+            {suggestions.map((s) => (
+              <button key={s} onClick={() => setQ(s)} className="rounded-full border border-line px-3.5 py-1.5 text-sm">
+                {s}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {rows === null && q.trim() && <p className="text-sm text-muted">상품 목록을 불러오는 중…</p>}
+      {rows && q.trim() && (
+        <p className="text-sm text-muted">
+          {results.length}개 결과{results.length === 100 ? " (상위 100개)" : ""}
+        </p>
+      )}
+      <ul className="divide-y divide-line">
         {results.map((r) => (
           <li key={r[0]}>
-            <Link href={`/p/${r[0]}/`} className={`flex items-center gap-3 px-4 py-3 hover:bg-surface-2 ${r[5] ? "opacity-60" : ""}`}>
+            <Link href={`/p/${r[0]}/`} className={`flex items-center gap-3 py-3 ${r[5] ? "opacity-60" : ""}`}>
+              <div className="h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
+                {r[7] && (
+                  // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
+                  <img src={r[7]} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
+                )}
+              </div>
               <div className="min-w-0 flex-1">
                 <div className="text-xs text-muted">
-                  {r[3]} · {r[2] || "브랜드 미상"}
+                  {r[2] || "브랜드 미상"} · {r[3]}
                 </div>
-                <div className="text-sm truncate">{r[1]}</div>
-              </div>
-              <div className="text-sm font-semibold tabular whitespace-nowrap">
-                {r[4].toLocaleString("ko-KR")}원{r[5] ? " · 품절" : ""}
+                <div className="text-sm line-clamp-2">{r[1]}</div>
+                <div className="text-sm font-extrabold tabular">
+                  {r[4].toLocaleString("ko-KR")}원{r[5] ? " · 품절" : ""}
+                </div>
               </div>
             </Link>
           </li>

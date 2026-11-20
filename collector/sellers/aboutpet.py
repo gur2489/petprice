@@ -68,6 +68,7 @@ def list_request(large: str, mid: str, leaf: str, offset: int) -> dict:
 
 _ITEM_RE = re.compile(r'<div class="gd-item[^"]*"([^>]*)>', re.S)
 _ATTR_RE = re.compile(r'data-([a-z-]+)="([^"]*)"')
+_THUMB_RE = re.compile(r'<img class="thumb-img" src="([^"]+)"')
 
 
 def parse_list(page: str) -> tuple[int, list[dict]]:
@@ -77,8 +78,12 @@ def parse_list(page: str) -> tuple[int, list[dict]]:
         raise ParseError("상품 수(goodsCount)를 찾지 못함")
 
     items = []
-    for m in _ITEM_RE.finditer(page):
+    matches = list(_ITEM_RE.finditer(page))
+    for i, m in enumerate(matches):
         a = dict(_ATTR_RE.findall(m.group(1)))
+        # 이 상품 칸(다음 상품 칸 전까지) 안의 썸네일 주소
+        block = page[m.end() : matches[i + 1].start() if i + 1 < len(matches) else len(page)]
+        thumb = _THUMB_RE.search(block)
         if not a.get("goodsid"):
             continue
         list_price = _int_or_none(a.get("price"))
@@ -96,6 +101,8 @@ def parse_list(page: str) -> tuple[int, list[dict]]:
             "review_count": _int_or_none(a.get("scorecnt")),
             # 10점 만점 값이라 화면의 별점(5점 만점)에 맞춰 나눈다
             "rating": round(stars / 2, 2) if stars is not None else None,
+            # 이미지는 복사하지 않고 쇼핑몰 썸네일 주소만 저장한다
+            "image": html.unescape(thumb.group(1)) if thumb else None,
         })
     return int(total.group(1)), items
 
