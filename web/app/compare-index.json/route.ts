@@ -14,7 +14,8 @@ export function GET() {
       image: p.image,
       dm: p.ing.dryMatter,
       fed: p.ing.asFed,
-      top: p.ing.ingredients.slice(0, 5),
+      // 원료 순서를 믿을 수 없는 상품은 주원료를 비워 둔다
+      top: p.ingredientsOrdered ? p.ing.ingredients.slice(0, 5) : [],
       count: p.ing.ingredients.length,
       grainFree: p.grainFree,
       age: p.ing.age,

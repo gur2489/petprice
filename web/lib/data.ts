@@ -41,6 +41,8 @@ type RawProduct = {
   sizes?: string | null;
   /** 쿠팡 파트너스 상품 위젯 iframe */
   widget?: Widget | null;
+  /** 성분표를 다른 곳(같은 제품의 브랜드 등록 정보)에서 자동으로 가져왔으면 그 출처 */
+  ingredientSource?: { site: string; id: string; name: string } | null;
 };
 
 export type Widget = { src: string; width: number; height: number };
@@ -58,6 +60,13 @@ export type Product = {
   kcal: number | null;
   sizes: string | null;
   widget: Widget | null;
+  /**
+   * 원료 목록이 표기 순서(많이 들어간 순)인지.
+   * 직접 옮겨 적은 성분표는 순서가 맞지만, 자동으로 가져온 목록은 순서가 섞여 있는 경우가 있어 순위를 보여 주지 않는다.
+   */
+  ingredientsOrdered: boolean;
+  /** 자동으로 가져온 성분표의 출처 설명 */
+  ingredientNote: string | null;
 };
 
 let cache: Product[] | null = null;
@@ -97,6 +106,8 @@ export function getProducts(): Product[] {
         sizes: r.sizes ?? null,
         // 위젯은 쿠팡 파트너스 주소만 허용한다
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
+        ingredientsOrdered: !r.ingredientSource,
+        ingredientNote: r.ingredientSource ? "같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : null,
       };
     });
   return cache;

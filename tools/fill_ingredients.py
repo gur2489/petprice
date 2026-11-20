@@ -1,0 +1,268 @@
+"""쿠팡 상품의 성분표를 자동으로 채운다.
+
+같은 사료는 어느 쇼핑몰에서 팔든 성분표가 같다. 그래서 data/products.json 의 쿠팡 상품 중 성분표가 비어 있는 상품을
+어바웃펫(브랜드가 등록한 성분표를 표로 제공)에서 같은 제품을 이름으로 찾아 성분표만 가져온다.
+가격·상품 정보는 가져오지 않는다.
+
+사용법:
+    python tools/fill_ingredients.py            # 비어 있는 상품을 채우고 저장
+    python tools/fill_ingredients.py --dry-run  # 어떤 제품과 짝지어지는지만 출력
+
+수집 원칙: robots.txt가 허용하는 공개 페이지만, 요청 사이 4초 이상, 차단 신호(403/429/WAF)를 받으면 즉시 중단.
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PRODUCTS = ROOT / "data" / "products.json"
+CACHE = ROOT / ".cache" / "aboutpet_catalog.json"  # 어바웃펫 상품 목록 캐시 (커밋하지 않음)
+CACHE_DAYS = 7
+
+BASE = "https://aboutpet.co.kr"
+UA = "PetPriceBot/0.1 (ingredient lookup; +https://petprice.pages.dev)"
+DELAY = 4.0
+
+# 어바웃펫 사료·영양제 소분류 (대분류, 중분류, 소분류) — 2026-11-20 확인
+DOG, CAT = "12564", "12565"
+LEAVES = (
+    [(DOG, "12569", x) for x in ("100000179", "100000299", "100000300", "100000301", "100000302", "14247", "12586", "12583", "12587", "100000310", "12589")]
+    + [(DOG, "12572", x) for x in ("12601", "12602", "12603", "12604", "12605", "13996")]
+    + [(CAT, "12673", x) for x in ("12696", "12686", "12694", "13329", "12697")]
+    + [(CAT, "100000311", x) for x in ("12713", "12714", "14000", "12744", "12745", "12717", "12716", "12718", "12715")]
+)
+
+
+class Blocked(Exception):
+    pass
+
+
+_last = 0.0
+
+
+def fetch(url: str, form: dict | None = None) -> str:
+    global _last
+    wait = DELAY - (time.time() - _last)
+    if wait > 0:
+        time.sleep(wait)
+    _last = time.time()
+    data = urllib.parse.urlencode(form).encode() if form else None
+    headers = {"User-Agent": UA}
+    if form:
+        headers["X-Requested-With"] = "XMLHttpRequest"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
+            if r.headers.get("x-amzn-waf-action"):
+                raise Blocked(url)
+            return r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise Blocked(f"HTTP {e.code} {url}") from e
+        raise
+
+
+# ---------- 어바웃펫 상품 목록 ----------
+
+def load_catalog() -> list[dict]:
+    if CACHE.exists() and time.time() - CACHE.stat().st_mtime < CACHE_DAYS * 86400:
+        return json.loads(CACHE.read_text(encoding="utf-8"))
+    items: dict[str, dict] = {}
+    for large, mid, leaf in LEAVES:
+        offset, total = 0, None
+        while total is None or offset < total:
+            page = fetch(BASE + "/shop/getScateGoodsList", {
+                "dispClsfNo": leaf, "cateCdL": large, "cateCdM": mid, "order": "APET", "page": offset, "rows": 300,
+            })
+            m = re.search(r"var goodsCount = '(\d+)'", page)
+            total = int(m.group(1)) if m else 0
+            found = 0
+            for tag in re.findall(r'<div class="gd-item[^"]*"([^>]*)>', page):
+                a = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', tag))
+                if a.get("goodsid"):
+                    found += 1
+                    items.setdefault(a["goodsid"], {
+                        "id": a["goodsid"],
+                        "name": html.unescape(a.get("productname", "")),
+                        "brand": html.unescape(a.get("brandname", "")),
+                        "reviews": int(a.get("scorecnt") or 0),
+                        "species": "dog" if large == DOG else "cat",
+                    })
+            if not found:
+                break
+            offset += found
+        print(f"  목록 {leaf}: {total}개", file=sys.stderr)
+    CACHE.parent.mkdir(exist_ok=True)
+    CACHE.write_text(json.dumps(list(items.values()), ensure_ascii=False), encoding="utf-8")
+    return list(items.values())
+
+
+# ---------- 이름으로 같은 제품 찾기 ----------
+
+GENERIC = set("""
+강아지 고양이 반려견 반려묘 반려견용 반려묘용 독 캣 dog cat 사료 건식사료 습식사료 건식 습식 전연령 퍼피 어덜트용
+1개 세트 증정 랜덤간식 당일출고 소분셋트 소분세트 정품 공식 + 및 용
+""".split())
+
+
+def tokens(name: str) -> list[str]:
+    # "본품 + 덴탈껌 + 소분세트" 같은 덤 구성은 빼고 본품 이름만 본다
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", name.split("+")[0])
+    s = re.sub(r"\d+(?:\.\d+)?\s*(?:kg|g|ml|개입|개|p)\b", " ", s, flags=re.I)
+    s = re.sub(r"[,/+·)(\]\[]", " ", s)
+    return [t for t in s.split() if t and t.lower() not in GENERIC and t not in GENERIC]
+
+
+def match(product: dict, catalog: list[dict], limit: int = 4) -> list[dict]:
+    """쿠팡 상품과 같은 제품으로 보이는 어바웃펫 상품들 (점수순).
+
+    브랜드가 같고 이름 단어가 60% 이상 겹쳐야 한다. 같은 제품의 다른 용량도 성분표가 같으므로 후보로 둔다
+    (어떤 용량에는 성분표가 없을 수 있어서 차례로 시도한다).
+    """
+    species = "dog" if product["category"].startswith("dog") else "cat"
+    want = tokens(product["name"])
+    brand = (product.get("brand") or "").replace(" ", "")
+    scored: list[tuple[float, dict]] = []
+    for c in catalog:
+        if c["species"] != species:
+            continue
+        hay = c["name"].replace(" ", "").lower()
+        if brand and brand.lower() not in hay and brand.lower() not in c["brand"].replace(" ", "").lower():
+            continue
+        if re.search(r"모음|BEST|샘플|체험", c["name"]):
+            continue
+        hits = sum(1 for t in want if t.lower() in hay)
+        score = hits / max(len(want), 1)
+        # 점수가 같으면 단품(GI)·리뷰 많은 상품을 고른다
+        score += (0.01 if c["id"].startswith("GI") else 0) + min(c["reviews"], 10000) / 1e7
+        if score >= 0.6:
+            scored.append((score, c))
+    scored.sort(key=lambda x: -x[0])
+    return [c for _, c in scored[:limit]]
+
+
+# ---------- 성분표 ----------
+
+def _text(fragment: str) -> str:
+    t = re.sub(r"<br\s*/?>", "\n", fragment)
+    return re.sub(r"[ \t\r\f\v]+", " ", html.unescape(re.sub(r"<[^>]+>", "", t))).strip()
+
+
+def parse_ingredients(page: str) -> dict | None:
+    nut = re.search(r'<table class="tblist a".*?</table>', page, re.S)
+    det = re.search(r'<table class="tblist b".*?</table>', page, re.S)
+    nutrition: dict[str, float] = {}
+    other = None
+    for th, rest in re.findall(r"<tr>\s*<th>(.*?)</th>(.*?)</tr>", nut.group(0) if nut else "", re.S):
+        name = _text(th)
+        cells = [_text(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", rest, re.S)]
+        if name == "기타성분":
+            other = cells[0] if cells and cells[0] else None
+            continue
+        m = re.search(r"\d+(?:\.\d+)?", cells[0]) if cells else None  # 제품 표기 함량
+        if m:
+            nutrition[name] = float(m.group())
+    details = {}
+    for th, td in re.findall(r"<th>(.*?)</th>\s*<td[^>]*>(.*?)</td>", det.group(0) if det else "", re.S):
+        if _text(th) and _text(td):
+            details[_text(th)] = _text(td)
+    origin = re.search(r"<th[^>]*>\s*제조국 또는 원산지[^<]*</th>\s*<td[^>]*>(.*?)</td>", page, re.S)
+    if not nutrition and not details:
+        return None
+    return {"nutrition": nutrition, "other": other, "details": details, "origin": _text(origin.group(1)) if origin else None}
+
+
+KEYS = [(r"단백", "protein"), (r"지방", "fat"), (r"섬유", "fiber"), (r"회분", "ash"), (r"칼슘", "calcium"),
+        (r"^인$", "phosphorus"), (r"수분", "moisture"), (r"오메가\s*3", "omega3"), (r"오메가\s*6", "omega6")]
+
+
+def fetch_ingredients(goods_id: str) -> tuple[str, dict] | None:
+    source = goods_id
+    if goods_id.startswith("GP"):  # 묶음·용량 선택 상품은 필수 구성 단품의 성분표
+        lst = fetch(BASE + "/goods/getPakGoodsList", {"goodsId": goods_id, "saleAmt": "0", "addPrcShowYn": "Y", "soldOutExceptYn": "N"})
+        m = re.search(r'data-goods-id="(GI\d{9})', lst)
+        if not m:
+            return None
+        source = m.group(1)
+    elif not goods_id.startswith("GI"):
+        return None
+    q = urllib.parse.urlencode({"goodsCstrtTpCd": "ITEM", "igdtInfoLnkYn": "Y", "isTwcCategory": "true", "goodsId": source,
+                                "compGoodsId": "", "saleAmt": "0", "attrShowTpCd": "20", "dispTpNm": "일반"})
+    info = parse_ingredients(fetch(f"{BASE}/goods/getGoodsDetail?{q}"))
+    return (source, info) if info else None
+
+
+def apply(product: dict, src_name: str, src_id: str, info: dict) -> None:
+    nutrition = {}
+    for label, value in info["nutrition"].items():
+        key = next((k for pat, k in KEYS if re.search(pat, label.strip())), None)
+        if key and key not in nutrition:
+            nutrition[key] = value
+    d = info["details"]
+    product["nutrition"] = nutrition or None
+    product["ingredients"] = d.get("원료구성") or d.get("원재료") or None
+    product["age"] = product.get("age") or d.get("권장 연령")
+    product["origin"] = product.get("origin") or info.get("origin")
+    product["note"] = product.get("note") or info.get("other")
+    product["ingredientSource"] = {"site": "aboutpet", "id": src_id, "name": src_name}
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+
+    doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
+    todo = [p for p in doc["products"] if not p.get("nutrition") and not p.get("ingredients")]
+    if not todo:
+        print("성분표가 비어 있는 상품이 없습니다.")
+        return 0
+    try:
+        catalog = load_catalog()
+        print(f"어바웃펫 상품 {len(catalog)}개에서 찾습니다. 대상 {len(todo)}개")
+        cache: dict[str, tuple[str, dict] | None] = {}
+        for p in todo:
+            candidates = match(p, catalog)
+            if not candidates:
+                print(f"✗ 못 찾음   {p['name']}")
+                continue
+            print(f"→ {p['name']}")
+            for c in candidates:
+                print(f"    ? {c['name']} ({c['id']})")
+                if args.dry_run:
+                    continue
+                if c["id"] not in cache:
+                    cache[c["id"]] = fetch_ingredients(c["id"])
+                got = cache[c["id"]]
+                if not got:
+                    print("      성분표 없음, 다음 후보")
+                    continue
+                apply(p, c["name"], got[0], got[1])
+                print(f"    ✓ 단백질 {p['nutrition'].get('protein') if p['nutrition'] else '-'}%, 원료 {'있음' if p['ingredients'] else '없음'}")
+                break
+            else:
+                if not args.dry_run:
+                    print("    ✗ 후보 모두 성분표 없음")
+    except Blocked as e:
+        print(f"[중단] 차단 신호: {e}", file=sys.stderr)
+        return 2
+    if not args.dry_run:
+        PRODUCTS.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        print("저장: data/products.json")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

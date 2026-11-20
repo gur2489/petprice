@@ -130,11 +130,13 @@ export function CompareClient() {
               <td className="sticky left-0 bg-surface px-4 py-2.5 align-top text-muted border-b border-line">주원료</td>
               {items.map(({ id, row }) => (
                 <td key={id} className="px-2 py-2.5 align-top text-xs leading-relaxed border-b border-line">
-                  {row?.top.map((x, i) => (
-                    <div key={x + i}>
-                      <b className="text-brand">{i + 1}</b> {x}
-                    </div>
-                  ))}
+                  {row?.top.length
+                    ? row.top.map((x, i) => (
+                        <div key={x + i}>
+                          <b className="text-brand">{i + 1}</b> {x}
+                        </div>
+                      ))
+                    : <span className="text-muted">순서 정보 없음</span>}
                 </td>
               ))}
             </tr>

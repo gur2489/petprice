@@ -179,7 +179,7 @@ export default async function ProductPage({ params }: Props) {
           </Card>
         )}
 
-      {ing && ing.ingredients.length > 0 && (
+      {ing && ing.ingredients.length > 0 && p.ingredientsOrdered && (
         <Card title="원료 구성" sub="원료는 많이 들어간 순서로 표기돼요">
           <p className="mb-2 text-sm font-semibold">주원료 TOP 5</p>
           <ol className="flex flex-wrap gap-2">
@@ -203,6 +203,19 @@ export default async function ProductPage({ params }: Props) {
         </Card>
       )}
 
+      {ing && ing.ingredients.length > 0 && !p.ingredientsOrdered && (
+        <Card title="포함된 원료" sub="이 목록은 표기 순서가 아닐 수 있어서 주원료 순위는 보여 드리지 않아요">
+          <ul className="flex flex-wrap gap-1.5">
+            {ing.ingredients.map((x, i) => (
+              <li key={x + i} className="rounded-full bg-surface-2 px-2.5 py-1 text-xs">
+                {x}
+              </li>
+            ))}
+          </ul>
+          {p.grainFree && <p className="mt-3 text-xs text-muted">원료 목록에 쌀·밀·옥수수 같은 곡물이 없어 그레인프리로 표시했어요 (추정).</p>}
+        </Card>
+      )}
+
       {others.length > 0 && (
         <Card title={`다른 ${cat.name}`}>
           <ProductRail products={others} />
@@ -210,8 +223,8 @@ export default async function ProductPage({ params }: Props) {
       )}
 
       <p className="px-4 py-3 text-xs leading-relaxed text-muted">
-        성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요. 정확한 내용은 제품 포장을
-        확인하세요. 반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
+        {p.ingredientNote ?? "성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것이에요."} 제품 리뉴얼에 따라 다를 수 있으니
+        정확한 내용은 제품 포장을 확인하세요. 반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
       </p>
 
       <div className="sticky bottom-[60px] z-10 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
