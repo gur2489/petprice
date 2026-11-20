@@ -1,16 +1,6 @@
 import Link from "next/link";
 import { coupangCategoryLink } from "@/lib/coupang";
-import {
-  CATEGORIES,
-  NOT_FOR_PICKS,
-  byPopularity,
-  getCategoryProducts,
-  getProducts,
-  lastUpdated,
-  type CategoryKey,
-  type Product,
-} from "@/lib/data";
-import { shortDate } from "@/lib/format";
+import { CATEGORIES, getCategoryProducts, getProducts, ingredientCoverage, type CategoryKey } from "@/lib/data";
 import { ProductRail } from "@/components/ProductCard";
 import { HeroCarousel, type Slide } from "@/components/HeroCarousel";
 
@@ -19,85 +9,46 @@ const MENU = [
   { href: "/c/dog-supplement/", label: "강아지 영양제", icon: "🦴", bg: "#fff7da" },
   { href: "/c/cat-food/", label: "고양이 사료", icon: "🐱", bg: "#e9f6f1" },
   { href: "/c/cat-supplement/", label: "고양이 영양제", icon: "🐟", bg: "#e8f0fd" },
-  { href: "/c/dog-food/s/unit/", label: "kg당 최저가", icon: "⚖️", bg: "#f3ecfb" },
-  { href: "/c/dog-food/s/discount/", label: "할인 TOP", icon: "🏷️", bg: "#ffecec" },
+  { href: "/c/dog-food/s/protein/", label: "고단백 사료", icon: "🥩", bg: "#ffecec" },
+  { href: "/c/dog-food/s/low-fat/", label: "저지방 사료", icon: "🥗", bg: "#e9f6f1" },
   { href: "/search/", label: "상품 검색", icon: "🔍", bg: "#eef0f3" },
-  { href: "/about/", label: "판정 기준", icon: "📈", bg: "#e6f6fa" },
+  { href: "/compare/", label: "성분 비교", icon: "⚖️", bg: "#f3ecfb" },
 ];
 
-function Section({ title, sub, href, children }: { title: string; sub?: string; href?: string; children: React.ReactNode }) {
-  return (
-    <section className="bg-surface px-4 py-6">
-      <div className="mb-4 flex items-end justify-between">
-        <div>
-          <h2 className="text-lg font-extrabold">{title}</h2>
-          {sub && <p className="text-sm text-muted">{sub}</p>}
-        </div>
-        {href && (
-          <Link href={href} className="text-sm text-muted hover:text-ink">
-            전체보기 ›
-          </Link>
-        )}
-      </div>
-      {children}
-    </section>
-  );
-}
-
-const pickable = (p: Product) =>
-  !p.stats.current.soldOut && p.stats.current.price >= 5000 && !NOT_FOR_PICKS.test(p.title);
-
-function popular(category: CategoryKey, n: number) {
-  return getCategoryProducts(category).filter(pickable).slice(0, n);
-}
-
 export default function Home() {
-  const products = getProducts();
-  const inStock = products.filter(pickable);
-  const lows = inStock.filter((p) => p.stats.verdict === "low").sort(byPopularity).slice(0, 10);
-  const deals = inStock
-    .filter((p) => p.discount >= 20 && (p.reviewCount ?? 0) >= 10)
-    .sort((a, b) => b.discount - a.discount || byPopularity(a, b))
-    .slice(0, 12);
-
-  const coupangLinks = (Object.keys(CATEGORIES) as CategoryKey[])
-    .map((key) => ({ key, href: coupangCategoryLink(key) }))
-    .filter((x): x is { key: CategoryKey; href: string } => !!x.href);
+  const total = getProducts().length;
+  const cov = ingredientCoverage();
 
   const slides: Slide[] = [
     {
-      href: "/about/",
-      eyebrow: `매일 새벽 업데이트 · ${shortDate(lastUpdated())}`,
-      title: `사료·영양제 ${products.length.toLocaleString()}개\n가격을 매일 기록해요`,
-      sub: "지금 가격이 저점인지 고점인지 알려드려요",
+      href: "/c/dog-food/",
+      eyebrow: "쿠팡 사료·영양제",
+      title: "우리 아이 사료,\n성분부터 비교해요",
+      sub: "단백질·지방·탄수화물과 주원료를 한눈에",
       bg: "linear-gradient(135deg,#ff6b3d,#ff9a5a)",
       emoji: "🐶",
     },
     {
-      href: "/c/dog-food/s/unit/",
-      eyebrow: "진짜 가성비는 단위 가격으로",
-      title: "kg당 가격으로\n사료 비교하기",
-      sub: "용량이 달라도 한눈에 비교",
+      href: "/about/",
+      eyebrow: "수분 제외 기준으로 공정하게",
+      title: "건사료·습식도\n같은 기준으로",
+      sub: "수분을 뺀 함량으로 바꿔서 비교해요",
       bg: "linear-gradient(135deg,#12a37a,#5ccfa6)",
+      emoji: "💧",
+    },
+    {
+      href: "/compare/",
+      eyebrow: "최대 4개까지",
+      title: "고민되는 사료,\n나란히 비교하기",
+      sub: "상품 페이지에서 비교함에 담아 보세요",
+      bg: "linear-gradient(135deg,#9b51e0,#c084fc)",
       emoji: "⚖️",
     },
-    {
-      href: "/c/cat-food/s/discount/",
-      eyebrow: "고양이 사료 할인율 순위",
-      title: "지금 할인 폭이\n큰 고양이 사료",
-      sub: "정가 대비 할인율 높은 순",
-      bg: "linear-gradient(135deg,#4c6ef5,#7b9bff)",
-      emoji: "🐱",
-    },
-    {
-      href: "/c/dog-supplement/",
-      eyebrow: "관절·장·피모 영양제",
-      title: "강아지 영양제\n가격 한눈에",
-      sub: "리뷰 많은 순으로 모아봤어요",
-      bg: "linear-gradient(135deg,#9b51e0,#c084fc)",
-      emoji: "💊",
-    },
   ];
+
+  const sections = (Object.keys(CATEGORIES) as CategoryKey[])
+    .map((key) => ({ key, items: getCategoryProducts(key).slice(0, 10) }))
+    .filter((s) => s.items.length > 0);
 
   return (
     <div className="space-y-2">
@@ -114,12 +65,24 @@ export default function Home() {
         ))}
       </section>
 
-      {coupangLinks.length > 0 && (
-        <section className="bg-surface px-4 py-5">
-          <h2 className="text-lg font-extrabold">쿠팡 로켓배송으로 바로 사기</h2>
-          <p className="text-sm text-muted">오늘 주문하면 내일 도착하는 상품을 쿠팡에서 확인하세요</p>
-          <div className="mt-3 grid grid-cols-2 gap-2">
-            {coupangLinks.map(({ key, href }) => (
+      {sections.map(({ key, items }) => (
+        <section key={key} className="bg-surface px-4 py-6">
+          <div className="mb-4 flex items-end justify-between">
+            <h2 className="text-lg font-extrabold">{CATEGORIES[key].name}</h2>
+            <Link href={`/c/${key}/`} className="text-sm text-muted hover:text-ink">
+              전체보기 ›
+            </Link>
+          </div>
+          <ProductRail products={items} />
+        </section>
+      ))}
+
+      <section className="bg-surface px-4 py-5">
+        <h2 className="text-lg font-extrabold">쿠팡에서 둘러보기</h2>
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          {(Object.keys(CATEGORIES) as CategoryKey[]).map((key) => {
+            const href = coupangCategoryLink(key);
+            return href ? (
               <a
                 key={key}
                 href={href}
@@ -130,45 +93,19 @@ export default function Home() {
                 {CATEGORIES[key].name}
                 <span aria-hidden>›</span>
               </a>
-            ))}
-          </div>
-          <p className="mt-2 text-[11px] text-muted">쿠팡 파트너스 링크입니다.</p>
-        </section>
-      )}
-
-      {lows.length > 0 && (
-        <Section title="🔥 지금 저점인 상품" sub="최근 3개월 중 가장 싼 구간이에요">
-          <ProductRail products={lows} />
-        </Section>
-      )}
-
-      <Section title="오늘의 할인 TOP" sub="정가 대비 할인율이 큰 인기 상품" href="/c/dog-food/s/discount/">
-        <ProductRail products={deals} />
-      </Section>
-
-      <Section title="강아지 사료 인기 TOP 10" href="/c/dog-food/">
-        <ProductRail products={popular("dog-food", 10)} ranked />
-      </Section>
-
-      <Section title="고양이 사료 인기 TOP 10" href="/c/cat-food/">
-        <ProductRail products={popular("cat-food", 10)} ranked />
-      </Section>
-
-      <Section title="강아지 영양제 인기" href="/c/dog-supplement/">
-        <ProductRail products={popular("dog-supplement", 10)} />
-      </Section>
-
-      <Section title="고양이 영양제 인기" href="/c/cat-supplement/">
-        <ProductRail products={popular("cat-supplement", 10)} />
-      </Section>
+            ) : null;
+          })}
+        </div>
+        <p className="mt-2 text-[11px] text-muted">쿠팡 파트너스 링크입니다.</p>
+      </section>
 
       <section className="bg-surface px-4 py-6">
-        <h2 className="text-lg font-extrabold">펫프라이스는 이렇게 알려드려요</h2>
+        <h2 className="text-lg font-extrabold">성분표, 이렇게 보세요</h2>
         <ol className="mt-4 space-y-3">
           {[
-            ["📅", "매일 가격 기록", "쇼핑몰 가격을 매일 새벽 기록해요."],
-            ["📊", "저점·고점 판정", "최근 3개월 가격 범위에서 지금 가격의 위치를 알려드려요."],
-            ["⚖️", "kg당 가격", "용량이 달라도 1kg당 가격으로 비교할 수 있어요."],
+            ["💧", "수분 제외 함량으로 비교", "건사료는 수분이 10% 안팎, 습식은 75% 이상이라 표기 함량을 그대로 비교하면 안 돼요. 펫프라이스는 수분을 뺀 값으로 비교해요."],
+            ["🥇", "원료는 많이 들어간 순서", "원료 목록의 앞쪽 다섯 가지가 사료의 성격을 결정해요. 주원료 TOP 5를 확인하세요."],
+            ["⚖️", "나란히 비교하기", "고민되는 사료를 비교함에 담으면 단백질·지방·탄수화물과 주원료를 한 표로 볼 수 있어요."],
           ].map(([icon, t, d]) => (
             <li key={t} className="flex gap-3 rounded-2xl bg-surface-2 p-4">
               <span className="text-2xl">{icon}</span>
@@ -179,6 +116,9 @@ export default function Home() {
             </li>
           ))}
         </ol>
+        <p className="mt-3 text-xs text-muted">
+          상품 {total.toLocaleString()}개 · 성분표 정리 완료 {cov.with.toLocaleString()}개
+        </p>
       </section>
     </div>
   );

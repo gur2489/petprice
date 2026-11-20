@@ -1,4 +1,4 @@
-// 상품 썸네일. 쇼핑몰 썸네일 주소가 있으면 그 이미지를, 없으면 분류·브랜드로 만든 그래픽을 보여 준다.
+// 상품 썸네일. 이미지 주소가 있으면 그 이미지를, 없으면 분류·브랜드로 만든 그래픽을 보여 준다.
 import type { CategoryKey } from "@/lib/data";
 
 const PALETTES = [
@@ -31,8 +31,7 @@ export function Thumb({ image, alt, brand, category, size }: Props) {
       <div className={`relative w-full aspect-square overflow-hidden bg-white ${radius}`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다 */}
         <img
-          // 어바웃펫 이미지 서버는 150·288·500 크기만 허용한다
-          src={size === "lg" ? image.replace(/w=\d+&h=\d+/, "w=500&h=500") : image}
+          src={image}
           alt={alt}
           loading={size === "lg" ? "eager" : "lazy"}
           referrerPolicy="no-referrer"

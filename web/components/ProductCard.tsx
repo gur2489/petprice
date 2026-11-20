@@ -1,54 +1,48 @@
 import Link from "next/link";
 import type { Product } from "@/lib/data";
-import { won } from "@/lib/format";
-import { VerdictBadge } from "./Verdict";
 import { Thumb } from "./Thumb";
+
+/** 성분 요약 한 줄: 단백질·지방 (수분 제외 기준) */
+export function NutrientChips({ p, size = "sm" }: { p: Product; size?: "sm" | "md" }) {
+  const dm = p.ing?.dryMatter;
+  const cls = size === "sm" ? "px-1.5 py-0.5 text-[11px]" : "px-2.5 py-1 text-sm";
+  if (!p.ing) return <span className="text-xs text-muted">성분표 준비 중</span>;
+  if (!dm || dm.protein === undefined) {
+    // 영양제처럼 함량 없이 원료만 있는 경우
+    const first = p.ing.ingredients[0];
+    return first ? (
+      <span className={`inline-block max-w-full truncate rounded-md bg-surface-2 font-semibold ${cls}`}>주원료 {first}</span>
+    ) : (
+      <span className="text-xs text-muted">성분표 준비 중</span>
+    );
+  }
+  return (
+    <span className="flex flex-wrap gap-1 tabular">
+      <span className={`rounded-md bg-brand-soft font-bold text-brand ${cls}`}>단백질 {Math.round(dm.protein)}%</span>
+      {dm.fat !== undefined && (
+        <span className={`rounded-md bg-surface-2 font-semibold text-ink ${cls}`}>지방 {Math.round(dm.fat)}%</span>
+      )}
+      {p.grainFree && <span className={`rounded-md bg-normal-bg font-semibold text-normal ${cls}`}>그레인프리</span>}
+    </span>
+  );
+}
 
 /** 사진형 상품 카드 (격자·가로 줄 공용) */
 export function ProductCard({ p, rank }: { p: Product; rank?: number }) {
-  const soldOut = p.stats.current.soldOut;
   return (
     <Link href={`/p/${p.id}/`} className="group block">
-      <div className={`relative ${soldOut ? "opacity-60" : ""}`}>
+      <div className="relative">
         <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="md" />
         {rank !== undefined && (
           <span className="absolute left-0 top-0 rounded-br-xl rounded-tl-xl bg-ink/85 px-2 py-0.5 text-sm font-extrabold text-white">
             {rank}
           </span>
         )}
-        {soldOut && (
-          <span className="absolute inset-0 flex items-center justify-center">
-            <span className="rounded-full bg-black/60 px-3 py-1 text-xs font-bold text-white">품절</span>
-          </span>
-        )}
       </div>
-      <div className="mt-2 space-y-0.5">
+      <div className="mt-2 space-y-1">
         <div className="text-xs font-semibold text-muted truncate">{p.brand ?? "브랜드 미상"}</div>
         <div className="text-[13px] leading-snug line-clamp-2 min-h-[2.5em] group-hover:underline">{p.name}</div>
-        <div className="flex items-baseline gap-1 tabular">
-          {p.discount > 0 && <span className="font-extrabold text-brand">{p.discount}%</span>}
-          <span className="font-extrabold">
-            {won(p.stats.current.price)}
-            {p.isOption && <span className="text-muted font-semibold">~</span>}
-          </span>
-        </div>
-        {p.unit && (
-          <div className="text-xs text-muted tabular">
-            {p.unit.label} {won(p.unit.value)}
-          </div>
-        )}
-        <div className="flex items-center gap-1.5 pt-0.5 text-xs text-muted tabular">
-          {p.reviewCount ? (
-            <span>
-              <span className="text-star">★</span> {p.rating?.toFixed(1)} ({p.reviewCount.toLocaleString()})
-            </span>
-          ) : null}
-        </div>
-        {p.stats.verdict !== "collecting" && (
-          <div className="pt-1">
-            <VerdictBadge verdict={p.stats.verdict} small />
-          </div>
-        )}
+        <NutrientChips p={p} />
       </div>
     </Link>
   );

@@ -10,6 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const pages = Math.ceil(getCategoryProducts(key).length / PAGE_SIZE);
     for (let n = 1; n <= pages; n++) urls.push({ url: `${SITE_URL}/c/${key}/${n === 1 ? "" : `${n}/`}` });
   }
-  for (const p of getProducts()) urls.push({ url: `${SITE_URL}/p/${p.id}/`, lastModified: p.stats.current.date });
+  for (const p of getProducts()) urls.push({ url: `${SITE_URL}/p/${p.id}/` });
   return urls;
 }

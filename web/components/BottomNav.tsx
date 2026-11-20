@@ -46,11 +46,13 @@ const ITEMS = [
     ),
   },
   {
-    href: "/about/",
-    label: "판정 기준",
+    href: "/compare/",
+    label: "성분 비교",
     icon: (
       <>
-        <path d="M4 19V9m6 10V5m6 14v-7m4 7H3" />
+        <rect x="3" y="4" width="7" height="16" rx="1.5" />
+        <rect x="14" y="4" width="7" height="16" rx="1.5" />
+        <path d="M5.5 9h2m-2 4h2m9-4h2m-2 4h2" />
       </>
     ),
   },

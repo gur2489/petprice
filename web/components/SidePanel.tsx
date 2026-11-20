@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getProducts, topBrands } from "@/lib/data";
+import { topBrands } from "@/lib/data";
 import { Logo } from "./Logo";
 import { SearchBox } from "./SearchBox";
 
@@ -13,12 +13,12 @@ export function SidePanel() {
       </Link>
       <div>
         <p className="text-3xl leading-snug font-medium">
-          사료·영양제,
+          우리 아이 사료,
           <br />
-          <b className="font-extrabold">지금 사도 되는 가격</b>일까?
+          <b className="font-extrabold">성분부터 비교</b>해 보세요
         </p>
         <p className="mt-3 text-muted">
-          {getProducts().length.toLocaleString()}개 상품 가격을 매일 기록하고 저점·고점을 알려드려요.
+          쿠팡 사료·영양제의 단백질·지방·탄수화물과 원료를 한눈에 비교해요.
         </p>
       </div>
       <SearchBox size="lg" placeholder="어떤 사료를 찾으세요?" />

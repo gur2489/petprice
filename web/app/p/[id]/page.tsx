@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIES, SELLERS, getProduct, getProducts, byPopularity } from "@/lib/data";
-import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
-import { shortDate, won } from "@/lib/format";
-import { coupangFor } from "@/lib/coupang";
-import { PriceChart } from "@/components/PriceChart";
-import { ProductRail } from "@/components/ProductCard";
+import { CATEGORIES, getCategoryProducts, getProduct, getProducts, type Product } from "@/lib/data";
+import { ProductRail, NutrientChips } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
-import { VerdictCard } from "@/components/Verdict";
+import { MacroBar, NutritionTable } from "@/components/NutritionTable";
+import { CompareButton } from "@/components/CompareButton";
 
 export const dynamicParams = false;
 
@@ -21,53 +18,65 @@ type Props = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = getProduct((await params).id);
   if (!p) return {};
-  const unit = p.unit ? `, ${p.unit.label} ${won(p.unit.value)}` : "";
+  const dm = p.ing?.dryMatter;
+  const summary = dm?.protein !== undefined ? ` 조단백질 ${dm.protein}%, 조지방 ${dm.fat ?? "-"}% (수분 제외).` : "";
   return {
-    title: `${p.name} 가격 변동·최저가`,
-    description: `${p.name} 현재가 ${won(p.stats.current.price)}${unit}. 가격 변동 그래프와 지금 사도 되는 가격인지 확인하세요.`,
+    title: `${p.name} 성분·원료 분석`,
+    description: `${p.name}의 영양 성분과 원료 구성을 확인하고 다른 ${CATEGORIES[p.category].kind}와 비교하세요.${summary}`,
     alternates: { canonical: `/p/${p.id}/` },
     openGraph: p.image ? { images: [p.image] } : undefined,
   };
 }
 
-function Card({ title, children }: { title?: string; children: React.ReactNode }) {
+function Card({ title, sub, children }: { title?: string; sub?: string; children: React.ReactNode }) {
   return (
     <section className="bg-surface px-4 py-5">
-      {title && <h2 className="mb-3 text-[17px] font-extrabold">{title}</h2>}
-      {children}
+      {title && <h2 className="text-[17px] font-extrabold">{title}</h2>}
+      {sub && <p className="mt-0.5 text-xs text-muted">{sub}</p>}
+      <div className={title ? "mt-3" : ""}>{children}</div>
     </section>
+  );
+}
+
+type Key = "protein" | "fat" | "carbs";
+const LABEL: Record<Key, string> = { protein: "단백질", fat: "지방", carbs: "탄수화물" };
+
+/** 같은 분류(성분표 있는 상품) 평균. 5개 미만이면 의미가 없어 계산하지 않는다. */
+function categoryAverage(p: Product): Partial<Record<Key, number>> {
+  const list = getCategoryProducts(p.category).filter((q) => q.ing);
+  const avg = (k: Key) => {
+    const vals = list.map((q) => q.ing!.dryMatter[k]).filter((v): v is number => v !== undefined);
+    return vals.length >= 5 ? vals.reduce((a, b) => a + b, 0) / vals.length : undefined;
+  };
+  return { protein: avg("protein"), fat: avg("fat"), carbs: avg("carbs") };
+}
+
+function CoupangButton({ href, className = "" }: { href: string; className?: string }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="sponsored nofollow noopener"
+      className={`block rounded-xl bg-[#e52528] py-3.5 text-center font-bold text-white ${className}`}
+    >
+      쿠팡에서 가격 보기
+    </a>
   );
 }
 
 export default async function ProductPage({ params }: Props) {
   const p = getProduct((await params).id);
   if (!p) notFound();
-  const s = p.stats;
   const cat = CATEGORIES[p.category];
-  const seller = SELLERS[p.seller];
-  const sellerUrl = seller.productUrl(p.sellerProductId);
-  const coupang = coupangFor(p);
-  const related = getProducts()
-    .filter((q) => q.id !== p.id && q.category === p.category && q.brand && q.brand === p.brand && !q.stats.current.soldOut)
-    .sort(byPopularity)
-    .slice(0, 10);
-
-  const verdictNote =
-    s.verdict === "collecting"
-      ? `기록 ${s.days}일째 · ${MIN_DAYS_FOR_VERDICT}일 이상 쌓이면 판정해요`
-      : "최근 3개월 가격 범위 대비";
+  const ing = p.ing;
+  const avg = categoryAverage(p);
+  const top = ing?.ingredients.slice(0, 5) ?? [];
+  const others = getCategoryProducts(p.category).filter((q) => q.id !== p.id).slice(0, 10);
 
   return (
     <article className="space-y-2 pb-4">
       <div className="bg-surface">
-        <div className="relative">
-          <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="lg" />
-          {s.current.soldOut && (
-            <span className="absolute left-4 top-4 rounded-full bg-black/70 px-3 py-1 text-sm font-bold text-white">
-              품절
-            </span>
-          )}
-        </div>
+        <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="lg" />
         <div className="space-y-3 px-4 py-5">
           <Link href={`/c/${p.category}/`} className="text-sm text-muted">
             {cat.name} ›
@@ -75,138 +84,114 @@ export default async function ProductPage({ params }: Props) {
           <div>
             <p className="text-sm font-bold">{p.brand ?? "브랜드 미상"}</p>
             <h1 className="mt-0.5 text-xl font-bold leading-snug">{p.name}</h1>
-            {p.reviewCount ? (
-              <p className="mt-1 text-sm text-muted tabular">
-                <span className="text-star">★</span> {p.rating?.toFixed(1)} · 리뷰 {p.reviewCount.toLocaleString()}개
-                <span className="text-xs"> ({seller.name})</span>
-              </p>
-            ) : null}
           </div>
-
-          <div className="tabular">
-            {p.listPrice && p.listPrice > s.current.price && (
-              <p className="text-sm text-muted line-through">{won(p.listPrice)}</p>
-            )}
-            <p className="flex items-baseline gap-2">
-              {p.discount > 0 && <span className="text-2xl font-black text-brand">{p.discount}%</span>}
-              <span className="text-[28px] font-black">
-                {won(s.current.price)}
-                {p.isOption && <span className="text-xl text-muted">~</span>}
-              </span>
-            </p>
-            {p.isOption && <p className="text-xs text-muted">여러 용량·맛 중 가장 싼 옵션 기준이에요.</p>}
-            <p className="mt-1 text-xs text-muted">
-              {shortDate(s.current.date)} 기준 참고 가격 ({seller.name})
-            </p>
-          </div>
-
-          {p.unit && (
-            <div className="flex items-center justify-between rounded-xl bg-brand-soft px-4 py-3 tabular">
-              <span className="text-sm font-semibold">{p.unit.label} 가격</span>
-              <span>
-                <b className="text-lg text-brand">{won(p.unit.value)}</b>
-                <span className="ml-1 text-xs text-muted">
-                  (총 {p.grams! >= 1000 ? `${+(p.grams! / 1000).toFixed(2)}kg` : `${p.grams}g`})
-                </span>
-              </span>
-            </div>
+          <NutrientChips p={p} size="md" />
+          {ing && (ing.age || ing.origin) && (
+            <dl className="grid grid-cols-2 gap-2 text-sm">
+              {ing.age && (
+                <div className="rounded-xl bg-surface-2 px-3 py-2">
+                  <dt className="text-xs text-muted">권장 연령</dt>
+                  <dd className="font-semibold">{ing.age}</dd>
+                </div>
+              )}
+              {ing.origin && (
+                <div className="rounded-xl bg-surface-2 px-3 py-2">
+                  <dt className="text-xs text-muted">원산지</dt>
+                  <dd className="font-semibold">{ing.origin}</dd>
+                </div>
+              )}
+            </dl>
           )}
+          <div className="flex gap-2 pt-1">
+            {ing && <CompareButton id={p.id} />}
+            <CoupangButton href={p.link} className="flex-1" />
+          </div>
+          <p className="text-[11px] text-muted">쿠팡 파트너스 링크입니다. 가격 변동 그래프는 준비 중이에요.</p>
         </div>
       </div>
 
-      <Card title="지금 사도 될까?">
-        <div className="grid grid-cols-2 gap-3">
-          <VerdictCard verdict={s.verdict} note={verdictNote} />
-          <div className="flex flex-col justify-center gap-2 rounded-2xl border border-line p-4 text-sm tabular">
-            <div className="flex justify-between">
-              <span className="text-muted">현재가</span>
-              <b>{won(s.current.price)}</b>
-            </div>
-            <div className="flex justify-between">
-              <span className="text-muted">역대 최저</span>
-              <b className="text-low">{won(s.allTimeMin)}</b>
-            </div>
-            <div className="flex justify-between">
-              <span className="text-muted">3개월 최고</span>
-              <b className="text-high">{won(s.windowMax)}</b>
-            </div>
+      {ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
+        <Card title="영양 성분" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">
+          <MacroBar ing={ing} />
+          <div className="mt-4">
+            <NutritionTable ing={ing} />
           </div>
-        </div>
-        {s.verdict !== "collecting" && s.position !== null && (
-          <div className="mt-5">
-            <div className="relative h-3 rounded-full" style={{ background: "linear-gradient(90deg,var(--low),var(--normal),var(--high))" }}>
-              <div className="absolute -top-1.5 h-6 w-1.5 rounded-full bg-ink ring-2 ring-surface" style={{ left: `calc(${s.position * 100}% - 3px)` }} />
-            </div>
-            <div className="mt-2 flex justify-between text-xs text-muted tabular">
-              <span>저점 기준 {won(s.lowLine)}</span>
-              <span>고점 기준 {won(s.highLine)}</span>
-            </div>
-          </div>
+          {ing.other && (
+            <p className="mt-3 rounded-xl bg-surface-2 p-3 text-sm">
+              <b>기타 성분</b> {ing.other}
+            </p>
+          )}
+        </Card>
+      ) : (
+        <Card title="영양 성분">
+          <p className="rounded-xl bg-surface-2 p-4 text-sm text-muted">성분표를 정리하고 있어요. 곧 업데이트할게요.</p>
+        </Card>
+      )}
+
+      {ing &&
+        (["protein", "fat", "carbs"] as Key[]).some((k) => avg[k] !== undefined && ing.dryMatter[k] !== undefined) && (
+          <Card title={`${cat.name} 평균과 비교`} sub="수분 제외 기준, 성분표가 있는 같은 분류 상품의 평균">
+            <ul className="space-y-3">
+              {(["protein", "fat", "carbs"] as Key[]).map((k) => {
+                const v = ing.dryMatter[k];
+                const a = avg[k];
+                if (v === undefined || a === undefined) return null;
+                const diff = v - a;
+                const max = Math.max(v, a, 1) * 1.15;
+                return (
+                  <li key={k}>
+                    <div className="flex items-baseline justify-between text-sm">
+                      <span className="font-semibold">{LABEL[k]}</span>
+                      <span className="tabular">
+                        <b>{+v.toFixed(1)}%</b>
+                        <span className={`ml-2 text-xs ${Math.abs(diff) < 1 ? "text-muted" : diff > 0 ? "text-brand" : "text-high"}`}>
+                          평균 {+a.toFixed(1)}% · {Math.abs(diff) < 1 ? "비슷해요" : `${Math.abs(diff).toFixed(1)}%p ${diff > 0 ? "높아요" : "낮아요"}`}
+                        </span>
+                      </span>
+                    </div>
+                    <div className="relative mt-1.5 h-2.5 rounded-full bg-surface-2">
+                      <div className="h-full rounded-full bg-brand" style={{ width: `${(v / max) * 100}%` }} />
+                      <div className="absolute -top-1 h-4.5 w-0.5 bg-ink" style={{ left: `${(a / max) * 100}%` }} title="평균" />
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </Card>
         )}
-      </Card>
 
-      <Card title="가격 변동 그래프">
-        <PriceChart points={p.history.map((h) => ({ date: h.date, price: h.price }))} />
-        <p className="mt-2 text-xs text-muted">기록 시작 {shortDate(p.history[0].date)} · 매일 새벽 업데이트</p>
-      </Card>
-
-      {coupang && (
-        <Card title="쿠팡에서 사기">
-          <a
-            href={coupang.href}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            className="flex items-center justify-between rounded-2xl bg-[#e52528] px-5 py-4 text-white"
-          >
-            <span>
-              <span className="block text-xs opacity-90">로켓배송·와우 할인은 쿠팡에서 확인</span>
-              <span className="text-lg font-extrabold">{coupang.label}</span>
-            </span>
-            <span className="text-2xl" aria-hidden>
-              ›
-            </span>
-          </a>
-          <p className="mt-2 text-xs text-muted">
-            쿠팡 파트너스 링크입니다.
-            {coupang.exact
-              ? " 쿠팡 상품은 용량·구성이 다를 수 있으니 쿠팡에서 확인하세요."
-              : " 쿠팡 검색 결과로 이동해요. 같은 용량인지 확인하고 구매하세요."}
-          </p>
+      {ing && ing.ingredients.length > 0 && (
+        <Card title="원료 구성" sub="원료는 많이 들어간 순서로 표기돼요">
+          <p className="mb-2 text-sm font-semibold">주원료 TOP 5</p>
+          <ol className="flex flex-wrap gap-2">
+            {top.map((x, i) => (
+              <li key={x + i} className="rounded-full bg-brand-soft px-3 py-1.5 text-sm">
+                <b className="text-brand">{i + 1}</b> {x}
+              </li>
+            ))}
+          </ol>
+          <details className="mt-4 rounded-xl bg-surface-2 p-3 text-sm">
+            <summary className="cursor-pointer font-semibold">전체 원료 {ing.ingredients.length}가지 보기</summary>
+            <p className="mt-2 leading-relaxed text-muted">{ing.ingredients.join(", ")}</p>
+          </details>
+          {p.grainFree && <p className="mt-3 text-xs text-muted">원료 목록에 쌀·밀·옥수수 같은 곡물이 없어 그레인프리로 표시했어요 (추정).</p>}
         </Card>
       )}
 
-      <Card title="가격 기록 출처">
-        <p className="text-sm text-muted">
-          이 페이지의 가격과 그래프는{" "}
-          <a href={sellerUrl} target="_blank" rel="nofollow noopener noreferrer" className="underline">
-            {seller.name}
-          </a>{" "}
-          판매가를 매일 기록한 값이에요. 다른 쇼핑몰 가격 비교는 준비 중이에요.
-        </p>
-      </Card>
-
-      <Card title="성분 정보">
-        <p className="rounded-xl bg-surface-2 p-4 text-sm text-muted">조단백·조지방·칼로리 등 성분 비교는 준비 중이에요.</p>
-      </Card>
-
-      {related.length > 0 && (
-        <Card title={`${p.brand}의 다른 ${cat.kind}`}>
-          <ProductRail products={related} />
+      {others.length > 0 && (
+        <Card title={`다른 ${cat.name}`}>
+          <ProductRail products={others} />
         </Card>
       )}
 
-      {coupang && (
-        <div className="sticky bottom-[60px] z-10 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
-          <a
-            href={coupang.href}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            className="block rounded-xl bg-[#e52528] py-3.5 text-center font-bold text-white"
-          >
-            {coupang.label}
-          </a>
-        </div>
-      )}
+      <p className="px-4 py-3 text-xs leading-relaxed text-muted">
+        성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요. 정확한 내용은 제품 포장을
+        확인하세요. 반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
+      </p>
+
+      <div className="sticky bottom-[60px] z-10 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
+        <CoupangButton href={p.link} />
+      </div>
     </article>
   );
 }

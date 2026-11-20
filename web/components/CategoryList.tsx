@@ -27,7 +27,8 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
       <div className="px-4 pt-5 pb-3">
         <h1 className="text-xl font-extrabold">{CATEGORIES[category].name}</h1>
         <p className="text-sm text-muted">
-          {all.length.toLocaleString()}개 상품{sort === "unit" ? " · 용량을 알 수 있는 상품만" : ""}
+          {all.length.toLocaleString()}개 상품
+          {sort === "popular" ? "" : sort === "grain-free" ? " · 원료에 곡물이 없는 상품 (추정)" : " · 성분표가 있는 상품만, 수분 제외 기준"}
         </p>
       </div>
 

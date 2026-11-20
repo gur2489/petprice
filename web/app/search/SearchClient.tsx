@@ -8,9 +8,9 @@ type Row = [
   title: string,
   brand: string,
   category: string,
-  price: number,
-  soldOut: 0 | 1,
-  reviews: number,
+  protein: number | null,
+  fat: number | null,
+  hasIng: number,
   image: string,
 ];
 
@@ -38,7 +38,7 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
         const hay = `${r[1]} ${r[2]} ${r[3]}`.toLowerCase();
         return terms.every((t) => hay.includes(t));
       })
-      .sort((a, b) => a[5] - b[5] || b[6] - a[6])
+      .sort((a, b) => b[6] - a[6])
       .slice(0, 100);
   }, [rows, q]);
 
@@ -81,7 +81,7 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
       <ul className="divide-y divide-line">
         {results.map((r) => (
           <li key={r[0]}>
-            <Link href={`/p/${r[0]}/`} className={`flex items-center gap-3 py-3 ${r[5] ? "opacity-60" : ""}`}>
+            <Link href={`/p/${r[0]}/`} className="flex items-center gap-3 py-3">
               <div className="h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
                 {r[7] && (
                   // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
@@ -93,8 +93,9 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
                   {r[2] || "브랜드 미상"} · {r[3]}
                 </div>
                 <div className="text-sm line-clamp-2">{r[1]}</div>
-                <div className="text-sm font-extrabold tabular">
-                  {r[4].toLocaleString("ko-KR")}원{r[5] ? " · 품절" : ""}
+                <div className="text-xs font-semibold tabular text-brand">
+                  {r[4] !== null ? `단백질 ${Math.round(r[4])}%` : "성분표 준비 중"}
+                  {r[5] !== null ? ` · 지방 ${Math.round(r[5])}%` : ""}
                 </div>
               </div>
             </Link>
