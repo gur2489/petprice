@@ -55,3 +55,10 @@ jobs:
           # exit 1: 일부 카테고리 오류(나머지는 저장됨), exit 2: 차단 신호로 중단(저장 안 함)
           echo "수집기가 오류로 끝났습니다 (exit ${{ steps.collect.outputs.exit_code }}). 로그를 확인하세요."
           exit 1
+
+  # 수집이 일부 실패해도 저장된 데이터로 사이트는 갱신한다
+  deploy:
+    needs: collect
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit
