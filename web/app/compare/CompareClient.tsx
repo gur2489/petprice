@@ -15,6 +15,7 @@ type Row = {
   count: number;
   grainFree: boolean;
   age: string | null;
+  kcal: number | null;
   origin: string | null;
   other: string | null;
 };
@@ -141,6 +142,7 @@ export function CompareClient() {
               [
                 ["그레인프리", (r: Row) => (r.grainFree ? "○ (추정)" : "-")],
                 ["원료 수", (r: Row) => `${r.count}가지`],
+                ["칼로리", (r: Row) => (r.kcal ? `${r.kcal.toLocaleString()} kcal/kg` : "-")],
                 ["권장 연령", (r: Row) => r.age ?? "-"],
                 ["원산지", (r: Row) => r.origin ?? "-"],
               ] as [string, (r: Row) => string][]

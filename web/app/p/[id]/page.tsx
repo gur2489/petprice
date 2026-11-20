@@ -86,22 +86,24 @@ export default async function ProductPage({ params }: Props) {
             <h1 className="mt-0.5 text-xl font-bold leading-snug">{p.name}</h1>
           </div>
           <NutrientChips p={p} size="md" />
-          {ing && (ing.age || ing.origin) && (
-            <dl className="grid grid-cols-2 gap-2 text-sm">
-              {ing.age && (
-                <div className="rounded-xl bg-surface-2 px-3 py-2">
-                  <dt className="text-xs text-muted">권장 연령</dt>
-                  <dd className="font-semibold">{ing.age}</dd>
-                </div>
-              )}
-              {ing.origin && (
-                <div className="rounded-xl bg-surface-2 px-3 py-2">
-                  <dt className="text-xs text-muted">원산지</dt>
-                  <dd className="font-semibold">{ing.origin}</dd>
-                </div>
-              )}
-            </dl>
-          )}
+          {(() => {
+            const facts = [
+              ["권장 연령", ing?.age],
+              ["칼로리", p.kcal ? `${p.kcal.toLocaleString()} kcal/kg` : null],
+              ["원산지", ing?.origin],
+              ["용량", p.sizes],
+            ].filter((x): x is [string, string] => !!x[1]);
+            return facts.length ? (
+              <dl className="grid grid-cols-2 gap-2 text-sm">
+                {facts.map(([k, v]) => (
+                  <div key={k} className={`rounded-xl bg-surface-2 px-3 py-2 ${k === "용량" ? "col-span-2" : ""}`}>
+                    <dt className="text-xs text-muted">{k}</dt>
+                    <dd className="font-semibold">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : null;
+          })()}
           <div className="flex gap-2 pt-1">
             {ing && <CompareButton id={p.id} />}
             <CoupangButton href={p.link} className="flex-1" />
@@ -109,6 +111,23 @@ export default async function ProductPage({ params }: Props) {
           <p className="text-[11px] text-muted">쿠팡 파트너스 링크입니다. 가격 변동 그래프는 준비 중이에요.</p>
         </div>
       </div>
+
+      {p.widget && (
+        <Card title="쿠팡 판매 정보" sub="쿠팡이 제공하는 상품 정보예요 (쿠팡 파트너스)">
+          <div className="flex justify-center">
+            <iframe
+              src={p.widget.src}
+              width={p.widget.width}
+              height={p.widget.height}
+              frameBorder={0}
+              scrolling="no"
+              referrerPolicy="unsafe-url"
+              title={`${p.name} 쿠팡 상품 정보`}
+              className="max-w-full"
+            />
+          </div>
+        </Card>
+      )}
 
       {ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
         <Card title="영양 성분" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">
@@ -174,6 +193,12 @@ export default async function ProductPage({ params }: Props) {
             <summary className="cursor-pointer font-semibold">전체 원료 {ing.ingredients.length}가지 보기</summary>
             <p className="mt-2 leading-relaxed text-muted">{ing.ingredients.join(", ")}</p>
           </details>
+          {p.additives && (
+            <details className="mt-2 rounded-xl bg-surface-2 p-3 text-sm">
+              <summary className="cursor-pointer font-semibold">첨가제 보기</summary>
+              <p className="mt-2 leading-relaxed text-muted">{p.additives}</p>
+            </details>
+          )}
           {p.grainFree && <p className="mt-3 text-xs text-muted">원료 목록에 쌀·밀·옥수수 같은 곡물이 없어 그레인프리로 표시했어요 (추정).</p>}
         </Card>
       )}

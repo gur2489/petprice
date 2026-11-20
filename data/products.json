@@ -1,5 +1,5 @@
 {
-  "_설명": "사이트에 보이는 쿠팡 상품 목록. link는 쿠팡 파트너스 링크. nutrition은 제품 표기 함량(%) {protein, fat, fiber, ash, calcium, phosphorus, moisture, omega3, omega6}, ingredients는 원료 구성 문구(표기 순서 그대로). 모르는 값은 null.",
+  "_설명": "사이트에 보이는 쿠팡 상품 목록. link는 쿠팡 파트너스 링크. nutrition은 제품 표기(보증성분) 함량(%) {protein, fat, fiber, ash, calcium, phosphorus, moisture, omega3, omega6}, ingredients는 원료 구성(표기 순서 그대로), additives는 첨가제, kcal은 표기된 칼로리(kcal/kg), sizes는 용량 옵션, widget은 쿠팡 파트너스 상품 위젯 iframe. 모르는 값은 null.",
   "products": [
     {
       "id": "iPhWbQza44",
@@ -9,11 +9,29 @@
       "link": "https://link.coupang.com/a/iPhWbQza44",
       "image": null,
       "coupangProductId": null,
-      "nutrition": null,
-      "ingredients": null,
-      "age": null,
+      "nutrition": {
+        "protein": 38,
+        "fat": 18,
+        "ash": 9,
+        "fiber": 5,
+        "moisture": 12,
+        "calcium": 1.4,
+        "phosphorus": 1.1,
+        "omega3": 1,
+        "omega6": 3
+      },
+      "ingredients": "신선한 닭 살코기 (25%), 생 칠면조 살코기 (8%), 신선한 닭 내장육 (간, 심장) (7%), 생 통 청어 (6%), 생 통 메롤루사 (5%), 신선한 계란 (5%), 생 칠면조 간 (5%), 닭고기 (건조육) (4%), 칠면조 (건조육) (4%), 고등어 (건어) (4%), 정어리 (건어) (4%), 청어 (건어) (4%), 통 붉은 렌틸콩, 통 병아리콩, 통 완두콩, 닭 지방 (3%), 통 녹색 렌틸콩, 통 호랑이콩, 통 흰 강낭콩, 렌틸 섬유질, 명태유 (1%), 완두콩 녹말, 건조된 켈프, 신선한 통 호박, 신선한 통 버터넛 스쿼시, 신선한 통 주키니, 신선한 통 당근, 신선한 통 사과, 신선한 통 배, 건조된 치커리뿌리, 신선한 케일, 신선한 시금치, 신선한 비트 그린, 신선한 순무 잎, 통 크랜베리, 통 블루베리, 통 사스카툰베리, 강황, 밀크시슬, 우엉 뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
+      "age": "전연령",
       "origin": null,
-      "note": null
+      "note": "DHA 0.3% 이상, EPA 0.2% 이상",
+      "additives": "첨가제(kg당) 기술학적 첨가물: 야채유에서 추출된 토코페롤 121mg, 시트르산 40mg. 오감 첨가제: 로즈마리 추출물 80mg. 자연적인 첨가물: 아미노산 킬레이트 아연(3b606) 105mg, 아미노산 킬레이트 구리(3b406) 11mg, 비타민 B1(3a821) 10mg, 비타민 A(3a672a) 3750 IU, 비타민 D3(3a671) 500 IU, 비타민 E(3a700) 80 IU. 축산학적 첨가물: 엔테로코커스패슘(4b1707) NCIMB 10415 1.0×10⁹ CFU.",
+      "kcal": 3860,
+      "sizes": "340g / 1kg / 2kg / 6kg / 11.4kg",
+      "widget": {
+        "src": "https://coupa.ng/creRHe",
+        "width": 120,
+        "height": 240
+      }
     },
     {
       "id": "iPhXwAjecC",
@@ -27,7 +45,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "additives": null,
+      "kcal": null,
+      "sizes": null,
+      "widget": null
     },
     {
       "id": "iPhYGwftsG",
@@ -37,11 +59,25 @@
       "link": "https://link.coupang.com/a/iPhYGwftsG",
       "image": null,
       "coupangProductId": null,
-      "nutrition": null,
-      "ingredients": null,
-      "age": null,
+      "nutrition": {
+        "protein": 38,
+        "fat": 18,
+        "ash": 9,
+        "fiber": 5,
+        "moisture": 12,
+        "calcium": 1.4,
+        "phosphorus": 1.1,
+        "omega3": 1,
+        "omega6": 3
+      },
+      "ingredients": "신선한 닭 살코기 (25%), 생 칠면조 살코기 (8%), 신선한 닭 내장육 (간, 심장) (7%), 생 통 청어 (6%), 생 통 메롤루사 (5%), 신선한 계란 (5%), 생 칠면조 간 (5%), 닭고기 (건조육) (4%), 칠면조 (건조육) (4%), 고등어 (건어) (4%), 정어리 (건어) (4%), 청어 (건어) (4%), 통 붉은 렌틸콩, 통 병아리콩, 통 완두콩, 닭 지방 (3%), 통 녹색 렌틸콩, 통 호랑이콩, 통 흰 강낭콩, 렌틸 섬유질, 명태유 (1%), 완두콩 녹말, 건조된 켈프, 신선한 통 호박, 신선한 통 버터넛 스쿼시, 신선한 통 주키니, 신선한 통 당근, 신선한 통 사과, 신선한 통 배, 건조된 치커리뿌리, 신선한 케일, 신선한 시금치, 신선한 비트 그린, 신선한 순무 잎, 통 크랜베리, 통 블루베리, 통 사스카툰베리, 강황, 밀크시슬, 우엉 뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
+      "age": "전연령",
       "origin": null,
-      "note": null
+      "note": "DHA 0.3% 이상, EPA 0.2% 이상",
+      "additives": "첨가제(kg당) 기술학적 첨가물: 야채유에서 추출된 토코페롤 121mg, 시트르산 40mg. 오감 첨가제: 로즈마리 추출물 80mg. 자연적인 첨가물: 아미노산 킬레이트 아연(3b606) 105mg, 아미노산 킬레이트 구리(3b406) 11mg, 비타민 B1(3a821) 10mg, 비타민 A(3a672a) 3750 IU, 비타민 D3(3a671) 500 IU, 비타민 E(3a700) 80 IU. 축산학적 첨가물: 엔테로코커스패슘(4b1707) NCIMB 10415 1.0×10⁹ CFU.",
+      "kcal": 3860,
+      "sizes": "340g / 1kg / 2kg / 6kg / 11.4kg",
+      "widget": null
     },
     {
       "id": "iPhZGkBgCy",
@@ -55,7 +91,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "additives": null,
+      "kcal": null,
+      "sizes": null,
+      "widget": null
     },
     {
       "id": "iPh0zD3p7c",
@@ -69,7 +109,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "additives": null,
+      "kcal": null,
+      "sizes": null,
+      "widget": null
     },
     {
       "id": "iPh1uSaytg",
@@ -83,7 +127,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "additives": null,
+      "kcal": null,
+      "sizes": null,
+      "widget": null
     },
     {
       "id": "iPh2sOHl4m",
@@ -97,7 +145,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "additives": null,
+      "kcal": null,
+      "sizes": null,
+      "widget": null
     },
     {
       "id": "iPh3BQFQ9k",
@@ -111,7 +163,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "additives": null,
+      "kcal": null,
+      "sizes": null,
+      "widget": null
     }
   ]
 }

@@ -4,7 +4,7 @@
 // 성분표 캡처를 직접 옮겨 적은 값으로 채운다. 승인 후에는 API로 가격·이미지를 자동으로 채운다.
 import fs from "node:fs";
 import path from "node:path";
-import { looksGrainFree, normalizeIngredients, type Ingredients, type Nutrient } from "./nutrition";
+import { NUTRIENT_LABEL, looksGrainFree, normalizeIngredients, type Ingredients, type Nutrient } from "./nutrition";
 
 const DATA_DIR = path.join(process.cwd(), "..", "data");
 
@@ -33,7 +33,17 @@ type RawProduct = {
   origin: string | null;
   /** 기타 성분 등 메모 */
   note: string | null;
+  /** 첨가제 문구 */
+  additives?: string | null;
+  /** 표기된 칼로리 (kcal/kg) */
+  kcal?: number | null;
+  /** 용량 옵션 (예: "340g / 1kg / 2kg") */
+  sizes?: string | null;
+  /** 쿠팡 파트너스 상품 위젯 iframe */
+  widget?: Widget | null;
 };
+
+export type Widget = { src: string; width: number; height: number };
 
 export type Product = {
   id: string;
@@ -44,6 +54,10 @@ export type Product = {
   image: string | null;
   ing: Ingredients | null;
   grainFree: boolean;
+  additives: string | null;
+  kcal: number | null;
+  sizes: string | null;
+  widget: Widget | null;
 };
 
 let cache: Product[] | null = null;
@@ -57,8 +71,13 @@ export function getProducts(): Product[] {
     .filter((r) => r.category in CATEGORIES && /^https:\/\/(link\.coupang\.com|coupa\.ng)\//.test(r.link))
     .map((r) => {
       const ing = normalizeIngredients({
+        // products.json 은 영어 키(protein 등), 성분 정리기는 성분표 이름(조단백질 등)을 받는다
         nutrition: r.nutrition
-          ? Object.fromEntries(Object.entries(r.nutrition).map(([k, v]) => [k, [v ?? null, null]]))
+          ? Object.fromEntries(
+              Object.entries(r.nutrition)
+                .filter(([k]) => k in NUTRIENT_LABEL)
+                .map(([k, v]) => [NUTRIENT_LABEL[k as Nutrient], [v ?? null, null]]),
+            )
           : undefined,
         other: r.note,
         details: r.ingredients ? { 원료구성: r.ingredients, ...(r.age ? { "권장 연령": r.age } : {}) } : r.age ? { "권장 연령": r.age } : {},
@@ -73,6 +92,11 @@ export function getProducts(): Product[] {
         image: r.image,
         ing,
         grainFree: ing ? looksGrainFree(ing) : false,
+        additives: r.additives ?? null,
+        kcal: r.kcal ?? null,
+        sizes: r.sizes ?? null,
+        // 위젯은 쿠팡 파트너스 주소만 허용한다
+        widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
       };
     });
   return cache;

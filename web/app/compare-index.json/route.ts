@@ -18,6 +18,7 @@ export function GET() {
       count: p.ing.ingredients.length,
       grainFree: p.grainFree,
       age: p.ing.age,
+      kcal: p.kcal,
       origin: p.ing.origin,
       other: p.ing.other,
     };
