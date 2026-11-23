@@ -3,7 +3,6 @@ import { CATEGORIES, PAGE_SIZE, SORT_KEYS, SORT_LABEL, sortedCategoryProducts, t
 import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductList } from "./ProductRow";
-import { CompareBoard } from "./CompareBoard";
 import { DragRail } from "./DragRail";
 
 export function categoryHref(category: CategoryKey, sort: SortKey, page = 1): string {
@@ -60,8 +59,6 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
           <b className="text-ink">{SORT_LABEL[sort]}</b> · {SORT_NOTE[sort]}
           {collected && ` 가격은 ${koDate(collected)} 쿠팡 기준이며 지금과 다를 수 있어요.`}
         </p>
-
-        <CompareBoard />
 
         {items.length ? (
           <ProductList products={items} />

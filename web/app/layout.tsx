@@ -6,7 +6,7 @@ import { CATEGORIES, getCategoryProducts, type CategoryKey } from "@/lib/data";
 import { CoupangBanner } from "@/components/CoupangBanner";
 import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
-import { SidePanel } from "@/components/SidePanel";
+import { CompareDock, ComparePanel } from "@/components/CompareDock";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -37,26 +37,29 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="min-h-screen">
-        <div className="mx-auto flex max-w-[960px] justify-center">
-          <SidePanel />
-          <div className="relative flex min-h-screen w-full max-w-[480px] flex-col bg-bg shadow-[0_0_40px_rgba(0,0,0,0.08)]">
-            <AppHeader hidden={emptyCategoryHrefs} />
-            <p className="border-b border-line bg-surface px-4 py-1 text-[10.5px] leading-snug text-muted/80">{COUPANG_DISCLOSURE}</p>
-            <main className="flex-1">{children}</main>
-            <CoupangBanner />
-            <footer className="space-y-2 bg-surface-2 px-4 py-6 text-xs text-muted">
-              <p>
-                성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.
-                상품 이미지의 권리는 각 브랜드와 판매자에게 있습니다.
-              </p>
-              <p className="flex gap-3">
-                <Link href="/about/" className="hover:text-ink">서비스 소개</Link>
-                <Link href="/privacy/" className="hover:text-ink">개인정보처리방침</Link>
-              </p>
-              <p>© {SITE_NAME}</p>
-            </footer>
-            <BottomNav hideCat={emptyCategoryHrefs.includes("/c/cat-food/")} />
+        {/* 휴대폰은 한 줄, PC(1024px 이상)는 본문 + 오른쪽 비교 칸 두 줄 */}
+        <div className="relative mx-auto flex min-h-screen max-w-[1240px] flex-col bg-bg lg:shadow-[0_0_40px_rgba(0,0,0,0.06)]">
+          <AppHeader hidden={emptyCategoryHrefs} />
+          <p className="border-b border-line bg-surface px-4 py-1 text-[10.5px] leading-snug text-muted/80">{COUPANG_DISCLOSURE}</p>
+          <div className="flex flex-1 items-start">
+            <main className="min-w-0 flex-1 self-stretch">{children}</main>
+            <ComparePanel />
           </div>
+          <CoupangBanner />
+          <footer className="space-y-2 bg-surface-2 px-4 py-6 text-xs text-muted">
+            <p>
+              성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.
+              상품 이미지의 권리는 각 브랜드와 판매자에게 있습니다.
+            </p>
+            <p className="flex gap-3">
+              <Link href="/about/" className="hover:text-ink">서비스 소개</Link>
+              <Link href="/guide/" className="hover:text-ink">가이드</Link>
+              <Link href="/privacy/" className="hover:text-ink">개인정보처리방침</Link>
+            </p>
+            <p>© {SITE_NAME}</p>
+          </footer>
+          <CompareDock />
+          <BottomNav />
         </div>
       </body>
     </html>

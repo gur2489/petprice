@@ -4,7 +4,6 @@ import { coupangCategoryLink } from "@/lib/coupang";
 import { bargainProducts, CATEGORIES, getCategoryProducts, getProducts, type CategoryKey, type Product } from "@/lib/data";
 import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { ProductList } from "@/components/ProductRow";
-import { CompareBoard } from "@/components/CompareBoard";
 import { Thumb } from "@/components/Thumb";
 import {
   BellIcon,
@@ -127,7 +126,7 @@ export default function Home() {
           포장지 숫자만 보면 헷갈려요. 수분을 뺀 같은 기준으로 단백질·지방·탄수화물을 계산해 <b className="text-ink">나란히 비교</b>해
           드려요.
         </p>
-        <div className="mt-5 flex gap-2">
+        <div className="mt-5 flex gap-2 md:max-w-xl">
           <Link href="/c/dog-food/" className="flex-1 rounded-xl bg-brand py-3.5 text-center font-bold text-white shadow-sm">
             강아지 사료 비교
           </Link>
@@ -142,7 +141,7 @@ export default function Home() {
           )}
         </div>
         {example && (
-          <div className="mt-6">
+          <div className="mt-6 md:max-w-xl">
             <ExampleCompare pair={example} />
           </div>
         )}
@@ -171,7 +170,7 @@ export default function Home() {
       {/* 카테고리와 빠른 필터 */}
       <section className="px-5 pb-6">
         <h2 className="text-lg font-extrabold">어떤 걸 찾으세요?</h2>
-        <div className="mt-3 grid grid-cols-2 gap-2">
+        <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
           {CATEGORY_CARDS.map(({ key, icon, tint, fg }) => {
             const count = getCategoryProducts(key).length;
             const body = (
@@ -211,8 +210,6 @@ export default function Home() {
       </section>
 
       <div className="space-y-6 px-4">
-        <CompareBoard />
-
         {bargains.length > 0 && (
           <section>
             <div className="px-1">

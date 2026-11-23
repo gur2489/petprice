@@ -56,7 +56,7 @@ export function ProductRail({ products, ranked }: { products: Product[]; ranked?
   return (
     <DragRail className="-mx-4 flex gap-3 overflow-x-auto px-4 pb-2">
       {products.map((p, i) => (
-        <div key={p.id} className="w-[38%] shrink-0">
+        <div key={p.id} className="w-[38%] shrink-0 md:w-[22%]">
           <ProductCard p={p} rank={ranked ? i + 1 : undefined} />
         </div>
       ))}
@@ -67,7 +67,7 @@ export function ProductRail({ products, ranked }: { products: Product[]; ranked?
 /** 격자 */
 export function ProductGrid({ products }: { products: Product[] }) {
   return (
-    <div className="grid grid-cols-2 gap-x-3 gap-y-6">
+    <div className="grid grid-cols-2 gap-x-3 gap-y-6 md:grid-cols-4">
       {products.map((p) => (
         <ProductCard key={p.id} p={p} />
       ))}

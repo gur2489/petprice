@@ -5,8 +5,7 @@ import { CATEGORIES, getCategoryProducts, getProduct, getProducts, type Product 
 import { ProductRail, NutrientChips } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
-import { CompareToggle } from "@/components/CompareButton";
-import { CompareBoard } from "@/components/CompareBoard";
+import { CompareToggle, RecordView, SaveToggle } from "@/components/CompareButton";
 import { NutritionGlance } from "@/components/NutritionGlance";
 import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
@@ -143,15 +142,22 @@ export default async function ProductPage({ params }: Props) {
 
   return (
     <article className="space-y-2 pb-4">
-      <div className="bg-surface">
-        <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="lg" />
-        <div className="space-y-3 px-4 py-5">
+      <RecordView id={p.id} />
+      {/* 넓은 화면에서는 사진과 정보를 옆으로 놓는다 */}
+      <div className="bg-surface md:flex md:items-start md:gap-6 md:p-6">
+        <div className="md:w-[42%] md:shrink-0">
+          <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="lg" />
+        </div>
+        <div className="min-w-0 flex-1 space-y-3 px-4 py-5 md:p-0">
           <Link href={`/c/${p.category}/`} className="text-sm text-muted">
             {cat.name} ›
           </Link>
-          <div>
-            <p className="text-sm font-bold">{p.brand ?? "브랜드 미상"}</p>
-            <h1 className="mt-0.5 text-xl font-bold leading-snug">{p.name}</h1>
+          <div className="flex items-start gap-2">
+            <div className="min-w-0 flex-1">
+              <p className="text-sm font-bold">{p.brand ?? "브랜드 미상"}</p>
+              <h1 className="mt-0.5 text-xl font-bold leading-snug">{p.name}</h1>
+            </div>
+            <SaveToggle id={p.id} className="-mr-2 shrink-0" />
           </div>
           {p.price && <PriceTag price={p.price} size="md" />}
           <NutrientChips p={p} size="md" />
@@ -287,12 +293,6 @@ export default async function ProductPage({ params }: Props) {
         </Card>
       )}
 
-      {/* 비교함에 담은 상품이 있을 때만 나타난다. 이 상품의 성분을 먼저 보도록 성분 정보 아래에 둔다 */}
-      {ing && (
-        <div className="px-4 py-2">
-          <CompareBoard />
-        </div>
-      )}
 
       {sameBrand.length > 0 && (
         <Card title="같은 브랜드 제품">
@@ -311,7 +311,8 @@ export default async function ProductPage({ params }: Props) {
         정확한 내용은 제품 포장을 확인하세요. 반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
       </p>
 
-      <div className="sticky bottom-[60px] z-10 flex gap-2 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
+      {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}
+      <div className="sticky bottom-[60px] z-10 flex h-[72px] items-center gap-2 border-t border-line bg-surface/95 px-4 backdrop-blur lg:bottom-0">
         {ing && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
         <CoupangButton href={p.link} className="flex-1" label={p.price ? "쿠팡에서 구매하기" : undefined} />
       </div>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "./Logo";
 import { DragRail } from "./DragRail";
+import { NAV_ITEMS, NavIcon, isActive } from "./BottomNav";
 
 const TABS = [
   { href: "/", label: "홈" },
@@ -15,14 +16,27 @@ const TABS = [
 
 export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
   const path = usePathname() ?? "/";
-  const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+  const active = (href: string) => isActive(path, href);
   return (
     <header className="sticky top-0 z-20 bg-surface/95 backdrop-blur border-b border-line">
       <div className="flex h-14 items-center gap-2 px-4">
         <Link href="/" aria-label="펫프라이스 홈">
           <Logo />
         </Link>
-        <Link href="/search/" aria-label="검색" className="ml-auto flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2">
+        {/* PC에서는 하단 메뉴 대신 헤더에 메뉴를 둔다 */}
+        <nav aria-label="메뉴" className="ml-auto hidden items-center gap-1 lg:flex">
+          {NAV_ITEMS.slice(1).map((it) => (
+            <Link
+              key={it.href}
+              href={it.href}
+              className={`flex items-center gap-1.5 rounded-full px-3 py-2 text-sm hover:bg-surface-2 ${isActive(path, it.href) ? "font-bold text-brand" : "text-muted"}`}
+            >
+              <NavIcon href={it.href}>{it.icon}</NavIcon>
+              {it.label}
+            </Link>
+          ))}
+        </nav>
+        <Link href="/search/" aria-label="검색" className="ml-auto flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2 lg:ml-2">
           <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.2">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" strokeLinecap="round" />

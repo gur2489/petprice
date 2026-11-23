@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sizedImage } from "@/lib/image";
 import { COMPARE_MAX, setCompare, useCompare } from "./CompareButton";
-import { DragRail } from "./DragRail";
 
 export type CompareRow = {
   name: string;
@@ -32,165 +31,177 @@ export function loadCompareIndex() {
   return indexPromise;
 }
 
-/** 지표: [키, 이름, 더 좋은 쪽("high"|"low"|null)] — 수분 제외 기준 */
-const METRICS: [string, string, "high" | "low" | null][] = [
-  ["protein", "단백질", "high"],
-  ["fat", "지방", null],
-  ["carbs", "탄수화물", "low"],
-  ["fiber", "조섬유", null],
-  ["ash", "조회분", null],
-  ["calcium", "칼슘", null],
-  ["phosphorus", "인", null],
+/** 담은 상품 목록 + 성분 색인 (불러오기 전에는 index 가 null) */
+export function useCompareItems(ids: string[], enabled = true) {
+  const [index, setIndex] = useState<Record<string, CompareRow> | null>(null);
+  useEffect(() => {
+    if (enabled && ids.length) loadCompareIndex().then(setIndex);
+  }, [enabled, ids.length]);
+  return { index, items: ids.map((id) => ({ id, row: index?.[id] })).filter((x) => !index || x.row) };
+}
+
+type Item = { id: string; row: CompareRow | undefined };
+
+/** 숫자 지표: [키, 이름, 더 좋은 쪽, 기본으로 보일지] — 성분은 수분 제외 기준 */
+type Metric = { key: string; label: string; better: "high" | "low" | null; main: boolean; get: (r: CompareRow) => number | null | undefined; fmt: (v: number) => string };
+const pct = (v: number) => `${+v.toFixed(1)}%`;
+const won = (v: number) => `${v.toLocaleString("ko-KR")}원`;
+const METRICS: Metric[] = [
+  { key: "protein", label: "단백질", better: "high", main: true, get: (r) => r.dm.protein, fmt: pct },
+  { key: "fat", label: "지방", better: null, main: true, get: (r) => r.dm.fat, fmt: pct },
+  { key: "carbs", label: "탄수화물", better: "low", main: true, get: (r) => r.dm.carbs, fmt: pct },
+  { key: "fiber", label: "조섬유", better: null, main: false, get: (r) => r.dm.fiber, fmt: pct },
+  { key: "ash", label: "조회분", better: null, main: false, get: (r) => r.dm.ash, fmt: pct },
+  { key: "calcium", label: "칼슘", better: null, main: false, get: (r) => r.dm.calcium, fmt: pct },
+  { key: "phosphorus", label: "인", better: null, main: false, get: (r) => r.dm.phosphorus, fmt: pct },
+  { key: "price", label: "쿠팡 가격", better: "low", main: true, get: (r) => r.price, fmt: won },
+  { key: "per100g", label: "100g당", better: "low", main: true, get: (r) => r.per100g, fmt: won },
+  { key: "kcal", label: "칼로리", better: null, main: false, get: (r) => r.kcal, fmt: (v) => `${v.toLocaleString()}kcal/kg` },
+];
+/** 글자 지표 */
+const TEXTS: [string, boolean, (r: CompareRow) => string][] = [
+  ["그레인프리", true, (r) => (r.grainFree ? "○" : "-")],
+  ["주원료", false, (r) => (r.top.length ? r.top.join(", ") : "-")],
+  ["원산지", false, (r) => r.origin ?? "-"],
+  ["용량", false, (r) => r.sizes ?? "-"],
 ];
 
-const won = (n: number) => `${n.toLocaleString("ko-KR")}원`;
-const pct = (v: number | undefined) => (v === undefined ? "-" : `${+v.toFixed(1)}%`);
-
-/**
- * 맞춤형 비교 보드. 목록에서 "비교담기"를 누르면 그 자리에서 바로 성분이 나란히 비교된다.
- * full 이 아니면 담은 상품이 없을 때 아무것도 그리지 않는다.
- */
-export function CompareBoard({ full = false }: { full?: boolean }) {
-  const ids = useCompare();
-  const [index, setIndex] = useState<Record<string, CompareRow> | null>(null);
-
-  useEffect(() => {
-    if (ids.length || full) loadCompareIndex().then(setIndex);
-  }, [ids.length, full]);
-
-  if (!ids.length) {
-    return full ? (
-      <div className="rounded-2xl bg-surface-2 p-6 text-center text-sm text-muted">
-        비교함이 비어 있어요. 목록이나 상품 페이지에서 <b className="text-ink">⇄ 비교담기</b>를 눌러 최대 {COMPARE_MAX}개까지 담아 보세요.
-        <div className="mt-4">
-          <Link href="/c/dog-food/" className="rounded-full bg-brand px-4 py-2 font-bold text-white">
-            사료 둘러보기
-          </Link>
-        </div>
-      </div>
-    ) : null;
-  }
-
-  const items = ids.map((id) => ({ id, row: index?.[id] })).filter((x) => !index || x.row);
-  const best = (key: string, mode: "high" | "low" | null) => {
-    if (!mode) return null;
-    const vals = items.map((x) => x.row?.dm[key]).filter((v): v is number => v !== undefined);
-    if (vals.length < 2) return null;
-    return mode === "high" ? Math.max(...vals) : Math.min(...vals);
-  };
-
+function CompareTable({ items, showAll }: { items: Item[]; showAll: boolean }) {
+  const rows = items.map((x) => x.row);
+  const label = "sticky left-0 z-[1] bg-surface px-2 py-2 text-left text-[11px] font-medium text-muted";
   return (
-    <section className="rounded-2xl border border-line bg-surface p-4 shadow-sm">
-      <div className="flex items-start justify-between gap-2">
-        <div>
-          <h2 className="flex items-center gap-1.5 text-[17px] font-extrabold">
-            <span className="text-accent">⇄</span> 맞춤형 성분 비교
-          </h2>
-          <p className="text-xs text-muted">수분을 뺀 기준으로 성분을 한눈에 비교해요</p>
-        </div>
-        <div className="flex shrink-0 items-center gap-2">
-          <span className="text-xs text-muted tabular">
-            {ids.length} / {COMPARE_MAX} 선택됨
-          </span>
-          <button onClick={() => setCompare([])} className="rounded-full border border-line px-2.5 py-1 text-xs font-semibold">
-            전체 초기화
-          </button>
-        </div>
-      </div>
-
-      <DragRail className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1">
-        {items.map(({ id, row }) => (
-          <div key={id} className="relative w-[46%] shrink-0 rounded-xl border border-line p-2.5">
-            <button
-              onClick={() => setCompare(ids.filter((x) => x !== id))}
-              aria-label="비교에서 빼기"
-              className="absolute right-1.5 top-1.5 h-6 w-6 rounded-full text-muted hover:bg-surface-2"
-            >
-              ✕
-            </button>
-            <div className="flex gap-2">
-              <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
-                {row?.image && (
-                  // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                  <img src={sizedImage(row.image, "xs")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
-                )}
-              </div>
-              <div className="min-w-0 pr-4">
-                <p className="truncate text-[11px] font-bold text-muted">{row?.brand}</p>
-                <p className="line-clamp-2 text-xs font-semibold leading-snug">{row?.name ?? "불러오는 중…"}</p>
-              </div>
-            </div>
-            <div className="mt-2 flex items-center justify-between">
-              <span className="text-sm font-extrabold text-brand tabular">단백질 {pct(row?.dm.protein)}</span>
-              <Link href={`/p/${id}/`} className="text-[11px] font-semibold text-accent">
-                상세 ↗
-              </Link>
-            </div>
-          </div>
-        ))}
-      </DragRail>
-
-      {index && (
-        <div className="mt-3 overflow-x-auto rounded-xl bg-surface-2">
-          <table className="w-full text-xs tabular">
-            <thead>
-              <tr className="text-muted">
-                <th className="px-3 py-2 text-left font-medium">지표</th>
-                {items.map(({ id, row }) => (
-                  <th key={id} className="min-w-24 px-2 py-2 text-center align-top font-semibold text-ink">
-                    {/* 같은 브랜드끼리 비교할 때도 구분되도록 상품명을 보여 준다 */}
-                    <span className="line-clamp-2 leading-snug">{row?.name ?? ""}</span>
-                  </th>
+    <div className="-mx-1 overflow-x-auto">
+      <table className="w-full table-fixed border-separate border-spacing-0 text-xs tabular">
+        <colgroup>
+          <col className="w-[64px]" />
+          {items.map((x) => (
+            <col key={x.id} />
+          ))}
+        </colgroup>
+        <thead>
+          <tr>
+            <th className={label} />
+            {items.map(({ id, row }) => (
+              <th key={id} className="px-1 pb-2 align-top font-normal">
+                <div className="relative mx-auto max-w-[120px]">
+                  <button
+                    onClick={() => setCompare(items.map((x) => x.id).filter((x) => x !== id))}
+                    aria-label="비교에서 빼기"
+                    className="absolute -right-1 -top-1 z-[1] flex h-6 w-6 items-center justify-center rounded-full bg-surface text-[11px] text-muted shadow ring-1 ring-line"
+                  >
+                    ✕
+                  </button>
+                  <Link href={`/p/${id}/`} className="block">
+                    <div className="mx-auto h-14 w-14 overflow-hidden rounded-lg bg-white ring-1 ring-line">
+                      {row?.image && (
+                        // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
+                        <img src={sizedImage(row.image, "xs")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
+                      )}
+                    </div>
+                    <p className="mt-1 truncate text-[11px] font-extrabold">{row?.brand ?? "…"}</p>
+                    <p className="line-clamp-2 text-[10px] leading-tight text-muted" title={row?.name}>
+                      {row?.name ?? "불러오는 중"}
+                    </p>
+                  </Link>
+                </div>
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {METRICS.filter((m) => showAll || m.main).map((m) => {
+            const vals = rows.map((r) => (r ? m.get(r) : undefined));
+            const nums = vals.filter((v): v is number => typeof v === "number");
+            if (!nums.length) return null;
+            const max = Math.max(...nums);
+            const best = m.better && nums.length > 1 ? (m.better === "high" ? max : Math.min(...nums)) : null;
+            return (
+              <tr key={m.key}>
+                <td className={`${label} border-t border-line`}>{m.label}</td>
+                {vals.map((v, i) => {
+                  const win = best !== null && v === best;
+                  return (
+                    <td key={items[i].id} className="border-t border-line px-1.5 py-2 text-center">
+                      <span className={`text-[13px] ${win ? "font-black text-brand" : "font-bold"}`}>{typeof v === "number" ? m.fmt(v) : "-"}</span>
+                      {typeof v === "number" && max > 0 && (
+                        <span className="mt-1 block h-1.5 overflow-hidden rounded-full bg-surface-2">
+                          <span className={`block h-full rounded-full ${win ? "bg-brand" : "bg-muted/40"}`} style={{ width: `${(v / max) * 100}%` }} />
+                        </span>
+                      )}
+                    </td>
+                  );
+                })}
+              </tr>
+            );
+          })}
+          {TEXTS.filter(([, main]) => showAll || main).map(([name, , fn]) =>
+            rows.some((r) => r && fn(r) !== "-") ? (
+              <tr key={name}>
+                <td className={`${label} border-t border-line`}>{name}</td>
+                {rows.map((r, i) => (
+                  <td key={items[i].id} className="border-t border-line px-1.5 py-2 text-center text-[11px] leading-snug">
+                    {r ? fn(r) : "-"}
+                  </td>
                 ))}
               </tr>
-            </thead>
-            <tbody className="divide-y divide-line">
-              {METRICS.map(([key, label, mode]) => {
-                if (!items.some((x) => x.row?.dm[key] !== undefined)) return null;
-                const b = best(key, mode);
-                return (
-                  <tr key={key}>
-                    <td className="px-3 py-2 text-muted">{label}</td>
-                    {items.map(({ id, row }) => {
-                      const v = row?.dm[key];
-                      return (
-                        <td key={id} className={`px-2 py-2 text-center ${b !== null && v === b ? "font-extrabold text-brand" : "font-semibold"}`}>
-                          {pct(v)}
-                        </td>
-                      );
-                    })}
-                  </tr>
-                );
-              })}
-              {(
-                [
-                  ["쿠팡 가격", (r: CompareRow) => (r.price ? won(r.price) : "-")],
-                  ["100g당", (r: CompareRow) => (r.per100g ? won(r.per100g) : "-")],
-                  ["칼로리", (r: CompareRow) => (r.kcal ? `${r.kcal.toLocaleString()}kcal/kg` : "-")],
-                  ["그레인프리", (r: CompareRow) => (r.grainFree ? "○" : "-")],
-                  ["주원료", (r: CompareRow) => (r.top.length ? r.top.join(", ") : "-")],
-                  ["용량", (r: CompareRow) => r.sizes ?? "-"],
-                  ["원산지", (r: CompareRow) => r.origin ?? "-"],
-                ] as [string, (r: CompareRow) => string][]
-              ).map(([label, fn]) =>
-                items.some((x) => x.row && fn(x.row) !== "-") ? (
-                  <tr key={label}>
-                    <td className="px-3 py-2 text-muted whitespace-nowrap">{label}</td>
-                    {items.map(({ id, row }) => (
-                      <td key={id} className="px-2 py-2 text-center leading-snug">
-                        {row ? fn(row) : "-"}
-                      </td>
-                    ))}
-                  </tr>
-                ) : null,
-              )}
-            </tbody>
-          </table>
-          <p className="px-3 pb-2 text-[11px] text-muted">
-            {items.length < 2 ? "하나 더 담으면 나란히 비교할 수 있어요. " : ""}단백질은 높은 쪽, 탄수화물은 낮은 쪽을 주황색으로 표시해요.
+            ) : null,
+          )}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/**
+ * 맞춤형 비교 보드.
+ * - panel: PC 오른쪽에 항상 떠 있는 비교 칸
+ * - sheet: 휴대폰에서 아래 비교함 바를 누르면 올라오는 전체 화면
+ * - page: /compare/ 페이지
+ */
+export function CompareBoard({ variant }: { variant: "panel" | "sheet" | "page" }) {
+  const ids = useCompare();
+  const { index, items } = useCompareItems(ids);
+  const [showAll, setShowAll] = useState(variant === "page");
+
+  if (!ids.length) {
+    return (
+      <div className={`rounded-2xl bg-surface-2 p-5 text-sm text-muted ${variant === "page" ? "text-center" : ""}`}>
+        <p className="font-bold text-ink">⇄ 맞춤형 성분 비교</p>
+        <p className="mt-1 leading-relaxed">
+          상품의 <b className="text-ink">⇄ 비교담기</b>를 누르면 여기에 최대 {COMPARE_MAX}개까지 나란히 비교돼요. 성분은 모두 수분을 뺀 기준이에요.
+        </p>
+        {variant === "page" && (
+          <Link href="/c/dog-food/" className="mt-4 inline-block rounded-full bg-brand px-4 py-2 font-bold text-white">
+            사료 둘러보기
+          </Link>
+        )}
+      </div>
+    );
+  }
+
+  return (
+    <section>
+      <div className="mb-3 flex items-center justify-between gap-2">
+        {variant === "sheet" ? (
+          <p className="text-xs text-muted">
+            <b className="text-ink tabular">{ids.length}/{COMPARE_MAX}</b> 담음 · 수분 제외 기준
           </p>
-        </div>
-      )}
+        ) : (
+          <h2 className="text-[17px] font-extrabold">
+            <span className="text-accent">⇄</span> 성분 비교 <span className="text-sm font-bold text-muted tabular">{ids.length}/{COMPARE_MAX}</span>
+          </h2>
+        )}
+        <button onClick={() => setCompare([])} className="rounded-full border border-line px-2.5 py-1 text-xs font-semibold">
+          전체 비우기
+        </button>
+      </div>
+      {index ? <CompareTable items={items} showAll={showAll} /> : <p className="py-6 text-center text-sm text-muted">불러오는 중…</p>}
+      <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-muted">
+        <span>{items.length < 2 ? "하나 더 담으면 나란히 비교돼요." : "더 나은 값을 주황색으로 표시해요."}</span>
+        <button onClick={() => setShowAll(!showAll)} className="shrink-0 font-bold text-accent">
+          {showAll ? "간단히 보기" : "모든 항목 보기"}
+        </button>
+      </div>
     </section>
   );
 }

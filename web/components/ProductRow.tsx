@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CATEGORIES, type Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
-import { CompareToggle } from "./CompareButton";
+import { CompareToggle, SaveToggle } from "./CompareButton";
 import { PriceTag } from "./PriceTag";
 
 const fmt = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%`);
@@ -23,8 +23,8 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
           <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="sm" />
         </div>
         <div className="flex min-w-0 flex-1 flex-col">
-          <p className="text-[15px] font-extrabold leading-tight">{p.brand ?? "브랜드 미상"}</p>
-          <p className="mt-0.5 line-clamp-2 text-xs text-muted">{p.name}</p>
+          <p className="pr-7 text-[15px] font-extrabold leading-tight">{p.brand ?? "브랜드 미상"}</p>
+          <p className="mt-0.5 line-clamp-2 pr-7 text-xs text-muted">{p.name}</p>
           {p.price && (
             <div className="mt-1.5">
               <PriceTag price={p.price} />
@@ -48,6 +48,7 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
           </div>
         </div>
       </Link>
+      <SaveToggle id={p.id} className="absolute right-1 top-1" />
       {p.ing && (
         <div className="absolute bottom-3 right-3">
           <CompareToggle id={p.id} />
@@ -59,7 +60,7 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
 
 export function ProductList({ products, ranked }: { products: Product[]; ranked?: boolean }) {
   return (
-    <ul className="space-y-4 pt-2">
+    <ul className="space-y-4 pt-2 md:grid md:grid-cols-2 md:gap-4 md:space-y-0">
       {products.map((p, i) => (
         <li key={p.id}>
           <ProductRow p={p} rank={ranked ? i + 1 : undefined} />
