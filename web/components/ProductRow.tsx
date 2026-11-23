@@ -25,6 +25,9 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
           <p className="text-[13px] font-extrabold">{p.brand ?? "브랜드 미상"}</p>
           <p className="mt-0.5 line-clamp-2 text-[14px] leading-snug text-ink/80 group-hover:underline">{p.name}</p>
         </Link>
+        <div className="mt-1.5">
+          <Tags p={p} />
+        </div>
         {p.price && (
           <div className="mt-1.5">
             <PriceTag price={p.price} />
@@ -50,9 +53,17 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
             <p className="text-xs text-muted">성분표를 정리하고 있어요</p>
           )}
         </div>
-        <div className="mt-2 flex items-center justify-between gap-2">
-          <Tags p={p} />
-          {p.ing && <CompareToggle id={p.id} size="icon" className="ml-auto shrink-0" />}
+        {/* 바로 쿠팡으로 가거나 비교함에 담는다 */}
+        <div className="mt-2.5 flex items-center justify-end gap-1.5">
+          <a
+            href={p.link}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            className="flex h-8 items-center rounded-full bg-[#e52528] px-3 text-[13px] font-extrabold text-white"
+          >
+            쿠팡에서 보기
+          </a>
+          {p.ing && <CompareToggle id={p.id} size="icon" className="shrink-0" />}
         </div>
       </div>
       <SaveToggle id={p.id} className="absolute -right-1 top-3" />

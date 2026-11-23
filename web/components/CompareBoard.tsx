@@ -83,6 +83,35 @@ const TEXTS: [string, boolean, (r: CompareRow) => string][] = [
   ["용량", false, (r) => r.sizes ?? "-"],
 ];
 
+/** 비교 링크 공유: 휴대폰은 공유 창, 아니면 주소 복사 */
+function ShareButton({ ids }: { ids: string[] }) {
+  const [copied, setCopied] = useState(false);
+  const share = async () => {
+    const url = `${location.origin}/compare/?ids=${ids.join(",")}`;
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: "사료 성분 비교 - 펫프라이스", text: "이 사료들 성분 비교해 봤어요", url });
+        return;
+      }
+      await navigator.clipboard.writeText(url);
+    } catch {
+      // 공유 창을 닫았거나 복사가 막힌 경우: 주소를 직접 보여 준다
+      prompt("이 주소를 복사해 공유하세요", url);
+      return;
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+  return (
+    <button onClick={share} className="flex items-center gap-1 rounded-full bg-brand px-3 py-1.5 text-xs font-bold text-white">
+      <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" />
+      </svg>
+      {copied ? "링크 복사됨" : "링크 공유"}
+    </button>
+  );
+}
+
 /** 상품 번호 표시 (색만으로 구분하지 않도록 번호를 같이 쓴다) */
 function Swatch({ i, size = 20 }: { i: number; size?: number }) {
   return <NumBadge n={i + 1} size={size} bg={SERIES[i]} fontSize={size >= 20 ? 11 : 10} label={`${i + 1}번 상품`} />;
@@ -212,9 +241,12 @@ export function CompareBoard({ variant }: { variant: "sheet" | "page" }) {
         <p className="text-sm text-muted">
           <b className="text-ink tabular">{ids.length}</b>/{COMPARE_MAX}개 비교 중
         </p>
-        <button onClick={() => setCompare([])} className="rounded-full border border-line px-3 py-1 text-xs font-semibold">
-          전체 비우기
-        </button>
+        <div className="flex gap-1.5">
+          <ShareButton ids={ids} />
+          <button onClick={() => setCompare([])} className="rounded-full border border-line px-3 py-1.5 text-xs font-semibold">
+            전체 비우기
+          </button>
+        </div>
       </div>
       <ProductHeads items={items} />
       {items.length < 2 && (

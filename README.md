@@ -70,6 +70,8 @@ python tools/fill_ingredients.py             # 채워서 저장
 - 상품과 쿠팡 옵션은 상품명 검색으로 자동 연결된다(`coupang.linkedBy: "auto"`). Actions 로그의 "자동 연결" 목록을 확인하고,
   틀린 상품은 `coupang` 항목을 지우고 `coupangUrl`에 쿠팡 상품 주소를 적는다.
 - 상품 등록: `python tools/coupang_add.py --category dog-food "로얄캐닌 미니 인도어"` → `python tools/fill_ingredients.py`
+- 한꺼번에 등록: `data/coupang-keywords.json`(분류별 검색어)에 검색어를 넣고 `python tools/coupang_add.py --file data/coupang-keywords.json --dry-run`으로 후보 확인 → `--dry-run` 빼고 실행. 이미 쓴 검색어는 건너뛴다.
+- 가격 알림(준비만 됨): [docs/PRICE_ALERTS.md](docs/PRICE_ALERTS.md)
 - 키 확인: `python tools/coupang_api.py ping` (환경 변수에 키가 있어야 함)
 
 ## 실행

@@ -3,6 +3,7 @@
   python tools/coupang_add.py --category dog-food "로얄캐닌 미니 인도어 어덜트" "ANF 6free"
   python tools/coupang_add.py --category cat-food --top 3 "고양이 건식사료"   검색어마다 상위 3개
   python tools/coupang_add.py --category dog-food --dry-run "오리젠"          저장하지 않고 후보만 보기
+  python tools/coupang_add.py --file data/coupang-keywords.json             검색어 목록 파일로 한 번에 (이미 쓴 검색어는 건너뜀)
 
 - 링크는 딥링크 API로 만든 짧은 파트너스 링크(https://link.coupang.com/a/xxxx)를 쓰고, 그 코드가 상품 id가 된다.
 - 이미 등록된 쿠팡 옵션은 건너뛴다.
@@ -38,12 +39,16 @@ def guess_brand(name: str, known: list[str]) -> str | None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--category", required=True, choices=CATEGORIES)
+    ap.add_argument("--category", choices=CATEGORIES, help="검색어를 직접 줄 때의 분류")
+    ap.add_argument("--file", help="분류별 검색어 목록 JSON (data/coupang-keywords.json)")
+    ap.add_argument("--limit", type=int, default=0, help="--file 에서 이번에 처리할 검색어 수 (0이면 전부)")
     ap.add_argument("--top", type=int, default=1, help="검색어마다 등록할 상품 수 (기본 1)")
     ap.add_argument("--brand", help="브랜드 이름 (생략하면 상품명에서 추정)")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("keywords", nargs="+")
+    ap.add_argument("keywords", nargs="*")
     args = ap.parse_args()
+    if not args.file and not (args.category and args.keywords):
+        ap.error("--category 와 검색어, 또는 --file 이 필요합니다")
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
@@ -56,24 +61,38 @@ def main() -> int:
     taken = {str((p.get("coupang") or {}).get("vendorItemId")) for p in doc["products"]} - {"None"}
     known_brands = sorted({p["brand"] for p in doc["products"] if p.get("brand")})
 
+    # (분류, 검색어) 목록 만들기. 파일이면 이미 등록에 쓴 검색어는 건너뛴다.
+    jobs: list[tuple[str, str]] = []
+    if args.file:
+        used = {(p.get("coupang") or {}).get("keyword") for p in doc["products"]}
+        spec = json.loads(Path(args.file).read_text(encoding="utf-8"))
+        for cat, kws in spec.items():
+            if cat in CATEGORIES:
+                jobs += [(cat, k) for k in kws if k not in used]
+        if args.limit:
+            jobs = jobs[: args.limit]
+        print(f"검색어 {len(jobs)}개를 처리합니다.")
+    else:
+        jobs = [(args.category, k) for k in args.keywords]
+
     picks = []
-    for kw in args.keywords:
+    for category, kw in jobs:
         items = [it for it in client.search(kw) if it.price > 0 and not SKIP_CATEGORY.search(it.category or "")]
         fresh = [it for it in items if str(it.vendor_item_id) not in taken][: args.top]
         print(f"\n'{kw}' 검색 {len(items)}개 → 등록 후보 {len(fresh)}개")
         for it in fresh:
             print(f"  {it.price:>9,}원 {it.name}  [{it.category}]")
             taken.add(str(it.vendor_item_id))
-            picks.append((kw, it))
+            picks.append((category, kw, it))
 
     if args.dry_run or not picks:
         return 0
 
-    links = client.deeplinks([product_page_url(it) for _, it in picks])
+    links = client.deeplinks([product_page_url(it) for _, _, it in picks])
     prices = load_prices()
     date = today_kst()
     added = 0
-    for kw, it in picks:
+    for category, kw, it in picks:
         short = links.get(product_page_url(it))
         m = re.match(r"https://link\.coupang\.com/a/(\w+)", short or "")
         if not m:
@@ -82,7 +101,7 @@ def main() -> int:
         doc["products"].append(
             {
                 "id": m.group(1),
-                "category": args.category,
+                "category": category,
                 "brand": args.brand or guess_brand(it.name, known_brands),
                 "name": it.name,
                 "link": short,

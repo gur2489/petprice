@@ -11,6 +11,7 @@ import { Carousel, SpeciesMenu, TabbedList, type MenuItem } from "@/components/H
 import { categoryHref } from "@/components/CategoryList";
 import { PetPick } from "@/components/PetPick";
 import { NumBadge } from "@/components/NumBadge";
+import { shortName, vsPairs, vsSlug } from "@/lib/similar";
 import { BellIcon, DropIcon, TrophyIcon } from "@/components/Icons";
 import { Capsule, CatFace, DogFace, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Trophy } from "@/components/CuteIcons";
 
@@ -86,6 +87,7 @@ export default function Home() {
   const top = uniq(sortedCategoryProducts("dog-food", "protein"));
   const lowCarb = uniq(sortedCategoryProducts("dog-food", "low-carb"));
   const bargains = bargainProducts().slice(0, 10);
+  const vs = vsPairs().slice(0, 3);
   const withImg = uniq(dog.filter((p) => p.image && p.ing));
   const pair = [withImg[0], withImg.find((p) => p.brand !== withImg[0]?.brand)].filter(Boolean) as Product[];
 
@@ -297,6 +299,41 @@ export default function Home() {
           </Section>
         )}
 
+        {vs.length > 0 && (
+          <Section
+            title={
+              <>
+                많이 비교하는 사료,
+                <br />
+                <Em>둘 중 뭐가</Em> 다를까?
+              </>
+            }
+            more={{ href: "/vs/" }}
+          >
+            <ul className="space-y-2">
+              {vs.map(([a, b]) => (
+                <li key={vsSlug(a, b)}>
+                  <Link href={`/vs/${vsSlug(a, b)}/`} className="flex items-center gap-3 rounded-2xl bg-surface-2 p-3">
+                    <div className="flex -space-x-3">
+                      {[a, b].map((p) => (
+                        <div key={p.id} className="w-12 overflow-hidden rounded-xl ring-2 ring-surface-2">
+                          <Thumb image={p.image} alt="" brand={p.brand} category={p.category} size="sm" />
+                        </div>
+                      ))}
+                    </div>
+                    <p className="min-w-0 flex-1 text-[14px] leading-snug">
+                      <b>{a.brand} {shortName(a)}</b> <span className="font-black text-brand">vs</span> <b>{b.brand} {shortName(b)}</b>
+                    </p>
+                    <span className="text-muted" aria-hidden>
+                      ›
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
+
         {/* 띠 배너 */}
         <Link href="/guide/dry-matter/" className="flex items-center gap-4 rounded-3xl bg-mint-soft px-5 py-4">
           <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-mint">
@@ -350,7 +387,7 @@ export default function Home() {
 
         <Section title="사료 성분 가이드" more={{ href: "/guide/" }}>
           <ul className="divide-y divide-line">
-            {GUIDES.map((g) => (
+            {GUIDES.slice(0, 5).map((g) => (
               <li key={g.slug}>
                 <Link href={`/guide/${g.slug}/`} className="flex items-center gap-3 py-3.5">
                   <div className="min-w-0 flex-1">

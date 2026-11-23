@@ -55,6 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <p className="flex gap-3">
                 <Link href="/about/" className="hover:text-ink">서비스 소개</Link>
                 <Link href="/guide/" className="hover:text-ink">가이드</Link>
+                <Link href="/contact/" className="hover:text-ink">문의하기</Link>
                 <Link href="/privacy/" className="hover:text-ink">개인정보처리방침</Link>
               </p>
               <p>© {SITE_NAME}</p>

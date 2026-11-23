@@ -16,6 +16,7 @@ import { won } from "@/lib/format";
 import { PanelSection } from "@/components/ui";
 import { PetFit } from "@/components/PetFit";
 import { NumBadge } from "@/components/NumBadge";
+import { caPRatio, shortName, similarProducts, vsSlug } from "@/lib/similar";
 import { ALLERGEN_LABEL } from "@/lib/allergens";
 
 export const dynamicParams = false;
@@ -117,6 +118,7 @@ export default async function ProductPage({ params }: Props) {
   const top = ing?.ingredients.slice(0, 5) ?? [];
   const sameBrand = getCategoryProducts(p.category).filter((q) => q.id !== p.id && q.brand === p.brand).slice(0, 6);
   const others = getCategoryProducts(p.category).filter((q) => q.id !== p.id && q.brand !== p.brand).slice(0, 10);
+  const similar = similarProducts(p, 3);
   const facts = (
     [
       ["권장 연령", ing?.age],
@@ -203,6 +205,14 @@ export default async function ProductPage({ params }: Props) {
             <div className="mt-6">
               <NutritionTable ing={ing} />
             </div>
+            {caPRatio(p) && (
+              <p className="mt-3 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 rounded-2xl bg-surface-2 px-3.5 py-3 text-[15px]">
+                <span>
+                  <b>칼슘 : 인</b> <span className="tabular">{caPRatio(p)!.toFixed(2)} : 1</span>
+                </span>
+                {p.category.startsWith("dog") && <span className="text-xs text-muted">강아지 권장(AAFCO) 1:1 ~ 2:1</span>}
+              </p>
+            )}
             {ing.other && (
               <p className="mt-4 rounded-2xl bg-surface-2 p-3.5 text-sm leading-relaxed">
                 <b>기타 성분</b> {ing.other}
@@ -246,6 +256,44 @@ export default async function ProductPage({ params }: Props) {
             <p className="mt-3 flex items-center gap-1.5 text-xs text-muted">
               <span className="inline-block h-3 w-[3px] rounded-full bg-ink" /> 분류 평균
             </p>
+          </PanelSection>
+        )}
+
+        {similar.length > 0 && (
+          <PanelSection title="성분이 비슷한 사료" sub="수분 제외 단백질·지방·탄수화물이 가까운 순서예요">
+            <ul className="divide-y divide-line">
+              {similar.map(({ p: q, diff }) => (
+                <li key={q.id} className="flex items-center gap-3 py-3">
+                  <Link href={`/p/${q.id}/`} className="w-16 shrink-0 overflow-hidden rounded-xl">
+                    <Thumb image={q.image} alt="" brand={q.brand} category={q.category} size="sm" />
+                  </Link>
+                  <div className="min-w-0 flex-1">
+                    <Link href={`/p/${q.id}/`} className="block truncate text-[14px] font-bold">
+                      {q.brand} {shortName(q)}
+                    </Link>
+                    <p className="mt-1 flex flex-wrap gap-1 text-[12px] font-semibold tabular">
+                      {(
+                        [
+                          ["단백질", diff.protein],
+                          ["지방", diff.fat],
+                          ["탄수", diff.carbs],
+                        ] as const
+                      ).map(([k, d]) =>
+                        d === null ? null : (
+                          <span key={k} className="rounded-md bg-surface-2 px-1.5 py-0.5">
+                            {k} {Math.abs(d) < 0.5 ? "비슷" : `${d > 0 ? "+" : "−"}${Math.abs(d).toFixed(1)}%p`}
+                          </span>
+                        ),
+                      )}
+                    </p>
+                  </div>
+                  <Link href={`/vs/${vsSlug(p, q)}/`} className="shrink-0 rounded-full border border-line px-3 py-2 text-xs font-bold hover:border-ink">
+                    나란히 비교
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-1 text-xs text-muted">+/−는 이 사료보다 많고 적은 정도예요.</p>
           </PanelSection>
         )}
 
