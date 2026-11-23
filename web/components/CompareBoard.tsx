@@ -23,6 +23,9 @@ export type CompareRow = {
   per100g: number | null;
 };
 
+/** 비교하는 상품마다 붙는 색 (담은 순서대로, globals.css 에서 색약 구분 검증) */
+export const SERIES = ["var(--s1)", "var(--s2)", "var(--s3)"];
+
 let indexPromise: Promise<Record<string, CompareRow>> | null = null;
 export function loadCompareIndex() {
   indexPromise ??= fetch("/compare-index.json")
@@ -42,133 +45,155 @@ export function useCompareItems(ids: string[], enabled = true) {
 
 type Item = { id: string; row: CompareRow | undefined };
 
-/** 숫자 지표: [키, 이름, 더 좋은 쪽, 기본으로 보일지] — 성분은 수분 제외 기준 */
-type Metric = { key: string; label: string; better: "high" | "low" | null; main: boolean; get: (r: CompareRow) => number | null | undefined; fmt: (v: number) => string };
+type Metric = {
+  key: string;
+  label: string;
+  /** 어느 쪽이 나은지 (없으면 표시하지 않음) */
+  better: "high" | "low" | null;
+  hint: string;
+  main: boolean;
+  get: (r: CompareRow) => number | null | undefined;
+  fmt: (v: number) => string;
+};
 const pct = (v: number) => `${+v.toFixed(1)}%`;
 const won = (v: number) => `${v.toLocaleString("ko-KR")}원`;
 const METRICS: Metric[] = [
-  { key: "protein", label: "단백질", better: "high", main: true, get: (r) => r.dm.protein, fmt: pct },
-  { key: "fat", label: "지방", better: null, main: true, get: (r) => r.dm.fat, fmt: pct },
-  { key: "carbs", label: "탄수화물", better: "low", main: true, get: (r) => r.dm.carbs, fmt: pct },
-  { key: "fiber", label: "조섬유", better: null, main: false, get: (r) => r.dm.fiber, fmt: pct },
-  { key: "ash", label: "조회분", better: null, main: false, get: (r) => r.dm.ash, fmt: pct },
-  { key: "calcium", label: "칼슘", better: null, main: false, get: (r) => r.dm.calcium, fmt: pct },
-  { key: "phosphorus", label: "인", better: null, main: false, get: (r) => r.dm.phosphorus, fmt: pct },
-  { key: "price", label: "쿠팡 가격", better: "low", main: true, get: (r) => r.price, fmt: won },
-  { key: "per100g", label: "100g당", better: "low", main: true, get: (r) => r.per100g, fmt: won },
-  { key: "kcal", label: "칼로리", better: null, main: false, get: (r) => r.kcal, fmt: (v) => `${v.toLocaleString()}kcal/kg` },
+  { key: "protein", label: "단백질", better: "high", hint: "높을수록 좋아요", main: true, get: (r) => r.dm.protein, fmt: pct },
+  { key: "fat", label: "지방", better: null, hint: "활동량에 맞게", main: true, get: (r) => r.dm.fat, fmt: pct },
+  { key: "carbs", label: "탄수화물", better: "low", hint: "낮을수록 좋아요 (추정)", main: true, get: (r) => r.dm.carbs, fmt: pct },
+  { key: "per100g", label: "100g당 가격", better: "low", hint: "쌀수록 좋아요", main: true, get: (r) => r.per100g, fmt: won },
+  { key: "price", label: "쿠팡 가격", better: "low", hint: "기록한 판매가", main: true, get: (r) => r.price, fmt: won },
+  { key: "fiber", label: "조섬유", better: null, hint: "", main: false, get: (r) => r.dm.fiber, fmt: pct },
+  { key: "ash", label: "조회분", better: null, hint: "", main: false, get: (r) => r.dm.ash, fmt: pct },
+  { key: "calcium", label: "칼슘", better: null, hint: "", main: false, get: (r) => r.dm.calcium, fmt: pct },
+  { key: "phosphorus", label: "인", better: null, hint: "", main: false, get: (r) => r.dm.phosphorus, fmt: pct },
+  { key: "kcal", label: "칼로리", better: null, hint: "kcal/kg", main: false, get: (r) => r.kcal, fmt: (v) => v.toLocaleString() },
 ];
-/** 글자 지표 */
 const TEXTS: [string, boolean, (r: CompareRow) => string][] = [
-  ["그레인프리", true, (r) => (r.grainFree ? "○" : "-")],
+  ["그레인프리", true, (r) => (r.grainFree ? "예" : "아니오")],
   ["주원료", false, (r) => (r.top.length ? r.top.join(", ") : "-")],
   ["원산지", false, (r) => r.origin ?? "-"],
   ["용량", false, (r) => r.sizes ?? "-"],
 ];
 
-function CompareTable({ items, showAll }: { items: Item[]; showAll: boolean }) {
-  const rows = items.map((x) => x.row);
-  const label = "sticky left-0 z-[1] bg-surface px-2 py-2 text-left text-[11px] font-medium text-muted";
+/** 상품 번호 표시 (색만으로 구분하지 않도록 번호를 같이 쓴다) */
+function Swatch({ i, size = 20 }: { i: number; size?: number }) {
   return (
-    <div className="-mx-1 overflow-x-auto">
-      <table className="w-full table-fixed border-separate border-spacing-0 text-xs tabular">
-        <colgroup>
-          <col className="w-[64px]" />
-          {items.map((x) => (
-            <col key={x.id} />
-          ))}
-        </colgroup>
-        <thead>
-          <tr>
-            <th className={label} />
-            {items.map(({ id, row }) => (
-              <th key={id} className="px-1 pb-2 align-top font-normal">
-                <div className="relative mx-auto max-w-[120px]">
-                  <button
-                    onClick={() => setCompare(items.map((x) => x.id).filter((x) => x !== id))}
-                    aria-label="비교에서 빼기"
-                    className="absolute -right-1 -top-1 z-[1] flex h-6 w-6 items-center justify-center rounded-full bg-surface text-[11px] text-muted shadow ring-1 ring-line"
-                  >
-                    ✕
-                  </button>
-                  <Link href={`/p/${id}/`} className="block">
-                    <div className="mx-auto h-14 w-14 overflow-hidden rounded-lg bg-white ring-1 ring-line">
-                      {row?.image && (
-                        // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                        <img src={sizedImage(row.image, "xs")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
-                      )}
-                    </div>
-                    <p className="mt-1 truncate text-[11px] font-extrabold">{row?.brand ?? "…"}</p>
-                    <p className="line-clamp-2 text-[10px] leading-tight text-muted" title={row?.name}>
-                      {row?.name ?? "불러오는 중"}
-                    </p>
-                  </Link>
-                </div>
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {METRICS.filter((m) => showAll || m.main).map((m) => {
-            const vals = rows.map((r) => (r ? m.get(r) : undefined));
-            const nums = vals.filter((v): v is number => typeof v === "number");
-            if (!nums.length) return null;
-            const max = Math.max(...nums);
-            const best = m.better && nums.length > 1 ? (m.better === "high" ? max : Math.min(...nums)) : null;
-            return (
-              <tr key={m.key}>
-                <td className={`${label} border-t border-line`}>{m.label}</td>
-                {vals.map((v, i) => {
-                  const win = best !== null && v === best;
-                  return (
-                    <td key={items[i].id} className="border-t border-line px-1.5 py-2 text-center">
-                      <span className={`text-[13px] ${win ? "font-black text-brand" : "font-bold"}`}>{typeof v === "number" ? m.fmt(v) : "-"}</span>
-                      {typeof v === "number" && max > 0 && (
-                        <span className="mt-1 block h-1.5 overflow-hidden rounded-full bg-surface-2">
-                          <span className={`block h-full rounded-full ${win ? "bg-brand" : "bg-muted/40"}`} style={{ width: `${(v / max) * 100}%` }} />
-                        </span>
-                      )}
-                    </td>
-                  );
-                })}
-              </tr>
-            );
-          })}
-          {TEXTS.filter(([, main]) => showAll || main).map(([name, , fn]) =>
-            rows.some((r) => r && fn(r) !== "-") ? (
-              <tr key={name}>
-                <td className={`${label} border-t border-line`}>{name}</td>
-                {rows.map((r, i) => (
-                  <td key={items[i].id} className="border-t border-line px-1.5 py-2 text-center text-[11px] leading-snug">
-                    {r ? fn(r) : "-"}
-                  </td>
-                ))}
-              </tr>
-            ) : null,
-          )}
-        </tbody>
-      </table>
+    <span
+      className="inline-flex shrink-0 items-center justify-center rounded-full text-[11px] font-black text-white"
+      style={{ background: SERIES[i], width: size, height: size }}
+      aria-label={`${i + 1}번 상품`}
+    >
+      {i + 1}
+    </span>
+  );
+}
+
+function ProductHeads({ items }: { items: Item[] }) {
+  return (
+    <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}>
+      {items.map(({ id, row }, i) => (
+        <div key={id} className="relative rounded-2xl border-t-4 bg-surface-2 p-2.5 pt-2" style={{ borderTopColor: SERIES[i] }}>
+          <button
+            onClick={() => setCompare(items.map((x) => x.id).filter((x) => x !== id))}
+            aria-label="비교에서 빼기"
+            className="absolute right-1 top-1 flex h-7 w-7 items-center justify-center rounded-full text-xs text-muted hover:bg-surface"
+          >
+            ✕
+          </button>
+          <Link href={`/p/${id}/`} className="block">
+            <Swatch i={i} />
+            <div className="mx-auto mt-1 aspect-square w-full max-w-[96px] overflow-hidden rounded-xl bg-white">
+              {row?.image && (
+                // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
+                <img src={sizedImage(row.image, "sm")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
+              )}
+            </div>
+            <p className="mt-2 truncate text-sm font-extrabold">{row?.brand ?? "…"}</p>
+            <p className="line-clamp-2 text-xs leading-snug text-muted" title={row?.name}>
+              {row?.name ?? "불러오는 중"}
+            </p>
+          </Link>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function MetricBlock({ m, items }: { m: Metric; items: Item[] }) {
+  const vals = items.map((x) => (x.row ? m.get(x.row) : undefined));
+  const nums = vals.filter((v): v is number => typeof v === "number");
+  if (!nums.length) return null;
+  const max = Math.max(...nums);
+  const best = m.better && nums.length > 1 && new Set(nums).size > 1 ? (m.better === "high" ? max : Math.min(...nums)) : null;
+  return (
+    <div className="py-3.5">
+      <div className="mb-2 flex items-baseline justify-between gap-2">
+        <span className="text-[15px] font-extrabold">{m.label}</span>
+        {m.hint && <span className="text-xs text-muted">{m.hint}</span>}
+      </div>
+      <ul className="space-y-2">
+        {vals.map((v, i) => (
+          <li key={items[i].id} className="flex items-center gap-2.5">
+            <Swatch i={i} />
+            <span className="h-3 flex-1 overflow-hidden rounded-full bg-surface-2">
+              {typeof v === "number" && max > 0 && (
+                <span className="block h-full rounded-full" style={{ width: `${Math.max((v / max) * 100, 2)}%`, background: SERIES[i] }} />
+              )}
+            </span>
+            <span className="w-[76px] text-right text-[15px] font-bold tabular">{typeof v === "number" ? m.fmt(v) : "-"}</span>
+            <span className="w-9 shrink-0 text-center">
+              {best !== null && v === best && (
+                <span className="rounded-md bg-brand-soft px-1.5 py-0.5 text-[10px] font-black text-brand">{m.better === "high" ? "최고" : "최저"}</span>
+              )}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function TextBlock({ items, rows }: { items: Item[]; rows: typeof TEXTS }) {
+  const shown = rows.filter(([, , fn]) => items.some((x) => x.row && fn(x.row) !== "-"));
+  if (!shown.length) return null;
+  return (
+    <div className="py-3.5">
+      <div className="overflow-hidden rounded-2xl bg-surface-2">
+        {shown.map(([name, , fn]) => (
+          <div key={name} className="border-b border-line px-3 py-2.5 last:border-0">
+            <p className="text-xs font-bold text-muted">{name}</p>
+            <div className="mt-1 grid gap-2" style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}>
+              {items.map(({ id, row }, i) => (
+                <p key={id} className="flex items-start gap-1.5 text-sm leading-snug">
+                  <Swatch i={i} size={16} />
+                  <span className="min-w-0">{row ? fn(row) : "-"}</span>
+                </p>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
 
 /**
- * 맞춤형 비교 보드.
- * - panel: PC 오른쪽에 항상 떠 있는 비교 칸
- * - sheet: 휴대폰에서 아래 비교함 바를 누르면 올라오는 전체 화면
+ * 맞춤형 비교 보드: 상품마다 색과 번호를 붙이고, 지표별로 막대를 나란히 놓는다.
+ * - sheet: 비교함 바를 누르면 열리는 창
  * - page: /compare/ 페이지
  */
-export function CompareBoard({ variant }: { variant: "panel" | "sheet" | "page" }) {
+export function CompareBoard({ variant }: { variant: "sheet" | "page" }) {
   const ids = useCompare();
   const { index, items } = useCompareItems(ids);
-  const [showAll, setShowAll] = useState(variant === "page");
+  const [showAll, setShowAll] = useState(false);
 
   if (!ids.length) {
     return (
-      <div className={`rounded-2xl bg-surface-2 p-5 text-sm text-muted ${variant === "page" ? "text-center" : ""}`}>
-        <p className="font-bold text-ink">⇄ 맞춤형 성분 비교</p>
+      <div className="rounded-2xl bg-surface p-6 text-center text-sm text-muted ring-1 ring-line">
+        <p className="text-base font-extrabold text-ink">비교함이 비어 있어요</p>
         <p className="mt-1 leading-relaxed">
-          상품의 <b className="text-ink">⇄ 비교담기</b>를 누르면 여기에 최대 {COMPARE_MAX}개까지 나란히 비교돼요. 성분은 모두 수분을 뺀 기준이에요.
+          상품의 <b className="text-ink">⇄ 비교담기</b>를 누르면 최대 {COMPARE_MAX}개까지 나란히 비교할 수 있어요.
         </p>
         {variant === "page" && (
           <Link href="/c/dog-food/" className="mt-4 inline-block rounded-full bg-brand px-4 py-2 font-bold text-white">
@@ -178,30 +203,33 @@ export function CompareBoard({ variant }: { variant: "panel" | "sheet" | "page" 
       </div>
     );
   }
+  if (!index) return <p className="py-10 text-center text-sm text-muted">불러오는 중…</p>;
 
+  const metrics = METRICS.filter((m) => showAll || m.main);
+  const texts = TEXTS.filter(([, main]) => showAll || main);
   return (
     <section>
       <div className="mb-3 flex items-center justify-between gap-2">
-        {variant === "sheet" ? (
-          <p className="text-xs text-muted">
-            <b className="text-ink tabular">{ids.length}/{COMPARE_MAX}</b> 담음 · 수분 제외 기준
-          </p>
-        ) : (
-          <h2 className="text-[17px] font-extrabold">
-            <span className="text-accent">⇄</span> 성분 비교 <span className="text-sm font-bold text-muted tabular">{ids.length}/{COMPARE_MAX}</span>
-          </h2>
-        )}
-        <button onClick={() => setCompare([])} className="rounded-full border border-line px-2.5 py-1 text-xs font-semibold">
+        <p className="text-sm text-muted">
+          <b className="text-ink tabular">{ids.length}</b>/{COMPARE_MAX}개 비교 중
+        </p>
+        <button onClick={() => setCompare([])} className="rounded-full border border-line px-3 py-1 text-xs font-semibold">
           전체 비우기
         </button>
       </div>
-      {index ? <CompareTable items={items} showAll={showAll} /> : <p className="py-6 text-center text-sm text-muted">불러오는 중…</p>}
-      <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-muted">
-        <span>{items.length < 2 ? "하나 더 담으면 나란히 비교돼요." : "더 나은 값을 주황색으로 표시해요."}</span>
-        <button onClick={() => setShowAll(!showAll)} className="shrink-0 font-bold text-accent">
-          {showAll ? "간단히 보기" : "모든 항목 보기"}
-        </button>
+      <ProductHeads items={items} />
+      {items.length < 2 && (
+        <p className="mt-3 rounded-xl bg-brand-soft px-3 py-2 text-center text-sm font-semibold text-brand">상품을 하나 더 담으면 나란히 비교돼요</p>
+      )}
+      <div className="mt-2 divide-y divide-line">
+        {metrics.map((m) => (
+          <MetricBlock key={m.key} m={m} items={items} />
+        ))}
+        <TextBlock items={items} rows={texts} />
       </div>
+      <button onClick={() => setShowAll(!showAll)} className="mt-1 w-full rounded-xl border border-line py-2.5 text-sm font-bold">
+        {showAll ? "핵심 항목만 보기 ▲" : "조섬유·칼슘·원료 등 모든 항목 보기 ▼"}
+      </button>
     </section>
   );
 }

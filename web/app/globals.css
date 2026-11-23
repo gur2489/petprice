@@ -1,38 +1,49 @@
 @import "tailwindcss";
 
+/* 따뜻한 미색 바탕 + 주황 브랜드 + 먹색 선택 표시. 파란 강조색은 쓰지 않는다. */
 :root {
-  --bg: #f5f6f8;
+  --bg: #f7f5f2;
   --surface: #ffffff;
-  --surface-2: #f1f3f6;
-  --border: #e6e8ec;
-  --text: #191c21;
-  --muted: #7a818e;
+  --surface-2: #f2efea;
+  --border: #ebe6df;
+  --text: #1d1a17;
+  --muted: #877f76;
   --brand: #ff6b3d;
-  --brand-soft: #fff1ec;
-  --accent: #2f6fed;
-  --low: #f0443c;
-  --low-bg: #ffeceb;
-  --high: #2f6fed;
-  --high-bg: #e9f0fe;
-  --normal: #0fa968;
-  --normal-bg: #e5f7ef;
+  --brand-soft: #fff0e8;
+  /* 선택된 칩·버튼 (먹색) */
+  --accent: #1d1a17;
+  --on-accent: #ffffff;
+  /* 비교표 상품 색 (색약 구분 검증: dataviz validate_palette) */
+  --s1: #f26b3a;
+  --s2: #1a9e8f;
+  --s3: #7c5ce0;
+  --low: #e5483d;
+  --low-bg: #fdecea;
+  --high: #3d6fd8;
+  --high-bg: #e9effc;
+  --normal: #12936a;
+  --normal-bg: #e3f4ec;
   --star: #ffb020;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0f1114;
-    --surface: #181b20;
-    --surface-2: #20242b;
-    --border: #2b3038;
-    --text: #eef0f3;
-    --muted: #9aa3b2;
-    --brand: #ff7f57;
-    --brand-soft: #3a2119;
-    --accent: #6b9bff;
+    --bg: #141210;
+    --surface: #1c1a17;
+    --surface-2: #26231f;
+    --border: #332f2a;
+    --text: #f3efe9;
+    --muted: #a39b91;
+    --brand: #ff7a4d;
+    --brand-soft: #3a2218;
+    --accent: #f3efe9;
+    --on-accent: #1d1a17;
+    --s1: #e8622f;
+    --s2: #1fa593;
+    --s3: #8a6ee8;
     --low: #ff6b63;
     --low-bg: #3d1d1b;
-    --high: #6b9bff;
+    --high: #7aa2ff;
     --high-bg: #1b2740;
     --normal: #34d399;
     --normal-bg: #133126;
@@ -50,6 +61,10 @@
   --color-brand: var(--brand);
   --color-brand-soft: var(--brand-soft);
   --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-s1: var(--s1);
+  --color-s2: var(--s2);
+  --color-s3: var(--s3);
   --color-low: var(--low);
   --color-low-bg: var(--low-bg);
   --color-high: var(--high);
@@ -62,18 +77,11 @@
 }
 
 body {
-  /* PC에서 앱 화면 바깥에 보이는 배경 */
-  background: linear-gradient(160deg, #ffe9df 0%, #fff6ef 45%, #dff3ee 100%) fixed;
+  background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
   word-break: keep-all;
   -webkit-font-smoothing: antialiased;
-}
-
-@media (prefers-color-scheme: dark) {
-  body {
-    background: linear-gradient(160deg, #2a1a14 0%, #121418 50%, #10231e 100%) fixed;
-  }
 }
 
 .tabular {

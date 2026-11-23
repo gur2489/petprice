@@ -30,7 +30,7 @@ export function NutritionGlance({ asFed, dryMatter, moisture }: { asFed: Values;
             <button
               key={k}
               onClick={() => setMode(k)}
-              className={`rounded-full px-3 py-1 ${mode === k ? "bg-accent text-white" : "text-muted"}`}
+              className={`rounded-full px-3 py-1 ${mode === k ? "bg-accent text-on-accent" : "text-muted"}`}
             >
               {label}
             </button>

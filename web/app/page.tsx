@@ -55,7 +55,7 @@ function ExampleCompare({ pair }: { pair: [Product, Product] }) {
   return (
     <div className="rounded-3xl bg-surface p-4 shadow-[0_8px_30px_rgba(0,0,0,0.08)] ring-1 ring-line">
       <div className="mb-3 flex items-center justify-between text-xs">
-        <span className="inline-flex items-center gap-1 font-bold text-accent">
+        <span className="inline-flex items-center gap-1 font-bold text-brand">
           <CompareIcon className="h-4 w-4" /> 이렇게 비교돼요
         </span>
         <span className="text-muted">수분 제외 기준</span>
@@ -126,7 +126,7 @@ export default function Home() {
           포장지 숫자만 보면 헷갈려요. 수분을 뺀 같은 기준으로 단백질·지방·탄수화물을 계산해 <b className="text-ink">나란히 비교</b>해
           드려요.
         </p>
-        <div className="mt-5 flex gap-2 md:max-w-xl">
+        <div className="mt-5 flex gap-2">
           <Link href="/c/dog-food/" className="flex-1 rounded-xl bg-brand py-3.5 text-center font-bold text-white shadow-sm">
             강아지 사료 비교
           </Link>
@@ -141,7 +141,7 @@ export default function Home() {
           )}
         </div>
         {example && (
-          <div className="mt-6 md:max-w-xl">
+          <div className="mt-6">
             <ExampleCompare pair={example} />
           </div>
         )}

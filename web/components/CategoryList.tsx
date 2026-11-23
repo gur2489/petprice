@@ -46,7 +46,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
           <Link
             key={s}
             href={categoryHref(category, s)}
-            className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm ${s === sort ? "bg-accent font-bold text-white" : "bg-surface-2 text-muted"}`}
+            className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm ${s === sort ? "bg-accent font-bold text-on-accent" : "bg-surface-2 text-muted"}`}
           >
             {SORT_LABEL[s]}
           </Link>

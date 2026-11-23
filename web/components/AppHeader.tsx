@@ -18,8 +18,8 @@ export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
   const path = usePathname() ?? "/";
   const active = (href: string) => isActive(path, href);
   return (
-    <header className="sticky top-0 z-20 bg-surface/95 backdrop-blur border-b border-line">
-      <div className="flex h-14 items-center gap-2 px-4">
+    <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
+      <div className="mx-auto flex h-14 max-w-[760px] items-center gap-2 px-4">
         <Link href="/" aria-label="펫프라이스 홈">
           <Logo />
         </Link>
@@ -44,7 +44,7 @@ export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
         </Link>
       </div>
       {/* 높이를 고정한다 (h-14 + h-10 + 테두리 1px = 97px). 분류 페이지의 정렬 바가 이 아래에 붙는다 */}
-      <nav aria-label="분류">
+      <nav aria-label="분류" className="mx-auto max-w-[760px]">
         <DragRail className="flex h-10 gap-5 overflow-x-auto px-4 text-[15px] whitespace-nowrap">
           {TABS.filter((t) => !hidden.includes(t.href)).map((t) => (
             <Link

@@ -19,9 +19,9 @@ export function MiniList({ ids, empty }: { ids: string[]; empty: React.ReactNode
   const rows = ids.map((id) => [id, index[id]] as const).filter(([, r]) => r);
 
   return (
-    <ul className="divide-y divide-line rounded-2xl bg-surface ring-1 ring-line md:grid md:grid-cols-2 md:divide-y-0">
+    <ul className="divide-y divide-line rounded-2xl bg-surface ring-1 ring-line">
       {rows.map(([id, r]) => (
-        <li key={id} className="relative md:border-b md:border-line">
+        <li key={id} className="relative">
           <Link href={`/p/${id}/`} className="flex gap-3 p-3 pr-12">
             <div className="h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
               {r.image && (

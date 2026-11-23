@@ -6,7 +6,7 @@ import { CATEGORIES, getCategoryProducts, type CategoryKey } from "@/lib/data";
 import { CoupangBanner } from "@/components/CoupangBanner";
 import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
-import { CompareDock, ComparePanel } from "@/components/CompareDock";
+import { CompareDock } from "@/components/CompareDock";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -36,17 +36,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
         />
       </head>
-      <body className="min-h-screen">
-        {/* 휴대폰은 한 줄, PC(1024px 이상)는 본문 + 오른쪽 비교 칸 두 줄 */}
-        <div className="relative mx-auto flex min-h-screen max-w-[1240px] flex-col bg-bg lg:shadow-[0_0_40px_rgba(0,0,0,0.06)]">
-          <AppHeader hidden={emptyCategoryHrefs} />
-          <p className="border-b border-line bg-surface px-4 py-1 text-[10.5px] leading-snug text-muted/80">{COUPANG_DISCLOSURE}</p>
-          <div className="flex flex-1 items-start">
-            <main className="min-w-0 flex-1 self-stretch">{children}</main>
-            <ComparePanel />
-          </div>
-          <CoupangBanner />
-          <footer className="space-y-2 bg-surface-2 px-4 py-6 text-xs text-muted">
+      <body className="flex min-h-screen flex-col">
+        {/* 헤더·바닥글은 화면 전체 폭, 본문은 가운데 한 줄(최대 760px). 비교는 아래 비교함 바에서 연다. */}
+        <AppHeader hidden={emptyCategoryHrefs} />
+        <p className="border-b border-line bg-surface">
+          <span className="mx-auto block max-w-[760px] px-4 py-1 text-[10.5px] leading-snug text-muted/80">{COUPANG_DISCLOSURE}</span>
+        </p>
+        <main className="mx-auto w-full max-w-[760px] flex-1">{children}</main>
+        <CoupangBanner />
+        <footer className="bg-surface-2">
+          <div className="mx-auto max-w-[760px] space-y-2 px-4 py-6 text-xs text-muted">
             <p>
               성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.
               상품 이미지의 권리는 각 브랜드와 판매자에게 있습니다.
@@ -57,10 +56,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/privacy/" className="hover:text-ink">개인정보처리방침</Link>
             </p>
             <p>© {SITE_NAME}</p>
-          </footer>
-          <CompareDock />
-          <BottomNav />
-        </div>
+          </div>
+        </footer>
+        <CompareDock />
+        <BottomNav />
       </body>
     </html>
   );

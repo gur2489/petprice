@@ -41,7 +41,7 @@ export function CompareToggle({ id, size = "sm", className = "" }: { id: string;
       type="button"
       onClick={toggle}
       aria-pressed={added}
-      className={`${base} ${added ? "bg-accent text-white" : "border border-line bg-surface text-ink"} ${className}`}
+      className={`${base} ${added ? "bg-accent text-on-accent" : "border border-line bg-surface text-ink"} ${className}`}
     >
       {added ? "✓ 비교 중" : "⇄ 비교담기"}
     </button>

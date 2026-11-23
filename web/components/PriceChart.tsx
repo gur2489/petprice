@@ -74,8 +74,8 @@ export function PriceChart({ points }: { points: Point[] }) {
           <text x={W - PAD.r} y={y(min) + 14} textAnchor="end" fontSize={11} fill="var(--low)">
             최저 {won(min)}
           </text>
-          <path d={path} fill="none" stroke="var(--accent)" strokeWidth={2} />
-          <circle cx={x(last.date)} cy={y(last.price)} r={4} fill="var(--accent)" />
+          <path d={path} fill="none" stroke="var(--brand)" strokeWidth={2} />
+          <circle cx={x(last.date)} cy={y(last.price)} r={4} fill="var(--brand)" />
           <text x={PAD.l} y={H - 6} fontSize={11} fill="var(--muted)">
             {shown[0].date}
           </text>
