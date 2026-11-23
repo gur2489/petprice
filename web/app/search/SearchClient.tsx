@@ -12,6 +12,7 @@ type Row = [
   fat: number | null,
   hasIng: number,
   image: string,
+  price: number | null,
 ];
 
 export function SearchClient({ suggestions }: { suggestions: string[] }) {
@@ -113,6 +114,7 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
                   {r[4] !== null ? `단백질 ${Math.round(r[4])}%` : "성분표 준비 중"}
                   {r[5] !== null ? ` · 지방 ${Math.round(r[5])}%` : ""}
                 </div>
+                {r[8] && <div className="text-sm font-black tabular">{r[8].toLocaleString("ko-KR")}원</div>}
               </div>
             </Link>
           </li>

@@ -13,6 +13,7 @@ export function GET() {
     p.ing?.dryMatter.fat ?? null,
     p.ing ? 1 : 0,
     p.image ?? "",
+    p.price?.current ?? null,
   ]);
   return Response.json(rows);
 }

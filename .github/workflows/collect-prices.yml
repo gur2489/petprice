@@ -1,0 +1,60 @@
+name: collect-prices
+
+# 매일 아침 쿠팡 파트너스 API로 등록 상품의 가격을 기록하고(data/prices.json), 바뀌었으면 사이트를 다시 배포한다.
+# - 저장소 Secrets 에 COUPANG_ACCESS_KEY, COUPANG_SECRET_KEY 를 넣기 전에는 아무것도 하지 않고 끝난다.
+# - Actions 탭에서 "Run workflow"로 바로 돌려 볼 수도 있다.
+on:
+  schedule:
+    - cron: "0 21 * * *" # 매일 06:00 (한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-prices
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 쿠팡 가격 수집
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python tools/collect_prices.py
+
+      - name: 기록 커밋
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "쿠팡 가격 기록 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  # 봇이 올린 커밋은 다른 워크플로를 깨우지 않으므로 배포를 직접 부른다
+  deploy:
+    needs: collect
+    if: needs.collect.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

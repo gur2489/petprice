@@ -1,5 +1,5 @@
 {
-  "_설명": "사이트에 보이는 쿠팡 상품 목록. link는 쿠팡 파트너스 링크. nutrition은 제품 표기(보증성분) 함량(%) {protein, fat, fiber, ash, calcium, phosphorus, moisture, omega3, omega6}, ingredients는 원료 구성(표기 순서 그대로), additives는 첨가제, kcal은 표기된 칼로리(kcal/kg), sizes는 용량 옵션, widget은 쿠팡 파트너스 상품 위젯 iframe. 모르는 값은 null.",
+  "_설명": "사이트에 보이는 쿠팡 상품 목록. link는 쿠팡 파트너스 링크. nutrition은 제품 표기(보증성분) 함량(%) {protein, fat, fiber, ash, calcium, phosphorus, moisture, omega3, omega6}, ingredients는 원료 구성(표기 순서 그대로), additives는 첨가제, kcal은 표기된 칼로리(kcal/kg), sizes는 용량 옵션, widget은 쿠팡 파트너스 상품 위젯 iframe. 모르는 값은 null. coupang은 연결된 쿠팡 옵션 {productId, itemId, vendorItemId, name, keyword, linkedBy}으로 가격 수집기(tools/collect_prices.py)가 자동으로 채운다. 자동 연결이 틀리면 coupang을 지우고 coupangUrl에 쿠팡 상품 주소(…/vp/products/번호?itemId=…&vendorItemId=…)를 적는다.",
   "products": [
     {
       "id": "iPhWbQza44",
@@ -8,7 +8,6 @@
       "name": "오리젠 전연령 강아지 오리지널 건식사료 6kg",
       "link": "https://link.coupang.com/a/iPhWbQza44",
       "image": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7aa4/c9f7ee687c9175163f8f11736a0466b8ff9f315882321d124428ef7e4483.JPG",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 38,
         "fat": 18,
@@ -40,7 +39,6 @@
       "name": "오리젠 강아지 전연령 피트앤트림 건식사료",
       "link": "https://link.coupang.com/a/iPhXwAjecC",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025583/5d54d68f-8b27-4d21-b385-884678f9c1ae.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 42,
         "fat": 13,
@@ -78,7 +76,6 @@
       "name": "오리젠 강아지 오리지날 건식사료",
       "link": "https://link.coupang.com/a/iPhYGwftsG",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025577/d89d2f54-36b2-43a3-afeb-69af7a8fbe13.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 38,
         "fat": 18,
@@ -111,7 +108,6 @@
       "name": "오리젠 과체중 반려견용 피트 앤 트림 독 사료",
       "link": "https://link.coupang.com/a/iPhZGkBgCy",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025583/5d54d68f-8b27-4d21-b385-884678f9c1ae.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 42,
         "fat": 13,
@@ -149,7 +145,6 @@
       "name": "로얄캐닌 강아지 건식사료 포메라니안 어덜트",
       "link": "https://link.coupang.com/a/iPh0zD3p7c",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 24,
         "fat": 14,
@@ -187,7 +182,6 @@
       "name": "로얄캐닌 독 포메라니안 어덜트사료 500g",
       "link": "https://link.coupang.com/a/iPh1uSaytg",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 24,
         "fat": 14,
@@ -225,7 +219,6 @@
       "name": "로얄캐닌 포메라니안 어덜트 강아지 사료 (랜덤 간식 증정)",
       "link": "https://link.coupang.com/a/iPh2sOHl4m",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 24,
         "fat": 14,
@@ -263,7 +256,6 @@
       "name": "오리젠 피트앤트림 독 + 덴탈껌 3P + 소분 세트",
       "link": "https://link.coupang.com/a/iPh3BQFQ9k",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025583/5d54d68f-8b27-4d21-b385-884678f9c1ae.jpg?type=f&w=288&h=288&quality=90&align=4",
-      "coupangProductId": null,
       "nutrition": {
         "protein": 42,
         "fat": 13,

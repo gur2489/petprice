@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { coupangCategoryLink } from "@/lib/coupang";
-import { CATEGORIES, getCategoryProducts, getProducts, type CategoryKey, type Product } from "@/lib/data";
+import { bargainProducts, CATEGORIES, getCategoryProducts, getProducts, type CategoryKey, type Product } from "@/lib/data";
+import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { ProductList } from "@/components/ProductRow";
 import { CompareBoard } from "@/components/CompareBoard";
 import { Thumb } from "@/components/Thumb";
@@ -107,6 +108,7 @@ export default function Home() {
   const total = getProducts().length;
   const example = pickExample();
   const popular = getCategoryProducts("dog-food").slice(0, 5);
+  const bargains = bargainProducts().slice(0, 5);
   const catPopular = getCategoryProducts("cat-food").slice(0, 5);
 
   return (
@@ -211,6 +213,16 @@ export default function Home() {
       <div className="space-y-6 px-4">
         <CompareBoard />
 
+        {bargains.length > 0 && (
+          <section>
+            <div className="px-1">
+              <h2 className="text-lg font-extrabold">지금 평소보다 싼 사료</h2>
+              <p className="text-xs text-muted">매일 기록한 쿠팡 가격 기준 · {koDate(lastCollected()!)} 확인</p>
+            </div>
+            <ProductList products={bargains} />
+          </section>
+        )}
+
         {popular.length > 0 && (
           <section>
             <div className="flex items-end justify-between px-1">
@@ -263,7 +275,8 @@ export default function Home() {
           <p className="mt-3 text-xs text-muted">펫프라이스의 모든 비교는 수분을 뺀 기준이에요.</p>
         </section>
 
-        {/* 예고 */}
+        {/* 예고 (가격 기록이 생기면 사라진다) */}
+        {!hasAnyPrice() && (
         <section className="flex gap-3 rounded-3xl bg-ink p-5 text-bg">
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10">
             <BellIcon className="h-6 w-6" />
@@ -274,6 +287,7 @@ export default function Home() {
             <p className="mt-1 text-sm opacity-70">사료값이 평소보다 싸졌는지 그래프로 보여 드리고, 떨어지면 알려 드릴게요.</p>
           </div>
         </section>
+        )}
 
         {/* 쿠팡 둘러보기 */}
         <section>

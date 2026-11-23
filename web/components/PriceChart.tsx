@@ -34,7 +34,8 @@ export function PriceChart({ points }: { points: Point[] }) {
   const min = Math.min(...prices);
   const max = Math.max(...prices);
   const span = max - min || max * 0.1 || 1;
-  const t0 = new Date(since + "T00:00:00Z").getTime();
+  // 기록이 기간보다 짧으면 첫 기록부터 그려서 그래프가 한쪽에 몰리지 않게 한다
+  const t0 = new Date((shown[0]?.date ?? since) + "T00:00:00Z").getTime();
   const t1 = new Date(last.date + "T00:00:00Z").getTime();
   const x = (d: string) =>
     PAD.l + ((new Date(d + "T00:00:00Z").getTime() - t0) / Math.max(t1 - t0, 1)) * (W - PAD.l - PAD.r);

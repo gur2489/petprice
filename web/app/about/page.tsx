@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_NAME } from "@/lib/format";
+import { hasAnyPrice } from "@/lib/prices";
 
 export const metadata: Metadata = { alternates: { canonical: "/about/" }, title: "서비스 소개" };
 
@@ -24,7 +25,7 @@ export default function AboutPage() {
         <li>성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것입니다. 제품 리뉴얼에 따라 실제 포장과 다를 수 있어요.</li>
         <li>{SITE_NAME}는 상품을 직접 판매하지 않습니다.</li>
         <li>성분이 좋고 나쁨은 반려동물의 나이와 건강 상태에 따라 다릅니다. 사료 선택은 수의사와 상담하세요.</li>
-        <li>상품은 모두 쿠팡 상품이며, 쿠팡 링크는 쿠팡 파트너스 링크입니다. 쿠팡 가격 변동 추적 기능은 준비 중입니다.</li>
+        <li>상품은 모두 쿠팡 상품이며, 쿠팡 링크는 쿠팡 파트너스 링크입니다. {hasAnyPrice() ? "가격은 쿠팡 파트너스 API로 하루 한 번 기록하며, 실제 판매 가격과 다를 수 있습니다." : "쿠팡 가격 변동 추적 기능은 준비 중입니다."}</li>
       </ul>
     </article>
   );

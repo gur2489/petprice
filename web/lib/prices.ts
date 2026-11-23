@@ -1,0 +1,109 @@
+// 빌드할 때 data/prices.json(쿠팡 파트너스 API로 매일 기록한 가격)을 읽는다.
+// 파일이 없거나 비어 있으면(키 등록 전) 가격 기능은 모두 숨겨지고 지금 화면 그대로 보인다.
+import fs from "node:fs";
+import path from "node:path";
+import { computeStats, MIN_DAYS_FOR_VERDICT, type PricePoint, type Verdict } from "./stats";
+import { parseTotalGrams, unitPrice, type UnitPrice } from "./units";
+
+const FILE = path.join(process.cwd(), "..", "data", "prices.json");
+
+type Raw = { h: [string, number][]; seen: string; rocket?: boolean };
+type RawDoc = { updatedAt: string | null; products: Record<string, Raw> };
+
+/** 이만큼 기록이 쌓이면 "최근 N일 최저가"를 보여 준다 */
+export const MIN_DAYS_FOR_LOWEST = 7;
+/** 이만큼 쌓이면 "평균보다 n% 싸요"를 보여 준다 */
+export const MIN_DAYS_FOR_AVG = 30;
+/** 마지막 수집 날보다 이만큼 오래 확인되지 않은 가격은 판매 중지 등으로 보고 숨긴다 */
+const STALE_DAYS = 3;
+
+export type PriceSummary = {
+  current: number;
+  /** 가격을 마지막으로 확인한 날 (YYYY-MM-DD) */
+  asOf: string;
+  rocket: boolean;
+  /** 기록된 날 수 */
+  days: number;
+  /** 최근 90일 최저·평균·최고 */
+  min: number;
+  avg: number;
+  max: number;
+  verdict: Verdict;
+  /** 기록이 충분할 때 "최근 N일 중 최저가"면 N */
+  lowestDays: number | null;
+  /** 기록이 충분할 때 평균 대비 % (음수면 평균보다 쌈) */
+  vsAvg: number | null;
+  unit: UnitPrice | null;
+};
+
+let doc: RawDoc | null = null;
+function load(): RawDoc {
+  if (doc) return doc;
+  try {
+    doc = JSON.parse(fs.readFileSync(FILE, "utf-8")) as RawDoc;
+  } catch {
+    doc = { updatedAt: null, products: {} };
+  }
+  return doc;
+}
+
+const DAY = 86_400_000;
+const toTime = (d: string) => new Date(d + "T00:00:00Z").getTime();
+const toDate = (t: number) => new Date(t).toISOString().slice(0, 10);
+
+/** 가격이 바뀐 날만 적힌 기록을 하루 단위 기록으로 펼친다 (바뀌기 전까지 같은 가격) */
+export function getPriceHistory(id: string): PricePoint[] {
+  const raw = load().products[id];
+  if (!raw?.h.length) return [];
+  const out: PricePoint[] = [];
+  const end = toTime(raw.seen);
+  let i = 0;
+  for (let t = toTime(raw.h[0][0]); t <= end; t += DAY) {
+    const d = toDate(t);
+    while (i + 1 < raw.h.length && raw.h[i + 1][0] <= d) i++;
+    out.push({ date: d, price: raw.h[i][1], soldOut: false });
+  }
+  return out;
+}
+
+/** 가장 최근 수집 날짜 */
+export function lastCollected(): string | null {
+  return load().updatedAt?.slice(0, 10) ?? null;
+}
+
+export function hasAnyPrice(): boolean {
+  return Object.keys(load().products).length > 0;
+}
+
+/** 상품 목록·카드에 쓰는 가격 요약. 기록이 없거나 오래됐으면 null. names 는 용량을 찾을 상품명 (먼저 찾은 것 사용). */
+export function getPriceSummary(id: string, names: (string | null | undefined)[]): PriceSummary | null {
+  const raw = load().products[id];
+  const last = lastCollected();
+  if (!raw?.h.length || !last) return null;
+  if ((toTime(last) - toTime(raw.seen)) / DAY > STALE_DAYS) return null;
+
+  const points = getPriceHistory(id);
+  const s = computeStats(points);
+  const days = points.length;
+  const current = s.current.price;
+  const grams = names.map((n) => (n ? parseTotalGrams(n) : null)).find((g) => g) ?? null;
+  return {
+    current,
+    asOf: raw.seen,
+    rocket: !!raw.rocket,
+    days,
+    min: s.windowMin,
+    avg: s.windowAvg,
+    max: s.windowMax,
+    verdict: days >= MIN_DAYS_FOR_VERDICT ? s.verdict : "collecting",
+    lowestDays: days >= MIN_DAYS_FOR_LOWEST && current <= s.windowMin && s.windowMax > s.windowMin ? Math.min(days, 90) : null,
+    vsAvg: days >= MIN_DAYS_FOR_AVG && s.windowAvg > 0 ? ((current - s.windowAvg) / s.windowAvg) * 100 : null,
+    unit: unitPrice(current, grams),
+  };
+}
+
+/** "11월 26일" */
+export function koDate(iso: string): string {
+  const [, m, d] = iso.split("-");
+  return `${Number(m)}월 ${Number(d)}일`;
+}

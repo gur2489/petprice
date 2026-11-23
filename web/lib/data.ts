@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { NUTRIENT_LABEL, looksGrainFree, normalizeIngredients, type Ingredients, type Nutrient } from "./nutrition";
+import { getPriceSummary, hasAnyPrice, type PriceSummary } from "./prices";
 
 const DATA_DIR = path.join(process.cwd(), "..", "data");
 
@@ -24,7 +25,8 @@ type RawProduct = {
   /** 쿠팡 파트너스 링크 */
   link: string;
   image: string | null;
-  coupangProductId: string | null;
+  /** 가격 수집기가 연결한 쿠팡 옵션 (tools/collect_prices.py) */
+  coupang?: { productId: string; itemId?: string | null; vendorItemId?: string | null; name?: string | null } | null;
   /** 제품 표기 함량 (%) */
   nutrition: Partial<Record<Nutrient, number>> | null;
   /** 원료 구성 문구 (표기 순서 그대로) */
@@ -67,6 +69,8 @@ export type Product = {
   ingredientsOrdered: boolean;
   /** 자동으로 가져온 성분표의 출처 설명 */
   ingredientNote: string | null;
+  /** 쿠팡 API로 기록한 가격 요약 (키 등록 전이나 기록이 없으면 null) */
+  price: PriceSummary | null;
 };
 
 let cache: Product[] | null = null;
@@ -108,6 +112,8 @@ export function getProducts(): Product[] {
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
         ingredientsOrdered: !r.ingredientSource,
         ingredientNote: r.ingredientSource ? "같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : null,
+        // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
+        price: getPriceSummary(r.id, [r.coupang?.name, r.name]),
       };
     });
   return cache;
@@ -128,14 +134,21 @@ export function getCategoryProducts(category: CategoryKey): Product[] {
 
 export const PAGE_SIZE = 40;
 
-export const SORTS = {
+export const SORT_LABEL = {
   popular: "추천순",
+  "low-price": "가격 낮은순",
+  "unit-price": "100g당 가격순",
   protein: "단백질 높은순",
   "low-fat": "지방 낮은순",
   "low-carb": "탄수화물 낮은순",
   "grain-free": "그레인프리",
 } as const;
-export type SortKey = keyof typeof SORTS;
+export type SortKey = keyof typeof SORT_LABEL;
+
+const PRICE_SORTS: SortKey[] = ["low-price", "unit-price"];
+
+/** 보여 줄 정렬. 가격 정렬은 가격 기록이 생긴 뒤에만 나타난다. */
+export const SORT_KEYS: SortKey[] = (Object.keys(SORT_LABEL) as SortKey[]).filter((k) => hasAnyPrice() || !PRICE_SORTS.includes(k));
 
 /** 정렬·필터된 분류 상품. 성분 기준 정렬은 성분표가 있는 상품만 (수분 제외 함량으로 비교). */
 export function sortedCategoryProducts(category: CategoryKey, sort: SortKey): Product[] {
@@ -153,6 +166,10 @@ export function sortedCategoryProducts(category: CategoryKey, sort: SortKey): Pr
       return has("carbs").sort((a, b) => dm(a, "carbs")! - dm(b, "carbs")!);
     case "grain-free":
       return list.filter((p) => p.grainFree);
+    case "low-price":
+      return list.filter((p) => p.price).sort((a, b) => a.price!.current - b.price!.current);
+    case "unit-price":
+      return list.filter((p) => p.price?.unit).sort((a, b) => a.price!.unit!.per100g - b.price!.unit!.per100g);
   }
 }
 
@@ -161,6 +178,13 @@ export function topBrands(n: number): string[] {
   const count = new Map<string, number>();
   for (const p of getProducts()) if (p.brand) count.set(p.brand, (count.get(p.brand) ?? 0) + 1);
   return [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, n).map(([b]) => b);
+}
+
+/** 지금 가격이 평소보다 싼 상품 (저점 판정이나 최근 최저가) */
+export function bargainProducts(): Product[] {
+  return getProducts()
+    .filter((p) => p.price && (p.price.verdict === "low" || p.price.lowestDays))
+    .sort((a, b) => (a.price!.vsAvg ?? 0) - (b.price!.vsAvg ?? 0));
 }
 
 /** 성분 정보가 있는 상품 수 */

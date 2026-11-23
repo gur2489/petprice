@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
 import { DragRail } from "./DragRail";
+import { PriceTag } from "./PriceTag";
 
 /** 성분 요약 한 줄: 단백질·지방 (수분 제외 기준) */
 export function NutrientChips({ p, size = "sm" }: { p: Product; size?: "sm" | "md" }) {
@@ -43,6 +44,7 @@ export function ProductCard({ p, rank }: { p: Product; rank?: number }) {
       <div className="mt-2 space-y-1">
         <div className="text-xs font-semibold text-muted truncate">{p.brand ?? "브랜드 미상"}</div>
         <div className="text-[13px] leading-snug line-clamp-2 min-h-[2.5em] group-hover:underline">{p.name}</div>
+        {p.price && <PriceTag price={p.price} />}
         <NutrientChips p={p} />
       </div>
     </Link>

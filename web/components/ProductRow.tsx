@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CATEGORIES, type Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
 import { CompareToggle } from "./CompareButton";
+import { PriceTag } from "./PriceTag";
 
 const fmt = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%`);
 
@@ -24,6 +25,11 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
         <div className="flex min-w-0 flex-1 flex-col">
           <p className="text-[15px] font-extrabold leading-tight">{p.brand ?? "브랜드 미상"}</p>
           <p className="mt-0.5 line-clamp-2 text-xs text-muted">{p.name}</p>
+          {p.price && (
+            <div className="mt-1.5">
+              <PriceTag price={p.price} />
+            </div>
+          )}
           {/* 아래 오른쪽 비교담기 버튼 자리(pb-9)를 비워 둔다 */}
           <div className={`mt-auto flex flex-col items-end gap-1 pt-2 ${p.ing ? "pb-9" : ""}`}>
             {dm?.protein !== undefined ? (

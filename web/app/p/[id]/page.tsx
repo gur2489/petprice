@@ -9,6 +9,12 @@ import { CompareToggle } from "@/components/CompareButton";
 import { CompareBoard } from "@/components/CompareBoard";
 import { NutritionGlance } from "@/components/NutritionGlance";
 import { ProductGrid } from "@/components/ProductCard";
+import { PriceChart } from "@/components/PriceChart";
+import { VerdictCard } from "@/components/Verdict";
+import { PriceTag, priceBadge } from "@/components/PriceTag";
+import { getPriceHistory, koDate, MIN_DAYS_FOR_AVG, type PriceSummary } from "@/lib/prices";
+import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
+import { won } from "@/lib/format";
 
 export const dynamicParams = false;
 
@@ -54,7 +60,65 @@ function categoryAverage(p: Product): Partial<Record<Key, number>> {
   return { protein: avg("protein"), fat: avg("fat"), carbs: avg("carbs") };
 }
 
-function CoupangButton({ href, className = "" }: { href: string; className?: string }) {
+function verdictNote(pr: PriceSummary): string {
+  const span = Math.min(pr.days, 90);
+  if (pr.vsAvg !== null) {
+    const v = Math.round(pr.vsAvg);
+    return `최근 ${span}일 평균 ${won(pr.avg)}보다 ${v === 0 ? "비슷해요" : `${Math.abs(v)}% ${v < 0 ? "싸요" : "비싸요"}`}`;
+  }
+  return `최근 ${span}일 최저 ${won(pr.min)} · 최고 ${won(pr.max)}`;
+}
+
+/** 쿠팡 가격 카드: 현재가, 판정, 최저·평균·최고, 그래프 */
+function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
+  const history = getPriceHistory(id).map(({ date, price }) => ({ date, price }));
+  const badge = priceBadge(pr);
+  const span = Math.min(pr.days, 90);
+  return (
+    <Card title="쿠팡 가격" sub={`${koDate(pr.asOf)} 쿠팡 기준이에요. 지금 가격과 다를 수 있어요.`}>
+      <div className="flex flex-wrap items-end gap-x-2 gap-y-1 tabular">
+        <p className="text-3xl font-black">{won(pr.current)}</p>
+        {badge && <span className="mb-1 rounded-md bg-low-bg px-2 py-0.5 text-xs font-bold text-low">{badge}</span>}
+      </div>
+      <p className="mt-0.5 text-sm text-muted tabular">
+        {[pr.unit && `${pr.unit.label} ${won(pr.unit.value)}`, pr.rocket && "로켓배송"].filter(Boolean).join(" · ")}
+      </p>
+
+      {pr.verdict !== "collecting" ? (
+        <div className="mt-4">
+          <VerdictCard verdict={pr.verdict} note={verdictNote(pr)} />
+        </div>
+      ) : (
+        <p className="mt-4 rounded-xl bg-surface-2 p-3 text-sm text-muted">
+          가격 기록 <b className="text-ink">{pr.days}일째</b>예요. {MIN_DAYS_FOR_VERDICT}일이 쌓이면 지금이 싼 때인지, {MIN_DAYS_FOR_AVG}일이 쌓이면 평균보다 얼마나 싼지 알려 드릴게요.
+        </p>
+      )}
+
+      {pr.days >= 2 && (
+        <dl className="mt-3 grid grid-cols-3 gap-2 text-center text-sm tabular">
+          {(
+            [
+              [`${span}일 최저`, pr.min, "text-low"],
+              [`${span}일 평균`, pr.avg, "text-ink"],
+              [`${span}일 최고`, pr.max, "text-high"],
+            ] as const
+          ).map(([k, v, c]) => (
+            <div key={k} className="rounded-xl bg-surface-2 px-2 py-2">
+              <dt className="text-[11px] text-muted">{k}</dt>
+              <dd className={`font-bold ${c}`}>{won(v)}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+
+      <div className="mt-4">
+        <PriceChart points={history} />
+      </div>
+    </Card>
+  );
+}
+
+function CoupangButton({ href, className = "", label = "쿠팡에서 가격 보기" }: { href: string; className?: string; label?: string }) {
   return (
     <a
       href={href}
@@ -62,7 +126,7 @@ function CoupangButton({ href, className = "" }: { href: string; className?: str
       rel="sponsored nofollow noopener"
       className={`block rounded-xl bg-[#e52528] py-3.5 text-center font-bold text-white ${className}`}
     >
-      쿠팡에서 가격 보기
+      {label}
     </a>
   );
 }
@@ -89,6 +153,7 @@ export default async function ProductPage({ params }: Props) {
             <p className="text-sm font-bold">{p.brand ?? "브랜드 미상"}</p>
             <h1 className="mt-0.5 text-xl font-bold leading-snug">{p.name}</h1>
           </div>
+          {p.price && <PriceTag price={p.price} size="md" />}
           <NutrientChips p={p} size="md" />
           {(() => {
             const facts = [
@@ -108,9 +173,11 @@ export default async function ProductPage({ params }: Props) {
               </dl>
             ) : null;
           })()}
-          <p className="text-[11px] text-muted">쿠팡 파트너스 링크입니다. 쿠팡 가격 변동 그래프는 준비 중이에요.</p>
+          {!p.price && <p className="text-[11px] text-muted">쿠팡 파트너스 링크입니다. 쿠팡 가격 변동 그래프는 준비 중이에요.</p>}
         </div>
       </div>
+
+      {p.price && <PriceSection id={p.id} pr={p.price} />}
 
 
       {p.widget && (
@@ -246,7 +313,7 @@ export default async function ProductPage({ params }: Props) {
 
       <div className="sticky bottom-[60px] z-10 flex gap-2 border-t border-line bg-surface/95 px-4 py-3 backdrop-blur">
         {ing && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
-        <CoupangButton href={p.link} className="flex-1" />
+        <CoupangButton href={p.link} className="flex-1" label={p.price ? "쿠팡에서 구매하기" : undefined} />
       </div>
     </article>
   );

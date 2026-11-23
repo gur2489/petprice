@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { CATEGORIES, PAGE_SIZE, SORTS, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
+import { CATEGORIES, PAGE_SIZE, SORT_KEYS, SORT_LABEL, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
+import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductList } from "./ProductRow";
 import { CompareBoard } from "./CompareBoard";
@@ -16,6 +17,8 @@ export function pageCount(category: CategoryKey, sort: SortKey): number {
 
 const SORT_NOTE: Record<SortKey, string> = {
   popular: "성분표를 확인한 상품부터 보여 드려요.",
+  "low-price": "쿠팡 판매가가 낮은 순이에요.",
+  "unit-price": "용량이 달라도 비교할 수 있게 100g당 가격이 낮은 순이에요.",
   protein: "수분을 뺀 기준으로 단백질 함량이 높은 순이에요.",
   "low-fat": "수분을 뺀 기준으로 지방 함량이 낮은 순이에요.",
   "low-carb": "수분을 뺀 기준으로 탄수화물(추정)이 낮은 순이에요.",
@@ -27,6 +30,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
   const pages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
   const items = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const coupang = coupangCategoryLink(category);
+  const collected = hasAnyPrice() ? lastCollected() : null;
   const from = Math.max(1, Math.min(page - 2, pages - 4));
   const nums = Array.from({ length: Math.min(5, pages) }, (_, i) => from + i);
 
@@ -39,13 +43,13 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
 
       <div className="sticky top-[97px] z-10 border-b border-line bg-surface">
         <DragRail className="flex gap-2 overflow-x-auto px-4 py-2.5">
-        {(Object.keys(SORTS) as SortKey[]).map((s) => (
+        {SORT_KEYS.map((s) => (
           <Link
             key={s}
             href={categoryHref(category, s)}
             className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm ${s === sort ? "bg-accent font-bold text-white" : "bg-surface-2 text-muted"}`}
           >
-            {SORTS[s]}
+            {SORT_LABEL[s]}
           </Link>
         ))}
         </DragRail>
@@ -53,7 +57,8 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
 
       <div className="space-y-4 px-4 py-4">
         <p className="text-xs text-muted">
-          <b className="text-ink">{SORTS[sort]}</b> · {SORT_NOTE[sort]}
+          <b className="text-ink">{SORT_LABEL[sort]}</b> · {SORT_NOTE[sort]}
+          {collected && ` 가격은 ${koDate(collected)} 쿠팡 기준이며 지금과 다를 수 있어요.`}
         </p>
 
         <CompareBoard />

@@ -20,6 +20,8 @@ export function GET() {
       kcal: p.kcal,
       sizes: p.sizes,
       origin: p.ing?.origin ?? null,
+      price: p.price?.current ?? null,
+      per100g: p.price?.unit ? Math.round(p.price.unit.per100g) : null,
     };
   }
   return Response.json(rows);

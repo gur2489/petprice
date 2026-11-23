@@ -19,6 +19,9 @@ export type CompareRow = {
   kcal: number | null;
   sizes: string | null;
   origin: string | null;
+  /** 쿠팡 가격 (기록이 없으면 null) */
+  price: number | null;
+  per100g: number | null;
 };
 
 let indexPromise: Promise<Record<string, CompareRow>> | null = null;
@@ -40,6 +43,7 @@ const METRICS: [string, string, "high" | "low" | null][] = [
   ["phosphorus", "인", null],
 ];
 
+const won = (n: number) => `${n.toLocaleString("ko-KR")}원`;
 const pct = (v: number | undefined) => (v === undefined ? "-" : `${+v.toFixed(1)}%`);
 
 /**
@@ -160,6 +164,8 @@ export function CompareBoard({ full = false }: { full?: boolean }) {
               })}
               {(
                 [
+                  ["쿠팡 가격", (r: CompareRow) => (r.price ? won(r.price) : "-")],
+                  ["100g당", (r: CompareRow) => (r.per100g ? won(r.per100g) : "-")],
                   ["칼로리", (r: CompareRow) => (r.kcal ? `${r.kcal.toLocaleString()}kcal/kg` : "-")],
                   ["그레인프리", (r: CompareRow) => (r.grainFree ? "○" : "-")],
                   ["주원료", (r: CompareRow) => (r.top.length ? r.top.join(", ") : "-")],
