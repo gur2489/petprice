@@ -4,7 +4,7 @@
 // 성분표 캡처를 직접 옮겨 적은 값으로 채운다. 승인 후에는 API로 가격·이미지를 자동으로 채운다.
 import fs from "node:fs";
 import path from "node:path";
-import { NUTRIENT_LABEL, looksGrainFree, normalizeIngredients, type Ingredients, type Nutrient } from "./nutrition";
+import { NUTRIENT_LABEL, looksGrainFree, normalizeIngredients, splitIngredients, type Ingredients, type Nutrient } from "./nutrition";
 import { getPriceSummary, hasAnyPrice, type PriceSummary } from "./prices";
 import { findAllergens, type AllergenKey } from "./allergens";
 import { productStages, type Stage } from "./lifestage";
@@ -46,8 +46,31 @@ type RawProduct = {
   /** 쿠팡 파트너스 상품 위젯 iframe */
   widget?: Widget | null;
   /** 성분표를 다른 곳(같은 제품의 브랜드 등록 정보)에서 자동으로 가져왔으면 그 출처 */
-  ingredientSource?: { site: string; id: string; name: string } | null;
+  ingredientSource?: { site: string; id?: string; url?: string; name: string; ordered?: boolean } | null;
+  /** 수분 제외 기준 성분 (공식 사이트가 평균값을 수분 제외로만 공개할 때, 예: 힐스) */
+  nutritionDm?: Partial<Record<Nutrient, number>> | null;
+  /** 성분 수치를 가져온 공식 사이트 */
+  nutritionSource?: { site: string; url: string; name: string } | null;
+  /** 영어 원재료 (화면에는 보이지 않고 알레르기 원료 감지에만 쓴다) */
+  ingredientsEn?: string | null;
 };
+
+/** 공식 출처 사이트 이름 */
+const OFFICIAL: Record<string, string> = {
+  "www.hillspet.co.kr": "힐스 공식 홈페이지",
+  "apac.orijenpetfoods.com": "오리젠 공식 홈페이지(아시아·태평양)",
+  "apac.acana.com": "아카나 공식 홈페이지(아시아·태평양)",
+};
+
+function sourceNote(r: RawProduct): string | null {
+  const parts: string[] = [];
+  const ns = r.nutritionSource;
+  if (ns) parts.push(`성분 수치는 ${OFFICIAL[ns.site] ?? ns.site}에서 가져왔어요${r.nutritionDm ? " (수분을 뺀 평균값)" : ""}.`);
+  const is = r.ingredientSource;
+  if (is && is.site !== ns?.site) parts.push(is.site === "aboutpet" ? "원재료는 같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : `원재료는 ${OFFICIAL[is.site] ?? is.site}에서 가져왔어요.`);
+  else if (is && !ns) parts.push("같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요.");
+  return parts.length ? parts.join(" ") : null;
+}
 
 export type Widget = { src: string; width: number; height: number };
 
@@ -91,13 +114,15 @@ export function getProducts(): Product[] {
     .map((r) => {
       const ing = normalizeIngredients({
         // products.json 은 영어 키(protein 등), 성분 정리기는 성분표 이름(조단백질 등)을 받는다
-        nutrition: r.nutrition
-          ? Object.fromEntries(
-              Object.entries(r.nutrition)
-                .filter(([k]) => k in NUTRIENT_LABEL)
-                .map(([k, v]) => [NUTRIENT_LABEL[k as Nutrient], [v ?? null, null]]),
-            )
-          : undefined,
+        // 포장 표기 값은 [표기, -], 수분 제외로만 공개된 값은 [-, 수분 제외]
+        nutrition:
+          r.nutrition || r.nutritionDm
+            ? Object.fromEntries(
+                (Object.keys(NUTRIENT_LABEL) as Nutrient[])
+                  .filter((k) => r.nutrition?.[k] != null || r.nutritionDm?.[k] != null)
+                  .map((k) => [NUTRIENT_LABEL[k], [r.nutrition?.[k] ?? null, r.nutritionDm?.[k] ?? null]]),
+              )
+            : undefined,
         other: r.note,
         details: r.ingredients ? { 원료구성: r.ingredients, ...(r.age ? { "권장 연령": r.age } : {}) } : r.age ? { "권장 연령": r.age } : {},
         origin: r.origin,
@@ -116,11 +141,12 @@ export function getProducts(): Product[] {
         sizes: r.sizes ?? null,
         // 위젯은 쿠팡 파트너스 주소만 허용한다
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
-        ingredientsOrdered: !r.ingredientSource,
-        ingredientNote: r.ingredientSource ? "같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : null,
+        // 직접 옮겨 적었거나 공식 홈페이지 원재료면 표기 순서를 믿는다
+        ingredientsOrdered: !r.ingredientSource || r.ingredientSource.ordered === true,
+        ingredientNote: sourceNote(r),
         // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
         price: getPriceSummary(r.id, [r.coupang?.name, r.name]),
-        allergens: findAllergens(ing?.ingredients),
+        allergens: findAllergens(ing?.ingredients.length ? ing.ingredients : r.ingredientsEn ? splitIngredients(r.ingredientsEn) : null),
         stages: productStages(ing?.age ?? r.age, r.name),
       };
     });

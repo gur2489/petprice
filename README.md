@@ -14,7 +14,8 @@ tools/
   coupang_api.py      쿠팡 파트너스 API 클라이언트 (HMAC 서명, 검색, 딥링크)
   collect_prices.py   매일 가격 기록
   coupang_add.py      API로 상품 찾아 등록
-  fill_ingredients.py 성분표·이미지 자동 채우기
+  fill_ingredients.py 성분표·이미지 자동 채우기 (어바웃펫)
+  fill_official.py    브랜드 공식 사이트 성분표로 채우기 (힐스·오리젠·아카나)
 web/              Next.js 정적 사이트 (빌드할 때 data/를 읽는다)
 .github/workflows/deploy.yml          main에 web/ 또는 data/가 바뀌면 빌드해서 Cloudflare Pages에 배포
 .github/workflows/collect-prices.yml  매일 06:00(한국) 가격 기록 → 커밋 → 배포
@@ -57,6 +58,28 @@ python tools/fill_ingredients.py             # 채워서 저장
 
 자동으로 가져온 원료 목록은 표기 순서가 섞여 있는 경우가 있어서, 사이트는 그 상품의 "주원료 TOP 5"를 보여 주지 않는다.
 순서가 중요한 상품은 쿠팡 상세페이지 성분표 캡처로 직접 입력하고 `ingredientSource`를 지운다.
+
+### 브랜드 공식 사이트에서 채우기 (힐스·오리젠·아카나)
+
+어바웃펫에 없거나 비어 있는 칸을 브랜드 공식 사이트의 글자 성분표로 채운다. AI 없이 페이지 글을 그대로 읽는다.
+
+| 브랜드 | 사이트 | 가져오는 것 |
+|---|---|---|
+| 힐스 | hillspet.co.kr | 원료(표기 순서), 수분 제외 평균 함량, 칼로리 |
+| 오리젠·아카나 | apac.orijenpetfoods.com, apac.acana.com | 등록 성분(보장 분석), 칼로리, 영문 원료(알레르기 판별용) |
+
+```bash
+python tools/fill_official.py --dry-run          # 짝짓기 결과만 확인
+python tools/fill_official.py                    # 빈 칸만 채워서 저장
+python tools/fill_official.py --refresh          # 공식 사이트 목록을 다시 받기 (기본 7일 캐시)
+python tools/fill_official.py --prefer-official  # 성분 수치가 다르면 공식 값으로 바꾸기
+python tools/fill_official.py --overwrite        # 손으로 넣은 상품도 덮어쓰기
+```
+
+- robots.txt를 지키고 요청 사이에 2초 쉰다. 차단(403/429)되면 바로 멈춘다.
+- 퍼피·키튼·시니어·7+ 같은 나이 표기와 건식·습식이 다르면 짝짓지 않는다.
+- 국내 성분표와 공식(해외) 수치가 다르면 국내 값을 그대로 두고 ⚠로 알려 준다. 해외판은 배합이 다를 수 있다.
+- 로얄캐닌 공식 사이트는 robots.txt가 막고 있어서 어바웃펫(`fill_ingredients.py`)만 쓴다.
 
 ## 쿠팡 가격 수집 (API 키만 넣으면 동작)
 

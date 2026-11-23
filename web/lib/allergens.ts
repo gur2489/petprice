@@ -15,7 +15,7 @@ export const ALLERGENS = [
   {
     key: "fish",
     label: "생선",
-    re: /생선|어분|어유|피쉬|fish|연어|salmon|청어|herring|정어리|고등어|대구|가자미|참치|넙치|광어|명태|송어|멸치|메를루사|메롤루사|헤이크|흰살/i,
+    re: /생선|어분|어유|피쉬|fish|연어|salmon|청어|herring|정어리|고등어|대구|가자미|참치|넙치|광어|명태|송어|멸치|메를루사|메롤루사|헤이크|흰살|hake|mackerel|sardine|pollock|flounder|\bcod\b|tuna|anchov|trout|whitefish|pilchard|redfish|monkfish|walleye|perch/i,
   },
   { key: "egg", label: "달걀", re: /계란|달걀|전란|난황|난백|egg/i },
   { key: "dairy", label: "유제품", re: /우유|유청|치즈|요거트|요구르트|유당|분유|카제인|milk(?! ?thistle)|whey|cheese/i },
