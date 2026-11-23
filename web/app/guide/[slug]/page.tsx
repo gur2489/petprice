@@ -24,7 +24,7 @@ export default async function GuidePage({ params }: Props) {
   return (
     <div className="min-h-full">
       <article className="space-y-4 bg-surface px-4 py-6 md:px-8">
-        <Link href="/guide/" className="text-sm text-muted">
+        <Link href="/guide/" className="-mx-1 inline-block px-1 py-1.5 text-sm text-muted">
           가이드 ›
         </Link>
         <h1 className="text-2xl font-black leading-snug">{g.title}</h1>

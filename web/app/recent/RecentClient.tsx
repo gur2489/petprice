@@ -10,7 +10,7 @@ export function RecentClient() {
     <>
       <div className="flex items-end justify-between gap-2">
         <div>
-          <h1 className="text-xl font-extrabold">최근 본 상품</h1>
+          <h1 className="text-[26px] font-black tracking-tight">최근 본 상품</h1>
           <p className="text-sm text-muted">최근 30개까지 이 브라우저에 저장돼요.</p>
         </div>
         {ids.length > 0 && (

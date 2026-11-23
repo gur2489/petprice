@@ -2,7 +2,8 @@ import Link from "next/link";
 import { CATEGORIES, PAGE_SIZE, SORT_KEYS, SORT_LABEL, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
 import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
-import { ProductList } from "./ProductRow";
+import { ProductRow } from "./ProductRow";
+import { AllergyFilterList } from "./AllergyFilter";
 import { DragRail } from "./DragRail";
 
 export function categoryHref(category: CategoryKey, sort: SortKey, page = 1): string {
@@ -34,19 +35,19 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
   const nums = Array.from({ length: Math.min(5, pages) }, (_, i) => from + i);
 
   return (
-    <div className="min-h-full bg-bg">
-      <div className="bg-surface px-4 pb-3 pt-5">
-        <h1 className="text-xl font-extrabold">{CATEGORIES[category].name}</h1>
+    <div className="min-h-full">
+      <div className="px-5 pb-3 pt-6">
+        <h1 className="text-[26px] font-black tracking-tight">{CATEGORIES[category].name}</h1>
         <p className="text-sm text-muted">{all.length.toLocaleString()}개 상품</p>
       </div>
 
-      <div className="sticky top-[97px] z-10 border-b border-line bg-surface">
-        <DragRail className="flex gap-2 overflow-x-auto px-4 py-2.5">
+      <div className="sticky top-[97px] z-10 bg-bg/95 backdrop-blur">
+        <DragRail className="flex gap-2 overflow-x-auto px-5 py-2.5">
         {SORT_KEYS.map((s) => (
           <Link
             key={s}
             href={categoryHref(category, s)}
-            className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm ${s === sort ? "bg-accent font-bold text-on-accent" : "bg-surface-2 text-muted"}`}
+            className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm ${s === sort ? "bg-accent font-bold text-on-accent" : "bg-surface-2 font-semibold text-muted"}`}
           >
             {SORT_LABEL[s]}
           </Link>
@@ -54,14 +55,14 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         </DragRail>
       </div>
 
-      <div className="space-y-4 px-4 py-4">
+      <div className="space-y-2 px-5 py-3">
         <p className="text-xs text-muted">
           <b className="text-ink">{SORT_LABEL[sort]}</b> · {SORT_NOTE[sort]}
           {collected && ` 가격은 ${koDate(collected)} 쿠팡 기준이며 지금과 다를 수 있어요.`}
         </p>
 
         {items.length ? (
-          <ProductList products={items} />
+          <AllergyFilterList items={items.map((p) => ({ id: p.id, allergens: p.allergens, node: <ProductRow p={p} /> }))} />
         ) : (
           <div className="rounded-2xl bg-surface p-6 text-center text-sm text-muted">
             {sortedCategoryProducts(category, "popular").length

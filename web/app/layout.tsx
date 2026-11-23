@@ -7,6 +7,7 @@ import { CoupangBanner } from "@/components/CoupangBanner";
 import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
 import { CompareDock } from "@/components/CompareDock";
+import { SidePanel } from "@/components/SidePanel";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -36,30 +37,32 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
         />
       </head>
-      <body className="flex min-h-screen flex-col">
-        {/* 헤더·바닥글은 화면 전체 폭, 본문은 가운데 한 줄(최대 760px). 비교는 아래 비교함 바에서 연다. */}
-        <AppHeader hidden={emptyCategoryHrefs} />
-        <p className="border-b border-line bg-surface">
-          <span className="mx-auto block max-w-[760px] px-4 py-1 text-[10.5px] leading-snug text-muted/80">{COUPANG_DISCLOSURE}</span>
-        </p>
-        <main className="mx-auto w-full max-w-[760px] flex-1">{children}</main>
-        <CoupangBanner />
-        <footer className="bg-surface-2">
-          <div className="mx-auto max-w-[760px] space-y-2 px-4 py-6 text-xs text-muted">
-            <p>
-              성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.
-              상품 이미지의 권리는 각 브랜드와 판매자에게 있습니다.
-            </p>
-            <p className="flex gap-3">
-              <Link href="/about/" className="hover:text-ink">서비스 소개</Link>
-              <Link href="/guide/" className="hover:text-ink">가이드</Link>
-              <Link href="/privacy/" className="hover:text-ink">개인정보처리방침</Link>
-            </p>
-            <p>© {SITE_NAME}</p>
+      <body className="min-h-screen">
+        {/* 펫프렌즈식 구성: PC는 왼쪽 브랜드 패널 + 가운데 앱 화면(최대 600px), 휴대폰은 앱 화면만 */}
+        <div className="mx-auto flex min-h-screen justify-center lg:gap-16">
+          <SidePanel />
+          <div className="relative flex min-h-screen w-full max-w-[600px] flex-col bg-bg sm:shadow-[0_0_60px_rgba(80,40,20,0.10)]">
+            <AppHeader hidden={emptyCategoryHrefs} />
+            {/* 쿠팡 파트너스 고지 (링크가 있는 화면에서 잘 보이게) */}
+            <p className="bg-surface-2 px-5 py-1.5 text-[11px] leading-snug text-muted">{COUPANG_DISCLOSURE}</p>
+            <main className="flex-1">{children}</main>
+            <CoupangBanner />
+            <footer className="space-y-2 bg-surface-2 px-5 py-8 text-xs text-muted">
+              <p>
+                성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.
+                상품 이미지의 권리는 각 브랜드와 판매자에게 있습니다.
+              </p>
+              <p className="flex gap-3">
+                <Link href="/about/" className="hover:text-ink">서비스 소개</Link>
+                <Link href="/guide/" className="hover:text-ink">가이드</Link>
+                <Link href="/privacy/" className="hover:text-ink">개인정보처리방침</Link>
+              </p>
+              <p>© {SITE_NAME}</p>
+            </footer>
+            <CompareDock />
+            <BottomNav />
           </div>
-        </footer>
-        <CompareDock />
-        <BottomNav />
+        </div>
       </body>
     </html>
   );

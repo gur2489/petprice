@@ -10,9 +10,9 @@ export const metadata: Metadata = {
 
 export default function GuideIndex() {
   return (
-    <div className="min-h-full space-y-4 px-4 py-5">
+    <div className="min-h-full space-y-4 px-5 py-6">
       <div>
-        <h1 className="text-xl font-extrabold">사료 성분 가이드</h1>
+        <h1 className="text-[26px] font-black tracking-tight">사료 성분 가이드</h1>
         <p className="text-sm text-muted">포장지 숫자를 제대로 읽고 비교하는 법을 쉽게 정리했어요.</p>
       </div>
       <ol className="grid gap-3 md:grid-cols-2">

@@ -22,6 +22,11 @@ export function GET() {
       origin: p.ing?.origin ?? null,
       price: p.price?.current ?? null,
       per100g: p.price?.unit ? Math.round(p.price.unit.per100g) : null,
+      // 마이펫 추천용
+      cat: p.category,
+      allergens: p.allergens,
+      stages: p.stages,
+      extras: [p.ing?.other, p.ing?.ingredients.join(",")].filter(Boolean).join(" | "),
     };
   }
   return Response.json(rows);

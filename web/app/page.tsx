@@ -1,315 +1,370 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { coupangCategoryLink } from "@/lib/coupang";
-import { bargainProducts, CATEGORIES, getCategoryProducts, getProducts, type CategoryKey, type Product } from "@/lib/data";
+import { bargainProducts, CATEGORIES, getCategoryProducts, sortedCategoryProducts, type CategoryKey, type Product, type SortKey } from "@/lib/data";
 import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
+import { GUIDES } from "@/lib/guides";
 import { ProductList } from "@/components/ProductRow";
+import { ProductGrid, ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
-import {
-  BellIcon,
-  BowlIcon,
-  CatIcon,
-  ChartIcon,
-  CompareIcon,
-  DogIcon,
-  DropIcon,
-  FeatherIcon,
-  LeafIcon,
-  ListIcon,
-  PillIcon,
-  ProteinIcon,
-  SpeedIcon,
-} from "@/components/Icons";
+import { Band, Em, Section } from "@/components/ui";
+import { Carousel, SpeciesMenu, TabbedList, type MenuItem } from "@/components/HomeWidgets";
+import { categoryHref } from "@/components/CategoryList";
+import { PetPick } from "@/components/PetPick";
+import { NumBadge } from "@/components/NumBadge";
+import { BellIcon, DropIcon, TrophyIcon } from "@/components/Icons";
+import { Capsule, CatFace, DogFace, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Trophy } from "@/components/CuteIcons";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
-const CATEGORY_CARDS: { key: CategoryKey; icon: React.ReactNode; tint: string; fg: string }[] = [
-  { key: "dog-food", icon: <DogIcon className="h-7 w-7" />, tint: "#fff1ea", fg: "#ff6b3d" },
-  { key: "cat-food", icon: <CatIcon className="h-7 w-7" />, tint: "#e8f6f0", fg: "#1f9d6c" },
-  { key: "dog-supplement", icon: <PillIcon className="h-7 w-7" />, tint: "#fff6dc", fg: "#c98a00" },
-  { key: "cat-supplement", icon: <PillIcon className="h-7 w-7" />, tint: "#eaf0fd", fg: "#3d6fe0" },
-];
-
-const QUICK = [
-  { href: "/c/dog-food/s/protein/", label: "고단백", icon: <ProteinIcon className="h-4 w-4" /> },
-  { href: "/c/dog-food/s/low-fat/", label: "저지방", icon: <FeatherIcon className="h-4 w-4" /> },
-  { href: "/c/dog-food/s/low-carb/", label: "저탄수", icon: <SpeedIcon className="h-4 w-4" /> },
-  { href: "/c/dog-food/s/grain-free/", label: "그레인프리", icon: <LeafIcon className="h-4 w-4" /> },
-];
-
-/** 첫 화면의 예시 비교: 성분표가 있는 서로 다른 브랜드 두 상품 */
-function pickExample(): [Product, Product] | null {
-  const list = getCategoryProducts("dog-food").filter((p) => p.ing?.dryMatter.protein !== undefined && p.image);
-  const a = list[0];
-  const b = list.find((p) => p.brand !== a?.brand);
-  return a && b ? [a, b] : null;
+/** 같은 제품을 여러 판매 링크로 등록한 경우(성분이 똑같음) 한 번만 보여 준다 */
+function uniq(list: Product[]): Product[] {
+  const seen = new Set<string>();
+  return list.filter((p) => {
+    const key = `${p.brand}|${p.ing?.dryMatter.protein}|${p.ing?.dryMatter.fat}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 }
 
-function ExampleCompare({ pair }: { pair: [Product, Product] }) {
-  const rows: ["protein" | "fat" | "carbs", string][] = [
-    ["protein", "단백질"],
-    ["fat", "지방"],
-    ["carbs", "탄수화물"],
+const ico = "h-11 w-11 sm:h-14 sm:w-14";
+
+/** 강아지/고양이 아이콘 메뉴 (상품이 없는 분류는 '곧 오픈'으로 표시) */
+function menuFor(species: "dog" | "cat"): MenuItem[] {
+  const food = `${species}-food` as CategoryKey;
+  const supp = `${species}-supplement` as CategoryKey;
+  const soon = (k: CategoryKey) => (getCategoryProducts(k).length ? undefined : "곧 오픈");
+  return [
+    { href: `/c/${food}/`, label: "사료", sub: soon(food), icon: <KibbleBowl className={ico} />, tone: "bg-brand-soft" },
+    { href: `/c/${supp}/`, label: "영양제", sub: soon(supp), icon: <Capsule className={ico} />, tone: "bg-butter-soft" },
+    { href: categoryHref(food, "protein"), label: "고단백", icon: <Meat className={ico} />, tone: "bg-brand-soft" },
+    { href: categoryHref(food, "low-fat"), label: "저지방", icon: <Feather className={ico} />, tone: "bg-sky-soft" },
+    { href: categoryHref(food, "low-carb"), label: "저탄수", icon: <GrainDown className={ico} />, tone: "bg-lilac-soft" },
+    { href: categoryHref(food, "grain-free"), label: "그레인프리", icon: <Leaves className={ico} />, tone: "bg-mint-soft" },
+    { href: "/ranking/", label: "랭킹", icon: <Trophy className={ico} />, tone: "bg-butter-soft" },
+    { href: "/guide/", label: "가이드", icon: <OpenBook className={ico} />, tone: "bg-mint-soft" },
   ];
-  const max = Math.max(...pair.flatMap((p) => rows.map(([k]) => p.ing!.dryMatter[k] ?? 0)), 1);
+}
+
+function EmptySpecies({ name, icon }: { name: string; icon: React.ReactNode }) {
   return (
-    <div className="rounded-3xl bg-surface p-4 shadow-[0_8px_30px_rgba(0,0,0,0.08)] ring-1 ring-line">
-      <div className="mb-3 flex items-center justify-between text-xs">
-        <span className="inline-flex items-center gap-1 font-bold text-brand">
-          <CompareIcon className="h-4 w-4" /> 이렇게 비교돼요
-        </span>
-        <span className="text-muted">수분 제외 기준</span>
-      </div>
-      <div className="grid grid-cols-2 gap-3">
-        {pair.map((p) => (
-          <Link key={p.id} href={`/p/${p.id}/`} className="min-w-0">
-            <div className="mx-auto w-20">
-              <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="sm" />
-            </div>
-            <p className="mt-1.5 truncate text-center text-xs font-bold">{p.brand}</p>
-            <p className="truncate text-center text-[11px] text-muted">{p.name}</p>
-          </Link>
-        ))}
-      </div>
-      <div className="mt-3 space-y-2.5">
-        {rows.map(([k, label]) => {
-          const [va, vb] = pair.map((p) => p.ing!.dryMatter[k]);
-          return (
-            <div key={k}>
-              <p className="mb-1 text-center text-[11px] font-semibold text-muted">{label}</p>
-              <div className="grid grid-cols-2 items-center gap-3 tabular">
-                {[va, vb].map((v, i) => {
-                  const better = k === "protein" ? v === Math.max(va ?? 0, vb ?? 0) : k === "carbs" ? v === Math.min(va ?? 99, vb ?? 99) : false;
-                  return (
-                    <div key={i} className={`flex items-center gap-1.5 ${i === 0 ? "flex-row-reverse" : ""}`}>
-                      <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-surface-2">
-                        <div
-                          className={`h-full rounded-full ${better ? "bg-brand" : "bg-muted/40"} ${i === 0 ? "ml-auto" : ""}`}
-                          style={{ width: `${((v ?? 0) / max) * 100}%` }}
-                        />
-                      </div>
-                      <span className={`w-11 text-xs font-extrabold ${better ? "text-brand" : ""} ${i === 0 ? "text-right" : ""}`}>
-                        {v === undefined ? "-" : `${+v.toFixed(1)}%`}
-                      </span>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          );
-        })}
+    <div className="mt-4 flex items-center gap-4 rounded-3xl bg-lilac-soft p-5">
+      <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white">{icon}</span>
+      <div>
+        <p className="font-extrabold">{name} 사료를 준비하고 있어요</p>
+        <p className="mt-0.5 text-[13px] leading-relaxed text-muted">쿠팡 상품이 연결되면 성분 비교와 랭킹이 바로 채워져요.</p>
       </div>
     </div>
   );
 }
 
+/** 배너 한 장 */
+function Slide({ href, tone, label, title, sub, art }: { href: string; tone: string; label: string; title: React.ReactNode; sub: string; art: React.ReactNode }) {
+  return (
+    <Link href={href} className={`relative flex h-[210px] flex-col justify-between overflow-hidden p-6 sm:h-[230px] ${tone}`}>
+      <div className="relative z-[1] max-w-[58%]">
+        <p className="text-[20px] leading-[1.28] font-black tracking-tight sm:text-[26px]">{title}</p>
+        <p className="mt-2 text-[13px] leading-snug text-ink/70">{sub}</p>
+      </div>
+      <p className="relative z-[1] self-start text-xs font-bold text-ink/60">{label}</p>
+      <div className="absolute bottom-0 right-0 top-0 flex w-[40%] items-center justify-center sm:w-[44%]">{art}</div>
+    </Link>
+  );
+}
+
+function ProductBubble({ p, className = "" }: { p: Product; className?: string }) {
+  return (
+    <div className={`w-[78px] rounded-2xl bg-white p-1.5 shadow-[0_6px_16px_rgba(0,0,0,0.10)] sm:w-[110px] ${className}`}>
+      <Thumb image={p.image} alt="" brand={p.brand} category={p.category} size="sm" />
+    </div>
+  );
+}
+
 export default function Home() {
-  const total = getProducts().length;
-  const example = pickExample();
-  const popular = getCategoryProducts("dog-food").slice(0, 5);
-  const bargains = bargainProducts().slice(0, 5);
-  const catPopular = getCategoryProducts("cat-food").slice(0, 5);
+  const dog = getCategoryProducts("dog-food");
+  const cat = getCategoryProducts("cat-food");
+  const top = uniq(sortedCategoryProducts("dog-food", "protein"));
+  const lowCarb = uniq(sortedCategoryProducts("dog-food", "low-carb"));
+  const bargains = bargainProducts().slice(0, 10);
+  const withImg = uniq(dog.filter((p) => p.image && p.ing));
+  const pair = [withImg[0], withImg.find((p) => p.brand !== withImg[0]?.brand)].filter(Boolean) as Product[];
+
+  const slides = [
+    <Slide
+      key="compare"
+      href="/c/dog-food/"
+      tone="bg-brand-soft"
+      label="성분 비교"
+      title={
+        <>
+          어떤 사료가 나을까?
+          <br />
+          나란히 비교해요
+        </>
+      }
+      sub="수분을 뺀 단백질·지방·탄수화물을 한눈에"
+      art={
+        pair.length === 2 ? (
+          <div className="relative h-full w-full">
+            <ProductBubble p={pair[0]} className="absolute left-0 top-8 -rotate-6" />
+            <ProductBubble p={pair[1]} className="absolute bottom-6 right-4 rotate-6" />
+            <NumBadge n="VS" size={40} fontSize={14} bg="var(--brand)" className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 drop-shadow-lg" />
+          </div>
+        ) : null
+      }
+    />,
+    top[0] && (
+      <Slide
+        key="ranking"
+        href="/ranking/"
+        tone="bg-mint-soft"
+        label="성분 랭킹"
+        title={
+          <>
+            수분 빼고 보면
+            <br />
+            순위가 바뀌어요
+          </>
+        }
+        sub="단백질·지방·탄수화물 랭킹 보기"
+        art={
+          <div className="relative">
+            <ProductBubble p={top[0]} className="sm:!w-[130px]" />
+            <span className="absolute -right-3 -top-3 flex h-11 w-11 items-center justify-center rounded-full bg-butter text-white shadow-lg">
+              <TrophyIcon className="h-6 w-6" />
+            </span>
+          </div>
+        }
+      />
+    ),
+    <Slide
+      key="water"
+      href="/guide/dry-matter/"
+      tone="bg-lilac-soft"
+      label="사료 가이드"
+      title={
+        <>
+          포장지 단백질 9%,
+          <br />
+          정말 적을까요?
+        </>
+      }
+      sub="수분을 빼면 40.9%가 돼요"
+      art={
+        <div className="flex items-end gap-3 pb-2" aria-hidden>
+          {[
+            ["9%", 18, "bg-white text-muted"],
+            ["40.9%", 82, "bg-lilac text-white"],
+          ].map(([v, h, c]) => (
+            <div key={v as string} className="flex flex-col items-center gap-1">
+              <span className="text-xs font-black">{v}</span>
+              <span className={`w-12 rounded-t-xl ${c}`} style={{ height: (h as number) * 1.4 }} />
+            </div>
+          ))}
+        </div>
+      }
+    />,
+    !hasAnyPrice() && (
+      <Slide
+        key="price"
+        href="/about/"
+        tone="bg-butter-soft"
+        label="곧 오픈"
+        title={
+          <>
+            쿠팡 사료값,
+            <br />
+            지금 싼 걸까?
+          </>
+        }
+        sub="가격 추이 그래프와 저점 알림을 준비 중이에요"
+        art={
+          <svg viewBox="0 0 140 110" className="w-[130px]" aria-hidden>
+            <path d="M8 40 H38 V62 H66 V30 H92 V78 H120" fill="none" stroke="var(--butter)" strokeWidth="5" strokeLinejoin="round" />
+            <circle cx="120" cy="78" r="8" fill="var(--brand)" />
+            <rect x="96" y="88" width="44" height="18" rx="9" fill="var(--brand)" />
+            <text x="118" y="101" textAnchor="middle" fontSize="11" fontWeight="900" fill="white">
+              저점!
+            </text>
+          </svg>
+        }
+      />
+    ),
+  ].filter(Boolean) as React.ReactNode[];
+
+  const pick: [SortKey, string][] = [
+    ["protein", "고단백"],
+    ["low-fat", "저지방"],
+    ["low-carb", "저탄수"],
+    ["grain-free", "그레인프리"],
+  ];
 
   return (
     <div className="pb-6">
-      {/* 첫 화면: 무엇을 하는 사이트인지 */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-brand-soft to-bg px-5 pb-8 pt-7">
-        <span className="inline-flex items-center gap-1 rounded-full bg-surface px-2.5 py-1 text-xs font-bold text-brand ring-1 ring-brand/20">
-          <BowlIcon className="h-3.5 w-3.5" /> 강아지·고양이 사료 성분 비교
-        </span>
-        <h1 className="mt-3 text-[28px] font-black leading-[1.25] tracking-tight">
-          이 사료, 성분은
-          <br />
-          <span className="text-brand">정말 괜찮을까?</span>
-        </h1>
-        <p className="mt-2 text-[15px] leading-relaxed text-muted">
-          포장지 숫자만 보면 헷갈려요. 수분을 뺀 같은 기준으로 단백질·지방·탄수화물을 계산해 <b className="text-ink">나란히 비교</b>해
-          드려요.
-        </p>
-        <div className="mt-5 flex gap-2">
-          <Link href="/c/dog-food/" className="flex-1 rounded-xl bg-brand py-3.5 text-center font-bold text-white shadow-sm">
-            강아지 사료 비교
+      <div className="px-5 pt-4">
+        <Carousel slides={slides} />
+      </div>
+
+      <div className="px-5 pt-6">
+        <SpeciesMenu
+          tabs={[
+            { label: "강아지", face: <DogFace className="h-7 w-7" />, items: menuFor("dog"), empty: dog.length ? undefined : <EmptySpecies name="강아지" icon={<DogFace className="h-12 w-12" />} /> },
+            { label: "고양이", face: <CatFace className="h-7 w-7" />, items: menuFor("cat"), empty: cat.length ? undefined : <EmptySpecies name="고양이" icon={<CatFace className="h-12 w-12" />} /> },
+          ]}
+        />
+      </div>
+
+      {/* 마이펫 맞춤 추천 */}
+      <div className="px-5 pt-7">
+        <PetPick />
+      </div>
+
+      {/* 가이드 바로가기 */}
+      <div className="grid grid-cols-3 gap-2 px-5 py-6">
+        {GUIDES.slice(0, 3).map((g, i) => (
+          <Link key={g.slug} href={`/guide/${g.slug}/`} className="min-w-0 rounded-2xl border border-line px-3 py-3 hover:border-brand">
+            <p className={`text-[14px] font-black sm:text-[15px] ${["text-brand", "text-mint", "text-lilac"][i]}`}>{["성분표 읽기", "수분 제외", "탄수화물"][i]} ›</p>
+            <p className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-muted sm:text-xs">{g.title}</p>
           </Link>
-          {catPopular.length ? (
-            <Link href="/c/cat-food/" className="flex-1 rounded-xl bg-ink py-3.5 text-center font-bold text-bg">
-              고양이 사료 비교
-            </Link>
-          ) : (
-            <Link href="/about/" className="flex-1 rounded-xl bg-ink py-3.5 text-center font-bold text-bg">
-              비교 기준 알아보기
-            </Link>
-          )}
-        </div>
-        {example && (
-          <div className="mt-6">
-            <ExampleCompare pair={example} />
-          </div>
-        )}
-      </section>
+        ))}
+      </div>
 
-      {/* 이용 방법 */}
-      <section className="px-5 py-6">
-        <h2 className="text-lg font-extrabold">이렇게 써요</h2>
-        <ol className="mt-3 grid grid-cols-3 gap-2">
-          {[
-            [<ListIcon key="i" className="h-6 w-6" />, "사료 고르기", "브랜드·성분으로 찾아요"],
-            [<CompareIcon key="i" className="h-6 w-6" />, "비교담기", "최대 3개까지 담아요"],
-            [<ChartIcon key="i" className="h-6 w-6" />, "한눈에 비교", "성분표가 나란히 떠요"],
-          ].map(([icon, title, desc], i) => (
-            <li key={i} className="rounded-2xl bg-surface p-3 ring-1 ring-line">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-soft text-brand">{icon}</span>
-              <p className="mt-2 text-sm font-bold">
-                <span className="text-brand">{i + 1}.</span> {title}
-              </p>
-              <p className="text-[11px] leading-snug text-muted">{desc}</p>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <Band />
 
-      {/* 카테고리와 빠른 필터 */}
-      <section className="px-5 pb-6">
-        <h2 className="text-lg font-extrabold">어떤 걸 찾으세요?</h2>
-        <div className="mt-3 grid grid-cols-2 gap-2 md:grid-cols-4">
-          {CATEGORY_CARDS.map(({ key, icon, tint, fg }) => {
-            const count = getCategoryProducts(key).length;
-            const body = (
-              <>
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl" style={{ background: tint, color: fg }}>
-                  {icon}
-                </span>
-                <span>
-                  <span className="block text-sm font-bold">{CATEGORIES[key].name}</span>
-                  <span className="text-xs text-muted">{count ? `${count}개 상품` : "준비 중"}</span>
-                </span>
-              </>
-            );
-            return count ? (
-              <Link key={key} href={`/c/${key}/`} className="flex items-center gap-3 rounded-2xl bg-surface p-3.5 ring-1 ring-line hover:ring-brand">
-                {body}
-              </Link>
-            ) : (
-              <div key={key} aria-disabled className="flex items-center gap-3 rounded-2xl bg-surface p-3.5 opacity-50 ring-1 ring-line">
-                {body}
-              </div>
-            );
-          })}
-        </div>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {QUICK.map((q) => (
-            <Link
-              key={q.label}
-              href={q.href}
-              className="inline-flex items-center gap-1 rounded-full bg-surface px-3 py-1.5 text-sm font-semibold ring-1 ring-line hover:text-brand"
-            >
-              {q.icon}
-              {q.label}
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <div className="space-y-6 px-4">
+      <div className="space-y-12 px-5 py-8">
         {bargains.length > 0 && (
-          <section>
-            <div className="px-1">
-              <h2 className="text-lg font-extrabold">지금 평소보다 싼 사료</h2>
-              <p className="text-xs text-muted">매일 기록한 쿠팡 가격 기준 · {koDate(lastCollected()!)} 확인</p>
-            </div>
-            <ProductList products={bargains} />
-          </section>
+          <Section
+            eyebrow="가격 기록"
+            title={
+              <>
+                지금 <Em>평소보다 싼</Em> 사료
+              </>
+            }
+            sub={`매일 기록한 쿠팡 가격 기준 · ${koDate(lastCollected()!)} 확인`}
+          >
+            <ProductRail products={bargains} />
+          </Section>
         )}
 
-        {popular.length > 0 && (
-          <section>
-            <div className="flex items-end justify-between px-1">
-              <h2 className="text-lg font-extrabold">강아지 사료</h2>
-              <Link href="/c/dog-food/" className="text-sm text-muted hover:text-ink">
-                전체보기 ›
-              </Link>
-            </div>
-            <ProductList products={popular} />
-          </section>
+        {top.length > 0 && (
+          <Section
+            title={
+              <>
+                수분 빼고 본
+                <br />
+                <Em>단백질 함량</Em> 순위
+              </>
+            }
+            more={{ href: "/ranking/" }}
+          >
+            <ProductRail products={top.slice(0, 10)} ranked />
+          </Section>
         )}
 
-        {catPopular.length > 0 && (
-          <section>
-            <div className="flex items-end justify-between px-1">
-              <h2 className="text-lg font-extrabold">고양이 사료</h2>
-              <Link href="/c/cat-food/" className="text-sm text-muted hover:text-ink">
-                전체보기 ›
-              </Link>
-            </div>
-            <ProductList products={catPopular} />
-          </section>
+        {dog.length > 0 && (
+          <Section
+            title={
+              <>
+                우리 아이에게 맞게
+                <br />
+                <Em>성분별로</Em> 골라보세요
+              </>
+            }
+          >
+            <TabbedList
+              tabs={pick.map(([sort, label]) => {
+                const list = uniq(sortedCategoryProducts("dog-food", sort));
+                return {
+                  label,
+                  content: (
+                    <>
+                      {list.length ? (
+                        <ProductList products={list.slice(0, 3)} />
+                      ) : (
+                        <p className="py-8 text-center text-sm text-muted">아직 이 조건에 맞는 상품이 없어요</p>
+                      )}
+                      <Link
+                        href={categoryHref("dog-food", sort)}
+                        className="mt-1 block rounded-2xl border border-line py-3.5 text-center text-[15px] font-bold hover:border-ink"
+                      >
+                        {label} 사료 전체보기
+                      </Link>
+                    </>
+                  ),
+                };
+              })}
+            />
+          </Section>
         )}
 
-        {/* 왜 수분 제외 기준인가 */}
-        <section className="rounded-3xl bg-surface p-5 ring-1 ring-line">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-high-bg text-high">
-            <DropIcon className="h-6 w-6" />
+        {/* 띠 배너 */}
+        <Link href="/guide/dry-matter/" className="flex items-center gap-4 rounded-3xl bg-mint-soft px-5 py-4">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-mint">
+            <DropIcon className="h-7 w-7" />
           </span>
-          <h2 className="mt-3 text-lg font-extrabold">포장지 단백질 9%, 정말 적은 걸까요?</h2>
-          <p className="mt-1 text-sm leading-relaxed text-muted">
-            습식 사료는 대부분이 수분이라 포장지 숫자가 작아 보여요. 수분을 빼고 계산하면 순위가 뒤집히기도 해요.
-          </p>
-          <div className="mt-4 grid grid-cols-2 gap-2 text-center text-sm tabular">
-            {[
-              ["건사료", "수분 10%", "26%", "28.9%"],
-              ["습식 캔", "수분 78%", "9%", "40.9%"],
-            ].map(([name, water, label, dm]) => (
-              <div key={name} className="rounded-2xl bg-surface-2 p-3">
-                <p className="font-bold">{name}</p>
-                <p className="text-xs text-muted">{water}</p>
-                <p className="mt-2 text-xs text-muted">
-                  포장지 단백질 <b className="text-ink">{label}</b>
-                </p>
-                <p className="mt-1 text-xs text-muted">수분 제외</p>
-                <p className="text-xl font-black text-brand">{dm}</p>
-              </div>
-            ))}
+          <div className="min-w-0 flex-1">
+            <p className="text-[15px] font-extrabold">습식 캔 단백질 9%가 건사료보다 높다고?</p>
+            <p className="text-[13px] text-mint">수분 빼고 계산하는 법 보기 ›</p>
           </div>
-          <p className="mt-3 text-xs text-muted">펫프라이스의 모든 비교는 수분을 뺀 기준이에요.</p>
-        </section>
+        </Link>
 
-        {/* 예고 (가격 기록이 생기면 사라진다) */}
+        {lowCarb.length > 0 && (
+          <Section
+            title={
+              <>
+                수분 빼고 본
+                <br />
+                <Em tone="text-lilac">탄수화물 비율이 낮은</Em> 사료
+              </>
+            }
+            more={{ href: categoryHref("dog-food", "low-carb") }}
+          >
+            <ProductRail products={lowCarb.slice(0, 10)} />
+          </Section>
+        )}
+
         {!hasAnyPrice() && (
-        <section className="flex gap-3 rounded-3xl bg-ink p-5 text-bg">
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10">
-            <BellIcon className="h-6 w-6" />
-          </span>
-          <div>
-            <p className="text-xs font-bold text-brand">곧 오픈</p>
-            <p className="font-extrabold">쿠팡 가격 추이 · 저점 알림</p>
-            <p className="mt-1 text-sm opacity-70">사료값이 평소보다 싸졌는지 그래프로 보여 드리고, 떨어지면 알려 드릴게요.</p>
+          <div className="flex items-center gap-4 rounded-3xl bg-butter-soft px-5 py-4">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-butter">
+              <BellIcon className="h-7 w-7" />
+            </span>
+            <div>
+              <p className="text-xs font-extrabold text-butter">곧 오픈</p>
+              <p className="text-[15px] font-extrabold">쿠팡 가격 추이 · 저점 알림</p>
+              <p className="text-[13px] text-muted">사료값이 평소보다 싸지면 알려 드릴게요.</p>
+            </div>
           </div>
-        </section>
         )}
 
-        {/* 쿠팡 둘러보기 */}
-        <section>
-          <h2 className="px-1 text-sm font-bold text-muted">쿠팡에서 둘러보기</h2>
-          <div className="mt-2 grid grid-cols-2 gap-2">
-            {(Object.keys(CATEGORIES) as CategoryKey[]).map((key) => {
-              const href = coupangCategoryLink(key);
-              return href ? (
-                <a
-                  key={key}
-                  href={href}
-                  target="_blank"
-                  rel="sponsored nofollow noopener"
-                  className="flex items-center justify-between rounded-xl bg-surface px-3.5 py-3 text-sm font-semibold ring-1 ring-line hover:ring-[#e52528]"
-                >
-                  {CATEGORIES[key].name}
-                  <span className="text-[#e52528]" aria-hidden>
+        {dog.length > 0 && (
+          <Section title={CATEGORIES["dog-food"].name} sub={`${dog.length}개 상품`} more={{ href: "/c/dog-food/" }}>
+            <ProductGrid products={dog.slice(0, 6)} />
+          </Section>
+        )}
+
+        {cat.length > 0 && (
+          <Section title={CATEGORIES["cat-food"].name} sub={`${cat.length}개 상품`} more={{ href: "/c/cat-food/" }}>
+            <ProductGrid products={cat.slice(0, 6)} />
+          </Section>
+        )}
+
+        <Section title="사료 성분 가이드" more={{ href: "/guide/" }}>
+          <ul className="divide-y divide-line">
+            {GUIDES.map((g) => (
+              <li key={g.slug}>
+                <Link href={`/guide/${g.slug}/`} className="flex items-center gap-3 py-3.5">
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[15px] font-bold">{g.title}</p>
+                    <p className="mt-0.5 line-clamp-1 text-[13px] text-muted">{g.summary}</p>
+                  </div>
+                  <span className="text-muted" aria-hidden>
                     ›
                   </span>
-                </a>
-              ) : null;
-            })}
-          </div>
-          <p className="mt-2 px-1 text-[11px] text-muted">쿠팡 파트너스 링크입니다 · 등록 상품 {total}개</p>
-        </section>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
       </div>
     </div>
   );

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { CompareToggle } from "@/components/CompareButton";
 
 type Row = [
   id: string,
@@ -97,8 +98,8 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
       )}
       <ul className="divide-y divide-line">
         {results.map((r) => (
-          <li key={r[0]}>
-            <Link href={`/p/${r[0]}/`} className="flex items-center gap-3 py-3">
+          <li key={r[0]} className="relative">
+            <Link href={`/p/${r[0]}/`} className={`flex items-center gap-3 py-3 ${r[6] ? "pr-20" : ""}`}>
               <div className="h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
                 {r[7] && (
                   // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
@@ -117,6 +118,7 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
                 {r[8] && <div className="text-sm font-black tabular">{r[8].toLocaleString("ko-KR")}원</div>}
               </div>
             </Link>
+            {r[6] === 1 && <CompareToggle id={r[0]} size="icon" className="absolute right-0 top-1/2 -translate-y-1/2" />}
           </li>
         ))}
       </ul>

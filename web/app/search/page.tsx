@@ -6,8 +6,8 @@ export const metadata: Metadata = { title: "상품 검색", robots: { index: fal
 
 export default function SearchPage() {
   return (
-    <div className="min-h-full space-y-4 bg-surface px-4 py-5">
-      <h1 className="text-xl font-extrabold">상품 검색</h1>
+    <div className="min-h-full space-y-4 bg-surface px-5 py-6">
+      <h1 className="text-[26px] font-black tracking-tight">상품 검색</h1>
       <SearchClient suggestions={topBrands(12)} />
     </div>
   );

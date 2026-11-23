@@ -109,3 +109,28 @@ export const SpeedIcon = ({ className }: P) => (
     <path d="m12 16 4-5" />
   </svg>
 );
+
+export const TrophyIcon = ({ className }: P) => (
+  <svg {...base(className)}>
+    <path d="M8 21h8M12 17v4" />
+    <path d="M7 4h10v5a5 5 0 0 1-10 0z" />
+    <path d="M7 6H4a3 3 0 0 0 3 4m10-4h3a3 3 0 0 1-3 4" />
+  </svg>
+);
+
+export const BookIcon = ({ className }: P) => (
+  <svg {...base(className)}>
+    <path d="M12 6.5C10 5 7 4.5 3.5 5v13.5C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5Z" />
+    <path d="M12 6.5V20" />
+  </svg>
+);
+
+export const PawIcon = ({ className }: P) => (
+  <svg {...base(className)}>
+    <ellipse cx="12" cy="15.5" rx="4.2" ry="3.6" />
+    <circle cx="6.5" cy="10.5" r="1.7" />
+    <circle cx="9.6" cy="6.6" r="1.7" />
+    <circle cx="14.4" cy="6.6" r="1.7" />
+    <circle cx="17.5" cy="10.5" r="1.7" />
+  </svg>
+);

@@ -3,7 +3,10 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sizedImage } from "@/lib/image";
+import type { AllergenKey } from "@/lib/allergens";
+import type { Stage } from "@/lib/lifestage";
 import { COMPARE_MAX, setCompare, useCompare } from "./CompareButton";
+import { NumBadge } from "./NumBadge";
 
 export type CompareRow = {
   name: string;
@@ -21,6 +24,10 @@ export type CompareRow = {
   /** 쿠팡 가격 (기록이 없으면 null) */
   price: number | null;
   per100g: number | null;
+  cat: string;
+  allergens: AllergenKey[] | null;
+  stages: Stage[];
+  extras: string;
 };
 
 /** 비교하는 상품마다 붙는 색 (담은 순서대로, globals.css 에서 색약 구분 검증) */
@@ -58,10 +65,10 @@ type Metric = {
 const pct = (v: number) => `${+v.toFixed(1)}%`;
 const won = (v: number) => `${v.toLocaleString("ko-KR")}원`;
 const METRICS: Metric[] = [
-  { key: "protein", label: "단백질", better: "high", hint: "높을수록 좋아요", main: true, get: (r) => r.dm.protein, fmt: pct },
-  { key: "fat", label: "지방", better: null, hint: "활동량에 맞게", main: true, get: (r) => r.dm.fat, fmt: pct },
-  { key: "carbs", label: "탄수화물", better: "low", hint: "낮을수록 좋아요 (추정)", main: true, get: (r) => r.dm.carbs, fmt: pct },
-  { key: "per100g", label: "100g당 가격", better: "low", hint: "쌀수록 좋아요", main: true, get: (r) => r.per100g, fmt: won },
+  { key: "protein", label: "단백질", better: null, hint: "나이·활동량에 따라 필요한 양이 달라요", main: true, get: (r) => r.dm.protein, fmt: pct },
+  { key: "fat", label: "지방", better: null, hint: "체중 관리 중이면 눈여겨보세요", main: true, get: (r) => r.dm.fat, fmt: pct },
+  { key: "carbs", label: "탄수화물", better: null, hint: "추정치", main: true, get: (r) => r.dm.carbs, fmt: pct },
+  { key: "per100g", label: "100g당 가격", better: "low", hint: "용량이 달라도 비교 가능", main: true, get: (r) => r.per100g, fmt: won },
   { key: "price", label: "쿠팡 가격", better: "low", hint: "기록한 판매가", main: true, get: (r) => r.price, fmt: won },
   { key: "fiber", label: "조섬유", better: null, hint: "", main: false, get: (r) => r.dm.fiber, fmt: pct },
   { key: "ash", label: "조회분", better: null, hint: "", main: false, get: (r) => r.dm.ash, fmt: pct },
@@ -78,15 +85,7 @@ const TEXTS: [string, boolean, (r: CompareRow) => string][] = [
 
 /** 상품 번호 표시 (색만으로 구분하지 않도록 번호를 같이 쓴다) */
 function Swatch({ i, size = 20 }: { i: number; size?: number }) {
-  return (
-    <span
-      className="inline-flex shrink-0 items-center justify-center rounded-full text-[11px] font-black text-white"
-      style={{ background: SERIES[i], width: size, height: size }}
-      aria-label={`${i + 1}번 상품`}
-    >
-      {i + 1}
-    </span>
-  );
+  return <NumBadge n={i + 1} size={size} bg={SERIES[i]} fontSize={size >= 20 ? 11 : 10} label={`${i + 1}번 상품`} />;
 }
 
 function ProductHeads({ items }: { items: Item[] }) {
@@ -103,10 +102,10 @@ function ProductHeads({ items }: { items: Item[] }) {
           </button>
           <Link href={`/p/${id}/`} className="block">
             <Swatch i={i} />
-            <div className="mx-auto mt-1 aspect-square w-full max-w-[96px] overflow-hidden rounded-xl bg-white">
+            <div className="mx-auto mt-1 aspect-square w-full max-w-[96px] overflow-hidden rounded-xl">
               {row?.image && (
                 // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                <img src={sizedImage(row.image, "sm")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
+                <img src={sizedImage(row.image, "sm")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain mix-blend-multiply dark:mix-blend-normal" />
               )}
             </div>
             <p className="mt-2 truncate text-sm font-extrabold">{row?.brand ?? "…"}</p>
@@ -142,9 +141,9 @@ function MetricBlock({ m, items }: { m: Metric; items: Item[] }) {
               )}
             </span>
             <span className="w-[76px] text-right text-[15px] font-bold tabular">{typeof v === "number" ? m.fmt(v) : "-"}</span>
-            <span className="w-9 shrink-0 text-center">
+            <span className="w-11 shrink-0 text-center">
               {best !== null && v === best && (
-                <span className="rounded-md bg-brand-soft px-1.5 py-0.5 text-[10px] font-black text-brand">{m.better === "high" ? "최고" : "최저"}</span>
+                <span className="rounded-md bg-brand-soft px-1.5 py-0.5 text-[10px] font-black text-brand">{m.better === "high" ? "최고" : "최저가"}</span>
               )}
             </span>
           </li>
@@ -186,7 +185,7 @@ function TextBlock({ items, rows }: { items: Item[]; rows: typeof TEXTS }) {
 export function CompareBoard({ variant }: { variant: "sheet" | "page" }) {
   const ids = useCompare();
   const { index, items } = useCompareItems(ids);
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
 
   if (!ids.length) {
     return (
@@ -227,6 +226,12 @@ export function CompareBoard({ variant }: { variant: "sheet" | "page" }) {
         ))}
         <TextBlock items={items} rows={texts} />
       </div>
+      <p className="mb-3 rounded-2xl bg-surface-2 px-3.5 py-3 text-[13px] leading-relaxed text-muted">
+        성분은 많고 적음이 곧 좋고 나쁨은 아니에요. 아이의 나이·체형·건강에 맞는지가 중요해요.{" "}
+        <Link href="/my-pet/" className="font-bold text-brand">
+          마이펫 맞춤 추천 ›
+        </Link>
+      </p>
       <button onClick={() => setShowAll(!showAll)} className="mt-1 w-full rounded-xl border border-line py-2.5 text-sm font-bold">
         {showAll ? "핵심 항목만 보기 ▲" : "조섬유·칼슘·원료 등 모든 항목 보기 ▼"}
       </button>

@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { sizedImage } from "@/lib/image";
-import { COMPARE_MAX, useCompare } from "./CompareButton";
+import { COMPARE_MAX, useCompare, useCompareNotice } from "./CompareButton";
 import { CompareBoard, SERIES, useCompareItems } from "./CompareBoard";
 
 /** 하단 메뉴(휴대폰)와 상품 상세 구매 바의 높이. BottomNav, 상세 페이지와 맞춘다. */
@@ -19,6 +19,7 @@ export function CompareDock() {
   const path = usePathname() ?? "/";
   const [open, setOpen] = useState(false);
   const { items } = useCompareItems(ids);
+  const notice = useCompareNotice();
   const show = ids.length > 0 && !path.startsWith("/compare");
   // 비교함을 다 비우면 창도 닫는다 (렌더 중 상태 정리)
   if (open && !show) setOpen(false);
@@ -37,19 +38,27 @@ export function CompareDock() {
 
   if (!show) return null;
   const cta = path.startsWith("/p/") ? DETAIL_CTA_H : 0;
-  const vars = {
-    "--dock-b": `calc(${NAV_H + cta + 8}px + env(safe-area-inset-bottom))`,
-    "--dock-b-lg": `${cta + 16}px`,
-  } as React.CSSProperties;
 
   return (
     <>
-      {/* 바가 바닥글을 가리지 않게 자리를 비워 둔다 */}
-      <div className="h-20" aria-hidden />
-      <div style={vars} className={`fixed inset-x-0 bottom-(--dock-b) z-30 px-3 lg:bottom-(--dock-b-lg) ${open ? "hidden" : ""}`}>
+      {/* 앱 화면 안에서 하단 메뉴(·구매 바) 바로 위에 붙는다 */}
+      <div
+        className={`pointer-events-none sticky z-30 px-3 pb-2 pt-1 ${open ? "invisible" : ""}`}
+        style={{ bottom: `calc(${NAV_H + cta}px + env(safe-area-inset-bottom))` }}
+      >
+        {notice && (
+          <p key={`toast-${notice.at}`} role="status" className="animate-toast pointer-events-none mb-2 rounded-xl bg-brand px-3.5 py-2 text-center text-[13px] font-bold text-white shadow-lg">
+            {notice.replaced
+              ? `최대 ${COMPARE_MAX}개라 가장 먼저 담은 상품을 빼고 담았어요`
+              : notice.count < 2
+                ? "비교함에 담았어요 · 하나 더 담으면 나란히 비교돼요"
+                : `비교함에 담았어요 (${notice.count}/${COMPARE_MAX}) · 아래 버튼으로 비교해 보세요`}
+          </p>
+        )}
         <button
+          key={`bar-${notice?.at ?? 0}`}
           onClick={() => setOpen(true)}
-          className="mx-auto flex w-full max-w-[736px] items-center gap-3 rounded-2xl bg-ink px-4 py-2.5 text-left text-bg shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
+          className="animate-pop pointer-events-auto flex w-full items-center gap-3 rounded-2xl bg-ink px-4 py-2.5 text-left text-bg shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
         >
           <span className="text-sm font-extrabold">
             비교함 <span className="tabular text-brand">{ids.length}</span>

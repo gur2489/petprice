@@ -1,17 +1,26 @@
 @import "tailwindcss";
 
-/* 따뜻한 미색 바탕 + 주황 브랜드 + 먹색 선택 표시. 파란 강조색은 쓰지 않는다. */
+/* 화사한 파스텔 + 주황 브랜드. 앱 화면은 흰 바탕, PC 바깥은 파스텔 두 색 배경. */
 :root {
-  --bg: #f7f5f2;
+  --page: #fff3ec;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f2efea;
-  --border: #ebe6df;
-  --text: #1d1a17;
-  --muted: #877f76;
+  --surface-2: #f6f4f2;
+  --border: #efebe7;
+  --text: #22201e;
+  --muted: #8b847e;
   --brand: #ff6b3d;
   --brand-soft: #fff0e8;
-  /* 선택된 칩·버튼 (먹색) */
-  --accent: #1d1a17;
+  --mint: #12a594;
+  --mint-soft: #e2f6f1;
+  --butter: #d38b00;
+  --butter-soft: #fff5d6;
+  --lilac: #7c5ce0;
+  --lilac-soft: #f0ebff;
+  --sky: #2f7fd8;
+  --sky-soft: #e6f1fd;
+  /* 선택된 칩·버튼 */
+  --accent: #ff6b3d;
   --on-accent: #ffffff;
   /* 비교표 상품 색 (색약 구분 검증: dataviz validate_palette) */
   --s1: #f26b3a;
@@ -28,15 +37,24 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141210;
-    --surface: #1c1a17;
+    --page: #1a1512;
+    --bg: #161412;
+    --surface: #1e1b18;
     --surface-2: #26231f;
     --border: #332f2a;
     --text: #f3efe9;
     --muted: #a39b91;
     --brand: #ff7a4d;
     --brand-soft: #3a2218;
-    --accent: #f3efe9;
+    --mint: #34c7b4;
+    --mint-soft: #12302b;
+    --butter: #f0b23a;
+    --butter-soft: #352a12;
+    --lilac: #a48ef0;
+    --lilac-soft: #29223f;
+    --sky: #6fa8f0;
+    --sky-soft: #172a40;
+    --accent: #ff7a4d;
     --on-accent: #1d1a17;
     --s1: #e8622f;
     --s2: #1fa593;
@@ -52,7 +70,16 @@
 }
 
 @theme inline {
+  --color-page: var(--page);
   --color-bg: var(--bg);
+  --color-mint: var(--mint);
+  --color-mint-soft: var(--mint-soft);
+  --color-butter: var(--butter);
+  --color-butter-soft: var(--butter-soft);
+  --color-lilac: var(--lilac);
+  --color-lilac-soft: var(--lilac-soft);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
   --color-line: var(--border);
@@ -72,16 +99,34 @@
   --color-normal: var(--normal);
   --color-normal-bg: var(--normal-bg);
   --color-star: var(--star);
+  /* 떠 있는 카드 그림자 */
+  --shadow-card: 0 1px 2px rgb(29 26 23 / 0.04), 0 6px 20px rgb(29 26 23 / 0.05);
   --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
     "Malgun Gothic", "Noto Sans KR", sans-serif;
 }
 
 body {
-  background: var(--bg);
+  /* PC에서 앱 화면 바깥: 주황·민트 파스텔 대각선 */
+  background:
+    linear-gradient(118deg, transparent 0 58%, #c9efe6 58% 100%) fixed,
+    linear-gradient(160deg, var(--page) 0 62%, #ffd8c6 62% 100%) fixed;
   color: var(--text);
   font-family: var(--font-sans);
   word-break: keep-all;
   -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: var(--page);
+  }
+}
+
+/* 휴대폰에서는 앱 화면만 보인다 */
+@media (max-width: 639px) {
+  body {
+    background: var(--bg);
+  }
 }
 
 .tabular {
@@ -100,4 +145,23 @@ body {
 }
 .rail > * {
   scroll-snap-align: start;
+}
+
+/* 비교함: 담았을 때 잠깐 뜨는 알림과 바 튀어 오르기 */
+@keyframes toast {
+  0% { opacity: 0; transform: translateY(6px); }
+  8%, 82% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(-4px); visibility: hidden; }
+}
+.animate-toast { animation: toast 3s ease forwards; }
+@keyframes pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.045); }
+  65% { transform: scale(0.985); }
+  100% { transform: scale(1); }
+}
+.animate-pop { animation: pop 0.45s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-toast { animation-duration: 3s; animation-timing-function: steps(1, end); }
+  .animate-pop { animation: none; }
 }

@@ -6,6 +6,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { NUTRIENT_LABEL, looksGrainFree, normalizeIngredients, type Ingredients, type Nutrient } from "./nutrition";
 import { getPriceSummary, hasAnyPrice, type PriceSummary } from "./prices";
+import { findAllergens, type AllergenKey } from "./allergens";
+import { productStages, type Stage } from "./lifestage";
 
 const DATA_DIR = path.join(process.cwd(), "..", "data");
 
@@ -71,6 +73,10 @@ export type Product = {
   ingredientNote: string | null;
   /** 쿠팡 API로 기록한 가격 요약 (키 등록 전이나 기록이 없으면 null) */
   price: PriceSummary | null;
+  /** 원료 목록에 든 알레르기 주의 원료 (원료 정보가 없으면 null) */
+  allergens: AllergenKey[] | null;
+  /** 대상 연령 (권장 연령 문구·상품명에서 추정) */
+  stages: Stage[];
 };
 
 let cache: Product[] | null = null;
@@ -114,6 +120,8 @@ export function getProducts(): Product[] {
         ingredientNote: r.ingredientSource ? "같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : null,
         // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
         price: getPriceSummary(r.id, [r.coupang?.name, r.name]),
+        allergens: findAllergens(ing?.ingredients),
+        stages: productStages(ing?.age ?? r.age, r.name),
       };
     });
   return cache;

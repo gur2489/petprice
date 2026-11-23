@@ -23,9 +23,9 @@ const TOP = 5;
 export default function RankingPage() {
   const cats = (Object.keys(CATEGORIES) as CategoryKey[]).filter((k) => getCategoryProducts(k).length > 0);
   return (
-    <div className="min-h-full space-y-6 px-4 py-5">
+    <div className="min-h-full space-y-6 px-5 py-6">
       <div>
-        <h1 className="text-xl font-extrabold">성분 랭킹</h1>
+        <h1 className="text-[26px] font-black tracking-tight">성분 랭킹</h1>
         <p className="text-sm text-muted">사료끼리 같은 기준으로 비교하려고 모든 순위는 수분을 뺀 함량으로 매겨요.</p>
         {cats.length > 1 && (
           <div className="mt-3 flex flex-wrap gap-2">
@@ -54,7 +54,7 @@ export default function RankingPage() {
                     <p className="text-xs text-muted">{sub}</p>
                   </div>
                   {list.length > TOP && (
-                    <Link href={categoryHref(cat, sort)} className="shrink-0 text-sm text-muted hover:text-ink">
+                    <Link href={categoryHref(cat, sort)} className="-my-2 shrink-0 px-2 py-2 text-sm text-muted hover:text-ink">
                       전체보기 ›
                     </Link>
                   )}

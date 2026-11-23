@@ -30,16 +30,15 @@ export function Thumb({ image, alt, brand, category, size }: Props) {
   if (image) {
     image = sizedImage(image, size);
     return (
-      <div className={`relative w-full aspect-square overflow-hidden bg-white ${radius}`}>
+      <div className={`relative w-full aspect-square overflow-hidden bg-surface-2 ${radius}`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다 */}
         <img
           src={image}
           alt={alt}
           loading={size === "lg" ? "eager" : "lazy"}
           referrerPolicy="no-referrer"
-          className="h-full w-full object-contain"
+          className="h-full w-full object-contain mix-blend-multiply dark:mix-blend-normal"
         />
-        <div className={`pointer-events-none absolute inset-0 ring-1 ring-inset ring-black/5 ${radius}`} />
       </div>
     );
   }

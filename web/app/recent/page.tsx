@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "최근 본 상품", robots: { index:
 
 export default function RecentPage() {
   return (
-    <div className="min-h-full space-y-4 px-4 py-5">
+    <div className="min-h-full space-y-4 px-5 py-6">
       <RecentClient />
     </div>
   );
