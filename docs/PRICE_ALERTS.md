@@ -36,7 +36,7 @@
 - 같은 구독은 7일에 한 번까지만 보낸다. 단, 마지막 알림 가격보다 더 내려가면 다시 보낸다.
 - 품절이거나 3일 넘게 가격이 확인되지 않은 상품은 보내지 않는다.
 
-## 데이터 (alerts/schema.sql)
+## 데이터 (web/server/schema.sql)
 
 `subscriptions`: 이메일, 상품 id, 종류(target/low), 목표가, 확인 여부, 확인·해지 토큰, 마지막 알림 시각·가격, 만든 시각.
 
@@ -61,7 +61,7 @@
 ## 켜는 순서
 
 1. 도메인 연결 → Resend에 도메인 추가, DNS에 SPF·DKIM 레코드 등록
-2. `wrangler d1 create petprice` → `wrangler d1 execute petprice --file alerts/schema.sql`
+2. `wrangler d1 create petprice` → `wrangler d1 execute petprice --file web/server/schema.sql`
 3. `alerts/functions` 를 `web/functions` 로 옮기고, Pages 프로젝트에 D1 바인딩(`DB`)과 비밀값(`RESEND_API_KEY`, `TURNSTILE_SECRET`, `ALERTS_SECRET`, `MAIL_FROM`) 등록
 4. 사이트 빌드에 `/price-index.json` 추가, 배포 환경변수 `NEXT_PUBLIC_ALERTS_ENABLED=1`
 5. `collect-prices.yml` 마지막 단계에 `curl -X POST https://도메인/api/alerts/check -H "x-alerts-secret: …"` 추가

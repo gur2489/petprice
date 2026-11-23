@@ -16,6 +16,7 @@ import { won } from "@/lib/format";
 import { PanelSection } from "@/components/ui";
 import { PetFit } from "@/components/PetFit";
 import { NumBadge } from "@/components/NumBadge";
+import { ProductReviews } from "@/components/community/ProductReviews";
 import { caPRatio, shortName, similarProducts, vsSlug } from "@/lib/similar";
 import { ALLERGEN_LABEL } from "@/lib/allergens";
 
@@ -258,6 +259,8 @@ export default async function ProductPage({ params }: Props) {
             </p>
           </PanelSection>
         )}
+
+        <ProductReviews productId={p.id} />
 
         {similar.length > 0 && (
           <PanelSection title="성분이 비슷한 사료" sub="수분 제외 단백질·지방·탄수화물이 가까운 순서예요">

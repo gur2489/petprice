@@ -2,6 +2,7 @@ name: deploy
 
 # 사이트를 빌드해 Cloudflare Pages(petprice.pages.dev)에 올린다.
 # - web/ 코드나 data/(쿠팡 상품 목록·링크)를 바꿔 main에 올리면 실행된다.
+# - /api/* 는 web/functions (Cloudflare Pages Functions)와 D1(web/wrangler.toml)이 함께 배포된다.
 on:
   workflow_call:
   workflow_dispatch:
@@ -36,6 +37,11 @@ jobs:
 
       - name: Build
         working-directory: web
+        env:
+          # GitHub 저장소 Settings → Variables 에서 바꾼다 (비어 있으면 기본값)
+          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+          NEXT_PUBLIC_COMMUNITY: ${{ vars.COMMUNITY }}
+          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
         run: npm run build
 
       - name: Deploy to Cloudflare Pages

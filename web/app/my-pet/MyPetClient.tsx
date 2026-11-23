@@ -11,6 +11,7 @@ import { CompareToggle } from "@/components/CompareButton";
 import { removePet, savePet, selectPet, useActivePet, usePets } from "@/components/petStore";
 import { PawIcon } from "@/components/Icons";
 import { CatFace, DogFace } from "@/components/CuteIcons";
+import { AccountBox } from "@/components/community/AccountBox";
 
 const SIZE_LABEL = { small: "소형견 (~10kg)", medium: "중형견 (10~25kg)", large: "대형견 (25kg~)" } as const;
 const BODY_LABEL = { thin: "마른 편", ideal: "적당해요", chubby: "통통해요" } as const;
@@ -335,6 +336,8 @@ export function MyPetClient() {
           <p className="text-[13px] text-muted">우리 아이 정보로 맞는 사료를 골라 드려요</p>
         </div>
       </div>
+
+      <AccountBox />
 
       {pets.length > 0 && !form && (
         <div className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none]">

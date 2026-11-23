@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Logo } from "./Logo";
 import { DragRail } from "./DragRail";
 import { isActive } from "./BottomNav";
+import { COMMUNITY_ON } from "@/lib/community";
 
 const TABS = [
   { href: "/", label: "홈" },
@@ -14,6 +15,7 @@ const TABS = [
   { href: "/c/cat-food/", label: "고양이 사료" },
   { href: "/c/cat-supplement/", label: "고양이 영양제" },
   { href: "/guide/", label: "가이드" },
+  ...(COMMUNITY_ON ? [{ href: "/community/", label: "커뮤니티" }] : []),
 ];
 
 /** 앱 화면 머리: 로고·검색 + 탭 (높이 97px 고정: 분류 페이지의 정렬 바가 이 아래에 붙는다) */

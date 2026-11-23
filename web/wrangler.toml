@@ -1,0 +1,10 @@
+# Cloudflare Pages 설정 (wrangler pages deploy 가 읽는다)
+# 사이트는 정적 파일(out/), /api/* 는 functions/ 가 처리한다.
+name = "petprice"
+pages_build_output_dir = "out"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "petprice"
+database_id = "b30bde46-f242-4e47-87d1-8c9e0d56ea23"

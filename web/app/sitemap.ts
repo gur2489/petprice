@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDES.map((g) => ({ url: `${SITE_URL}/guide/${g.slug}/`, lastModified: g.updated })),
     { url: `${SITE_URL}/about/` },
     { url: `${SITE_URL}/contact/` },
+    { url: `${SITE_URL}/terms/` },
+    { url: `${SITE_URL}/privacy/` },
     { url: `${SITE_URL}/vs/` },
     ...vsPairs().map(([a, b]) => ({ url: `${SITE_URL}/vs/${vsSlug(a, b)}/` })),
   ];

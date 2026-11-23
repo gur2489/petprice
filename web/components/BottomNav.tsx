@@ -4,9 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSaved } from "./CompareButton";
 import { NumBadge } from "./NumBadge";
+import { COMMUNITY_ON } from "@/lib/community";
 
 /** 하단 메뉴(휴대폰)와 헤더 메뉴(PC)가 같이 쓴다. 상품 분류는 상단 탭에만 둔다. */
-export const NAV_ITEMS = [
+const BASE_ITEMS = [
   {
     href: "/",
     label: "홈",
@@ -52,6 +53,20 @@ export const NAV_ITEMS = [
     ),
   },
 ];
+
+const COMMUNITY_ITEM = {
+  href: "/community/",
+  label: "커뮤니티",
+  icon: (
+    <>
+      <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z" />
+      <path d="M8.5 9h7M8.5 12.5h4.5" />
+    </>
+  ),
+};
+
+/** 커뮤니티가 켜지면 '최근 본' 자리에 커뮤니티 (최근 본은 찜 화면에서 간다) */
+export const NAV_ITEMS = COMMUNITY_ON ? [BASE_ITEMS[0], BASE_ITEMS[1], BASE_ITEMS[2], COMMUNITY_ITEM, BASE_ITEMS[3]] : BASE_ITEMS;
 
 export function isActive(path: string, href: string) {
   return href === "/" ? path === "/" : path.startsWith(href);
