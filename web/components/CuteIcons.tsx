@@ -2,49 +2,24 @@
 type P = { className?: string };
 const svg = (className = "h-11 w-11") => ({ className, viewBox: "0 0 48 48", "aria-hidden": true as const });
 
-const INK = "#2b2420";
-const BLUSH = "#ff9aa2";
-
-/** 강아지 얼굴: 늘어진 귀, 눈 하이라이트, 혀, 볼터치 */
-export const DogFace = ({ className }: P) => (
-  <svg {...svg(className)}>
-    <ellipse cx="11" cy="21" rx="6.5" ry="11.5" transform="rotate(18 11 21)" fill="#c27a45" />
-    <ellipse cx="37" cy="21" rx="6.5" ry="11.5" transform="rotate(-18 37 21)" fill="#c27a45" />
-    <circle cx="24" cy="26" r="15" fill="#f6c590" />
-    <ellipse cx="30.5" cy="22.5" rx="4.6" ry="4" fill="#e0a36a" />
-    <ellipse cx="24" cy="32" rx="8.2" ry="6.2" fill="#fff3e3" />
-    <circle cx="18" cy="24" r="2.6" fill={INK} />
-    <circle cx="30" cy="24" r="2.6" fill={INK} />
-    <circle cx="18.9" cy="23.1" r="0.95" fill="#fff" />
-    <circle cx="30.9" cy="23.1" r="0.95" fill="#fff" />
-    <ellipse cx="24" cy="29.4" rx="2.7" ry="2" fill={INK} />
-    <ellipse cx="24" cy="35.2" rx="1.7" ry="2" fill="#ff7f8c" />
-    <path d="M24 31.3v1.8m0 0c-.9 1.4-2.6 1.6-3.7.6m3.7-.6c.9 1.4 2.6 1.6 3.7.6" stroke={INK} strokeWidth="1.2" strokeLinecap="round" fill="none" />
-    <ellipse cx="14.2" cy="30.2" rx="2.4" ry="1.5" fill={BLUSH} opacity=".6" />
-    <ellipse cx="33.8" cy="30.2" rx="2.4" ry="1.5" fill={BLUSH} opacity=".6" />
-  </svg>
+// 반려동물 그림: 이라스토야(いらすとや, https://www.irasutoya.com/) 일러스트.
+// 상업 이용은 사이트 전체에서 20장까지 무료라서, public/pets/ 에 넣는 장 수를 20장 안쪽으로 유지한다.
+const petImg = (src: string, className = "h-11 w-11") => (
+  // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 작은 그림을 그대로 쓴다
+  <img src={src} alt="" aria-hidden className={`${className} object-contain`} draggable={false} />
 );
 
-/** 고양이 얼굴: 뾰족 귀(안쪽 분홍), 이마 줄무늬, 수염, 볼터치 */
-export const CatFace = ({ className }: P) => (
-  <svg {...svg(className)}>
-    <path d="M9 24 11.5 6.5 22 15Z" fill="#b9b0cf" strokeLinejoin="round" />
-    <path d="M39 24 36.5 6.5 26 15Z" fill="#b9b0cf" strokeLinejoin="round" />
-    <path d="M12.6 17.5 13.8 10.6 18.6 14.4Z" fill="#ffb3bd" />
-    <path d="M35.4 17.5 34.2 10.6 29.4 14.4Z" fill="#ffb3bd" />
-    <ellipse cx="24" cy="27.5" rx="16" ry="14" fill="#d4cde3" />
-    <path d="M24 14.5v3.8M20.3 15.2l.8 3.3M27.7 15.2l-.8 3.3" stroke="#a69cc2" strokeWidth="1.8" strokeLinecap="round" />
-    <ellipse cx="17.6" cy="26.5" rx="2.4" ry="2.9" fill={INK} />
-    <ellipse cx="30.4" cy="26.5" rx="2.4" ry="2.9" fill={INK} />
-    <circle cx="18.5" cy="25.4" r="0.95" fill="#fff" />
-    <circle cx="31.3" cy="25.4" r="0.95" fill="#fff" />
-    <path d="M22.3 30.4h3.4L24 32.2Z" fill="#ff8a94" strokeLinejoin="round" />
-    <path d="M24 32.2v.6m0 0c-.8 1.3-2.4 1.5-3.4.6m3.4-.6c.8 1.3 2.4 1.5 3.4.6" stroke={INK} strokeWidth="1.2" strokeLinecap="round" fill="none" />
-    <path d="M12.5 31.2 5.5 30m7 3.4-6.6 1.8M35.5 31.2l7-1.2m-7 3.4 6.6 1.8" stroke="#8f86a8" strokeWidth="1" strokeLinecap="round" />
-    <ellipse cx="13.6" cy="31.6" rx="2.3" ry="1.4" fill={BLUSH} opacity=".6" />
-    <ellipse cx="34.4" cy="31.6" rx="2.3" ry="1.4" fill={BLUSH} opacity=".6" />
-  </svg>
-);
+/** 강아지 대표 그림: 포메라니안 */
+export const DogFace = ({ className }: P) => petImg("/pets/dog-pomeranian.webp", className);
+
+/** 고양이 대표 그림: 코리안 숏헤어(고등어) */
+export const CatFace = ({ className }: P) => petImg("/pets/cat-tabby.webp", className);
+
+/** 사모예드: 마이펫 등록 안내·빈 화면용 */
+export const DogSamoyed = ({ className }: P) => petImg("/pets/dog-samoyed.webp", className);
+
+/** 식빵 굽는 고양이: 빈 화면용 */
+export const CatLoaf = ({ className }: P) => petImg("/pets/cat-loaf.webp", className);
 
 /** 사료 그릇 */
 export const KibbleBowl = ({ className }: P) => (

@@ -7,7 +7,7 @@ import { sizedImage } from "@/lib/image";
 import { loadCompareIndex } from "./CompareBoard";
 import { useActivePet } from "./petStore";
 import { PawIcon } from "./Icons";
-import { CatFace, DogFace } from "./CuteIcons";
+import { CatFace, DogFace, DogSamoyed } from "./CuteIcons";
 
 const LEVEL_TONE = { good: "bg-mint-soft text-mint", ok: "bg-butter-soft text-butter", meh: "bg-surface-2 text-muted" } as const;
 
@@ -23,7 +23,7 @@ export function PetPick() {
     return (
       <Link href="/my-pet/" className="flex items-center gap-4 rounded-3xl bg-lilac-soft p-5">
         <span className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white text-lilac">
-          <DogFace className="h-12 w-12" />
+          <DogSamoyed className="h-12 w-12" />
           <span className="absolute -bottom-1 -right-1 flex h-7 w-7 items-center justify-center rounded-full bg-brand text-white">
             <PawIcon className="h-4 w-4" />
           </span>
