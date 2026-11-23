@@ -13,7 +13,7 @@ import { PetPick } from "@/components/PetPick";
 import { NumBadge } from "@/components/NumBadge";
 import { shortName, vsPairs, vsSlug } from "@/lib/similar";
 import { BellIcon, DropIcon, TrophyIcon } from "@/components/Icons";
-import { Capsule, CatFace, CatLoaf, DogFace, DogSamoyed, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Trophy } from "@/components/CuteIcons";
+import { Capsule, CatCheese, CatFace, DogFace, DogSamoyed, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Trophy } from "@/components/CuteIcons";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -211,7 +211,7 @@ export default function Home() {
         <SpeciesMenu
           tabs={[
             { label: "강아지", face: <DogFace className="h-7 w-7" />, items: menuFor("dog"), empty: dog.length ? undefined : <EmptySpecies name="강아지" icon={<DogSamoyed className="h-12 w-12" />} /> },
-            { label: "고양이", face: <CatFace className="h-7 w-7" />, items: menuFor("cat"), empty: cat.length ? undefined : <EmptySpecies name="고양이" icon={<CatLoaf className="h-12 w-12" />} /> },
+            { label: "고양이", face: <CatFace className="h-7 w-7" />, items: menuFor("cat"), empty: cat.length ? undefined : <EmptySpecies name="고양이" icon={<CatCheese className="h-12 w-12" />} /> },
           ]}
         />
       </div>

@@ -12,14 +12,14 @@ const petImg = (src: string, className = "h-11 w-11") => (
 /** 강아지 대표 그림: 포메라니안 */
 export const DogFace = ({ className }: P) => petImg("/pets/dog-pomeranian.webp", className);
 
-/** 고양이 대표 그림: 코리안 숏헤어(치즈) */
-export const CatFace = ({ className }: P) => petImg("/pets/cat-cheese.webp", className);
+/** 고양이 대표 그림: 식빵 굽는 고양이 */
+export const CatFace = ({ className }: P) => petImg("/pets/cat-loaf.webp", className);
 
 /** 사모예드: 마이펫 등록 안내·빈 화면용 */
 export const DogSamoyed = ({ className }: P) => petImg("/pets/dog-samoyed.webp", className);
 
-/** 식빵 굽는 고양이: 빈 화면용 */
-export const CatLoaf = ({ className }: P) => petImg("/pets/cat-loaf.webp", className);
+/** 코리안 숏헤어(치즈): 빈 화면용 */
+export const CatCheese = ({ className }: P) => petImg("/pets/cat-cheese.webp", className);
 
 /** 사료 그릇 */
 export const KibbleBowl = ({ className }: P) => (
