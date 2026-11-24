@@ -28,7 +28,7 @@ export default function GuideIndex() {
         <li>
           <Link href="/about/" className="block h-full rounded-2xl bg-surface-2 p-4 hover:ring-1 hover:ring-brand">
             <span className="text-xs font-black text-muted">서비스</span>
-            <p className="mt-1 font-extrabold">펫프라이스의 비교 기준</p>
+            <p className="mt-1 font-extrabold">멍냥밥의 비교 기준</p>
             <p className="mt-1 text-sm leading-relaxed text-muted">어떤 값으로 계산하고 무엇을 그레인프리로 표시하는지 알려 드려요.</p>
           </Link>
         </li>

@@ -1,4 +1,4 @@
--- 펫프라이스 서버 데이터 (Cloudflare D1)
+-- 멍냥밥 서버 데이터 (Cloudflare D1)
 -- 적용: npx wrangler d1 execute petprice --remote --file server/schema.sql
 -- 표를 바꿀 때는 이 파일에 추가만 하고(IF NOT EXISTS), 기존 열은 지우지 않는다.
 

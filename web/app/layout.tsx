@@ -32,6 +32,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko">
       <head>
+        {/* 예전 주소(petprice.pages.dev)와 www 로 들어오면 대표 주소로 옮긴다. SITE_URL 을 넣고 빌드했을 때만 켠다. */}
+        {process.env.NEXT_PUBLIC_SITE_URL && (
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `(function(){var h=location.hostname;if(h==="petprice.pages.dev"||h==="www.${new URL(SITE_URL).hostname}")location.replace(${JSON.stringify(SITE_URL)}+location.pathname+location.search+location.hash)})()`,
+            }}
+          />
+        )}
         <link
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"

@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PRODUCTS = ROOT / "data" / "products.json"
 CACHE = ROOT / ".cache" / "official"
 CACHE_DAYS = 7
-UA = "PetPriceBot/0.1 (ingredient lookup; +https://petprice.pages.dev)"
+UA = "MnbapBot/0.1 (ingredient lookup; +https://mnbap.com)"
 DELAY = 2.0
 
 

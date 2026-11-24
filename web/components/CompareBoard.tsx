@@ -90,7 +90,7 @@ function ShareButton({ ids }: { ids: string[] }) {
     const url = `${location.origin}/compare/?ids=${ids.join(",")}`;
     try {
       if (navigator.share) {
-        await navigator.share({ title: "사료 성분 비교 - 펫프라이스", text: "이 사료들 성분 비교해 봤어요", url });
+        await navigator.share({ title: "사료 성분 비교 - 멍냥밥", text: "이 사료들 성분 비교해 봤어요", url });
         return;
       }
       await navigator.clipboard.writeText(url);

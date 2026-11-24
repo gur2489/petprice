@@ -1,6 +1,6 @@
 name: deploy
 
-# 사이트를 빌드해 Cloudflare Pages(petprice.pages.dev)에 올린다.
+# 사이트를 빌드해 Cloudflare Pages(mnbap.com, petprice.pages.dev)에 올린다.
 # - web/ 코드나 data/(쿠팡 상품 목록·링크)를 바꿔 main에 올리면 실행된다.
 # - /api/* 는 web/functions (Cloudflare Pages Functions)와 D1(web/wrangler.toml)이 함께 배포된다.
 on:

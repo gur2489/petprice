@@ -8,7 +8,7 @@ type Env = {
   RESEND_API_KEY: string;
   TURNSTILE_SECRET: string;
   ALERTS_SECRET: string;
-  MAIL_FROM: string; // 예: "펫프라이스 <alert@도메인>"
+  MAIL_FROM: string; // 예: "멍냥밥 <alert@도메인>"
 };
 type Ctx = { request: Request; env: Env; params: { path?: string[] } };
 
@@ -69,7 +69,7 @@ async function subscribe({ request, env }: Ctx) {
     await sendMail(
       env,
       email,
-      "[펫프라이스] 가격 알림 신청을 확인해 주세요",
+      "[멍냥밥] 가격 알림 신청을 확인해 주세요",
       `<p>아래 버튼을 누르면 가격 알림이 시작돼요.</p><p><a href="${origin}/api/alerts/verify?token=${row.token}">알림 신청 확인</a></p><p style="color:#888">신청하지 않으셨다면 이 메일을 무시하세요. 7일 뒤 자동으로 지워져요.</p>`,
     );
   }
@@ -111,7 +111,7 @@ async function check({ request, env }: Ctx) {
     await sendMail(
       env,
       s.email,
-      `[펫프라이스] ${p.name} ${won(p.current)} · ${why}`,
+      `[멍냥밥] ${p.name} ${won(p.current)} · ${why}`,
       `<p><b>${p.name}</b></p><p style="font-size:20px"><b>${won(p.current)}</b> (${why})</p>
        <p><a href="${origin}/p/${s.product_id}/">가격 그래프 보기</a></p>
        <p style="color:#888">${p.asOf} 쿠팡 기준 가격이에요. 지금 가격과 다를 수 있어요.<br>

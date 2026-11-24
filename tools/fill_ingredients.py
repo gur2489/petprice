@@ -30,7 +30,7 @@ CACHE = ROOT / ".cache" / "aboutpet_catalog.json"  # 어바웃펫 상품 목록 
 CACHE_DAYS = 7
 
 BASE = "https://aboutpet.co.kr"
-UA = "PetPriceBot/0.1 (ingredient lookup; +https://petprice.pages.dev)"
+UA = "MnbapBot/0.1 (ingredient lookup; +https://mnbap.com)"
 DELAY = 4.0
 
 # 어바웃펫 사료·영양제 소분류 (대분류, 중분류, 소분류) — 2026-11-20 확인

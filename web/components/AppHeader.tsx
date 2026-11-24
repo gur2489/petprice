@@ -24,7 +24,7 @@ export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-bg/95 backdrop-blur">
       <div className="flex h-14 items-center gap-1 px-5">
-        <Link href="/" aria-label="펫프라이스 홈">
+        <Link href="/" aria-label="멍냥밥 홈">
           <Logo />
         </Link>
         <Link href="/search/" aria-label="검색" className="ml-auto flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2">

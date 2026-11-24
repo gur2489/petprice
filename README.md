@@ -1,7 +1,7 @@
-# petprice
+# 멍냥밥 (petprice)
 
 쿠팡 반려동물 사료·영양제의 성분 비교 사이트. 쿠팡 파트너스 API 승인 후에는 쿠팡 가격 추이도 보여 준다.
-기획은 [docs/PLAN.md](docs/PLAN.md) 참고. 사이트: https://petprice.pages.dev
+기획은 [docs/PLAN.md](docs/PLAN.md) 참고. 사이트: https://mnbap.com (Cloudflare Pages 프로젝트 이름은 petprice)
 
 ## 구조
 

@@ -14,7 +14,7 @@ export function SidePanel() {
   const brands = topBrands(4);
   return (
     <aside className="sticky top-0 hidden h-screen w-[380px] shrink-0 flex-col justify-center lg:flex">
-      <Link href="/" aria-label="펫프라이스 홈">
+      <Link href="/" aria-label="멍냥밥 홈">
         <Logo />
       </Link>
       <p className="mt-16 text-[40px] leading-[1.25] font-black tracking-tight">

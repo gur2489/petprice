@@ -128,7 +128,7 @@ export function checkNickname(n: string): string | null {
   const t = n.trim();
   if (t.length < 2 || t.length > 12) return "닉네임은 2~12자로 정해 주세요";
   if (!/^[가-힣a-zA-Z0-9 _]+$/.test(t)) return "닉네임은 한글·영문·숫자만 쓸 수 있어요";
-  if (/관리자|운영자|펫프라이스|admin/i.test(t)) return "쓸 수 없는 닉네임이에요";
+  if (/관리자|운영자|멍냥밥|펫프라이스|admin/i.test(t)) return "쓸 수 없는 닉네임이에요";
   return checkText(t, "닉네임", 2, 12);
 }
 
