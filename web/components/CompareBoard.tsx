@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sizedImage } from "@/lib/image";
+import { track } from "@/lib/analytics";
 import type { AllergenKey } from "@/lib/allergens";
 import type { Stage } from "@/lib/lifestage";
 import { COMPARE_MAX, setCompare, useCompare } from "./CompareButton";
@@ -88,6 +89,7 @@ function ShareButton({ ids }: { ids: string[] }) {
   const [copied, setCopied] = useState(false);
   const share = async () => {
     const url = `${location.origin}/compare/?ids=${ids.join(",")}`;
+    track("share", { content_type: "compare", item_count: ids.length, method: typeof navigator.share === "function" ? "share_sheet" : "copy" });
     try {
       if (navigator.share) {
         await navigator.share({ title: "사료 성분 비교 - 멍냥밥", text: "이 사료들 성분 비교해 봤어요", url });

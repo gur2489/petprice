@@ -15,7 +15,7 @@ import { shortName, vsPairs, vsSlug } from "@/lib/similar";
 import { BellIcon, DropIcon, TrophyIcon } from "@/components/Icons";
 import { Capsule, CatCheese, CatFace, DogFace, DogSamoyed, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Trophy } from "@/components/CuteIcons";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = { alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/rss.xml", title: "멍냥밥" }] } } };
 
 /** 같은 제품을 여러 판매 링크로 등록한 경우(성분이 똑같음) 한 번만 보여 준다 */
 function uniq(list: Product[]): Product[] {

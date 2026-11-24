@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { sizedImage } from "@/lib/image";
+import { track } from "@/lib/analytics";
 import { COMPARE_MAX, useCompare, useCompareNotice } from "./CompareButton";
 import { CompareBoard, SERIES, useCompareItems } from "./CompareBoard";
 
@@ -110,6 +111,14 @@ export function CompareDock() {
     };
   }, [open]);
 
+  const openSheet = () => {
+    setOpen(true);
+    track("compare_open", {
+      item_count: ids.length,
+      from: min ? "mini" : "bar",
+    });
+  };
+
   if (!show) return null;
   const cta = path.startsWith("/p/") ? DETAIL_CTA_H : 0;
 
@@ -142,7 +151,7 @@ export function CompareDock() {
             className="animate-pop pointer-events-auto ml-auto flex w-fit items-center rounded-full bg-ink text-bg shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
           >
             <button
-              onClick={() => setOpen(true)}
+              onClick={openSheet}
               className="flex h-11 items-center gap-1.5 pl-4 pr-2 text-sm font-extrabold"
             >
               성분 비교 <span className="tabular text-brand">{ids.length}</span>
@@ -168,7 +177,7 @@ export function CompareDock() {
               <Chevron />
             </button>
             <button
-              onClick={() => setOpen(true)}
+              onClick={openSheet}
               className="flex min-w-0 flex-1 items-center gap-3 py-2.5 pr-4 text-left"
             >
               <span className="shrink-0 text-sm font-extrabold">

@@ -8,6 +8,9 @@ import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
 import { CompareDock } from "@/components/CompareDock";
 import { SidePanel } from "@/components/SidePanel";
+import { AnalyticsEvents } from "@/components/AnalyticsEvents";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { GA_ID } from "@/lib/analytics";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -75,7 +78,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <BottomNav />
           </div>
         </div>
+        <AnalyticsEvents />
       </body>
+      {/* 구글 애널리틱스: 저장소 변수 GA_ID 가 있을 때만 */}
+      {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
     </html>
   );
 }

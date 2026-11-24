@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useSyncExternalStore } from "react";
+import { track } from "@/lib/analytics";
 import { createListStore } from "./listStore";
 
 // 비교함: 상품 ID를 최대 3개까지 담는다
@@ -57,9 +58,11 @@ export function CompareToggle({ id, size = "sm", className = "" }: { id: string;
     e.stopPropagation();
     if (added) {
       setCompare(ids.filter((x) => x !== id));
+      track("compare_remove", { product_id: id });
       return;
     }
     setCompare([...ids, id].slice(-COMPARE_MAX));
+    track("compare_add", { product_id: id, count: Math.min(ids.length + 1, COMPARE_MAX) });
     notice = { at: Date.now(), count: Math.min(ids.length + 1, COMPARE_MAX), replaced: ids.length >= COMPARE_MAX };
     noticeListeners.forEach((l) => l());
   };

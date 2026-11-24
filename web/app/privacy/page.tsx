@@ -44,7 +44,10 @@ export default function PrivacyPage() {
       </ul>
 
       <H>4. 처리 위탁과 저장 위치</H>
-      <p>사이트와 데이터는 Cloudflare(미국 Cloudflare, Inc.)의 서버에 저장·처리됩니다. 로그인은 카카오(주식회사 카카오)를 통해 이루어집니다.</p>
+      <p>
+        사이트와 데이터는 Cloudflare(미국 Cloudflare, Inc.)의 서버에 저장·처리됩니다. 로그인은 카카오(주식회사 카카오)를 통해 이루어집니다. 방문 통계는 Google(미국 Google LLC)이
+        처리합니다(6번 참고).
+      </p>
 
       <H>5. 쿠키와 광고</H>
       <p>
@@ -57,13 +60,22 @@ export default function PrivacyPage() {
       </p>
 
       <H>6. 방문 통계와 외부 링크</H>
-      <p>사이트 개선을 위해 개인을 식별할 수 없는 형태의 방문 통계를 수집할 수 있습니다. 상품의 쿠팡 링크는 외부 쇼핑몰로 이동하며, 그곳의 개인정보 처리는 해당 쇼핑몰 방침을 따릅니다.</p>
+      <p>
+        사이트 개선을 위해 <b>Google 애널리틱스</b>(Google LLC)로 방문 통계를 수집합니다. 본 페이지, 머무른 시간, 기기·브라우저 종류, 대략적인 지역, 비교함 담기·쿠팡 링크 클릭 같은 이용
+        기록이 쿠키(_ga 등, 최대 2년)와 함께 Google 서버(미국 등)로 전송됩니다. 이름·연락처·반려동물 이름·작성한 글은 보내지 않으며, 사이트는 이 통계로 개인을 식별하지 않습니다.
+        수집을 원하지 않으면 브라우저에서 쿠키를 차단하거나{" "}
+        <a className="underline" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">
+          Google 애널리틱스 차단 부가기능
+        </a>
+        을 쓸 수 있습니다.
+      </p>
+      <p>상품의 쿠팡 링크는 외부 쇼핑몰로 이동하며, 그곳의 개인정보 처리는 해당 쇼핑몰 방침을 따릅니다.</p>
 
       <H>7. 문의</H>
       <p>
         개인정보 관련 문의·삭제 요청: {CONTACT_EMAIL ? <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a> : <Link href="/contact/" className="underline">문의하기</Link>}
       </p>
-      <p className="text-muted">시행일: 2026년 11월 23일 (이전: 2026년 11월 20일)</p>
+      <p className="text-muted">시행일: 2026년 11월 24일 (이전: 2026년 11월 23일, 11월 20일)</p>
     </article>
   );
 }

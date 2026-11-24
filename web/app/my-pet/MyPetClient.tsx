@@ -12,6 +12,7 @@ import { removePet, savePet, selectPet, useActivePet, usePets } from "@/componen
 import { PawIcon } from "@/components/Icons";
 import { CatFace, DogFace } from "@/components/CuteIcons";
 import { AccountBox } from "@/components/community/AccountBox";
+import { track } from "@/lib/analytics";
 
 const SIZE_LABEL = { small: "소형견 (~10kg)", medium: "중형견 (10~25kg)", large: "대형견 (25kg~)" } as const;
 const BODY_LABEL = { thin: "마른 편", ideal: "적당해요", chubby: "통통해요" } as const;
@@ -85,6 +86,8 @@ function PetForm({ initial, onDone, canCancel }: { initial: Pet; onDone: () => v
           return;
         }
         savePet({ ...p, name: p.name.trim() });
+        // 이름 같은 개인 정보는 보내지 않고 종류·고민 개수만
+        track("pet_save", { species: p.species, avoid_count: p.avoid.length, concern_count: p.concerns.length });
         onDone();
         window.scrollTo({ top: 0 });
       }}
