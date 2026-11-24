@@ -20,6 +20,8 @@ export const metadata: Metadata = {
     "강아지·고양이 사료와 영양제의 단백질·지방·탄수화물 함량과 원료 구성을 한눈에 보고 나란히 비교하세요.",
   openGraph: { type: "website", siteName: SITE_NAME, locale: "ko_KR" },
   twitter: { card: "summary_large_image" },
+  // 검색엔진 사이트 소유 확인 (네이버 서치어드바이저)
+  verification: { other: { "naver-site-verification": "d3b8ca861f09f3c3cddda0f0a8303e1d47b5a273" } },
 };
 
 export const viewport: Viewport = { themeColor: "#ff6b3d" };
