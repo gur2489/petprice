@@ -15,10 +15,10 @@ export function SidePanel() {
   const brands = topBrands(4);
   return (
     <aside className="sticky top-0 hidden h-screen w-[380px] shrink-0 flex-col justify-center lg:flex">
-      <Link href="/" aria-label="멍냥밥 홈">
+      <Link href="/" aria-label="멍냥밥 홈" className="self-start">
         <Logo size="lg" />
       </Link>
-      <p className="mt-16 text-[40px] leading-[1.25] font-black tracking-tight">
+      <p className="mt-5 text-[40px] leading-[1.25] font-black tracking-tight">
         사료 성분,
         <br />
         <span className="text-brand">같은 기준</span>으로 비교
