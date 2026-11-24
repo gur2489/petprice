@@ -94,7 +94,7 @@ export function NavIcon({ href, children }: { href: string; children: React.Reac
 export function BottomNav() {
   const path = usePathname() ?? "/";
   return (
-    <nav className="sticky bottom-0 z-20 grid grid-cols-5 border-t border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
+    <nav className="sticky bottom-0 z-20 grid grid-cols-5 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)]">
       {NAV_ITEMS.map((it) => {
         const on = isActive(path, it.href);
         return (

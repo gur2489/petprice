@@ -2,10 +2,10 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";
-import { sizedImage } from "@/lib/image";
 import { track } from "@/lib/analytics";
 import { COMPARE_MAX, useCompare, useCompareNotice } from "./CompareButton";
 import { CompareBoard, SERIES, useCompareItems } from "./CompareBoard";
+import { ProductImg } from "@/components/ProductImg";
 
 /** 하단 메뉴(휴대폰)와 상품 상세 구매 바의 높이. BottomNav, 상세 페이지와 맞춘다. */
 const NAV_H = 60;
@@ -148,7 +148,7 @@ export function CompareDock() {
           // 접힌 모양: 오른쪽 아래 작은 알약. 누르면 바로 비교표, ⌃ 는 다시 펼치기
           <div
             key={`mini-${notice?.at ?? 0}`}
-            className="animate-pop pointer-events-auto ml-auto flex w-fit items-center rounded-full bg-ink text-bg shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
+            className="animate-pop pointer-events-auto ml-auto flex w-fit items-center rounded-full bg-dock text-white shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
           >
             <button
               onClick={openSheet}
@@ -167,7 +167,7 @@ export function CompareDock() {
         ) : (
           <div
             key={`bar-${notice?.at ?? 0}`}
-            className="animate-pop pointer-events-auto flex w-full items-center rounded-2xl bg-ink text-bg shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
+            className="animate-pop pointer-events-auto flex w-full items-center rounded-2xl bg-dock text-white shadow-[0_8px_24px_rgba(0,0,0,0.18)]"
           >
             <button
               onClick={() => setMin(true)}
@@ -191,15 +191,7 @@ export function CompareDock() {
                     className="h-8 w-8 overflow-hidden rounded-full bg-white"
                     style={{ boxShadow: `0 0 0 2px ${SERIES[i]}` }}
                   >
-                    {row?.image && (
-                      // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                      <img
-                        src={sizedImage(row.image, "xs")}
-                        alt=""
-                        referrerPolicy="no-referrer"
-                        className="h-full w-full object-contain"
-                      />
-                    )}
+                    <ProductImg src={row?.image} size="xs" className="h-full w-full" />
                   </span>
                 ))}
               </span>

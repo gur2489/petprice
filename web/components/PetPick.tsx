@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { LEVEL_LABEL, recommend, type RecRow } from "@/lib/recommend";
-import { sizedImage } from "@/lib/image";
 import { loadCompareIndex } from "./CompareBoard";
 import { useActivePet } from "./petStore";
 import { PawIcon } from "./Icons";
 import { CatFace, DogFace, DogSamoyed } from "./CuteIcons";
+import { ProductImg } from "@/components/ProductImg";
 
 const LEVEL_TONE = { good: "bg-mint-soft text-mint", ok: "bg-butter-soft text-butter", meh: "bg-surface-2 text-muted" } as const;
 
@@ -22,7 +22,7 @@ export function PetPick() {
   if (!pet) {
     return (
       <Link href="/my-pet/" className="flex items-center gap-4 rounded-3xl bg-lilac-soft p-5">
-        <span className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white text-lilac">
+        <span className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-chip text-lilac">
           <DogSamoyed className="h-12 w-12" />
           <span className="absolute -bottom-1 -right-1 flex h-7 w-7 items-center justify-center rounded-full bg-brand text-white">
             <PawIcon className="h-4 w-4" />
@@ -60,10 +60,7 @@ export function PetPick() {
           {fits.map((f) => (
             <Link key={f.id} href={`/p/${f.id}/`} className="group block">
               <div className="overflow-hidden rounded-2xl bg-surface-2">
-                {f.row.image && (
-                  // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                  <img src={sizedImage(f.row.image, "sm")} alt="" className="aspect-square w-full object-contain mix-blend-multiply dark:mix-blend-normal" />
-                )}
+                <ProductImg src={f.row.image} size="sm" className="aspect-square w-full mix-blend-multiply dark:mix-blend-normal" />
               </div>
               <span className={`mt-2 inline-block rounded-full px-2 py-0.5 text-[11px] font-black ${LEVEL_TONE[f.level]}`}>{LEVEL_LABEL[f.level]}</span>
               <p className="mt-1 truncate text-[13px] font-extrabold">{f.row.brand}</p>

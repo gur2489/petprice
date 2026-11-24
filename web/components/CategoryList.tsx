@@ -41,7 +41,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         <p className="text-sm text-muted">{all.length.toLocaleString()}개 상품</p>
       </div>
 
-      <div className="sticky top-[97px] z-10 bg-bg/95 backdrop-blur">
+      <div className="sticky top-[97px] z-10 bg-bg">
         <DragRail className="flex gap-2 overflow-x-auto px-5 py-2.5">
         {SORT_KEYS.map((s) => (
           <Link
@@ -62,7 +62,15 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         </p>
 
         {items.length ? (
-          <AllergyFilterList items={items.map((p) => ({ id: p.id, allergens: p.allergens, node: <ProductRow p={p} /> }))} />
+          <AllergyFilterList
+            young={category.startsWith("dog") ? "퍼피" : "키튼"}
+            items={items.map((p) => ({
+              id: p.id,
+              allergens: p.allergens,
+              facets: { protein: p.ing?.dryMatter.protein, fat: p.ing?.dryMatter.fat, carbs: p.ing?.dryMatter.carbs, grainFree: p.grainFree, stages: p.stages },
+              node: <ProductRow p={p} />,
+            }))}
+          />
         ) : (
           <div className="rounded-2xl bg-surface p-6 text-center text-sm text-muted">
             {sortedCategoryProducts(category, "popular").length

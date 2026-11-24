@@ -50,7 +50,7 @@ export function Carousel({ slides }: { slides: React.ReactNode[] }) {
               go(i + (k ? 1 : -1));
             }}
             aria-label={k ? "다음 배너" : "이전 배너"}
-            className="flex h-8 w-8 items-center justify-center rounded-full bg-white/80 text-lg font-bold text-ink shadow hover:bg-white"
+            className="flex h-8 w-8 items-center justify-center rounded-full bg-chip/80 text-lg font-bold text-ink shadow hover:bg-chip"
           >
             {c}
           </button>
@@ -77,7 +77,7 @@ export function SpeciesMenu({ tabs }: { tabs: { label: string; face?: React.Reac
             onClick={() => setK(j)}
             className={`flex items-center gap-1.5 rounded-full py-1.5 pl-2 pr-4 text-[15px] font-bold transition ${j === k ? "bg-brand text-white shadow-[0_4px_12px_rgba(255,107,61,0.3)]" : "bg-surface-2 text-muted"}`}
           >
-            {t.face && <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white">{t.face}</span>}
+            {t.face && <span className="flex h-8 w-8 items-center justify-center rounded-full bg-chip">{t.face}</span>}
             {t.label}
           </button>
         ))}
@@ -93,7 +93,7 @@ export function SpeciesMenu({ tabs }: { tabs: { label: string; face?: React.Reac
                 <span className="transition group-hover:scale-110">{it.icon}</span>
                 <span className="text-[13px] font-extrabold">{it.label}</span>
                 {it.sub && (
-                  <span className="absolute right-1.5 top-1.5 rounded-full bg-white/90 px-1.5 py-px text-[10px] font-bold text-muted">{it.sub}</span>
+                  <span className="absolute right-1.5 top-1.5 rounded-full bg-chip/90 px-1.5 py-px text-[10px] font-bold text-muted">{it.sub}</span>
                 )}
               </Link>
             </li>

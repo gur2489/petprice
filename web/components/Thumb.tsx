@@ -1,6 +1,6 @@
 // 상품 썸네일. 이미지 주소가 있으면 그 이미지를, 없으면 분류·브랜드로 만든 그래픽을 보여 준다.
 import type { CategoryKey } from "@/lib/data";
-import { sizedImage } from "@/lib/image";
+import { ProductImg } from "./ProductImg";
 
 const PALETTES = [
   ["#ffe8dc", "#ff8a5c"],
@@ -28,17 +28,9 @@ type Props = {
 export function Thumb({ image, alt, brand, category, size }: Props) {
   const radius = size === "lg" ? "rounded-none sm:rounded-2xl" : size === "sm" ? "rounded-lg" : "rounded-xl";
   if (image) {
-    image = sizedImage(image, size);
     return (
-      <div className={`relative w-full aspect-square overflow-hidden bg-surface-2 ${radius}`}>
-        {/* eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다 */}
-        <img
-          src={image}
-          alt={alt}
-          loading={size === "lg" ? "eager" : "lazy"}
-          referrerPolicy="no-referrer"
-          className="h-full w-full object-contain mix-blend-multiply dark:mix-blend-normal"
-        />
+      <div className={`relative w-full aspect-square overflow-hidden bg-surface-2 ${radius}`} role={alt ? "img" : undefined} aria-label={alt || undefined}>
+        <ProductImg src={image} size={size} eager={size === "lg"} className="h-full w-full mix-blend-multiply dark:mix-blend-normal" />
       </div>
     );
   }

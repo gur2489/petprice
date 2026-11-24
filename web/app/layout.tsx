@@ -25,9 +25,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   // 검색엔진 사이트 소유 확인 (네이버 서치어드바이저)
   verification: { other: { "naver-site-verification": "d3b8ca861f09f3c3cddda0f0a8303e1d47b5a273" } },
+  // 아이폰 홈 화면에 추가했을 때 앱처럼 (주소창 없이) 열리게
+  appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
 };
 
-export const viewport: Viewport = { themeColor: "#ff6b3d" };
+// viewportFit: cover 가 있어야 아이폰 홈 바·노치 여백(safe-area)이 계산된다
+export const viewport: Viewport = { themeColor: "#ff6b3d", viewportFit: "cover" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   // 상품이 아직 없는 분류는 상단 탭에서 숨긴다
@@ -65,7 +68,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것으로, 제품 리뉴얼에 따라 다를 수 있어요.
                 상품 이미지의 권리는 각 브랜드와 판매자에게 있습니다.
               </p>
-              <p className="flex gap-3">
+              <p className="flex flex-wrap gap-x-3 gap-y-1.5">
+                <Link href="/best/" className="hover:text-ink">조건별 순위</Link>
+                <Link href="/brand/" className="hover:text-ink">브랜드</Link>
+                <Link href="/tools/feeding/" className="hover:text-ink">급여량 계산기</Link>
+              </p>
+              <p className="flex flex-wrap gap-x-3 gap-y-1.5">
                 <Link href="/about/" className="hover:text-ink">서비스 소개</Link>
                 <Link href="/guide/" className="hover:text-ink">가이드</Link>
                 <Link href="/contact/" className="hover:text-ink">문의하기</Link>

@@ -24,8 +24,8 @@ export function LogoMark({ className = "", hole = "#fff" }: { className?: string
 export function Logo({ size = "md" }: { size?: "md" | "lg" }) {
   const lg = size === "lg";
   return (
-    <span className={`inline-flex items-center gap-1.5 font-black tracking-tight text-brand ${lg ? "text-4xl" : "text-xl"}`}>
-      <LogoMark className={lg ? "h-10 w-10" : "h-6 w-6"} />
+    <span className={`inline-flex items-center font-black tracking-tight text-brand ${lg ? "gap-2 text-[30px]" : "gap-1.5 text-[23px]"}`}>
+      <LogoMark className={lg ? "h-9 w-9" : "h-7 w-7"} />
       {SITE_NAME}
     </span>
   );

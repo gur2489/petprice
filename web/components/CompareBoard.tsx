@@ -2,12 +2,14 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { sizedImage } from "@/lib/image";
 import { track } from "@/lib/analytics";
 import type { AllergenKey } from "@/lib/allergens";
 import type { Stage } from "@/lib/lifestage";
 import { COMPARE_MAX, setCompare, useCompare } from "./CompareButton";
 import { NumBadge } from "./NumBadge";
+import { EmptyState } from "./ui";
+import { KibbleBowl } from "./CuteIcons";
+import { ProductImg } from "@/components/ProductImg";
 
 export type CompareRow = {
   name: string;
@@ -134,10 +136,7 @@ function ProductHeads({ items }: { items: Item[] }) {
           <Link href={`/p/${id}/`} className="block">
             <Swatch i={i} />
             <div className="mx-auto mt-1 aspect-square w-full max-w-[96px] overflow-hidden rounded-xl">
-              {row?.image && (
-                // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                <img src={sizedImage(row.image, "sm")} alt="" referrerPolicy="no-referrer" className="h-full w-full object-contain mix-blend-multiply dark:mix-blend-normal" />
-              )}
+              <ProductImg src={row?.image} size="sm" className="h-full w-full mix-blend-multiply dark:mix-blend-normal" />
             </div>
             <p className="mt-2 truncate text-sm font-extrabold">{row?.brand ?? "…"}</p>
             <p className="line-clamp-2 text-xs leading-snug text-muted" title={row?.name}>
@@ -220,17 +219,13 @@ export function CompareBoard({ variant }: { variant: "sheet" | "page" }) {
 
   if (!ids.length) {
     return (
-      <div className="rounded-2xl bg-surface p-6 text-center text-sm text-muted ring-1 ring-line">
-        <p className="text-base font-extrabold text-ink">비교함이 비어 있어요</p>
-        <p className="mt-1 leading-relaxed">
-          상품의 <b className="text-ink">⇄ 비교담기</b>를 누르면 최대 {COMPARE_MAX}개까지 나란히 비교할 수 있어요.
-        </p>
-        {variant === "page" && (
-          <Link href="/c/dog-food/" className="mt-4 inline-block rounded-full bg-brand px-4 py-2 font-bold text-white">
-            사료 둘러보기
-          </Link>
-        )}
-      </div>
+      <EmptyState
+        art={<KibbleBowl className="h-14 w-14" />}
+        title="비교함이 비어 있어요"
+        actions={variant === "page" ? [{ href: "/c/dog-food/", label: "사료 둘러보기" }, { href: "/best/", label: "조건별 순위", primary: false }] : undefined}
+      >
+        사료의 <b className="text-ink">⇄ 비교</b>를 누르면 최대 {COMPARE_MAX}개까지 나란히 비교할 수 있어요.
+      </EmptyState>
     );
   }
   if (!index) return <p className="py-10 text-center text-sm text-muted">불러오는 중…</p>;

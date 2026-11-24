@@ -1,6 +1,7 @@
 import { CATEGORIES, getProducts } from "@/lib/data";
 import { SITE_NAME, SITE_URL } from "@/lib/format";
 import { GUIDES } from "@/lib/guides";
+import { COLLECTIONS, MIN_INDEXABLE, collectionItems } from "@/lib/collections";
 
 export const dynamic = "force-static";
 
@@ -16,6 +17,13 @@ export function GET() {
     ...[...GUIDES]
       .sort((a, b) => b.updated.localeCompare(a.updated))
       .map((g) => ({ title: g.title, link: `${SITE_URL}/guide/${g.slug}/`, description: g.summary, category: "가이드", date: g.updated })),
+    { title: "강아지·고양이 사료 급여량 계산기", link: `${SITE_URL}/tools/feeding/`, description: "몸무게·나이·체형과 사료 칼로리로 하루 급여량(g)을 계산해요.", category: "도구" },
+    ...COLLECTIONS.filter((c) => collectionItems(c).length >= MIN_INDEXABLE).map((c) => ({
+      title: c.title,
+      link: `${SITE_URL}/best/${c.slug}/`,
+      description: c.intro,
+      category: "조건별 순위",
+    })),
     ...getProducts().map((p) => {
       const dm = p.ing?.dryMatter ?? {};
       const parts = [

@@ -113,3 +113,17 @@ export const OpenBook = ({ className }: P) => (
     <path d="M13 19.5c2.8-.4 5.6 0 8 1M13 24.5c2.8-.4 5.6 0 8 1M27 20.5c2.4-1 5.2-1.4 8-1M27 25.5c2.4-1 5.2-1.4 8-1" stroke="#9adfd2" strokeWidth="1.6" strokeLinecap="round" />
   </svg>
 );
+
+/** 급여량 계산: 주방 저울 위 사료 */
+export const Scale = ({ className }: P) => (
+  <svg {...svg(className)}>
+    <circle cx="19" cy="13.5" r="3.6" fill="#c27a45" />
+    <circle cx="25.5" cy="11.5" r="3.8" fill="#d98c52" />
+    <circle cx="31" cy="14" r="3.4" fill="#c27a45" />
+    <path d="M12 16h24l-2.5 5h-19Z" fill="#7c5ce0" />
+    <rect x="8" y="21" width="32" height="19" rx="6" fill="#a48ef0" />
+    <circle cx="24" cy="30.5" r="6.2" fill="#fff" />
+    <path d="M24 30.5l3-3.2" stroke="#7c5ce0" strokeWidth="2.2" strokeLinecap="round" />
+    <circle cx="24" cy="30.5" r="1.4" fill="#7c5ce0" />
+  </svg>
+);

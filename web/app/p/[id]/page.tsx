@@ -19,6 +19,8 @@ import { NumBadge } from "@/components/NumBadge";
 import { ProductReviews } from "@/components/community/ProductReviews";
 import { caPRatio, shortName, similarProducts, vsSlug } from "@/lib/similar";
 import { ALLERGEN_LABEL } from "@/lib/allergens";
+import { brandSlug } from "@/lib/brands";
+import { ShareButtons } from "@/components/KakaoShare";
 
 export const dynamicParams = false;
 
@@ -37,7 +39,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${p.name} 성분·원료 분석`,
     description: `${p.name}의 영양 성분과 원료 구성을 확인하고 다른 ${CATEGORIES[p.category].kind}와 비교하세요.${summary}`,
     alternates: { canonical: `/p/${p.id}/` },
-    openGraph: p.image ? { images: [p.image] } : undefined,
+    // 공유 이미지: 성분 그래프 (app/og/p). 상품 사진은 권리 문제로 쓰지 않는다
+    openGraph: { images: [{ url: `/og/p/${p.id}.png`, width: 1200, height: 630 }] },
   };
 }
 
@@ -147,7 +150,13 @@ export default async function ProductPage({ params }: Props) {
           <div className="min-w-0 pt-5">
             <div className="flex items-start gap-2">
               <div className="min-w-0 flex-1">
-                <p className="text-sm font-extrabold text-brand">{p.brand ?? "브랜드 미상"}</p>
+                {p.brand ? (
+                  <Link href={`/brand/${brandSlug(p.brand)}/`} className="text-sm font-extrabold text-brand hover:underline">
+                    {p.brand} ›
+                  </Link>
+                ) : (
+                  <p className="text-sm font-extrabold text-brand">브랜드 미상</p>
+                )}
                 <h1 className="mt-1 text-[22px] font-extrabold leading-snug tracking-tight">{p.name}</h1>
               </div>
               <SaveToggle id={p.id} className="-mr-2 shrink-0" />
@@ -190,6 +199,19 @@ export default async function ProductPage({ params }: Props) {
                 ))}
               </dl>
             )}
+
+            <ShareButtons
+              className="mt-4"
+              kind="product"
+              path={`/p/${p.id}/`}
+              image={`/og/p/${p.id}.png`}
+              title={`${p.brand ? `${p.brand} ` : ""}${shortName(p)} 성분`}
+              description={
+                dm?.protein !== undefined
+                  ? `수분 제외 단백질 ${Math.round(dm.protein)}% · 지방 ${dm.fat === undefined ? "-" : Math.round(dm.fat)}% · 탄수화물 ${dm.carbs === undefined ? "-" : Math.round(dm.carbs)}%`
+                  : "사료 성분을 한눈에 비교해 보세요"
+              }
+            />
           </div>
         </div>
       </div>
@@ -374,7 +396,7 @@ export default async function ProductPage({ params }: Props) {
       </p>
 
       {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}
-      <div className="sticky bottom-[60px] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface/95 px-5 backdrop-blur">
+      <div className="sticky bottom-[60px] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface px-5">
         {ing && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
         <a
           href={p.link}

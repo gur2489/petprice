@@ -1,6 +1,7 @@
 "use client";
 
-import Link from "next/link";
+import { EmptyState } from "@/components/ui";
+import { DogSamoyed } from "@/components/CuteIcons";
 import { useSaved } from "@/components/CompareButton";
 import { MiniList } from "@/components/MiniList";
 
@@ -10,14 +11,16 @@ export function SavedClient() {
     <MiniList
       ids={ids}
       empty={
-        <div className="rounded-2xl bg-surface-2 p-6 text-center text-sm text-muted">
-          아직 찜한 상품이 없어요. 상품의 <b className="text-ink">♡</b>를 누르면 여기에 모여요.
-          <div className="mt-4">
-            <Link href="/ranking/" className="rounded-full bg-brand px-4 py-2 font-bold text-white">
-              랭킹에서 찾아보기
-            </Link>
-          </div>
-        </div>
+        <EmptyState
+          art={<DogSamoyed className="h-16 w-16" />}
+          title="아직 찜한 사료가 없어요"
+          actions={[
+            { href: "/ranking/", label: "랭킹에서 찾아보기" },
+            { href: "/best/", label: "조건별 순위", primary: false },
+          ]}
+        >
+          마음에 드는 사료의 <b className="text-ink">♡</b>를 누르면 여기에 모여요.
+        </EmptyState>
       }
     />
   );

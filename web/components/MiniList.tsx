@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { sizedImage } from "@/lib/image";
 import { CompareToggle, SaveToggle } from "./CompareButton";
 import { loadCompareIndex, type CompareRow } from "./CompareBoard";
+import { ProductImg } from "@/components/ProductImg";
 
 /** 찜·최근 본 상품처럼 브라우저에 저장된 ID 목록을 상품 줄로 보여 준다 */
 export function MiniList({ ids, empty }: { ids: string[]; empty: React.ReactNode }) {
@@ -24,10 +24,7 @@ export function MiniList({ ids, empty }: { ids: string[]; empty: React.ReactNode
         <li key={id} className="relative">
           <Link href={`/p/${id}/`} className="flex gap-3 p-3 pr-12">
             <div className="h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
-              {r.image && (
-                // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                <img src={sizedImage(r.image, "sm")} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
-              )}
+              <ProductImg src={r.image} size="sm" className="h-full w-full" />
             </div>
             <div className="min-w-0 flex-1">
               <p className="text-sm font-extrabold">{r.brand ?? "브랜드 미상"}</p>

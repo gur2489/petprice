@@ -1,6 +1,7 @@
 "use client";
 
-import Link from "next/link";
+import { EmptyState } from "@/components/ui";
+import { CatCheese } from "@/components/CuteIcons";
 import { setRecent, useRecent } from "@/components/CompareButton";
 import { MiniList } from "@/components/MiniList";
 
@@ -22,14 +23,16 @@ export function RecentClient() {
       <MiniList
         ids={ids}
         empty={
-          <div className="rounded-2xl bg-surface-2 p-6 text-center text-sm text-muted">
-            아직 본 상품이 없어요.
-            <div className="mt-4">
-              <Link href="/c/dog-food/" className="rounded-full bg-brand px-4 py-2 font-bold text-white">
-                사료 둘러보기
-              </Link>
-            </div>
-          </div>
+          <EmptyState
+            art={<CatCheese className="h-16 w-16" />}
+            title="아직 둘러본 사료가 없어요"
+            actions={[
+              { href: "/c/dog-food/", label: "강아지 사료 보기" },
+              { href: "/tools/feeding/", label: "급여량 계산기", primary: false },
+            ]}
+          >
+            상품을 열어 보면 최근 30개까지 여기에 남아요.
+          </EmptyState>
         }
       />
     </>

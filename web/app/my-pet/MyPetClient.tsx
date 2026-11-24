@@ -5,7 +5,6 @@ import { useEffect, useState } from "react";
 import { ALLERGENS, ALLERGEN_LABEL } from "@/lib/allergens";
 import { petStageName } from "@/lib/lifestage";
 import { CONCERN_LABEL, LEVEL_LABEL, dailyKcal, recommend, type Concern, type Pet, type RecRow } from "@/lib/recommend";
-import { sizedImage } from "@/lib/image";
 import { loadCompareIndex } from "@/components/CompareBoard";
 import { CompareToggle } from "@/components/CompareButton";
 import { removePet, savePet, selectPet, useActivePet, usePets } from "@/components/petStore";
@@ -13,6 +12,7 @@ import { PawIcon } from "@/components/Icons";
 import { CatFace, DogFace } from "@/components/CuteIcons";
 import { AccountBox } from "@/components/community/AccountBox";
 import { track } from "@/lib/analytics";
+import { ProductImg } from "@/components/ProductImg";
 
 const SIZE_LABEL = { small: "소형견 (~10kg)", medium: "중형견 (10~25kg)", large: "대형견 (25kg~)" } as const;
 const BODY_LABEL = { thin: "마른 편", ideal: "적당해요", chubby: "통통해요" } as const;
@@ -126,7 +126,7 @@ function PetForm({ initial, onDone, canCancel }: { initial: Pet; onDone: () => v
       </Field>
       <Field label="나이">
         <div className="flex items-center gap-2 text-[15px]">
-          <select value={p.years} onChange={(e) => set("years", +e.target.value)} className="rounded-xl bg-surface-2 px-3 py-2.5">
+          <select value={p.years} onChange={(e) => set("years", +e.target.value)} className="rounded-xl bg-surface-2 py-2.5 pl-3 pr-9">
             {Array.from({ length: 26 }, (_, i) => (
               <option key={i} value={i}>
                 {i}
@@ -134,7 +134,7 @@ function PetForm({ initial, onDone, canCancel }: { initial: Pet; onDone: () => v
             ))}
           </select>
           살
-          <select value={p.months} onChange={(e) => set("months", +e.target.value)} className="rounded-xl bg-surface-2 px-3 py-2.5">
+          <select value={p.months} onChange={(e) => set("months", +e.target.value)} className="rounded-xl bg-surface-2 py-2.5 pl-3 pr-9">
             {Array.from({ length: 12 }, (_, i) => (
               <option key={i} value={i}>
                 {i}
@@ -270,10 +270,7 @@ function Recommendations({ pet }: { pet: Pet }) {
           {fits.slice(0, 10).map((f, i) => (
             <li key={f.id} className="relative flex gap-3.5 py-4">
               <Link href={`/p/${f.id}/`} className="relative w-[96px] shrink-0 self-start overflow-hidden rounded-2xl bg-surface-2">
-                {f.row.image && (
-                  // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                  <img src={sizedImage(f.row.image, "sm")} alt="" className="aspect-square w-full object-contain mix-blend-multiply dark:mix-blend-normal" />
-                )}
+                <ProductImg src={f.row.image} size="sm" className="aspect-square w-full mix-blend-multiply dark:mix-blend-normal" />
                 <span className="absolute left-0 top-0 rounded-br-2xl bg-brand px-2 py-0.5 text-xs font-black text-white">{i + 1}</span>
               </Link>
               <div className="min-w-0 flex-1">
@@ -368,7 +365,7 @@ export function MyPetClient() {
           <>
             <div className="mt-4 rounded-3xl bg-lilac-soft p-5">
               <div className="flex items-start gap-3">
-                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-white text-lilac">
+                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-chip text-lilac">
                   {pet.species === "dog" ? <DogFace className="h-12 w-12" /> : <CatFace className="h-12 w-12" />}
                 </span>
                 <div className="min-w-0 flex-1">
@@ -379,21 +376,21 @@ export function MyPetClient() {
                       .join(" · ")}
                   </p>
                 </div>
-                <button onClick={() => setEditing(pet)} className="rounded-full bg-white px-3 py-1.5 text-xs font-bold">
+                <button onClick={() => setEditing(pet)} className="rounded-full bg-chip px-3 py-1.5 text-xs font-bold">
                   수정
                 </button>
               </div>
               <div className="mt-3 flex flex-wrap gap-1.5 text-xs font-bold">
-                <span className="rounded-full bg-white px-2.5 py-1 text-lilac">{stageOf(pet)}</span>
-                <span className="rounded-full bg-white px-2.5 py-1">{BODY_LABEL[pet.body]}</span>
-                <span className="rounded-full bg-white px-2.5 py-1">활동량 {ACT_LABEL[pet.activity]}</span>
+                <span className="rounded-full bg-chip px-2.5 py-1 text-lilac">{stageOf(pet)}</span>
+                <span className="rounded-full bg-chip px-2.5 py-1">{BODY_LABEL[pet.body]}</span>
+                <span className="rounded-full bg-chip px-2.5 py-1">활동량 {ACT_LABEL[pet.activity]}</span>
                 {pet.avoid.map((a) => (
-                  <span key={a} className="rounded-full bg-white px-2.5 py-1 text-low line-through">
+                  <span key={a} className="rounded-full bg-chip px-2.5 py-1 text-low line-through">
                     {ALLERGEN_LABEL[a]}
                   </span>
                 ))}
                 {pet.concerns.map((c) => (
-                  <span key={c} className="rounded-full bg-white px-2.5 py-1 text-mint">
+                  <span key={c} className="rounded-full bg-chip px-2.5 py-1 text-mint">
                     {CONCERN_LABEL[c]}
                   </span>
                 ))}

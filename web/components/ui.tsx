@@ -60,3 +60,40 @@ export function PanelSection({ title, sub, children }: { title: string; sub?: st
     </section>
   );
 }
+
+/**
+ * 비어 있을 때 화면: 귀여운 그림 + 한 줄 설명 + 다음에 할 일 버튼.
+ * 그림은 /public/pets 의 동물 그림을 쓴다.
+ */
+export function EmptyState({
+  art,
+  title,
+  children,
+  actions,
+}: {
+  art: React.ReactNode;
+  title: string;
+  children?: React.ReactNode;
+  actions?: { href: string; label: string; primary?: boolean }[];
+}) {
+  return (
+    <div className="flex flex-col items-center rounded-3xl bg-surface-2 px-6 py-8 text-center">
+      <span className="flex h-24 w-24 items-center justify-center rounded-full bg-chip">{art}</span>
+      <p className="mt-4 text-[17px] font-extrabold">{title}</p>
+      {children && <p className="mt-1 text-[14px] leading-relaxed text-muted">{children}</p>}
+      {actions && (
+        <div className="mt-5 flex flex-wrap justify-center gap-2">
+          {actions.map((a) => (
+            <Link
+              key={a.href}
+              href={a.href}
+              className={`rounded-full px-4 py-2.5 text-sm font-extrabold ${a.primary !== false ? "bg-brand text-white" : "bg-chip text-ink ring-1 ring-line"}`}
+            >
+              {a.label}
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

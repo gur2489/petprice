@@ -11,7 +11,7 @@ const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%
  * 세로 목록 한 줄: 왼쪽 사진, 오른쪽 브랜드·이름·성분 세 칸.
  * 찜·비교담기 버튼은 링크 바깥에 둔다 (링크 안에 버튼을 넣으면 HTML 규칙 위반이고 보조기기가 헷갈린다).
  */
-export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
+export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; highlight?: string | null }) {
   const dm = p.ing?.dryMatter;
   const href = `/p/${p.id}/`;
   return (
@@ -22,6 +22,7 @@ export function ProductRow({ p, rank }: { p: Product; rank?: number }) {
       </Link>
       <div className="min-w-0 flex-1">
         <Link href={href} className="group block pr-8">
+          {highlight && <p className="mb-1 inline-block rounded-md bg-brand-soft px-1.5 py-0.5 text-[11px] font-extrabold text-brand">{highlight}</p>}
           <p className="text-[13px] font-extrabold">{p.brand ?? "브랜드 미상"}</p>
           <p className="mt-0.5 line-clamp-2 text-[14px] leading-snug text-ink/80 group-hover:underline">{p.name}</p>
         </Link>

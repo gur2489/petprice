@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { CompareToggle } from "@/components/CompareButton";
+import { matchTerm } from "@/lib/hangul";
+import { ProductImg } from "@/components/ProductImg";
 
 type Row = [
   id: string,
@@ -16,7 +18,10 @@ type Row = [
   price: number | null,
 ];
 
-export function SearchClient({ suggestions }: { suggestions: string[] }) {
+type Link2 = { label: string; href: string };
+type BrandLink = { name: string; href: string; count: number };
+
+export function SearchClient({ suggestions, brands, shortcuts }: { suggestions: string[]; brands: BrandLink[]; shortcuts: Link2[] }) {
   const [rows, setRows] = useState<Row[] | null>(null);
   const [q, setQ] = useState("");
 
@@ -37,12 +42,17 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
     if (!rows || !terms.length) return [];
     return rows
       .filter((r) => {
-        const hay = `${r[1]} ${r[2]} ${r[3]}`.toLowerCase();
-        return terms.every((t) => hay.includes(t));
+        const hay = `${r[1]} ${r[2]} ${r[3]}`;
+        return terms.every((t) => matchTerm(hay, t));
       })
       .sort((a, b) => b[6] - a[6])
       .slice(0, 100);
   }, [rows, q]);
+
+  // 자동완성: 브랜드 페이지와 조건별 순위 바로가기 (띄어쓰기 무시, 초성 검색)
+  const query = q.trim();
+  const brandHits = query ? brands.filter((b) => matchTerm(b.name, query)).slice(0, 4) : [];
+  const shortcutHits = query ? shortcuts.filter((s) => query.split(/\s+/).every((t) => matchTerm(s.label, t))).slice(0, 4) : [];
 
   return (
     <div className="space-y-4">
@@ -51,7 +61,7 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
           autoFocus
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="브랜드나 상품명 (예: 로얄캐닌 미니, 관절, 연어)"
+          placeholder="브랜드·상품명·초성 (예: 로얄캐닌, ㄹㅇㅋㄴ, 연어)"
           className="w-full rounded-full bg-surface-2 py-3 pl-5 pr-12 outline-none focus:ring-2 focus:ring-brand"
         />
         {q && (
@@ -60,6 +70,33 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
           </button>
         )}
       </div>
+
+      {(brandHits.length > 0 || shortcutHits.length > 0) && (
+        <ul className="overflow-hidden rounded-2xl ring-1 ring-line" aria-label="바로가기">
+          {brandHits.map((b) => (
+            <li key={b.href}>
+              <Link href={b.href} className="flex items-center gap-3 px-4 py-3 hover:bg-surface-2">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-sm font-black text-brand">{b.name.slice(0, 1)}</span>
+                <span className="min-w-0 flex-1 text-[15px]">
+                  <b>{b.name}</b> <span className="text-[13px] text-muted">브랜드 · {b.count}개</span>
+                </span>
+                <span className="text-muted" aria-hidden>›</span>
+              </Link>
+            </li>
+          ))}
+          {shortcutHits.map((s) => (
+            <li key={s.href} className="border-t border-line first:border-0">
+              <Link href={s.href} className="flex items-center gap-3 px-4 py-3 hover:bg-surface-2">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-mint-soft text-mint" aria-hidden>
+                  ★
+                </span>
+                <span className="min-w-0 flex-1 text-[15px] font-bold">{s.label}</span>
+                <span className="text-muted" aria-hidden>›</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
 
       {!q.trim() && (
         <div>
@@ -100,11 +137,8 @@ export function SearchClient({ suggestions }: { suggestions: string[] }) {
         {results.map((r) => (
           <li key={r[0]} className="relative">
             <Link href={`/p/${r[0]}/`} className={`flex items-center gap-3 py-3 ${r[6] ? "pr-20" : ""}`}>
-              <div className="h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line">
-                {r[7] && (
-                  // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                  <img src={r[7]} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
-                )}
+              <div className="h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-line dark:ring-0">
+                <ProductImg src={r[7]} size="sm" className="h-full w-full" />
               </div>
               <div className="min-w-0 flex-1">
                 <div className="text-xs text-muted">

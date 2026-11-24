@@ -8,6 +8,7 @@ import { caPRatio, parseVs, shortName, vsPairs, vsSlug } from "@/lib/similar";
 import { Thumb } from "@/components/Thumb";
 import { NumBadge } from "@/components/NumBadge";
 import { AddBothButton } from "@/components/AddBothButton";
+import { ShareButtons } from "@/components/KakaoShare";
 
 // 주소: /vs/ (비교 모음), /vs/아이디A-vs-아이디B/ (두 사료 비교)
 export const dynamicParams = false;
@@ -30,6 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${label(a)} vs ${label(b)} 성분 비교`,
     description: `${label(a)}와(과) ${label(b)}의 단백질·지방·탄수화물(수분 제외), 칼로리, 주의 원료를 나란히 비교했어요.`,
     alternates: { canonical: `/vs/${slug}/` },
+    openGraph: { images: [{ url: `/og/vs/${slug}.png`, width: 1200, height: 630 }] },
   };
 }
 
@@ -212,6 +214,13 @@ export default async function VsPage({ params }: Props) {
             </a>
           ))}
         </div>
+        <ShareButtons
+          kind="vs"
+          path={`/vs/${vsSlug(a, b)}/`}
+          image={`/og/vs/${vsSlug(a, b)}.png`}
+          title={`${label(a)} vs ${label(b)}`}
+          description="수분을 뺀 단백질·지방·탄수화물을 나란히 비교했어요"
+        />
       </div>
 
       {others.length > 0 && (

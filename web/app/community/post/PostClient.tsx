@@ -5,9 +5,9 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { api, COMMUNITY_ON, timeAgo, useMe, type Board } from "@/lib/community";
 import { loadCompareIndex, type CompareRow } from "@/components/CompareBoard";
-import { sizedImage } from "@/lib/image";
 import { LoginNeeded, ReportButton } from "@/components/community/Bits";
 import { BoardChip, Soon } from "../CommunityClient";
+import { ProductImg } from "@/components/ProductImg";
 
 type Post = { id: number; board: Board; title: string; body: string; product_id: string | null; comment_count: number; hidden: number; created_at: string; updated_at: string; nickname: string; mine: boolean };
 type Comment = { id: number; body: string; hidden: number; created_at: string; nickname: string; mine: boolean };
@@ -80,10 +80,7 @@ export function PostClient() {
         {product && post.product_id && (
           <Link href={`/p/${post.product_id}/`} className="mt-4 flex items-center gap-3 rounded-2xl bg-surface-2 p-3">
             <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl">
-              {product.image && (
-                // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 원본 썸네일을 그대로 쓴다
-                <img src={sizedImage(product.image, "xs")} alt="" className="h-full w-full object-contain mix-blend-multiply dark:mix-blend-normal" />
-              )}
+              <ProductImg src={product.image} size="xs" className="h-full w-full mix-blend-multiply dark:mix-blend-normal" />
             </div>
             <div className="min-w-0">
               <p className="text-xs font-bold text-muted">이 글의 사료</p>

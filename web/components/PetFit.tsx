@@ -21,7 +21,7 @@ export function PetFit({ id }: { id: string }) {
   if (!pet) {
     return (
       <Link href="/my-pet/" className="flex items-center gap-3 rounded-2xl bg-lilac-soft px-4 py-3.5">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-lilac">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-chip text-lilac">
           <PawIcon className="h-6 w-6" />
         </span>
         <span className="min-w-0 flex-1">

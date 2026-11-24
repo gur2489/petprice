@@ -10,10 +10,11 @@ import { Band, Em, Section } from "@/components/ui";
 import { Carousel, SpeciesMenu, TabbedList, type MenuItem } from "@/components/HomeWidgets";
 import { categoryHref } from "@/components/CategoryList";
 import { PetPick } from "@/components/PetPick";
+import { InstallHint } from "@/components/InstallHint";
 import { NumBadge } from "@/components/NumBadge";
 import { shortName, vsPairs, vsSlug } from "@/lib/similar";
 import { BellIcon, DropIcon, TrophyIcon } from "@/components/Icons";
-import { Capsule, CatCheese, CatFace, DogFace, DogSamoyed, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Trophy } from "@/components/CuteIcons";
+import { Capsule, CatCheese, CatFace, DogFace, DogSamoyed, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Scale } from "@/components/CuteIcons";
 
 export const metadata: Metadata = { alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/rss.xml", title: "멍냥밥" }] } } };
 
@@ -38,11 +39,12 @@ function menuFor(species: "dog" | "cat"): MenuItem[] {
   return [
     { href: `/c/${food}/`, label: "사료", sub: soon(food), icon: <KibbleBowl className={ico} />, tone: "bg-brand-soft" },
     { href: `/c/${supp}/`, label: "영양제", sub: soon(supp), icon: <Capsule className={ico} />, tone: "bg-butter-soft" },
-    { href: categoryHref(food, "protein"), label: "고단백", icon: <Meat className={ico} />, tone: "bg-brand-soft" },
-    { href: categoryHref(food, "low-fat"), label: "저지방", icon: <Feather className={ico} />, tone: "bg-sky-soft" },
-    { href: categoryHref(food, "low-carb"), label: "저탄수", icon: <GrainDown className={ico} />, tone: "bg-lilac-soft" },
-    { href: categoryHref(food, "grain-free"), label: "그레인프리", icon: <Leaves className={ico} />, tone: "bg-mint-soft" },
-    { href: "/ranking/", label: "랭킹", icon: <Trophy className={ico} />, tone: "bg-butter-soft" },
+    // 성분 조건은 설명이 있는 조건별 순위 페이지로
+    { href: `/best/${species}-high-protein/`, label: "고단백", icon: <Meat className={ico} />, tone: "bg-brand-soft" },
+    { href: `/best/${species}-low-fat/`, label: "저지방", icon: <Feather className={ico} />, tone: "bg-sky-soft" },
+    { href: `/best/${species}-low-carb/`, label: "저탄수", icon: <GrainDown className={ico} />, tone: "bg-lilac-soft" },
+    { href: `/best/${species}-grain-free/`, label: "그레인프리", icon: <Leaves className={ico} />, tone: "bg-mint-soft" },
+    { href: "/tools/feeding/", label: "급여량 계산", icon: <Scale className={ico} />, tone: "bg-lilac-soft" },
     { href: "/guide/", label: "가이드", icon: <OpenBook className={ico} />, tone: "bg-mint-soft" },
   ];
 }
@@ -50,7 +52,7 @@ function menuFor(species: "dog" | "cat"): MenuItem[] {
 function EmptySpecies({ name, icon }: { name: string; icon: React.ReactNode }) {
   return (
     <div className="mt-4 flex items-center gap-4 rounded-3xl bg-lilac-soft p-5">
-      <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white">{icon}</span>
+      <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-chip">{icon}</span>
       <div>
         <p className="font-extrabold">{name} 사료를 준비하고 있어요</p>
         <p className="mt-0.5 text-[13px] leading-relaxed text-muted">쿠팡 상품이 연결되면 성분 비교와 랭킹이 바로 채워져요.</p>
@@ -155,7 +157,7 @@ export default function Home() {
       art={
         <div className="flex items-end gap-3 pb-2" aria-hidden>
           {[
-            ["9%", 18, "bg-white text-muted"],
+            ["9%", 18, "bg-chip text-muted"],
             ["40.9%", 82, "bg-lilac text-white"],
           ].map(([v, h, c]) => (
             <div key={v as string} className="flex flex-col items-center gap-1">
@@ -217,8 +219,9 @@ export default function Home() {
       </div>
 
       {/* 마이펫 맞춤 추천 */}
-      <div className="px-5 pt-7">
+      <div className="space-y-3 px-5 pt-7">
         <PetPick />
+        <InstallHint />
       </div>
 
       {/* 가이드 바로가기 */}
@@ -336,7 +339,7 @@ export default function Home() {
 
         {/* 띠 배너 */}
         <Link href="/guide/dry-matter/" className="flex items-center gap-4 rounded-3xl bg-mint-soft px-5 py-4">
-          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-mint">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-chip text-mint">
             <DropIcon className="h-7 w-7" />
           </span>
           <div className="min-w-0 flex-1">
@@ -362,7 +365,7 @@ export default function Home() {
 
         {!hasAnyPrice() && (
           <div className="flex items-center gap-4 rounded-3xl bg-butter-soft px-5 py-4">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-butter">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-chip text-butter">
               <BellIcon className="h-7 w-7" />
             </span>
             <div>

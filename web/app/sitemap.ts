@@ -3,6 +3,8 @@ import { CATEGORIES, PAGE_SIZE, getCategoryProducts, getProducts, type CategoryK
 import { SITE_URL } from "@/lib/format";
 import { GUIDES } from "@/lib/guides";
 import { vsPairs, vsSlug } from "@/lib/similar";
+import { COLLECTIONS, MIN_INDEXABLE, collectionItems } from "@/lib/collections";
+import { getBrands } from "@/lib/brands";
 
 export const dynamic = "force-static";
 
@@ -17,6 +19,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/terms/` },
     { url: `${SITE_URL}/privacy/` },
     { url: `${SITE_URL}/vs/` },
+    { url: `${SITE_URL}/tools/feeding/` },
+    { url: `${SITE_URL}/best/` },
+    // 상품이 충분한 순위·브랜드만 (빈약한 페이지는 검색에 내보내지 않는다)
+    ...COLLECTIONS.filter((c) => collectionItems(c).length >= MIN_INDEXABLE).map((c) => ({ url: `${SITE_URL}/best/${c.slug}/` })),
+    { url: `${SITE_URL}/brand/` },
+    ...getBrands()
+      .filter((b) => b.products.length >= 2)
+      .map((b) => ({ url: `${SITE_URL}/brand/${b.slug}/` })),
     ...vsPairs().map(([a, b]) => ({ url: `${SITE_URL}/vs/${vsSlug(a, b)}/` })),
   ];
   for (const key of Object.keys(CATEGORIES) as CategoryKey[]) {

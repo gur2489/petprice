@@ -5,6 +5,8 @@ import { useCallback, useEffect, useState } from "react";
 import { api, BOARD_LABEL, COMMUNITY_ON, timeAgo, useMe, type Board } from "@/lib/community";
 import { loadCompareIndex, type CompareRow } from "@/components/CompareBoard";
 import { KakaoButton } from "@/components/community/Bits";
+import { EmptyState } from "@/components/ui";
+import { DogFace } from "@/components/CuteIcons";
 
 type Item = { id: number; board: Board; title: string; excerpt: string; product_id: string | null; comment_count: number; created_at: string; nickname: string };
 
@@ -97,8 +99,14 @@ export function CommunityClient() {
       {error && <p className="mt-6 text-center text-sm text-muted">{error}</p>}
       {items === null && !error && <p className="py-12 text-center text-sm text-muted">불러오는 중…</p>}
       {items?.length === 0 && (
-        <div className="mt-6 rounded-2xl bg-surface-2 p-8 text-center text-sm text-muted">
-          아직 글이 없어요. 첫 글을 남겨 주세요!
+        <div className="mt-6">
+          <EmptyState
+            art={<DogFace className="h-16 w-16" />}
+            title="아직 글이 없어요"
+            actions={me ? [{ href: `/community/write/${board !== "all" ? `?board=${board}` : ""}`, label: "✎ 첫 글 쓰기" }] : undefined}
+          >
+            사료 고민, 질문, 우리 아이 자랑 무엇이든 좋아요. 첫 글을 남겨 주세요!
+          </EmptyState>
         </div>
       )}
 

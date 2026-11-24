@@ -22,7 +22,7 @@ const TABS = [
 export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
   const path = usePathname() ?? "/";
   return (
-    <header className="sticky top-0 z-20 border-b border-line bg-bg/95 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-line bg-bg">
       <div className="flex h-14 items-center gap-1 px-5">
         <Link href="/" aria-label="멍냥밥 홈">
           <Logo />

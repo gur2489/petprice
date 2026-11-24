@@ -75,7 +75,7 @@ export function CompareToggle({ id, size = "sm", className = "" }: { id: string;
           onClick={toggle}
           aria-pressed={added}
           aria-label={added ? "비교에서 빼기" : "비교함에 담기"}
-          className={`flex h-8 items-center gap-1 rounded-full pl-2.5 pr-3 text-[13px] font-extrabold shadow-[0_2px_8px_rgba(0,0,0,0.14)] ${added ? "bg-brand text-white" : "bg-white text-ink ring-1 ring-black/5"}`}
+          className={`flex h-8 items-center gap-1 rounded-full pl-2.5 pr-3 text-[13px] font-extrabold shadow-[0_2px_8px_rgba(0,0,0,0.14)] ${added ? "bg-brand text-white" : "bg-chip text-ink ring-1 ring-black/5 dark:ring-white/10"}`}
         >
           {added ? (
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden>

@@ -27,6 +27,15 @@ export default function RankingPage() {
       <div>
         <h1 className="text-[26px] font-black tracking-tight">성분 랭킹</h1>
         <p className="text-sm text-muted">사료끼리 같은 기준으로 비교하려고 모든 순위는 수분을 뺀 함량으로 매겨요.</p>
+        <Link href="/best/" className="mt-3 flex items-center gap-3 rounded-2xl bg-butter-soft px-4 py-3">
+          <span className="min-w-0 flex-1 text-[14px]">
+            <b className="block">조건별 순위</b>
+            <span className="text-muted">닭 없는 사료, 시니어, 관절 성분까지 골라 보기</span>
+          </span>
+          <span className="text-muted" aria-hidden>
+            ›
+          </span>
+        </Link>
         {cats.length > 1 && (
           <div className="mt-3 flex flex-wrap gap-2">
             {cats.map((k) => (
