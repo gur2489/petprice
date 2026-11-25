@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* 화사한 파스텔 + 주황 브랜드. 앱 화면은 흰 바탕, PC 바깥은 크림 바탕에 사료알 무늬. */
+/* 화사한 파스텔 + 주황 브랜드. 앱 화면은 흰 바탕, PC 바깥은 크림 바탕에 말랑 물결 장식. */
 :root {
   --page: #fff3ec;
   --bg: #ffffff;
@@ -37,6 +37,23 @@
   --chip: #ffffff;
   /* 비교함 바: 어느 모드에서나 어두운 바 + 흰 글자 */
   --dock: #22201e;
+  /* PC 배경 장식 (PageDecor) */
+  --deco-bg: #fff6ee;
+  --deco-peach: #ffe3d4;
+  --deco-lilac: #ece6ff;
+  --deco-mint: #dcf3ec;
+  --deco-hill-1: #d9ccff;
+  --deco-hill-2: #ffc2c9;
+  --deco-hill-3: #ff9b7a;
+  --deco-heart: #ff6b9a;
+  --deco-yellow: #ffc93c;
+  --deco-orange: #ff8a5c;
+  --deco-blue: #5b9df0;
+  --deco-pink: #ff8fab;
+  --deco-lilac-ink: #a48ef0;
+  --deco-mint-ink: #12a594;
+  --deco-bone: #ffffff;
+  --deco-bone-shadow: #f2d6c6;
   color-scheme: light dark;
 }
 
@@ -44,6 +61,16 @@
   :root {
     --chip: #2f2b27;
     --dock: #3a352f;
+    --deco-bg: var(--page);
+    --deco-peach: #2c1f18;
+    --deco-lilac: #221d31;
+    --deco-mint: #142821;
+    --deco-hill-1: #2a2442;
+    --deco-hill-2: #42232f;
+    --deco-hill-3: #6e3424;
+    --deco-heart: #e8628c;
+    --deco-bone: #e9e1d8;
+    --deco-bone-shadow: #3a2c24;
     --page: #1a1512;
     --bg: #161412;
     --surface: #1e1b18;
@@ -115,18 +142,12 @@
 }
 
 body {
-  /* PC에서 앱 화면 바깥: 크림 바탕 + 옅은 사료알·발자국 무늬 (180px 반복) */
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23ff6b3d' opacity='.10'%3E%3Cellipse cx='30' cy='34' rx='11' ry='8' transform='rotate(-20 30 34)'/%3E%3Cellipse cx='118' cy='22' rx='9' ry='7' transform='rotate(25 118 22)'/%3E%3Cellipse cx='150' cy='120' rx='11' ry='8' transform='rotate(10 150 120)'/%3E%3Cellipse cx='62' cy='150' rx='9' ry='7' transform='rotate(-35 62 150)'/%3E%3C/g%3E%3Cg fill='%2312a594' opacity='.10' transform='translate(84 76)'%3E%3Cellipse cx='0' cy='8' rx='9' ry='7.5'/%3E%3Ccircle cx='-11' cy='-4' r='4'/%3E%3Ccircle cx='-4' cy='-10' r='4'/%3E%3Ccircle cx='4' cy='-10' r='4'/%3E%3Ccircle cx='11' cy='-4' r='4'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 180px 180px repeat fixed, #fff8f0;
+  /* PC에서 앱 화면 바깥: 크림 바탕 (장식 그림은 components/PageDecor.tsx) */
+  background: var(--deco-bg);
   color: var(--text);
   font-family: var(--font-sans);
   word-break: keep-all;
   -webkit-font-smoothing: antialiased;
-}
-
-@media (prefers-color-scheme: dark) {
-  body {
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23ff7a4d' opacity='.09'%3E%3Cellipse cx='30' cy='34' rx='11' ry='8' transform='rotate(-20 30 34)'/%3E%3Cellipse cx='118' cy='22' rx='9' ry='7' transform='rotate(25 118 22)'/%3E%3Cellipse cx='150' cy='120' rx='11' ry='8' transform='rotate(10 150 120)'/%3E%3Cellipse cx='62' cy='150' rx='9' ry='7' transform='rotate(-35 62 150)'/%3E%3C/g%3E%3Cg fill='%2334c7b4' opacity='.09' transform='translate(84 76)'%3E%3Cellipse cx='0' cy='8' rx='9' ry='7.5'/%3E%3Ccircle cx='-11' cy='-4' r='4'/%3E%3Ccircle cx='-4' cy='-10' r='4'/%3E%3Ccircle cx='4' cy='-10' r='4'/%3E%3Ccircle cx='11' cy='-4' r='4'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 180px 180px repeat fixed, var(--page);
-  }
 }
 
 /* 휴대폰에서는 앱 화면만 보인다 */

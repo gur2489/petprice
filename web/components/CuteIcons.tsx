@@ -4,6 +4,7 @@ const svg = (className = "h-11 w-11") => ({ className, viewBox: "0 0 48 48", "ar
 
 // 반려동물 그림: 이라스토야(いらすとや, https://www.irasutoya.com/) 일러스트.
 // 상업 이용은 사이트 전체에서 20장까지 무료라서, public/pets/ 에 넣는 장 수를 20장 안쪽으로 유지한다.
+// 현재 6장: 이 파일의 4장 + PC 배경 장식(PageDecor.tsx)의 닥스훈트·검은 고양이 2장.
 const petImg = (src: string, className = "h-11 w-11") => (
   // eslint-disable-next-line @next/next/no-img-element -- 정적 사이트라 작은 그림을 그대로 쓴다
   <img src={src} alt="" aria-hidden className={`${className} object-contain`} draggable={false} />
@@ -47,14 +48,25 @@ export const Capsule = ({ className }: P) => (
   </svg>
 );
 
-/** 고단백: 고기(닭다리) */
+/** 고단백: 고기(닭다리). 연한 타일 위에서도 뼈가 보이도록 뼈에 갈색 테두리를 두른다 */
 export const Meat = ({ className }: P) => (
   <svg {...svg(className)}>
-    <path d="M29 26.5 37.5 35" stroke="#f3e8dc" strokeWidth="5" strokeLinecap="round" />
-    <circle cx="38.5" cy="33.2" r="3.2" fill="#f3e8dc" />
-    <circle cx="35.6" cy="37.4" r="3.2" fill="#f3e8dc" />
-    <path d="M10.5 22.5C9 14.6 15.4 8 23.2 9.3c7.9 1.3 11.4 10.9 6.3 17-4.7 5.6-14.8 5.4-19-3.8Z" fill="#e8623a" />
-    <path d="M14.5 17.5c1.2-3 4.2-4.7 7.4-4.3" stroke="#ffb08f" strokeWidth="2.4" strokeLinecap="round" fill="none" />
+    {/* 뼈: 테두리(갈색)를 먼저 굵게 그리고 그 위에 흰 뼈 */}
+    <g fill="#b98a62">
+      <path d="M25 25 37 37" stroke="#b98a62" strokeWidth="7.6" strokeLinecap="round" />
+      <circle cx="39.6" cy="35" r="4.6" />
+      <circle cx="35" cy="39.6" r="4.6" />
+    </g>
+    <g fill="#fff">
+      <path d="M25 25 37 37" stroke="#fff" strokeWidth="4.4" strokeLinecap="round" />
+      <circle cx="39.6" cy="35" r="3" />
+      <circle cx="35" cy="39.6" r="3" />
+    </g>
+    {/* 살: 노릇한 튀김색 + 아래쪽 그늘 + 윗쪽 반짝임 */}
+    <path d="M8.6 21.6C7.2 12.6 14.6 5.6 23.4 7.4c8.6 1.8 12.2 12.2 6.4 18.6-5.6 6.2-17.2 5.8-21.2-4.4Z" fill="#e9893b" stroke="#b9612a" strokeWidth="1.6" />
+    <path d="M10.4 24c4.6 5.6 13.6 6 18.6.6" stroke="#c96d2e" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+    <path d="M13.2 16.4c1.2-3.4 4.6-5.4 8.2-4.8" stroke="#ffd29e" strokeWidth="2.4" strokeLinecap="round" fill="none" />
+    <circle cx="25.6" cy="13.6" r="1.3" fill="#ffd29e" />
   </svg>
 );
 

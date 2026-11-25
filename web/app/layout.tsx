@@ -8,6 +8,7 @@ import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
 import { CompareDock } from "@/components/CompareDock";
 import { SidePanel } from "@/components/SidePanel";
+import { PageDecor } from "@/components/PageDecor";
 import { AnalyticsEvents } from "@/components/AnalyticsEvents";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { GA_ID } from "@/lib/analytics";
@@ -55,6 +56,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-screen">
         {/* 펫프렌즈식 구성: PC는 왼쪽 브랜드 패널 + 가운데 앱 화면(최대 600px), 휴대폰은 앱 화면만 */}
+        <PageDecor />
         <div className="mx-auto flex min-h-screen justify-center lg:gap-16">
           <SidePanel />
           <div className="relative flex min-h-screen w-full max-w-[600px] flex-col bg-bg sm:shadow-[0_0_60px_rgba(80,40,20,0.10)]">
