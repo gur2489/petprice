@@ -8,7 +8,8 @@ import { Tags } from "./ProductTags";
 const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%`);
 
 /**
- * 세로 목록 한 줄: 왼쪽 사진, 오른쪽 브랜드·이름·성분 세 칸.
+ * 세로 목록 한 줄. 어느 줄이든 같은 자리에 같은 정보가 오도록 순서를 고정한다:
+ *   브랜드·태그 → 상품명(두 줄 자리) → 가격(+로켓배송) → 성분 세 칸 + 비교 버튼
  * 찜·비교담기 버튼은 링크 바깥에 둔다 (링크 안에 버튼을 넣으면 HTML 규칙 위반이고 보조기기가 헷갈린다).
  */
 export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; highlight?: string | null }) {
@@ -16,58 +17,45 @@ export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; 
   const href = `/p/${p.id}/`;
   return (
     <div className="relative flex gap-3.5 py-4">
-      <Link href={href} tabIndex={-1} aria-hidden className="relative w-[112px] shrink-0 self-start overflow-hidden rounded-2xl">
+      <Link href={href} tabIndex={-1} aria-hidden className="relative w-[104px] shrink-0 self-start overflow-hidden rounded-2xl">
         <Thumb image={p.image} alt="" brand={p.brand} category={p.category} size="sm" />
         {rank && <span className="absolute left-0 top-0 rounded-br-2xl bg-brand px-2 py-0.5 text-[13px] font-black text-white">{rank}위</span>}
       </Link>
-      <div className="min-w-0 flex-1">
-        <Link href={href} className="group block pr-8">
-          {highlight && <p className="mb-1 inline-block rounded-md bg-brand-soft px-1.5 py-0.5 text-[11px] font-extrabold text-brand">{highlight}</p>}
-          <p className="text-[13px] font-extrabold">{p.brand ?? "브랜드 미상"}</p>
-          <p className="mt-0.5 line-clamp-2 text-[14px] leading-snug text-ink/80 group-hover:underline">{p.name}</p>
-        </Link>
-        <div className="mt-1.5">
-          <Tags p={p} />
-        </div>
-        {p.price && (
-          <div className="mt-1.5">
-            <PriceTag price={p.price} />
+      <div className="flex min-w-0 flex-1 flex-col">
+        <Link href={href} className="group block pr-9">
+          <div className="flex min-h-[20px] flex-wrap items-center gap-x-1.5 gap-y-1">
+            <span className="text-[12px] font-extrabold text-muted">{p.brand ?? "브랜드 미상"}</span>
+            {highlight && <span className="rounded-md bg-brand-soft px-1.5 py-0.5 text-[11px] font-extrabold text-brand">{highlight}</span>}
+            <Tags p={p} />
           </div>
-        )}
-        <div className="mt-2">
+          <p className="mt-0.5 line-clamp-2 min-h-[2.6em] text-[14.5px] leading-[1.3] font-semibold group-hover:underline">{p.name}</p>
+          <div className="mt-1.5 min-h-[25px]">
+            {p.price ? <PriceTag price={p.price} size="lg" /> : <p className="pt-0.5 text-[13px] text-muted">쿠팡 가격 확인 중</p>}
+          </div>
+        </Link>
+        <div className="mt-2.5 flex items-stretch gap-1.5">
           {dm?.protein !== undefined ? (
-            <dl className="flex gap-1.5 tabular">
+            <dl className="grid flex-1 grid-cols-3 rounded-xl bg-surface-2 py-1.5 tabular">
               {(
                 [
-                  ["단백질", dm.protein, "bg-brand-soft text-brand"],
-                  ["지방", dm.fat, "bg-surface-2"],
-                  ["탄수", dm.carbs, "bg-surface-2"],
+                  ["단백질", dm.protein],
+                  ["지방", dm.fat],
+                  ["탄수", dm.carbs],
                 ] as const
-              ).map(([label, v, tone]) => (
-                <div key={label} className={`rounded-lg px-2 py-1 text-center ${tone}`}>
-                  <dt className="text-[11px] font-semibold opacity-80">{label}</dt>
-                  <dd className="text-[15px] leading-tight font-black">{r(v)}</dd>
+              ).map(([label, v], i) => (
+                <div key={label} className={`text-center ${i ? "border-l border-line" : ""}`}>
+                  <dt className="text-[11px] font-semibold text-muted">{label}</dt>
+                  <dd className={`text-[15px] leading-tight font-black ${i === 0 ? "text-brand" : ""}`}>{r(v)}</dd>
                 </div>
               ))}
             </dl>
           ) : (
-            <p className="text-xs text-muted">성분표를 정리하고 있어요</p>
+            <p className="flex flex-1 items-center justify-center rounded-xl bg-surface-2 py-2.5 text-xs text-muted">성분표를 정리하고 있어요</p>
           )}
-        </div>
-        {/* 바로 쿠팡으로 가거나 비교함에 담는다 */}
-        <div className="mt-2.5 flex items-center justify-end gap-1.5">
-          <a
-            href={p.link}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            className="flex h-8 items-center rounded-full bg-[#e52528] px-3 text-[13px] font-extrabold text-white"
-          >
-            쿠팡에서 보기
-          </a>
-          {p.ing && <CompareToggle id={p.id} size="icon" className="shrink-0" />}
+          {p.ing && <CompareToggle id={p.id} size="row" />}
         </div>
       </div>
-      <SaveToggle id={p.id} className="absolute -right-1 top-3" />
+      <SaveToggle id={p.id} className="absolute -right-1.5 top-2.5" />
     </div>
   );
 }

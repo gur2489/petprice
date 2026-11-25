@@ -9,7 +9,7 @@ import { CompareToggle, RecordView, SaveToggle } from "@/components/CompareButto
 import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
 import { VerdictCard } from "@/components/Verdict";
-import { PriceTag, priceBadge } from "@/components/PriceTag";
+import { PriceTag, RocketBadge, priceBadge } from "@/components/PriceTag";
 import { getPriceHistory, koDate, MIN_DAYS_FOR_AVG, type PriceSummary } from "@/lib/prices";
 import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
 import { won } from "@/lib/format";
@@ -75,11 +75,14 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
     <PanelSection title="쿠팡 가격" sub={`${koDate(pr.asOf)} 쿠팡 기준이에요. 지금 가격과 다를 수 있어요.`}>
       <div className="flex flex-wrap items-end gap-x-2 gap-y-1 tabular">
         <p className="text-[32px] leading-none font-black tracking-tight">{won(pr.current)}</p>
+        {pr.rocket && <RocketBadge className="mb-1 text-xs" />}
         {badge && <span className="mb-0.5 rounded-md bg-low-bg px-2 py-0.5 text-xs font-bold text-low">{badge}</span>}
       </div>
-      <p className="mt-1.5 text-sm text-muted tabular">
-        {[pr.unit && `${pr.unit.label} ${won(pr.unit.value)}`, pr.rocket && "로켓배송"].filter(Boolean).join(" · ")}
-      </p>
+      {pr.unit && (
+        <p className="mt-1.5 text-sm text-muted tabular">
+          {pr.unit.label} {won(pr.unit.value)}
+        </p>
+      )}
       {pr.verdict !== "collecting" ? (
         <div className="mt-4">
           <VerdictCard verdict={pr.verdict} note={verdictNote(pr)} />
