@@ -1,0 +1,12 @@
+{
+"_설명": "쿠팡 파트너스 API로 매일 기록한 가격 (tools/collect_prices.py가 자동으로 씀). products[상품 id] = {h: [[날짜, 가격]] 가격이 바뀐 날만, seen: 마지막 확인 날짜, rocket: 로켓배송}",
+"updatedAt": "2026-11-25T17:40+09:00",
+"products": {
+  "iPh0zD3p7c": {"h":[["2026-11-25",26000]],"seen":"2026-11-25","rocket":false},
+  "iPh1uSaytg": {"h":[["2026-11-25",12710]],"seen":"2026-11-25","rocket":false},
+  "iPh3BQFQ9k": {"h":[["2026-11-25",38500]],"seen":"2026-11-25","rocket":false},
+  "iPhXwAjecC": {"h":[["2026-11-25",82190]],"seen":"2026-11-25","rocket":false},
+  "iPhYGwftsG": {"h":[["2026-11-25",36450]],"seen":"2026-11-25","rocket":false},
+  "iPhZGkBgCy": {"h":[["2026-11-25",33000]],"seen":"2026-11-25","rocket":false}
+}
+}
