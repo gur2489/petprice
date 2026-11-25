@@ -67,7 +67,7 @@ export function CompareToggle({ id, size = "sm", className = "" }: { id: string;
     noticeListeners.forEach((l) => l());
   };
 
-  // 목록 한 줄의 성분 세 칸 옆에 붙는 같은 높이의 작은 버튼 (아이콘 위, 글자 아래)
+  // 목록 한 줄의 성분 칸 옆에 붙는 같은 높이의 작은 버튼
   if (size === "row") {
     return (
       <button
@@ -75,10 +75,10 @@ export function CompareToggle({ id, size = "sm", className = "" }: { id: string;
         onClick={toggle}
         aria-pressed={added}
         aria-label={added ? "비교에서 빼기" : "비교함에 담기"}
-        className={`flex w-[52px] shrink-0 flex-col items-center justify-center gap-0.5 rounded-xl text-[11px] font-extrabold ${added ? "bg-brand text-white" : "bg-surface-2 text-ink hover:bg-chip"} ${className}`}
+        className={`flex shrink-0 items-center justify-center gap-1 rounded-xl px-3 text-[12px] font-extrabold ${added ? "bg-brand text-white" : "bg-surface-2 text-ink hover:bg-chip"} ${className}`}
       >
         {added ? (
-          <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+          <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
             <path d="m5 12.5 4.5 4.5L19 7.5" />
           </svg>
         ) : (
