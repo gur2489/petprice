@@ -6,7 +6,6 @@
 //
 // action: hide(숨김) show(되살림) block(사이트에서 빼고 다시 등록 안 함) rename(이름) grams(총 중량 g)
 //         coupangUrl(쿠팡 상품 주소로 다시 연결) note(관리자 메모)
-//         nutrition(관리자가 쿠팡 상세 성분표 이미지를 보고 확인한 성분: {"nutrition":{...},"ingredients":"…","imageUrl":"…"})
 import { fail, isAdmin, json, readBody, type Ctx, type Env } from "../../../server/core";
 
 const SQL = `
@@ -18,34 +17,7 @@ CREATE TABLE IF NOT EXISTS admin_edits (
   user_id    INTEGER NOT NULL,
   created_at TEXT    NOT NULL DEFAULT (datetime('now'))
 )`;
-const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note", "nutrition"]);
-const NUTRIENTS = ["protein", "fat", "fiber", "ash", "moisture", "calcium", "phosphorus"];
-
-/** 확인한 성분 값 검사: 숫자 범위, 단백질·지방 필수, 주요 성분 합 100% 이하 */
-function checkNutrition(raw: string | null): string | { value: string } {
-  let d: { nutrition?: Record<string, unknown>; ingredients?: unknown; imageUrl?: unknown };
-  try {
-    d = JSON.parse(raw ?? "");
-  } catch {
-    return "성분 값을 읽지 못했어요";
-  }
-  const n: Record<string, number> = {};
-  for (const k of NUTRIENTS) {
-    const v = d.nutrition?.[k];
-    if (v === undefined || v === null || v === "") continue;
-    const x = Number(v);
-    if (!(x >= 0 && x < 100)) return `${k} 값이 이상해요`;
-    n[k] = x;
-  }
-  if (n.protein === undefined || n.fat === undefined) return "단백질과 지방은 꼭 넣어 주세요";
-  const sum = ["protein", "fat", "fiber", "ash", "moisture"].reduce((a, k) => a + (n[k] ?? 0), 0);
-  if (sum > 100) return `주요 성분 합이 100%를 넘어요 (${sum.toFixed(1)}%)`;
-  const url = String(d.imageUrl ?? "");
-  if (!/^https:\/\/[^/]*coupangcdn\.com\//.test(url)) return "성분표 이미지 주소가 없어요";
-  const ing = typeof d.ingredients === "string" ? d.ingredients.trim().slice(0, 1500) : "";
-  return { value: JSON.stringify({ nutrition: n, ingredients: ing || null, imageUrl: url }) };
-}
-
+const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note"]);
 const ready = (env: Env) => env.DB.prepare(SQL).run();
 
 export async function onRequestGet({ env }: Ctx): Promise<Response> {
@@ -75,11 +47,6 @@ export async function onRequestPost({ env, request, data }: Ctx): Promise<Respon
   if (action === "coupangUrl" && !/^https:\/\/(www\.)?coupang\.com\/vp\/products\/\d+(\?[^\s]*)?$/.test(value ?? ""))
     return fail("쿠팡 상품 주소(https://www.coupang.com/vp/products/…)를 넣어 주세요");
   if (action === "note") value = (value ?? "").slice(0, 300);
-  if (action === "nutrition") {
-    const r = checkNutrition(value);
-    if (typeof r === "string") return fail(r);
-    value = r.value;
-  }
   await ready(env);
   await env.DB.prepare("INSERT INTO admin_edits (product_id, action, value, user_id) VALUES (?, ?, ?, ?)").bind(pid, action, value, data.user!.id).run();
   return json({ ok: true });
