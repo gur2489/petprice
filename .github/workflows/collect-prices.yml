@@ -30,6 +30,14 @@ jobs:
         with:
           python-version: "3.12"
 
+      # 관리자 페이지에서 저장한 상품 수정(숨김·되살림·제외·이름·용량·쿠팡 주소·메모)을 먼저 반영한다
+      - name: 관리자 수정 반영
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python tools/pull_admin.py
+
       - name: 쿠팡 가격 수집
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}

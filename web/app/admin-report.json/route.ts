@@ -1,0 +1,77 @@
+import { CATEGORIES, getInactiveProducts, getProducts, type Product } from "@/lib/data";
+import { getPriceHistory, lastCollected } from "@/lib/prices";
+import fs from "node:fs";
+import path from "node:path";
+
+/** 매일 작업이 관리자 수정 요청을 몇 번까지 반영했는지 (data/admin-applied.json) */
+function appliedLastId(): number {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "..", "data", "admin-applied.json"), "utf-8")).lastId ?? 0;
+  } catch {
+    return 0;
+  }
+}
+
+export const dynamic = "force-static";
+
+// 관리자 페이지용 보고서 (빌드할 때 만든다). 개인 정보는 없다 (상품·수집 상태뿐).
+// - issues: 오늘 확인이 필요한 특이사항
+// - products: 상품 관리 화면 목록 (숨긴 상품 포함)
+
+const PRICE_JUMP = 0.2; // 하루 사이 20% 넘게 바뀌면 알린다
+
+function slim(p: Product) {
+  return {
+    id: p.id,
+    name: p.name,
+    brand: p.brand,
+    category: p.category,
+    categoryName: CATEGORIES[p.category].name,
+    image: p.image,
+    link: p.link,
+    price: p.price?.current ?? null,
+    priceAsOf: p.price?.asOf ?? null,
+    unit: p.price?.unit ? `${p.price.unit.label} ${p.price.unit.value.toLocaleString("ko-KR")}원` : null,
+    hasIngredients: !!p.ing,
+    comparable: p.ing?.dryMatter.protein !== undefined,
+    held: p.held,
+    inactive: p.inactive,
+    vendorItemId: p.coupangIds?.vendorItemId ?? null,
+    ...p.admin,
+  };
+}
+
+export function GET() {
+  const active = getProducts();
+  const hidden = getInactiveProducts();
+  const last = lastCollected();
+  const today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10); // 한국 날짜 (빌드 시각)
+
+  const jumps = active
+    .map((p) => {
+      const h = getPriceHistory(p.id);
+      if (h.length < 2) return null;
+      const prev = h[h.length - 2].price;
+      const cur = h[h.length - 1].price;
+      const r = (cur - prev) / prev;
+      return Math.abs(r) >= PRICE_JUMP ? { id: p.id, name: p.name, prev, cur, pct: Math.round(r * 100) } : null;
+    })
+    .filter(Boolean);
+
+  const issues = {
+    builtAt: today,
+    lastCollected: last,
+    collectionLate: !last || last < today,
+    hidden: hidden.map((p) => ({ id: p.id, name: p.name, since: p.inactive!.since, reason: p.inactive!.reason ?? "" })),
+    held: [...active, ...hidden].filter((p) => p.held).map((p) => ({ id: p.id, name: p.name, reason: p.held })),
+    relinkedToday: active.filter((p) => p.admin.linkedAt === today && p.admin.linkedBy === "relink").map((p) => ({ id: p.id, name: p.name })),
+    priceJumps: jumps,
+    noPrice: active.filter((p) => !p.price).map((p) => ({ id: p.id, name: p.name })),
+    noSize: active.filter((p) => p.price && !p.price.unit).length,
+    noIngredients: active.filter((p) => !p.ing).length,
+    notComparable: active.filter((p) => p.ing && p.ing.dryMatter.protein === undefined).length,
+    total: active.length,
+    appliedLastId: appliedLastId(),
+  };
+  return Response.json({ issues, products: [...active, ...hidden].map(slim) });
+}

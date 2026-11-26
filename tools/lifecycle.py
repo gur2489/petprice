@@ -87,6 +87,10 @@ def main() -> int:
     keep = []
     for p in doc["products"]:
         seen = (prices["products"].get(p["id"]) or {}).get("seen")
+        # 관리자가 직접 숨긴 상품은 건드리지 않는다 (관리자 페이지에서 되살릴 때까지)
+        if (p.get("inactive") or {}).get("manual"):
+            keep.append(p)
+            continue
         if seen == today:
             if p.get("inactive"):
                 revived.append(p)

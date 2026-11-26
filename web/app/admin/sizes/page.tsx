@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SizesClient } from "./SizesClient";
+import { AdminShell } from "../AdminShell";
 
 export const metadata: Metadata = {
   title: "용량 확인 (관리자)",
@@ -7,5 +8,9 @@ export const metadata: Metadata = {
 };
 
 export default function SizesPage() {
-  return <SizesClient />;
+  return (
+    <AdminShell>
+      <SizesClient />
+    </AdminShell>
+  );
 }

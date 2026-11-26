@@ -1,0 +1,57 @@
+// 관리자 화면이 함께 쓰는 보고서 형식과 불러오기
+export type AdminProduct = {
+  id: string;
+  name: string;
+  brand: string | null;
+  category: string;
+  categoryName: string;
+  image: string | null;
+  link: string;
+  price: number | null;
+  priceAsOf: string | null;
+  unit: string | null;
+  hasIngredients: boolean;
+  comparable: boolean;
+  held: string | null;
+  inactive: { since: string; reason?: string; manual?: boolean } | null;
+  vendorItemId: string | null;
+  linkedBy: string | null;
+  linkedAt: string | null;
+  gramsSource: string | null;
+  note: string | null;
+};
+type Ref = { id: string; name: string };
+export type Issues = {
+  builtAt: string;
+  lastCollected: string | null;
+  collectionLate: boolean;
+  hidden: (Ref & { since: string; reason: string })[];
+  held: (Ref & { reason: string })[];
+  relinkedToday: Ref[];
+  priceJumps: (Ref & { prev: number; cur: number; pct: number })[];
+  noPrice: Ref[];
+  noSize: number;
+  noIngredients: number;
+  notComparable: number;
+  total: number;
+  appliedLastId: number;
+};
+export type Report = { issues: Issues; products: AdminProduct[] };
+export type Edit = { id: number; productId: string; action: string; value: string | null; createdAt: string };
+
+export const ACTION_LABEL: Record<string, string> = {
+  hide: "숨김",
+  show: "되살림",
+  block: "사이트에서 제외",
+  rename: "이름 바꿈",
+  grams: "총 중량",
+  coupangUrl: "쿠팡 주소 다시 연결",
+  note: "메모",
+};
+
+export const loadReport = (): Promise<Report> => fetch("/admin-report.json", { cache: "no-store" }).then((r) => r.json());
+export const loadEdits = (): Promise<Edit[]> =>
+  fetch("/api/admin/edits", { cache: "no-store" })
+    .then((r) => r.json())
+    .then((d) => d.items ?? [])
+    .catch(() => []);

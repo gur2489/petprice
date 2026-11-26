@@ -89,8 +89,8 @@ export function AccountBox() {
       {msg && <p className="mt-2 text-sm font-semibold text-low">{msg}</p>}
       <div className="mt-2 flex items-center gap-3 text-xs text-muted">
         {me.role === "admin" && (
-          <Link href="/community/admin/" className="font-bold text-low">
-            신고 관리
+          <Link href="/admin/" className="font-bold text-brand">
+            관리자 페이지
           </Link>
         )}
         <button
