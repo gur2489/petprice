@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIES, getCategoryProducts, getInactiveProducts, getProduct, getProducts, type Product } from "@/lib/data";
+import { CATEGORIES, getAllActiveProducts, getCategoryProducts, getInactiveProducts, getProduct, type Product } from "@/lib/data";
 import { ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
@@ -26,7 +26,8 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   // 숨긴 상품도 페이지는 남긴다 (공유·검색 링크가 깨지지 않게 '지금 판매하지 않아요' 안내)
-  return [...getProducts(), ...getInactiveProducts()].map((p) => ({ id: p.id }));
+  // 같은 제품의 다른 용량·판매처 페이지도 만든다 (목록에는 대표만 나온다)
+  return [...getAllActiveProducts(), ...getInactiveProducts()].map((p) => ({ id: p.id }));
 }
 
 /** 쿠팡에서 찾지 못해 숨긴 상품의 페이지: 구매 버튼 없이 안내만 */
@@ -63,9 +64,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${p.name} 성분·원료 분석`,
     description: `${p.name}의 영양 성분과 원료 구성을 확인하고 다른 ${CATEGORIES[p.category].kind}와 비교하세요.${summary}`,
-    alternates: { canonical: `/p/${p.id}/` },
+    // 같은 제품의 다른 용량·판매처 페이지는 대표 페이지를 원본으로 알린다 (검색 결과 중복 방지)
+    alternates: { canonical: `/p/${p.representative ?? p.id}/` },
     // 공유 이미지: 성분 그래프 (app/og/p). 상품 사진은 권리 문제로 쓰지 않는다
-    openGraph: { images: [{ url: `/og/p/${p.id}.png`, width: 1200, height: 630 }] },
+    openGraph: { images: [{ url: `/og/p/${p.representative ?? p.id}.png`, width: 1200, height: 630 }] },
   };
 }
 
@@ -270,6 +272,24 @@ export default async function ProductPage({ params }: Props) {
 
       <div className="mt-7">
         {p.price && <PriceSection id={p.id} pr={p.price} />}
+
+        {p.variants.length > 0 && (
+          <PanelSection title="다른 용량·판매처" sub="같은 제품을 다른 용량이나 판매처에서도 팔아요. 성분은 같아요.">
+            <ul className="divide-y divide-line">
+              {p.variants.map((v) => (
+                <li key={v.id}>
+                  <Link href={`/p/${v.id}/`} className="flex items-center gap-3 py-2.5">
+                    <span className="min-w-0 flex-1 text-[14px] leading-snug">{v.name}</span>
+                    <span className="shrink-0 text-right tabular">
+                      <b className="block text-[15px]">{v.price !== null ? `${v.price.toLocaleString("ko-KR")}원` : "-"}</b>
+                      {v.unit && <span className="text-[11px] text-muted">{v.unit}</span>}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </PanelSection>
+        )}
 
         {ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
           <PanelSection title="영양 성분" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">

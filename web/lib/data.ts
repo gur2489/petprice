@@ -132,16 +132,94 @@ export type Product = {
   stages: Stage[];
   /** 쿠팡에서 찾지 못해 숨긴 상품이면 그 날짜·이유 (목록·검색·비교에서 빠지고 상품 페이지만 안내와 함께 남는다) */
   inactive: { since: string; reason?: string; manual?: boolean } | null;
+  /**
+   * 같은 제품(용량·판매처만 다른 쿠팡 상품) 묶음에서 이 상품이 대표가 아니면 대표 상품 id.
+   * 목록·검색·비교에는 대표만 나오고, 나머지는 상품 페이지만 남아 대표 페이지를 원본(canonical)으로 가리킨다.
+   */
+  representative: string | null;
+  /** 같은 제품의 다른 용량·판매처 (대표·나머지 모두에 채운다) */
+  variants: { id: string; name: string; price: number | null; unit: string | null; rocket: boolean }[];
 };
 
 let cache: Product[] | null = null;
 let all: Product[] | null = null;
 
-/** 판매 중인 상품. 빌드 중 한 번만 읽는다. (쿠팡에서 찾지 못해 숨긴 상품은 빠진다) */
+/**
+ * 화면에 보일 상품명 정리: 쿠팡 판매자가 붙인 가게 이름·배송 문구를 뺀다 (용량·개수는 남긴다).
+ * 예: "(강아지왕국)로얄캐닌 미디엄 퍼피 강아지사료" → "로얄캐닌 미디엄 퍼피 강아지사료"
+ */
+export function cleanName(name: string, brand?: string | null): string {
+  let n = name;
+  // 맨 앞 [가게]·(가게) 꼬리표는 뺀다. 다만 괄호 안이 브랜드면 브랜드 이름은 남긴다 ("[로얄캐닌] 키튼" → "로얄캐닌 키튼")
+  const head = n.match(/^\s*[[(]([^\])]{1,12})[\])]\s*/);
+  if (head) {
+    const rest = n.slice(head[0].length);
+    const flat = (x: string) => x.replace(/\s/g, "");
+    const isBrand = !!brand && flat(head[1]) === flat(brand);
+    n = isBrand && !flat(rest).startsWith(flat(brand!)) ? `${brand} ${rest}` : rest;
+  }
+  return n
+    .replace(/빠른\s*배송|당일\s*(?:발송|출고)|무료\s*배송|정품\s*보장|정품|공식\s*판매|판매자\s*확인\s*필수/g, " ")
+    .replace(/\s*\/\s*(?:강아지|애견|고양이|애묘)사료.*$/, "") // "…3kg /강아지사료" 같은 꼬리 설명
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+/** 같은 제품인지 판단하는 열쇠: 같은 공식 제품 페이지, 또는 어바웃펫의 같은 제품(용량만 다름)에서 성분을 가져온 경우만 */
+function groupKey(r: RawProduct): string | null {
+  if (r.nutritionSource?.url) return `off:${r.nutritionSource.url}`;
+  const s = r.ingredientSource;
+  if (s?.site === "aboutpet" && s.name) {
+    const base = s.name
+      .replace(/\[[^\]]*\]|\([^)]*\)/g, " ")
+      .replace(/\d+(?:\.\d+)?\s*(?:kg|g|ml|개입|개|p)\b/gi, " ")
+      .replace(/모아보기|리뉴얼|단독|특가|정품|신제품|NEW|최대\S*쿠폰|\d+%쿠폰/gi, " ")
+      .replace(/[\s/,·]+/g, "")
+      .toLowerCase();
+    return `ab:${base}`;
+  }
+  return null;
+}
+
+/** 같은 제품 묶기: 대표는 100g당 가장 싼 상품(없으면 판매가가 싼 상품, 그다음 먼저 등록된 상품) */
+function groupVariants(list: (Product & { groupKey?: string | null })[]) {
+  const groups = new Map<string, (Product & { groupKey?: string | null })[]>();
+  for (const p of list) {
+    if (p.inactive || !p.groupKey) continue;
+    groups.set(p.groupKey, [...(groups.get(p.groupKey) ?? []), p]);
+  }
+  for (const g of groups.values()) {
+    if (g.length < 2) continue;
+    const order = [...g].sort(
+      (a, b) =>
+        (a.price?.unit?.per100g ?? Infinity) - (b.price?.unit?.per100g ?? Infinity) ||
+        (a.price?.current ?? Infinity) - (b.price?.current ?? Infinity),
+    );
+    const rep = order[0];
+    const info = order.map((p) => ({
+      id: p.id,
+      name: p.name,
+      price: p.price?.current ?? null,
+      unit: p.price?.unit ? `${p.price.unit.label} ${p.price.unit.value.toLocaleString("ko-KR")}원` : null,
+      rocket: !!p.price?.rocket,
+    }));
+    for (const p of g) {
+      p.representative = p.id === rep.id ? null : rep.id;
+      p.variants = info.filter((v) => v.id !== p.id);
+    }
+  }
+}
+
+/** 판매 중인 상품 (같은 제품은 대표 하나만). 목록·검색·비교·랭킹·사이트맵이 쓴다. 빌드 중 한 번만 읽는다. */
 export function getProducts(): Product[] {
   if (cache) return cache;
-  cache = loadAll().filter((p) => !p.inactive);
+  cache = loadAll().filter((p) => !p.inactive && !p.representative);
   return cache;
+}
+
+/** 판매 중인 모든 상품 (같은 제품의 다른 용량·판매처 포함): 상품 페이지를 만들 때 쓴다 */
+export function getAllActiveProducts(): Product[] {
+  return loadAll().filter((p) => !p.inactive);
 }
 
 /** 숨긴 상품 (상품 페이지에 '지금 판매하지 않아요' 안내만 남긴다) */
@@ -183,7 +261,7 @@ function loadAll(): Product[] {
       });
       return {
         id: r.id,
-        name: r.name,
+        name: cleanName(r.name, r.brand),
         brand: r.brand,
         category: r.category,
         link: r.link,
@@ -195,6 +273,9 @@ function loadAll(): Product[] {
         energy: foodEnergy(ing?.asFed, r.kcal),
         held,
         inactive: r.inactive ?? null,
+        representative: null,
+        variants: [],
+        groupKey: groupKey(r),
         sizes: r.sizes ?? null,
         // 위젯은 쿠팡 파트너스 주소만 허용한다
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
@@ -214,11 +295,12 @@ function loadAll(): Product[] {
         stages: productStages(ing?.age ?? r.age, r.name),
       };
     });
+  groupVariants(all);
   return all;
 }
 
 export function getProduct(id: string): Product | undefined {
-  return getProducts().find((p) => p.id === id);
+  return getAllActiveProducts().find((p) => p.id === id);
 }
 
 /** 정보가 많은 상품을 앞으로 (수분 제외 비교 가능 > 성분표만 있음 > 없음, 같은 단계는 등록 순서 유지) */
