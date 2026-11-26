@@ -58,7 +58,12 @@
 
   // 성분 확인 목록에서 연 페이지(#mnbap=<id>&ocr=1): 상세 이미지 주소를 모아 확장 프로그램이 뒤에서 글자를 읽게 한다
   if (/[#&]ocr=1/.test(location.hash)) {
-    setTimeout(() => {
+    // 쿠팡 상세 이미지는 페이지를 내려야 불러오는 경우가 많다. 이 탭 안에서만 조금씩 내리며 주소를 모으고,
+    // 주소가 더 늘지 않으면(3초) 멈춘다. 최대 25초. 늦게 불러오는 이미지의 data-* 속성과 페이지 원문 속 주소도 본다.
+    const CDN = /^https:\/\/[^/]*coupangcdn\.com\//;
+    const THUMB = /\/\d{2,3}x\d{2,3}(ex|cr)?\//; // 작은 썸네일
+    const stats = { img: 0, cdn: 0 };
+    const collect = () => {
       const docs = [document];
       for (const f of document.querySelectorAll("iframe")) {
         try {
@@ -68,26 +73,51 @@
         }
       }
       const urls = new Set();
+      const add = (raw, img) => {
+        if (!raw) return;
+        const u = (raw.trim().split(/\s+/)[0] || "").replace(/^\/\//, "https://");
+        if (!CDN.test(u)) return;
+        stats.cdn++;
+        if (THUMB.test(u)) return;
+        if (img && img.naturalWidth && img.naturalWidth < 400) return;
+        urls.add(u);
+      };
       for (const d of docs) {
-        for (const img of d.querySelectorAll("img")) {
-          const src = img.currentSrc || img.src || img.getAttribute("data-src") || img.getAttribute("data-img-src") || "";
-          const url = src.startsWith("//") ? `https:${src}` : src;
-          if (!/^https:\/\/[^/]*coupangcdn\.com\//.test(url)) continue;
-          if (/\/\d{2,3}x\d{2,3}(ex|cr)?\//.test(url)) continue; // 작은 썸네일
-          if (img.naturalWidth && img.naturalWidth < 400) continue;
-          urls.add(url);
+        const imgs = d.querySelectorAll("img");
+        stats.img = imgs.length;
+        for (const img of imgs) {
+          for (const a of ["src", "data-src", "data-img-src", "data-original", "data-lazy-src"]) add(img.getAttribute(a), img);
+          if (img.currentSrc) add(img.currentSrc, img);
+          for (const part of (img.getAttribute("srcset") || "").split(",")) add(part, img);
         }
+        // 아직 그려지지 않은 상세 HTML(원문) 속 이미지 주소
+        const html = d.documentElement ? d.documentElement.innerHTML : "";
+        for (const m of html.matchAll(/(?:https?:)?\/\/[a-z0-9.-]*coupangcdn\.com\/[^"'\s)<>]+?\.(?:jpe?g|png|webp|gif)/gi)) add(m[0].startsWith("//") ? `https:${m[0]}` : m[0]);
       }
-      const list = [...urls].slice(0, 30);
+      return [...urls];
+    };
+    let last = 0;
+    let stable = 0;
+    let waited = 0;
+    const tick = setInterval(() => {
+      waited++;
+      window.scrollBy(0, Math.max(600, window.innerHeight)); // 이 탭 안에서만 내려 늦게 불러오는 이미지를 깨운다
+      const n = collect().length;
+      stable = n > 0 && n === last ? stable + 1 : 0;
+      last = n;
+      if (stable < 3 && waited < 25) return;
+      clearInterval(tick);
+      const list = collect().slice(0, 30);
       if (!list.length) {
-        toast("멍냥밥: 이 페이지에서 상세 이미지를 찾지 못했어요", false);
-        chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: "상세 이미지를 찾지 못했어요" });
+        const why = `상세 이미지를 찾지 못했어요 (img ${stats.img}개, 쿠팡 이미지 주소 ${stats.cdn}개, 화면 ${document.visibilityState})`;
+        toast(`멍냥밥: ${why}`, false);
+        chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: why });
         return;
       }
       chrome.runtime.sendMessage({ type: "ocr", body: { ourId: ours, vendorItemId, urls: list } });
       toast(`멍냥밥: 상세 이미지 ${list.length}장의 성분표를 뒤에서 읽고 있어요. 탭을 닫아도 돼요`, true);
       chrome.runtime.sendMessage({ type: "close-me" });
-    }, 4000);
+    }, 1000);
     return;
   }
 

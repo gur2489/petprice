@@ -36,12 +36,23 @@ async function postOcr(job, results) {
       // 다음 후보
     }
   }
-  tellAdmin({ vendorItemId: job.vendorItemId, ok: saved > 0, ocr: true, error: saved ? "" : "성분표 글자를 찾지 못했어요" });
+  // 실패하면 어디서 막혔는지 알 수 있게 읽은 장 수·찾은 수치·오류를 함께 알린다
+  const errors = results.filter((r) => r.error);
+  const best = Math.max(0, ...results.filter((r) => !r.error).map((r) => r.found || 0));
+  const why = saved
+    ? ""
+    : `성분표 글자를 찾지 못했어요 (이미지 ${job.urls.length}장 읽음, 한 장에서 찾은 성분 수치 최대 ${best}개` +
+      (errors.length ? `, 오류 ${errors.length}장: ${errors[0].error}` : "") +
+      (good.length && !saved ? ", 서버 저장 실패 (확장 프로그램 키 확인)" : "") +
+      ")";
+  tellAdmin({ vendorItemId: job.vendorItemId, ok: saved > 0, ocr: true, error: why });
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   if (msg?.type === "ocr" && msg.body?.urls?.length) {
-    ensureOffscreen().then(() => chrome.runtime.sendMessage({ type: "ocr-run", target: "offscreen", job: msg.body }));
+    ensureOffscreen()
+      .then(() => chrome.runtime.sendMessage({ type: "ocr-run", target: "offscreen", job: msg.body }))
+      .catch((e) => tellAdmin({ vendorItemId: msg.body.vendorItemId, ok: false, ocr: true, error: `글자 읽기 준비 실패: ${e}` }));
     return;
   }
   if (msg?.type === "ocr-done") {

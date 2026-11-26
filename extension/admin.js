@@ -26,5 +26,16 @@ chrome.runtime.onMessage.addListener((msg) => {
     a.title = msg.error || "";
     a.style.opacity = "1";
     a.style.background = "#8a817c";
+    // 실패 이유를 버튼 아래에 글자로 보여 준다
+    const box = a.parentElement;
+    let note = box && box.querySelector(".mnbap-why");
+    if (box && !note) {
+      note = document.createElement("p");
+      note.className = "mnbap-why";
+      note.style.cssText = "flex-basis:100%;margin:4px 0 0;font-size:12px;line-height:1.4;color:#c0392b";
+      box.style.flexWrap = "wrap";
+      box.appendChild(note);
+    }
+    if (note) note.textContent = msg.error || "실패";
   }
 });
