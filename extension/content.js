@@ -108,7 +108,8 @@
       if (stable < 3 && waited < 25) return;
       clearInterval(tick);
       // 아이콘·배지·로고·화면 장식 이미지는 빼고, 상세 내용 이미지로 보이는 주소를 앞으로 (판매자 상세·상품 상세 경로)
-      const UI = /\/image\/(cmg|coupang|badges?|icons?|mobile|ccm|rocket|delivery|sprite|common|banner)\/|logo|icon|badge|sprite|\.gif$|\/thumbnails\/remote\/(\d+x\d+|[a-z]\d+x\d+)/i;
+      // assets(사이트 아이콘)·displayitem(광고 배너)·productreview(후기 사진)도 뺀다
+      const UI = /assets\.coupangcdn|\/displayitem\/|productreview|\/image\/(cmg|coupang|badges?|icons?|mobile|ccm|rocket|delivery|sprite|common|banner)\/|logo|icon|badge|sprite|\.gif$|\/thumbnails\/remote\/(\d+x\d+|[a-z]\d+x\d+)/i;
       const DETAIL = /vendor_inventory|\/retail\/images\/|product\/content|\/remote\/q\d+\//i;
       const all = collect().filter((u) => !UI.test(u));
       const list = [...all.filter((u) => DETAIL.test(u)), ...all.filter((u) => !DETAIL.test(u))].slice(0, 30);
@@ -118,7 +119,8 @@
         chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: why });
         return;
       }
-      chrome.runtime.sendMessage({ type: "ocr", body: { ourId: ours, vendorItemId, urls: list, pageUrl: location.href.split("#")[0], allUrls: collect().slice(0, 200) } });
+      const name = decodeURIComponent((location.hash.match(/[#&]n=([^&]*)/) || [])[1] || "");
+      chrome.runtime.sendMessage({ type: "ocr", body: { ourId: ours, vendorItemId, name, urls: list, pageUrl: location.href.split("#")[0], allUrls: collect().slice(0, 200) } });
       toast(`멍냥밥: 상세 이미지 ${list.length}장의 성분표를 뒤에서 읽고 있어요. 탭을 닫아도 돼요`, true);
       chrome.runtime.sendMessage({ type: "close-me" });
     }, 1000);

@@ -190,7 +190,7 @@ export function IngredientsAdmin() {
               </p>
               <p className="truncate text-[14px]">{p.name}</p>
             </div>
-            <a href={`${p.coupangUrl}#mnbap=${p.id}&ocr=1`} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-full bg-[#e52528] px-3.5 py-2 text-[13px] font-extrabold text-white">
+            <a href={`${p.coupangUrl}#mnbap=${p.id}&ocr=1&n=${encodeURIComponent(p.name)}`} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-full bg-[#e52528] px-3.5 py-2 text-[13px] font-extrabold text-white">
               쿠팡에서 열기
             </a>
           </li>

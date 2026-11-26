@@ -52,8 +52,8 @@ async function readImage(url) {
 }
 
 /** 두 방식으로 읽은 값을 합친다. 서로 다르게 읽힌 칸은 비워 둔다 (관리자가 이미지를 보고 채운다) */
-function merge(texts) {
-  const results = texts.map((t) => parseNutrition(t));
+function merge(texts, hint) {
+  const results = texts.map((t) => parseNutrition(t, hint));
   const values = {};
   const conflicts = [];
   for (const r of results)
@@ -75,7 +75,9 @@ async function run(job) {
     try {
       const img = await readImage(url);
       // 이미지 전체 글자로 수치를 찾고, 수치가 가장 많이 나온 조각을 '보여 줄 위치'로 쓴다
-      const parsed = merge(PASSES.map((_, i) => img.slices.map((s) => s.texts[i]).join("\n")));
+      // 상품명·건식 여부로 여러 표 중 이 상품의 표를 고른다
+      const hint = { name: job.name || "", dry: true };
+      const parsed = merge(PASSES.map((_, i) => img.slices.map((s) => s.texts[i]).join("\n")), hint);
       if (parsed.found === 0) {
         // 원인 분석용: 수치를 못 찾은 이미지도 크기와 읽은 글자 앞부분을 남긴다
         results.push({ imageUrl: url, found: 0, debugText: `[${img.width}x${img.height}] ` + (img.slices[0]?.texts[0] || "").slice(0, 280) });
@@ -84,7 +86,7 @@ async function run(job) {
       let best = img.slices[0];
       let bestN = -1;
       for (const s of img.slices) {
-        const n = merge(s.texts).found;
+        const n = merge(s.texts, hint).found;
         if (n > bestN) {
           best = s;
           bestN = n;
