@@ -2,29 +2,51 @@ import Link from "next/link";
 import type { Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
 import { DragRail } from "./DragRail";
-import { PriceTag } from "./PriceTag";
+import { RocketBadge } from "./PriceTag";
+import { won } from "@/lib/format";
 import { CompareToggle } from "./CompareButton";
-import { Tags } from "./ProductTags";
 
-const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%`);
+const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}`);
 
-/** 성분 요약 한 줄: "43% 단백질" 크게 + 지방·탄수 작게 (쇼핑몰의 "할인율 가격" 자리) */
+/** 성분 값 색: 기준을 넘는 값만 (고단백·저지방·저탄수 태그와 같은 기준) */
+const tone = (k: "protein" | "fat" | "carbs", v: number | undefined) =>
+  v === undefined ? "" : k === "protein" && v >= 38 ? "text-brand" : k === "fat" && v <= 13 ? "text-sky" : k === "carbs" && v <= 25 ? "text-lilac" : "";
+
+/** 카드 아래 성분 세 칸 (수분 제외). 값이 없어도 같은 높이를 차지해 카드끼리 줄이 맞는다. */
 export function NutrientLine({ p }: { p: Product }) {
   const dm = p.ing?.dryMatter;
-  if (dm?.protein === undefined) return <p className="text-xs text-muted">성분표 준비 중</p>;
+  if (dm?.protein === undefined)
+    return (
+      <p className="flex h-[42px] items-center justify-center rounded-xl bg-surface-2 text-[11px] text-muted">
+        {p.ing?.asFed.protein !== undefined ? "수분 표기 없음" : "성분표 준비 중"}
+      </p>
+    );
   return (
-    <div className="tabular">
-      <p className="text-[17px] leading-tight font-black">
-        <span className="text-brand">{r(dm.protein)}</span> <span className="text-[15px]">단백질</span>
-      </p>
-      <p className="mt-0.5 text-xs text-muted">
-        지방 {r(dm.fat)} · 탄수 {r(dm.carbs)}
-      </p>
-    </div>
+    <dl className="grid h-[42px] grid-cols-3 items-center rounded-xl bg-surface-2 tabular">
+      {(
+        [
+          ["protein", "단백질", dm.protein],
+          ["fat", "지방", dm.fat],
+          ["carbs", "탄수", dm.carbs],
+        ] as const
+      ).map(([k, label, v], i) => (
+        <div key={k} className={`text-center ${i ? "border-l border-line" : ""}`}>
+          <dt className="text-[10px] leading-tight font-semibold text-muted">{label}</dt>
+          <dd className={`text-[14px] leading-tight font-black ${tone(k, v)}`}>
+            {r(v)}
+            <span className="text-[10px]">%</span>
+          </dd>
+        </div>
+      ))}
+    </dl>
   );
 }
 
-/** 사진형 상품 카드 (가로 줄·격자 공용) */
+/**
+ * 사진형 상품 카드 (가로 줄·격자 공용).
+ * 나란히 놓인 카드끼리 같은 줄에 같은 정보가 오도록 칸마다 높이를 고정한다:
+ *   사진 → 브랜드 → 상품명(두 줄) → 가격(+로켓배송) → 성분 세 칸
+ */
 export function ProductCard({ p, rank }: { p: Product; rank?: number }) {
   return (
     <div className="relative">
@@ -35,17 +57,23 @@ export function ProductCard({ p, rank }: { p: Product; rank?: number }) {
             <span className="absolute left-0 top-0 rounded-br-2xl bg-brand px-2.5 py-1 text-sm font-black text-white">{rank}위</span>
           )}
         </div>
-        <div className="mt-2.5 space-y-1.5">
-          <div>
-            <p className="truncate text-[13px] font-extrabold">{p.brand ?? "브랜드 미상"}</p>
-            <p className="line-clamp-2 min-h-[2.6em] text-[13px] leading-snug text-ink/80 group-hover:underline">{p.name}</p>
-          </div>
-          {p.price && <PriceTag price={p.price} />}
+        <p className="mt-2.5 truncate text-[12px] font-extrabold text-muted">{p.brand ?? "브랜드 미상"}</p>
+        <p className="line-clamp-2 h-[2.7em] text-[13.5px] leading-[1.35] font-semibold group-hover:underline">{p.name}</p>
+        <div className="mt-1.5 flex h-[24px] items-center gap-1 overflow-hidden tabular">
+          {p.price ? (
+            <>
+              <b className="shrink-0 text-[16px] font-black tracking-tight">{won(p.price.current)}</b>
+              {p.price.rocket && <RocketBadge short />}
+            </>
+          ) : (
+            <span className="text-[12px] text-muted">가격 확인 중</span>
+          )}
+        </div>
+        <div className="mt-1.5">
           <NutrientLine p={p} />
-          <Tags p={p} />
         </div>
       </Link>
-      {p.ing && (
+      {p.ing?.dryMatter.protein !== undefined && (
         <div className="pointer-events-none absolute inset-x-0 top-0 aspect-square">
           <CompareToggle id={p.id} size="icon" className="pointer-events-auto absolute bottom-2 right-2" />
         </div>
