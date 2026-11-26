@@ -13,3 +13,18 @@ document.addEventListener(
   },
   true,
 );
+
+// 저장 결과 받기: 성공하면 화면 목록을 새로 고치고, 실패하면 그 상품 버튼에 이유를 남긴다
+chrome.runtime.onMessage.addListener((msg) => {
+  if (msg?.type !== "size-result" || !msg.vendorItemId) return;
+  const a = document.querySelector(`a[href*="vendorItemId=${msg.vendorItemId}"][href*="#mnbap="]`);
+  if (msg.ok) {
+    // 관리자 화면은 창이 다시 활성화될 때 목록을 새로 받는다. 그 신호를 보내 '저장됨'으로 옮긴다
+    window.dispatchEvent(new Event("focus"));
+  } else if (a) {
+    a.textContent = "실패 ✗";
+    a.title = msg.error || "";
+    a.style.opacity = "1";
+    a.style.background = "#8a817c";
+  }
+});

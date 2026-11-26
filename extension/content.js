@@ -52,9 +52,14 @@
     const r = read();
     if (!r && tries < 20) return; // 페이지가 다 그려질 때까지 최대 20초 기다린다
     clearInterval(timer);
-    if (!r) return toast("멍냥밥: 이 페이지에서 100g당 가격을 찾지 못했어요", false);
-    if (r.error) return toast(`멍냥밥: ${r.error}. 저장하지 않았어요`, false);
-    if (!vendorItemId) return toast("멍냥밥: 주소에 쿠팡 옵션 번호가 없어요", false);
+    // 못 읽으면 이 탭에 안내를 남기고, 관리자 화면에도 실패로 알린다
+    const fail = (why) => {
+      toast(`멍냥밥: ${why}`, false);
+      chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: why });
+    };
+    if (!r) return fail("이 페이지에서 100g당 가격을 찾지 못했어요");
+    if (r.error) return fail(`${r.error}. 저장하지 않았어요`);
+    if (!vendorItemId) return fail("주소에 쿠팡 옵션 번호가 없어요");
     chrome.runtime.sendMessage(
       { type: "save-size", body: { vendorItemId, itemId, productId, grams: r.grams, unitPrice: r.unitPrice, price: r.price, optionText: r.option } },
       (res) => {
