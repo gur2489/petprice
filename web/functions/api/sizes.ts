@@ -40,7 +40,7 @@ export async function sha256(text: string): Promise<string> {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-async function tokenOk(env: Env, req: Request): Promise<boolean> {
+export async function tokenOk(env: Env, req: Request): Promise<boolean> {
   const m = (req.headers.get("authorization") ?? "").match(/^Bearer\s+([A-Za-z0-9_-]{20,})$/);
   if (!m) return false;
   await env.DB.prepare(TOKEN_SQL).run();

@@ -1,12 +1,13 @@
 // 관리자 상품 수정 요청 (관리자 페이지에서 저장 → 다음 날 아침 가격 수집 작업이 상품 데이터에 반영)
 //
-// GET    /api/admin/edits        → 수정 요청 목록 (공개: 상품 번호와 수정 내용뿐, 매일 작업이 읽어 간다)
+// GET    /api/admin/edits        → 수정 요청 목록 (관리자 로그인 또는 관리자 키: 매일 작업이 MNBAP_ADMIN_TOKEN 으로 읽어 간다)
 // POST   /api/admin/edits        → 요청 추가 (관리자 로그인 필요)  { productId, action, value? }
 // DELETE /api/admin/edits?id=N   → 아직 반영 전인 요청 취소 (관리자)
 //
 // action: hide(숨김) show(되살림) block(사이트에서 빼고 다시 등록 안 함) rename(이름) grams(총 중량 g)
 //         coupangUrl(쿠팡 상품 주소로 다시 연결) note(관리자 메모)
 import { fail, isAdmin, json, readBody, type Ctx, type Env } from "../../../server/core";
+import { tokenOk } from "../sizes";
 
 const SQL = `
 CREATE TABLE IF NOT EXISTS admin_edits (
@@ -20,7 +21,9 @@ CREATE TABLE IF NOT EXISTS admin_edits (
 const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note"]);
 const ready = (env: Env) => env.DB.prepare(SQL).run();
 
-export async function onRequestGet({ env }: Ctx): Promise<Response> {
+export async function onRequestGet({ env, request, data }: Ctx): Promise<Response> {
+  // 메모 등 관리자 내용이 들어 있어 관리자만 (예전에는 공개였다)
+  if (!isAdmin(data.user) && !(await tokenOk(env, request))) return fail("관리자만 볼 수 있어요", 403);
   await ready(env);
   const { results } = await env.DB.prepare(
     "SELECT id, product_id AS productId, action, value, created_at AS createdAt FROM admin_edits ORDER BY id",

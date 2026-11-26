@@ -39,8 +39,13 @@ def main() -> int:
     args = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    token = __import__("os").environ.get("MNBAP_ADMIN_TOKEN", "").strip()
+    if not token:
+        print("::warning::MNBAP_ADMIN_TOKEN 이 없어 관리자 수정 요청을 받지 못했어요.")
+        return 0
     try:
-        with urllib.request.urlopen(urllib.request.Request(API, headers={"User-Agent": UA}), timeout=30) as r:
+        req = urllib.request.Request(API, headers={"User-Agent": UA, "Authorization": f"Bearer {token}"})
+        with urllib.request.urlopen(req, timeout=30) as r:
             edits = json.loads(r.read().decode("utf-8")).get("items", [])
     except Exception as e:
         print(f"::warning::관리자 수정 요청을 받지 못했어요: {e}")

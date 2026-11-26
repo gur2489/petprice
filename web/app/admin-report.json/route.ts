@@ -41,7 +41,10 @@ function slim(p: Product) {
     coupangUrl: p.coupangIds?.vendorItemId
       ? `https://www.coupang.com/vp/products/${p.coupangIds.productId}?${new URLSearchParams({ ...(p.coupangIds.itemId ? { itemId: p.coupangIds.itemId } : {}), vendorItemId: p.coupangIds.vendorItemId })}`
       : null,
-    ...p.admin,
+    // 관리자 메모는 공개 파일에 넣지 않는다 (관리자 화면이 로그인한 상태로 /api/admin/edits 에서 읽는다)
+    linkedBy: p.admin.linkedBy,
+    linkedAt: p.admin.linkedAt,
+    gramsSource: p.admin.gramsSource,
   };
 }
 

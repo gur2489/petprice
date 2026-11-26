@@ -19,7 +19,6 @@ export type AdminProduct = {
   linkedBy: string | null;
   linkedAt: string | null;
   gramsSource: string | null;
-  note: string | null;
 };
 type Ref = { id: string; name: string };
 export type Issues = {

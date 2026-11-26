@@ -19,7 +19,10 @@ const FILTERS = [
 ] as const;
 type Filter = (typeof FILTERS)[number][0];
 
-const match: Record<Filter, (p: AdminProduct) => boolean> = {
+/** 상품 + 관리자 메모 (메모는 공개 보고서에 없고, 로그인한 관리자만 받는 수정 목록에서 가장 최근 메모를 쓴다) */
+type Row = AdminProduct & { note: string | null };
+
+const match: Record<Filter, (p: Row) => boolean> = {
   all: () => true,
   hidden: (p) => !!p.inactive,
   held: (p) => !!p.held,
@@ -54,14 +57,20 @@ export function ProductsAdmin() {
     return m;
   }, [pending]);
 
+  const rows: Row[] = useMemo(() => {
+    const notes = new Map<string, string>();
+    for (const e of edits) if (e.action === "note") notes.set(e.productId, e.value ?? "");
+    return (report?.products ?? []).map((p) => ({ ...p, note: notes.get(p.id) || null }));
+  }, [report, edits]);
+
   const list = useMemo(() => {
     if (!report) return [];
     const words = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    return report.products
+    return rows
       .filter(match[filter])
       .filter((p) => words.every((w) => `${p.id} ${p.brand ?? ""} ${p.name}`.toLowerCase().includes(w)))
       .slice(0, 200);
-  }, [report, q, filter]);
+  }, [report, rows, q, filter]);
 
   const save = async (productId: string, action: string, value?: string | null) => {
     setMsg("");
@@ -134,7 +143,7 @@ export function ProductsAdmin() {
             onClick={() => setFilter(k)}
             className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] font-bold ${filter === k ? "bg-ink text-bg" : "bg-surface-2 text-muted"}`}
           >
-            {label} <span className="tabular opacity-70">{report.products.filter(match[k]).length}</span>
+            {label} <span className="tabular opacity-70">{rows.filter(match[k]).length}</span>
           </button>
         ))}
       </div>
