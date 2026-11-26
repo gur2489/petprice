@@ -107,14 +107,18 @@
       last = n;
       if (stable < 3 && waited < 25) return;
       clearInterval(tick);
-      const list = collect().slice(0, 30);
+      // 아이콘·배지·로고·화면 장식 이미지는 빼고, 상세 내용 이미지로 보이는 주소를 앞으로 (판매자 상세·상품 상세 경로)
+      const UI = /\/image\/(cmg|coupang|badges?|icons?|mobile|ccm|rocket|delivery|sprite|common|banner)\/|logo|icon|badge|sprite|\.gif$|\/thumbnails\/remote\/(\d+x\d+|[a-z]\d+x\d+)/i;
+      const DETAIL = /vendor_inventory|\/retail\/images\/|product\/content|\/remote\/q\d+\//i;
+      const all = collect().filter((u) => !UI.test(u));
+      const list = [...all.filter((u) => DETAIL.test(u)), ...all.filter((u) => !DETAIL.test(u))].slice(0, 30);
       if (!list.length) {
         const why = `상세 이미지를 찾지 못했어요 (img ${stats.img}개, 쿠팡 이미지 주소 ${stats.cdn}개, 화면 ${document.visibilityState})`;
         toast(`멍냥밥: ${why}`, false);
         chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: why });
         return;
       }
-      chrome.runtime.sendMessage({ type: "ocr", body: { ourId: ours, vendorItemId, urls: list } });
+      chrome.runtime.sendMessage({ type: "ocr", body: { ourId: ours, vendorItemId, urls: list, pageUrl: location.href.split("#")[0], allUrls: collect().slice(0, 200) } });
       toast(`멍냥밥: 상세 이미지 ${list.length}장의 성분표를 뒤에서 읽고 있어요. 탭을 닫아도 돼요`, true);
       chrome.runtime.sendMessage({ type: "close-me" });
     }, 1000);

@@ -46,6 +46,21 @@ async function postOcr(job, results) {
       (good.length && !saved ? ", 서버 저장 실패 (확장 프로그램 키 확인)" : "") +
       ")";
   tellAdmin({ vendorItemId: job.vendorItemId, ok: saved > 0, ocr: true, error: why });
+  // 실패하면 원인 분석용 기록을 남긴다 (모은 이미지 주소와 읽은 글자 앞부분, 관리자만 볼 수 있음)
+  if (!saved) {
+    fetch(OCR_API, {
+      method: "POST",
+      headers: { "content-type": "application/json", authorization: `Bearer ${token}` },
+      body: JSON.stringify({
+        debug: true,
+        productId: job.ourId,
+        pageUrl: job.pageUrl,
+        urls: job.urls,
+        allUrls: (job.allUrls || []).slice(0, 80),
+        images: results.map((r) => ({ url: r.imageUrl, found: r.found || 0, error: r.error || null, text: (r.debugText || r.text || "").slice(0, 200) })),
+      }),
+    }).catch(() => null);
+  }
 }
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {

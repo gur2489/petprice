@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "멍냥밥 용량 저장 (관리자용)",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "멍냥밥 관리자 목록에서 연 쿠팡 상품 페이지의 총 중량과 100g당 가격을 읽어 멍냥밥에 저장합니다.",
   "permissions": ["storage", "offscreen"],
   "host_permissions": ["https://mnbap.com/*", "https://*.coupangcdn.com/*"],

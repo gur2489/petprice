@@ -39,10 +39,25 @@ type Body = {
   text?: string;
 };
 
+const DEBUG_SQL = `
+CREATE TABLE IF NOT EXISTS ocr_debug (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  product_id TEXT,
+  body       TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+)`;
+
 export async function onRequestPost({ env, request }: Ctx): Promise<Response> {
   if (!(await tokenOk(env, request))) return fail("확장 프로그램 키가 맞지 않아요", 401);
-  const b = await readBody<Body>(request);
+  const b = await readBody<Body & { debug?: boolean }>(request);
   if (!b) return fail("내용을 읽지 못했어요");
+  // 실패한 읽기의 원인 분석 기록 (모은 이미지 주소·읽은 글자 앞부분). 최근 30건만 둔다
+  if (b.debug) {
+    await env.DB.prepare(DEBUG_SQL).run();
+    await env.DB.prepare("INSERT INTO ocr_debug (product_id, body) VALUES (?, ?)").bind(String(b.productId ?? "").slice(0, 20), JSON.stringify(b).slice(0, 60_000)).run();
+    await env.DB.prepare("DELETE FROM ocr_debug WHERE id NOT IN (SELECT id FROM ocr_debug ORDER BY id DESC LIMIT 30)").run();
+    return json({ ok: true });
+  }
   const pid = String(b.productId ?? "");
   const url = String(b.imageUrl ?? "");
   if (!/^[A-Za-z0-9_-]{4,20}$/.test(pid)) return fail("상품 번호가 이상해요");
