@@ -1,4 +1,5 @@
 import { CATEGORIES, getProducts } from "@/lib/data";
+import { per1000kcal } from "@/lib/energy";
 
 export const dynamic = "force-static";
 
@@ -17,7 +18,16 @@ export function GET() {
       // 원료 순서를 믿을 수 없는 상품은 주원료를 비워 둔다
       top: p.ing && p.ingredientsOrdered ? p.ing.ingredients.slice(0, 3) : [],
       grainFree: p.grainFree,
-      kcal: p.kcal,
+      // 열량: 표기값, 없으면 보증성분으로 계산한 값 (kcalCalc)
+      kcal: p.energy?.kcal ?? null,
+      kcalCalc: !!p.energy?.calculated,
+      per1k: p.energy && p.ing
+        ? Object.fromEntries(
+            (["protein", "fat", "carbs"] as const)
+              .map((k) => [k, per1000kcal(p.ing!.asFed[k], p.energy!.kcal)])
+              .filter(([, v]) => v !== undefined),
+          )
+        : {},
       sizes: p.sizes,
       origin: p.ing?.origin ?? null,
       price: p.price?.current ?? null,

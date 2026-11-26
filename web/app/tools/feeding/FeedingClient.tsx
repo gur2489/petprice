@@ -195,7 +195,7 @@ export function FeedingClient() {
           {foods.map(([id, r]) => (
             <option key={id} value={id}>
               {r.brand ? `${r.brand} · ` : ""}
-              {r.name} ({r.kcal!.toLocaleString("ko-KR")}kcal/kg)
+              {r.name} ({r.kcal!.toLocaleString("ko-KR")}kcal/kg{r.kcalCalc ? ", 계산값" : ""})
             </option>
           ))}
         </select>

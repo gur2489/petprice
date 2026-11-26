@@ -22,6 +22,10 @@ export type CompareRow = {
   top: string[];
   grainFree: boolean;
   kcal: number | null;
+  /** kcal 이 표기값이 아니라 보증성분으로 계산한 값인지 */
+  kcalCalc: boolean;
+  /** 1,000kcal당 g (열량을 알 때) */
+  per1k: Record<string, number>;
   sizes: string | null;
   origin: string | null;
   /** 쿠팡 가격 (기록이 없으면 null) */
@@ -73,11 +77,13 @@ const METRICS: Metric[] = [
   { key: "carbs", label: "탄수화물", better: null, hint: "추정치", main: true, get: (r) => r.dm.carbs, fmt: pct },
   { key: "per100g", label: "100g당 가격", better: "low", hint: "용량이 달라도 비교 가능", main: true, get: (r) => r.per100g, fmt: won },
   { key: "price", label: "쿠팡 가격", better: "low", hint: "기록한 판매가", main: true, get: (r) => r.price, fmt: won },
+  { key: "p1k", label: "단백질 (1,000kcal당)", better: null, hint: "같은 열량을 먹였을 때 든 양", main: false, get: (r) => r.per1k?.protein, fmt: (v) => `${Math.round(v)}g` },
+  { key: "f1k", label: "지방 (1,000kcal당)", better: null, hint: "같은 열량을 먹였을 때 든 양", main: false, get: (r) => r.per1k?.fat, fmt: (v) => `${Math.round(v)}g` },
   { key: "fiber", label: "조섬유", better: null, hint: "", main: false, get: (r) => r.dm.fiber, fmt: pct },
   { key: "ash", label: "조회분", better: null, hint: "", main: false, get: (r) => r.dm.ash, fmt: pct },
   { key: "calcium", label: "칼슘", better: null, hint: "", main: false, get: (r) => r.dm.calcium, fmt: pct },
   { key: "phosphorus", label: "인", better: null, hint: "", main: false, get: (r) => r.dm.phosphorus, fmt: pct },
-  { key: "kcal", label: "칼로리", better: null, hint: "kcal/kg", main: false, get: (r) => r.kcal, fmt: (v) => v.toLocaleString() },
+  { key: "kcal", label: "칼로리", better: null, hint: "kcal/kg (표기가 없으면 보증성분으로 계산)", main: false, get: (r) => r.kcal, fmt: (v) => v.toLocaleString() },
 ];
 const TEXTS: [string, boolean, (r: CompareRow) => string][] = [
   ["그레인프리", true, (r) => (r.grainFree ? "예" : "아니오")],

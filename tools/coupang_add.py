@@ -4,7 +4,11 @@
   python tools/coupang_add.py --category cat-food --top 3 "고양이 건식사료"   검색어마다 상위 3개
   python tools/coupang_add.py --category dog-food --dry-run "오리젠"          저장하지 않고 후보만 보기
   python tools/coupang_add.py --file data/coupang-keywords.json             검색어 목록 파일로 한 번에 (이미 쓴 검색어는 건너뜀)
+  python tools/coupang_add.py --catalog --limit 100 --dry-run               성분표 목록(어바웃펫 캐시)의 인기 제품을 쿠팡에서 찾기
 
+- --catalog: fill_ingredients.py 가 만든 어바웃펫 상품 목록 캐시(.cache/aboutpet_catalog.json)에서 건식 사료·영양제를
+  리뷰 많은 순으로 골라 쿠팡에서 검색하고, 브랜드·강아지/고양이·연령 단어가 맞고 이름이 거의 같은 상품만 등록한다.
+  성분표가 있는 제품에서 출발하므로 등록 뒤 fill_ingredients.py 로 성분표가 거의 다 채워진다. 이미 시도한 제품은 건너뛴다.
 - 링크는 딥링크 API로 만든 짧은 파트너스 링크(https://link.coupang.com/a/xxxx)를 쓰고, 그 코드가 상품 id가 된다.
 - 이미 등록된 쿠팡 옵션은 건너뛴다.
 - 오늘 가격도 함께 기록한다.
@@ -22,10 +26,101 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from coupang_api import Client, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
+from fill_ingredients import unify  # noqa: E402
 
 CATEGORIES = ("dog-food", "dog-supplement", "cat-food", "cat-supplement")
 # 사료·영양제가 아닌 상품(장난감, 배변패드 등)은 쿠팡 분류 이름으로 거른다
 SKIP_CATEGORY = re.compile(r"장난감|패드|모래|하우스|의류|목줄|리드줄|위생|미용|급식기|이동장")
+
+
+# ---------- --catalog: 성분표 목록에서 출발 ----------
+
+CATALOG = PRODUCTS.parent.parent / ".cache" / "aboutpet_catalog.json"
+TRIED = PRODUCTS.parent.parent / ".cache" / "coupang_catalog_tried.json"  # 쿠팡에서 못 찾은 제품 (다음에 건너뜀)
+# 건식 사료·영양제가 아닌 것(캔·간식 등)과 묶음·기획 상품은 뺀다 (목록 이름과 쿠팡 이름 모두에 적용)
+NOT_SINGLE = re.compile(r"캔|파우치|습식|그레이비|스튜|무스|수프|레토르트|화식|동결|트릿|간식|츄르|져키|육포|껌|모음|BEST|샘플|체험|세트|기획|묶음|증정|사은품|선물|판매자|임박|팬시피스트|시저|웨루바|퓨레|파테|엑설런스|주식|덴탈후레쉬|덴탈바이트|시그니쳐 셀렉트|\+", re.I)
+SUPPLEMENT = re.compile(r"영양제|유산균|오메가|츄어블|캡슐|파우더|타블렛|태블릿|라이신|루테인|프로바이오틱스")
+NOISE = re.compile(r"모아보기|리뉴얼|단독|특가|정품|신제품|NEW", re.I)
+NOT_DOG = re.compile(r"고양이|반려묘|캣|\bcat\b|키튼", re.I)
+NOT_CAT = re.compile(r"강아지|반려견|애견|\b독\b|\bdog\b|퍼피", re.I)
+# 이름에 없는데 쿠팡 쪽에만 있으면 다른 제품으로 본다
+STAGE = ("퍼피", "키튼", "시니어", "노령", "라지브리드", "라이트", "7+", "11+", "12+")
+PROTEIN = re.compile(r"소고기|비프|연어|닭고기|치킨|양고기|램|오리(?!지|젠)|덕|칠면조|터키|사슴|캥거루|돼지|토끼|청어|참치|흰살생선|대구|고등어|트라이프|밀웜|곤충|인섹트")
+SAME_PROTEIN = {"비프": "소고기", "치킨": "닭고기", "램": "양고기", "덕": "오리", "터키": "칠면조", "인섹트": "곤충"}
+
+
+def proteins(flat: str) -> set[str]:
+    return {SAME_PROTEIN.get(m, m) for m in PROTEIN.findall(flat)}
+FILLER = set("강아지 고양이 반려견 반려묘 반려견용 반려묘용 애견 독 캣 dog cat 사료 건식사료 건식 기능성 1개 정품 공식 용 및".split())
+
+
+def _base_name(name: str) -> str:
+    s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", unify(name))
+    s = re.sub(r"\d+(?:\.\d+)?\s*(?:kg|g|ml|개입|개|p)\b", " ", s, flags=re.I)
+    s = NOISE.sub(" ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _words(name: str) -> list[str]:
+    s = re.sub(r"[,/·&]", " ", _base_name(name))
+    return [w for w in (re.sub(r"(건식|습식)?사료$", "", t) for t in s.split()) if w and w.lower() not in FILLER]
+
+
+def catalog_jobs(tried: set[str]) -> list[tuple[str, str, str, dict]]:
+    """(분류, 검색어, 브랜드, 목록 항목). 리뷰 많은 순, 같은 이름은 하나만."""
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    seen, jobs = set(), []
+    for c in sorted(catalog, key=lambda x: -x["reviews"]):
+        brand = (c.get("brand") or "").strip()
+        base = _base_name(c["name"])
+        if NOT_SINGLE.search(c["name"]) or not brand or unify(brand).replace(" ", "") not in base.replace(" ", ""):
+            continue
+        key = (c["species"], base.replace(" ", "").lower())
+        if key in seen or c["id"] in tried:
+            continue
+        seen.add(key)
+        kind = "supplement" if SUPPLEMENT.search(c["name"]) else "food"
+        jobs.append((f"{c['species']}-{kind}", base, brand, c))
+    return jobs
+
+
+def catalog_score(base: str, brand: str, species: str, item_name: str) -> float:
+    """목록 제품과 쿠팡 상품이 같은 제품인지 (0~1). 브랜드·종·연령 단어가 어긋나거나 묶음이면 0."""
+    hay = unify(item_name).replace(" ", "").lower()
+    if unify(brand).replace(" ", "").lower() not in hay or NOT_SINGLE.search(item_name):
+        return 0.0
+    if (NOT_DOG if species == "dog" else NOT_CAT).search(item_name):
+        return 0.0
+    # 한 봉이 200g 이하면 습식·간식이다 (건식 사료 체험용 소포장은 다른 옵션으로 찾는다)
+    g = [float(n) * (1000 if u.lower() == "kg" else 1) for n, u in re.findall(r"(\d+(?:\.\d+)?)\s*(kg|g)(?![a-z])", item_name, re.I)]
+    if g and max(g) <= 200 and not SUPPLEMENT.search(base):
+        return 0.0
+    flat = base.replace(" ", "").lower()
+    if any(s.lower() in hay and s.lower() not in flat for s in STAGE):
+        return 0.0
+    # 주원료(연어·소고기 등)가 한쪽에만 있으면 같은 라인의 다른 맛이다
+    if proteins(flat) and proteins(flat) != proteins(hay):
+        return 0.0
+    b = unify(brand).replace(" ", "").lower()
+    want = _words(base)
+    # 쿠팡 이름에서 브랜드를 뺀 단어 (예: '하림펫푸드밥이보약 강아지 기능성 사료'처럼 브랜드뿐인 이름은 어느 제품인지 모른다)
+    got = [w for w in (t.lower().replace(b, "") for t in _words(item_name)) if w]
+    if not want or not got:
+        return 0.0
+    fwd = sum(1 for t in want if t.lower() in hay) / len(want)  # 목록 이름 단어가 쿠팡 이름에 있는 비율
+    rev = sum(1 for t in got if t in flat) / len(got)  # 쿠팡 이름 단어가 목록 이름에 있는 비율
+    # 한쪽이 설명을 더 붙인 경우(예: '변냄새 감소')가 많아서 둘 중 하나만 높아도 되지만 다른 쪽도 절반은 넘어야 한다
+    return max(fwd, rev) if min(fwd, rev) >= 0.5 else 0.0
+
+
+def short_query(base: str, brand: str) -> str | None:
+    """긴 목록 이름으로 못 찾았을 때 쓸 짧은 검색어: 브랜드 + 앞쪽 핵심 단어 2개"""
+    rest = [w for w in _words(base) if unify(brand).replace(" ", "") not in w]
+    q = " ".join([brand, *rest[:2]])
+    return q if q != base else None
+
+
+CATALOG_MIN_SCORE = 0.8
 
 
 def guess_brand(name: str, known: list[str]) -> str | None:
@@ -41,14 +136,15 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--category", choices=CATEGORIES, help="검색어를 직접 줄 때의 분류")
     ap.add_argument("--file", help="분류별 검색어 목록 JSON (data/coupang-keywords.json)")
-    ap.add_argument("--limit", type=int, default=0, help="--file 에서 이번에 처리할 검색어 수 (0이면 전부)")
-    ap.add_argument("--top", type=int, default=1, help="검색어마다 등록할 상품 수 (기본 1)")
+    ap.add_argument("--catalog", action="store_true", help="어바웃펫 성분표 목록의 인기 제품을 쿠팡에서 찾아 등록")
+    ap.add_argument("--limit", type=int, default=0, help="--file/--catalog 에서 이번에 처리할 수 (0이면 전부)")
+    ap.add_argument("--top", type=int, default=1, help="검색어마다 등록할 상품 수 (기본 1, --catalog 는 항상 1)")
     ap.add_argument("--brand", help="브랜드 이름 (생략하면 상품명에서 추정)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("keywords", nargs="*")
     args = ap.parse_args()
-    if not args.file and not (args.category and args.keywords):
-        ap.error("--category 와 검색어, 또는 --file 이 필요합니다")
+    if not args.file and not args.catalog and not (args.category and args.keywords):
+        ap.error("--category 와 검색어, 또는 --file / --catalog 가 필요합니다")
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
@@ -59,68 +155,122 @@ def main() -> int:
 
     doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
     taken = {str((p.get("coupang") or {}).get("vendorItemId")) for p in doc["products"]} - {"None"}
+    # 같은 쿠팡 상품의 다른 옵션(용량)은 같은 제품이므로 한 번만 등록한다 (--catalog)
+    taken_products = {str((p.get("coupang") or {}).get("productId")) for p in doc["products"]} - {"None"}
+    # 사이트에서 뺀 쿠팡 상품(이름만으로 어떤 제품인지 정할 수 없는 것 등)은 다시 등록하지 않는다
+    blocked = PRODUCTS.parent / "coupang-blocked.json"
+    if blocked.exists():
+        taken_products |= set(json.loads(blocked.read_text(encoding="utf-8")).get("products", {}))
     known_brands = sorted({p["brand"] for p in doc["products"] if p.get("brand")})
+    tried: list[str] = json.loads(TRIED.read_text(encoding="utf-8")) if TRIED.exists() else []
+    done_ids = {p.get("aboutpetId") for p in doc["products"]} | set(tried)
 
-    # (분류, 검색어) 목록 만들기. 파일이면 이미 등록에 쓴 검색어는 건너뛴다.
-    jobs: list[tuple[str, str]] = []
-    if args.file:
+    # 할 일: (분류, 검색어, 브랜드, 목록 항목 또는 None)
+    jobs: list[tuple[str, str, str | None, dict | None]] = []
+    if args.catalog:
+        jobs = catalog_jobs(done_ids)
+    elif args.file:
         used = {(p.get("coupang") or {}).get("keyword") for p in doc["products"]}
         spec = json.loads(Path(args.file).read_text(encoding="utf-8"))
         for cat, kws in spec.items():
             if cat in CATEGORIES:
-                jobs += [(cat, k) for k in kws if k not in used]
-        if args.limit:
-            jobs = jobs[: args.limit]
-        print(f"검색어 {len(jobs)}개를 처리합니다.")
+                jobs += [(cat, k, args.brand, None) for k in kws if k not in used]
     else:
-        jobs = [(args.category, k) for k in args.keywords]
+        jobs = [(args.category, k, args.brand, None) for k in args.keywords]
+    if args.limit:
+        jobs = jobs[: args.limit]
+    print(f"{len(jobs)}개를 검색합니다.")
 
-    picks = []
-    for category, kw in jobs:
-        items = [it for it in client.search(kw) if it.price > 0 and not SKIP_CATEGORY.search(it.category or "")]
-        fresh = [it for it in items if str(it.vendor_item_id) not in taken][: args.top]
-        print(f"\n'{kw}' 검색 {len(items)}개 → 등록 후보 {len(fresh)}개")
-        for it in fresh:
-            print(f"  {it.price:>9,}원 {it.name}  [{it.category}]")
-            taken.add(str(it.vendor_item_id))
-            picks.append((category, kw, it))
-
-    if args.dry_run or not picks:
-        return 0
-
-    links = client.deeplinks([product_page_url(it) for _, _, it in picks])
     prices = load_prices()
     date = today_kst()
-    added = 0
-    for category, kw, it in picks:
-        short = links.get(product_page_url(it))
-        m = re.match(r"https://link\.coupang\.com/a/(\w+)", short or "")
-        if not m:
-            print(f"✗ 링크 만들기 실패: {it.name}")
-            continue
-        doc["products"].append(
-            {
+    added = missed = 0
+    picks: list[tuple[str, str, str | None, dict | None, object]] = []
+
+    def flush() -> None:
+        """모인 후보를 파트너스 링크로 바꿔 등록하고 저장한다 (중간에 멈춰도 그때까지는 남는다)"""
+        nonlocal added
+        if args.dry_run or not picks:
+            picks.clear()
+            return
+        links = client.deeplinks([product_page_url(it) for *_, it in picks])
+        for category, kw, brand, src, it in picks:
+            short = links.get(product_page_url(it))
+            m = re.match(r"https://link\.coupang\.com/a/(\w+)", short or "")
+            if not m:
+                print(f"✗ 링크 만들기 실패: {it.name}")
+                continue
+            p = {
                 "id": m.group(1),
                 "category": category,
-                "brand": args.brand or guess_brand(it.name, known_brands),
+                "brand": brand or guess_brand(it.name, known_brands),
                 "name": it.name,
                 "link": short,
                 "image": it.image,
                 "imageSource": {"site": "coupang", "id": it.product_id, "name": it.name},
-                "coupang": link_info(it, kw, "api"),
+                "coupang": link_info(it, kw, "catalog" if src else "api"),
                 "nutrition": None,
                 "ingredients": None,
                 "age": None,
                 "origin": None,
                 "note": None,
             }
-        )
-        record(prices, m.group(1), date, it)
-        added += 1
+            if src:
+                p["aboutpetId"] = src["id"]  # 성분표를 가져올 같은 제품 (fill_ingredients.py 가 먼저 시도)
+            doc["products"].append(p)
+            record(prices, m.group(1), date, it)
+            added += 1
+        picks.clear()
+        save_products(doc)
+        save_prices(prices)
+        if args.catalog:
+            TRIED.write_text(json.dumps(tried, ensure_ascii=False), encoding="utf-8")
 
-    save_products(doc)
-    save_prices(prices)
-    print(f"\n{added}개 등록했습니다. 성분표는 `python tools/fill_ingredients.py` 로 채우세요.")
+    try:
+        for category, kw, brand, src in jobs:
+            def found(query: str) -> list:
+                items = [it for it in client.search(query) if it.price > 0 and not SKIP_CATEGORY.search(it.category or "")]
+                if not src:
+                    return items
+                scored = sorted(
+                    ((catalog_score(kw, brand, src["species"], it.name), it) for it in items
+                     if str(it.vendor_item_id) not in taken and it.product_id not in taken_products),
+                    key=lambda x: (-x[0], x[1].rank),
+                )
+                return [it for s, it in scored if s >= CATALOG_MIN_SCORE][:1]
+
+            items = found(kw)
+            if src:
+                fresh = items
+                if not fresh and (q := short_query(kw, brand)):
+                    fresh = found(q)
+                    kw_used = q if fresh else kw
+                else:
+                    kw_used = kw
+                if not fresh:
+                    missed += 1
+                    tried.append(src["id"])
+                    print(f"✗ 못 찾음  {kw}")
+                    continue
+                it = fresh[0]
+                print(f"✓ {kw}\n    → {it.price:>9,}원 {it.name}")
+            else:
+                fresh = [it for it in items if str(it.vendor_item_id) not in taken][: args.top]
+                print(f"\n'{kw}' 검색 {len(items)}개 → 등록 후보 {len(fresh)}개")
+                for it in fresh:
+                    print(f"  {it.price:>9,}원 {it.name}  [{it.category}]")
+            for it in fresh:
+                taken.add(str(it.vendor_item_id))
+                taken_products.add(it.product_id)
+                # 매일 가격 수집은 이 검색어로 다시 찾으므로 실제로 찾은 검색어를 남긴다
+                picks.append((category, kw_used if src else kw, brand, src, it))
+            if len(picks) >= 20:
+                flush()
+    finally:
+        flush()
+    if args.dry_run:
+        print(f"\n(미리보기) 찾음 {len(jobs) - missed}개, 못 찾음 {missed}개 (API 호출 {client.calls}회)")
+    else:
+        print(f"\n{added}개 등록, 못 찾음 {missed}개 (API 호출 {client.calls}회). 성분표는 `python tools/fill_ingredients.py` 로 채우세요.")
     return 0
 
 

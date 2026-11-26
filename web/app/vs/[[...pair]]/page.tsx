@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CATEGORIES, type Product } from "@/lib/data";
+import { per1000kcal } from "@/lib/energy";
 import { ALLERGEN_LABEL, josa } from "@/lib/allergens";
 import { STAGE_LABEL } from "@/lib/lifestage";
 import { caPRatio, parseVs, shortName, vsPairs, vsSlug } from "@/lib/similar";
@@ -178,8 +179,14 @@ export default async function VsPage({ params }: Props) {
           <Row label="조회분" a={da.ash} b={db.ash} />
           <Row label="칼슘" a={da.calcium} b={db.calcium} />
           <Row label="인" a={da.phosphorus} b={db.phosphorus} />
-          <Row label="칼로리 (kcal/kg)" a={a.kcal} b={b.kcal} unit="" />
+          <Row label="칼로리 (kcal/kg)" a={a.energy?.kcal} b={b.energy?.kcal} unit="" />
         </div>
+        {[a, b].some((p) => p.energy?.calculated) && (
+          <p className="mt-1 text-xs text-muted">
+            {[a, b].map((p, i) => (p.energy?.calculated ? `${i + 1}번` : null)).filter(Boolean).join("·")} 사료는 열량 표기가 없어 보증성분으로 계산했어요.
+          </p>
+        )}
+
         <dl className="mt-2 divide-y divide-line rounded-2xl bg-surface-2 px-4 text-[14px]">
           {(
             [
@@ -204,6 +211,23 @@ export default async function VsPage({ params }: Props) {
         </dl>
         <p className="mt-3 text-xs leading-relaxed text-muted">성분은 많고 적음이 곧 좋고 나쁨은 아니에요. 아이의 나이·체형·건강에 맞는지가 중요해요.</p>
       </section>
+
+      <section className="border-t-[10px] border-surface-2 px-5 py-5">
+        <h2 className="text-[19px] font-extrabold tracking-tight">같은 열량(1,000kcal)당</h2>
+        <p className="mt-1 text-[13px] text-muted">열량이 다른 사료를 같은 열량만큼 먹였을 때 든 양이에요.</p>
+        <div className="divide-y divide-line">
+          {(
+            [
+              ["단백질", "protein"],
+              ["지방", "fat"],
+              ["탄수화물 (추정)", "carbs"],
+            ] as const
+          ).map(([label, k]) => (
+            <Row key={k} label={label} unit="g" a={per1000kcal(a.ing?.asFed[k], a.energy?.kcal)} b={per1000kcal(b.ing?.asFed[k], b.energy?.kcal)} />
+          ))}
+        </div>
+      </section>
+
 
       <div className="space-y-2 px-5">
         <AddBothButton ids={[a.id, b.id]} />

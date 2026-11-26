@@ -1,4 +1,5 @@
 import { NUTRIENT_LABEL, NUTRIENT_ORDER, fmtPct, type Ingredients } from "@/lib/nutrition";
+import { per1000kcal, type Energy } from "@/lib/energy";
 
 /** 성분 구성 색 (색약 구분 검증한 비교표 색과 같은 세 가지 + 회색 '기타') */
 const PARTS = [
@@ -33,16 +34,24 @@ export function MacroBar({ ing }: { ing: Ingredients }) {
   );
 }
 
-/** 영양 성분표: 제품 표기 함량과 수분 제외 함량 */
-export function NutritionTable({ ing }: { ing: Ingredients }) {
+/** 1,000kcal당 g 은 칼슘·인처럼 작은 값이 많아 소수 한 자리까지 */
+const fmtG = (v: number | undefined) => (v === undefined ? "-" : `${v < 10 ? v.toFixed(1) : Math.round(v)}g`);
+
+/**
+ * 영양 성분표: 제품 표기 함량, 수분 제외 함량, 1,000kcal당 양(열량을 알 때).
+ * 1,000kcal당 g 은 '같은 열량만큼 먹였을 때 든 양'이라 열량이 다른 사료끼리도 바로 비교된다.
+ */
+export function NutritionTable({ ing, energy }: { ing: Ingredients; energy?: Energy | null }) {
   const rows = NUTRIENT_ORDER.filter((k) => ing.asFed[k] !== undefined || ing.dryMatter[k] !== undefined);
+  const perK = energy && Object.keys(ing.asFed).length > 0;
   return (
-    <table className="w-full text-[15px] tabular">
+    <table className="w-full text-[14px] tabular sm:text-[15px]">
       <thead>
         <tr className="text-xs text-muted">
           <th className="pb-2 text-left font-medium">성분</th>
           <th className="pb-2 text-right font-medium">포장 표기</th>
           <th className="pb-2 text-right font-medium">수분 제외</th>
+          {perK && <th className="pb-2 text-right font-medium">1,000kcal당</th>}
         </tr>
       </thead>
       <tbody>
@@ -51,6 +60,7 @@ export function NutritionTable({ ing }: { ing: Ingredients }) {
             <td className="py-2.5 text-muted">{NUTRIENT_LABEL[k]}</td>
             <td className="py-2.5 text-right">{fmtPct(ing.asFed[k])}</td>
             <td className="py-2.5 text-right font-bold">{k === "moisture" ? "-" : fmtPct(ing.dryMatter[k])}</td>
+            {perK && <td className="py-2.5 text-right">{k === "moisture" ? "-" : fmtG(per1000kcal(ing.asFed[k], energy!.kcal))}</td>}
           </tr>
         ))}
       </tbody>

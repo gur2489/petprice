@@ -11,7 +11,7 @@ export function GET() {
     CATEGORIES[p.category].name,
     p.ing?.dryMatter.protein ?? null,
     p.ing?.dryMatter.fat ?? null,
-    p.ing ? 1 : 0,
+    p.ing?.dryMatter.protein !== undefined ? 1 : 0,
     p.image ?? "",
     p.price?.current ?? null,
   ]);

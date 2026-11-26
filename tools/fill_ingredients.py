@@ -139,6 +139,16 @@ def tokens(name: str) -> list[str]:
     return [t for t in s.split() if t and t.lower() not in GENERIC and t not in GENERIC]
 
 
+def same_product(a: str, b: str) -> bool:
+    """용량·괄호·쿠폰 문구를 빼면 이름이 같은지"""
+    def base(n: str) -> str:
+        n = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", unify(n))
+        n = re.sub(r"\d+(?:\.\d+)?\s*(?:kg|g|ml|개입|개|p)\b", " ", n, flags=re.I)
+        n = re.sub(r"모아보기|리뉴얼|단독|특가|정품|신제품|NEW", " ", n, flags=re.I)
+        return re.sub(r"[\s/,·]+", "", n).lower()
+    return base(a) == base(b)
+
+
 def match(product: dict, catalog: list[dict], limit: int = 4) -> list[dict]:
     """쿠팡 상품과 같은 제품으로 보이는 어바웃펫 상품들 (점수순).
 
@@ -206,7 +216,8 @@ def fetch_ingredients(goods_id: str) -> tuple[str, dict] | None:
     source = goods_id
     if goods_id.startswith("GP"):  # 묶음·용량 선택 상품은 필수 구성 단품의 성분표
         lst = fetch(BASE + "/goods/getPakGoodsList", {"goodsId": goods_id, "saleAmt": "0", "addPrcShowYn": "Y", "soldOutExceptYn": "N"})
-        m = re.search(r'data-goods-id="(GI\d{9})', lst)
+        # 용량 옵션(GI)이 앞에 나오고 뒤에 추가 상품(PI 등)이 붙는다. 첫 GI가 본품 옵션이다.
+        m = re.search(r"\b(GI\d{9})\b", lst)
         if not m:
             return None
         source = m.group(1)
@@ -222,7 +233,8 @@ def apply(product: dict, src_name: str, src_id: str, info: dict) -> None:
     nutrition = {}
     for label, value in info["nutrition"].items():
         key = next((k for pat, k in KEYS if re.search(pat, label.strip())), None)
-        if key and key not in nutrition:
+        # 0 은 '표기 없음'으로 쓰인 칸이다 (수분 0% 사료는 없다). 값으로 쓰지 않는다.
+        if key and key not in nutrition and value:
             nutrition[key] = value
     d = info["details"]
     product["nutrition"] = nutrition or None
@@ -263,8 +275,14 @@ def main() -> int:
                 p["imageSource"] = {"site": "aboutpet", "id": c["id"], "name": c["name"]}
 
         cache: dict[str, tuple[str, dict] | None] = {}
+        by_id = {c["id"]: c for c in catalog}
         for p in todo:
             candidates = match(p, catalog)
+            # coupang_add.py --catalog 로 등록한 상품은 출발한 목록 제품을 먼저 시도한다
+            if p.get("aboutpetId") in by_id:
+                # 출발한 제품, 그리고 이름이 같고 용량만 다른 상품에서만 가져온다 (이름이 비슷한 다른 제품은 쓰지 않는다)
+                start = by_id[p["aboutpetId"]]
+                candidates = [start] + [c for c in candidates if c["id"] != start["id"] and same_product(c["name"], start["name"])]
             if not candidates:
                 print(f"✗ 못 찾음   {p['name']}")
                 continue

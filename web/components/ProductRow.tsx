@@ -56,9 +56,11 @@ export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; 
             ))}
           </dl>
         ) : (
-          <p className="flex flex-1 items-center justify-center rounded-xl bg-surface-2 py-2 text-[12px] text-muted">성분표를 정리하고 있어요</p>
+          <p className="flex flex-1 items-center justify-center rounded-xl bg-surface-2 py-2 text-[12px] text-muted">
+            {p.ing?.asFed.protein !== undefined ? "수분 표기가 없어 비교할 수 없어요" : "성분표를 정리하고 있어요"}
+          </p>
         )}
-        {p.ing && <CompareToggle id={p.id} size="row" />}
+        {dm?.protein !== undefined && <CompareToggle id={p.id} size="row" />}
       </div>
       <SaveToggle id={p.id} className="absolute -right-1.5 top-2.5" />
     </div>

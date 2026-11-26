@@ -8,6 +8,7 @@ import { NUTRIENT_LABEL, looksGrainFree, normalizeIngredients, splitIngredients,
 import { getPriceSummary, hasAnyPrice, type PriceSummary } from "./prices";
 import { findAllergens, type AllergenKey } from "./allergens";
 import { productStages, type Stage } from "./lifestage";
+import { foodEnergy, type Energy } from "./energy";
 
 const DATA_DIR = path.join(process.cwd(), "..", "data");
 
@@ -60,15 +61,22 @@ const OFFICIAL: Record<string, string> = {
   "www.hillspet.co.kr": "힐스 공식 홈페이지",
   "apac.orijenpetfoods.com": "오리젠 공식 홈페이지(아시아·태평양)",
   "apac.acana.com": "아카나 공식 홈페이지(아시아·태평양)",
+  "www.royalcanin.com": "로얄캐닌 코리아 공식 홈페이지",
+  "www.harimpetfood.com": "하림펫푸드 공식몰",
+  "www.naturalcore.co.kr": "네츄럴코어 공식몰",
+  "nowfresh.com": "나우 공식 홈페이지(해외)",
 };
+/** 해외 공식 홈페이지: 국내에서 파는 제품과 성분이 다를 수 있다 (2026-11-26 결정: 쓰되 알린다) */
+const FOREIGN = new Set(["apac.orijenpetfoods.com", "apac.acana.com", "nowfresh.com"]);
 
 function sourceNote(r: RawProduct): string | null {
   const parts: string[] = [];
   const ns = r.nutritionSource;
-  if (ns) parts.push(`성분 수치는 ${OFFICIAL[ns.site] ?? ns.site}에서 가져왔어요${r.nutritionDm ? " (수분을 뺀 평균값)" : ""}.`);
   const is = r.ingredientSource;
+  if (ns) parts.push(`성분 수치는 ${OFFICIAL[ns.site] ?? ns.site}에서 가져왔어요${r.nutritionDm ? " (수분을 뺀 평균값)" : ""}.`);
   if (is && is.site !== ns?.site) parts.push(is.site === "aboutpet" ? "원재료는 같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : `원재료는 ${OFFICIAL[is.site] ?? is.site}에서 가져왔어요.`);
   else if (is && !ns) parts.push("같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요.");
+  if ((ns && FOREIGN.has(ns.site)) || (is && FOREIGN.has(is.site))) parts.push("해외 공식 홈페이지 값이라 국내에서 파는 제품과 다를 수 있어요.");
   return parts.length ? parts.join(" ") : null;
 }
 
@@ -85,6 +93,8 @@ export type Product = {
   grainFree: boolean;
   additives: string | null;
   kcal: number | null;
+  /** 열량: 표기값, 없으면 보증성분으로 계산한 값 (calculated) */
+  energy: Energy | null;
   sizes: string | null;
   widget: Widget | null;
   /**
@@ -138,6 +148,7 @@ export function getProducts(): Product[] {
         grainFree: ing ? looksGrainFree(ing) : false,
         additives: r.additives ?? null,
         kcal: r.kcal ?? null,
+        energy: foodEnergy(ing?.asFed, r.kcal),
         sizes: r.sizes ?? null,
         // 위젯은 쿠팡 파트너스 주소만 허용한다
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
@@ -157,9 +168,10 @@ export function getProduct(id: string): Product | undefined {
   return getProducts().find((p) => p.id === id);
 }
 
-/** 성분표가 있는 상품을 앞으로 (등록 순서 유지) */
+/** 정보가 많은 상품을 앞으로 (수분 제외 비교 가능 > 성분표만 있음 > 없음, 같은 단계는 등록 순서 유지) */
+const infoLevel = (p: Product) => (p.ing?.dryMatter.protein !== undefined ? 2 : p.ing ? 1 : 0);
 export function byInfo(a: Product, b: Product): number {
-  return Number(!!b.ing) - Number(!!a.ing);
+  return infoLevel(b) - infoLevel(a);
 }
 
 export function getCategoryProducts(category: CategoryKey): Product[] {

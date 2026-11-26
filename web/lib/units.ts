@@ -37,10 +37,13 @@ export function parseTotalGrams(title: string): number | null {
 
 export type UnitPrice = { label: string; value: number; per100g: number };
 
-/** 판매가와 총 중량으로 단위 가격을 계산한다. 1kg 이상은 kg당, 미만은 100g당. */
+/**
+ * 판매가와 총 중량으로 단위 가격을 계산한다.
+ * 상품끼리 바로 비교할 수 있게 용량과 상관없이 늘 100g당으로 쓴다
+ * (가격표시제 단위가격 표시 품목에서 반려동물 사료의 표시 단위가 100g).
+ */
 export function unitPrice(price: number, grams: number | null): UnitPrice | null {
   if (!grams) return null;
   const per100g = (price / grams) * 100;
-  if (grams >= 1000) return { label: "1kg당", value: Math.round(per100g * 10), per100g };
   return { label: "100g당", value: Math.round(per100g), per100g };
 }

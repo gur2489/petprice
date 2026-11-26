@@ -78,7 +78,7 @@ export function getBrands(): BrandInfo[] {
       const names = new Map<string, number>();
       for (const p of products) names.set(p.brand!, (names.get(p.brand!) ?? 0) + 1);
       const name = [...names.entries()].sort((a, b) => b[1] - a[1])[0][0];
-      const uniq = [...new Map(products.filter((p) => p.ing).map((p) => [productKey(p), p])).values()];
+      const uniq = [...new Map(products.filter((p) => p.ing?.dryMatter.protein !== undefined).map((p) => [productKey(p), p])).values()];
       return {
         slug,
         name,

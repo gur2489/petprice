@@ -5,6 +5,7 @@ import { CATEGORIES, getCategoryProducts, getProduct, getProducts, type Product 
 import { ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
+import { PetDaily } from "@/components/PetDaily";
 import { CompareToggle, RecordView, SaveToggle } from "@/components/CompareButton";
 import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
@@ -129,7 +130,7 @@ export default async function ProductPage({ params }: Props) {
   const facts = (
     [
       ["권장 연령", ing?.age],
-      ["칼로리", p.kcal ? `${p.kcal.toLocaleString()} kcal/kg` : null],
+      ["칼로리", p.energy ? `${p.energy.kcal.toLocaleString()} kcal/kg${p.energy.calculated ? " (보증성분으로 계산)" : ""}` : null],
       ["원산지", ing?.origin],
       ["용량", p.sizes],
     ] as [string, string | null | undefined][]
@@ -224,12 +225,27 @@ export default async function ProductPage({ params }: Props) {
 
         {ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
           <PanelSection title="영양 성분" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">
-            <div>
-              <p className="mb-2 text-sm font-bold">성분 구성 (수분 제외)</p>
-              <MacroBar ing={ing} />
-            </div>
+            {ing.dryMatter.protein !== undefined ? (
+              <div>
+                <p className="mb-2 text-sm font-bold">성분 구성 (수분 제외)</p>
+                <MacroBar ing={ing} />
+              </div>
+            ) : (
+              // 수분 값이 확인되지 않으면 추정하지 않는다: 포장 표기 값만 보여 준다
+              <p className="rounded-2xl bg-surface-2 p-3.5 text-sm leading-relaxed">
+                <b>수분 표기를 확인하지 못했어요.</b> 수분 값 없이는 수분 제외 값을 정확히 계산할 수 없어서, 아래에는 성분표에 적힌 값만 보여 드려요.
+                다른 사료와의 비교에서도 빠져요.
+              </p>
+            )}
             <div className="mt-6">
-              <NutritionTable ing={ing} />
+              <NutritionTable ing={ing} energy={p.energy} />
+              {p.energy && Object.keys(ing.asFed).length > 0 && (
+                <p className="mt-2 text-xs leading-relaxed text-muted">
+                  1,000kcal당은 같은 열량만큼 먹였을 때 든 양이에요. 열량이 다른 사료끼리 비교할 때 써요
+                  {p.energy.calculated ? " (이 사료는 열량 표기가 없어 보증성분으로 계산했어요)" : ""}.
+                </p>
+              )}
+              <PetDaily energy={p.energy} asFed={ing.asFed} food={p.category.endsWith("food")} />
             </div>
             {caPRatio(p) && (
               <p className="mt-3 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 rounded-2xl bg-surface-2 px-3.5 py-3 text-[15px]">
@@ -400,7 +416,7 @@ export default async function ProductPage({ params }: Props) {
 
       {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}
       <div className="sticky bottom-[60px] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface px-5">
-        {ing && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
+        {dm?.protein !== undefined && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
         <a
           href={p.link}
           target="_blank"
