@@ -263,7 +263,9 @@ export default async function ProductPage({ params }: Props) {
           </PanelSection>
         ) : (
           <PanelSection title="영양 성분">
-            <p className="rounded-2xl bg-surface-2 p-4 text-sm text-muted">성분표를 정리하고 있어요. 곧 업데이트할게요.</p>
+            <p className="rounded-2xl bg-surface-2 p-4 text-sm text-muted">
+              {p.held ? "가져온 성분 수치 중 확인이 필요한 값이 있어 지금은 보여 드리지 않아요. 확인되면 업데이트할게요." : "성분표를 정리하고 있어요. 곧 업데이트할게요."}
+            </p>
           </PanelSection>
         )}
 

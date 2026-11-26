@@ -9,6 +9,7 @@ import { getPriceSummary, hasAnyPrice, type PriceSummary } from "./prices";
 import { findAllergens, type AllergenKey } from "./allergens";
 import { productStages, type Stage } from "./lifestage";
 import { foodEnergy, type Energy } from "./energy";
+import { ingredientProblem, nutritionProblem } from "./validate";
 
 const DATA_DIR = path.join(process.cwd(), "..", "data");
 
@@ -95,6 +96,8 @@ export type Product = {
   kcal: number | null;
   /** 열량: 표기값, 없으면 보증성분으로 계산한 값 (calculated) */
   energy: Energy | null;
+  /** 성분 수치를 자동 검사에서 보류했으면 그 이유 (화면에는 수치를 보여 주지 않는다) */
+  held: string | null;
   sizes: string | null;
   widget: Widget | null;
   /**
@@ -121,7 +124,17 @@ export function getProducts(): Product[] {
   const raw: RawProduct[] = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf-8")).products : [];
   cache = raw
     .filter((r) => r.category in CATEGORIES && /^https:\/\/(link\.coupang\.com|coupa\.ng)\//.test(r.link))
-    .map((r) => {
+    .map((r0) => {
+      // 말이 안 되는 성분 수치는 보류한다 (lib/validate.ts). 원재료 목록은 그대로 둔다.
+      const mismatch = ingredientProblem(r0.name, r0.ingredients);
+      const held = mismatch ?? nutritionProblem(r0.name, r0.category, r0.nutrition, r0.kcal);
+      if (held) console.warn(`[성분 보류] ${r0.id} ${r0.name}: ${held}`);
+      // 주원료가 안 맞으면 원재료까지, 수치만 이상하면 수치만 보류한다
+      const r = mismatch
+        ? { ...r0, nutrition: null, nutritionDm: null, kcal: null, ingredients: null, ingredientsEn: null, age: null, origin: null, note: null }
+        : held
+          ? { ...r0, nutrition: null, nutritionDm: null, kcal: null }
+          : r0;
       const ing = normalizeIngredients({
         // products.json 은 영어 키(protein 등), 성분 정리기는 성분표 이름(조단백질 등)을 받는다
         // 포장 표기 값은 [표기, -], 수분 제외로만 공개된 값은 [-, 수분 제외]
@@ -149,6 +162,7 @@ export function getProducts(): Product[] {
         additives: r.additives ?? null,
         kcal: r.kcal ?? null,
         energy: foodEnergy(ing?.asFed, r.kcal),
+        held,
         sizes: r.sizes ?? null,
         // 위젯은 쿠팡 파트너스 주소만 허용한다
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
