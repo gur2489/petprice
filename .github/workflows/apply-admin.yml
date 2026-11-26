@@ -1,0 +1,57 @@
+name: apply-admin
+
+# 관리자 페이지의 [지금 반영] 버튼이 실행한다 (Cloudflare 서버가 GitHub API로 이 작업을 시작).
+# 관리자 수정 요청(숨김·되살림·제외·이름·용량·쿠팡 주소·메모)을 상품 데이터에 반영하고 바로 배포한다.
+# 매일 아침 가격 수집에서도 같은 반영을 하므로, 버튼을 누르지 않아도 다음 날 아침에는 반영된다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-prices # 매일 가격 수집·주간 등록과 동시에 data/ 를 고치지 않게
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 관리자 수정 반영
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python tools/pull_admin.py
+
+      - name: 기록 커밋
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "관리자 수정 반영 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: apply
+    if: needs.apply.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

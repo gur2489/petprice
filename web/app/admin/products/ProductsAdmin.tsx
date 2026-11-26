@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { api } from "@/lib/community";
 import { ACTION_LABEL, loadEdits, loadReport, type AdminProduct, type Edit, type Report } from "../report";
+import { ApplyNow } from "../ApplyNow";
 
 const FILTERS = [
   ["all", "전체"],
@@ -66,7 +67,7 @@ export function ProductsAdmin() {
     setMsg("");
     try {
       await api("/api/admin/edits", { method: "POST", body: { productId, action, value: value ?? null } });
-      setMsg(`저장했어요: ${ACTION_LABEL[action]} (내일 아침 사이트에 반영)`);
+      setMsg(`저장했어요: ${ACTION_LABEL[action]} ([지금 반영]을 누르거나 내일 아침 반영)`);
       refreshEdits();
     } catch (e) {
       setMsg((e as Error).message);
@@ -91,7 +92,7 @@ export function ProductsAdmin() {
     <div className="px-5 py-5">
       <h1 className="text-[24px] font-black tracking-tight">상품 관리</h1>
       <p className="mt-1 text-[13px] leading-relaxed text-muted">
-        여기서 저장한 수정은 <b className="text-ink">다음 날 아침 가격 수집 때</b> 상품 데이터에 반영되고 사이트가 다시 배포돼요. 반영 전에는 취소할 수 있어요.
+        여기서 저장한 수정은 <b className="text-ink">[지금 반영]</b>을 누르면 5분 정도 뒤, 누르지 않으면 다음 날 아침 가격 수집 때 사이트에 반영돼요. 반영 전에는 취소할 수 있어요.
       </p>
 
       {pending.length > 0 && (
@@ -115,6 +116,8 @@ export function ProductsAdmin() {
           </ul>
         </div>
       )}
+      {pending.length === 0 && <p className="mt-3 text-[13px] text-muted">반영 대기 중인 수정이 없어요.</p>}
+      <ApplyNow pending={pending.length} />
       {msg && <p className="mt-3 text-sm font-semibold text-brand">{msg}</p>}
 
       <input

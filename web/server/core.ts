@@ -17,6 +17,8 @@ export type Env = {
   KAKAO_CLIENT_SECRET?: string;
   /** 로그인 쿠키 서명 키 */
   SESSION_SECRET?: string;
+  /** 관리자 [지금 반영]: GitHub apply-admin 작업을 시작하는 토큰 (petprice 저장소, Actions 읽기·쓰기만) */
+  GITHUB_TOKEN?: string;
   /** 로컬 개발에서만: 카카오 없이 로그인 (.dev.vars 에 DEV_LOGIN=1) */
   DEV_LOGIN?: string;
 };
