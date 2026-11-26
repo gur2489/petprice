@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { api, COMMUNITY_ON, setMe, useMe } from "@/lib/community";
 import { KakaoButton } from "./Bits";
 
-/** 마이펫 위쪽 계정 칸: 로그인, 닉네임 바꾸기, 로그아웃, 탈퇴 */
+/** 커뮤니티 위쪽 계정 칸: 로그인, 닉네임 바꾸기, 로그아웃, 탈퇴 */
 export function AccountBox() {
   const { me, loaded } = useMe();
   const [editing, setEditing] = useState(false);
@@ -88,9 +88,6 @@ export function AccountBox() {
       )}
       {msg && <p className="mt-2 text-sm font-semibold text-low">{msg}</p>}
       <div className="mt-2 flex items-center gap-3 text-xs text-muted">
-        <Link href="/community/" className="font-bold text-ink">
-          커뮤니티 가기 ›
-        </Link>
         {me.role === "admin" && (
           <Link href="/community/admin/" className="font-bold text-low">
             신고 관리

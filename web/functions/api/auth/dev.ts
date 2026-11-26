@@ -9,5 +9,5 @@ export async function onRequestGet({ request, env }: Ctx): Promise<Response> {
     .bind(`dev:${id}`, randomNickname(), url.searchParams.get("admin") ? "admin" : "user")
     .run();
   const u = await env.DB.prepare("SELECT id FROM users WHERE kakao_id = ?").bind(`dev:${id}`).first<{ id: number }>();
-  return new Response(null, { status: 302, headers: { location: url.searchParams.get("next") ?? "/my-pet/", "set-cookie": await sessionCookie(env, u!.id) } });
+  return new Response(null, { status: 302, headers: { location: url.searchParams.get("next") ?? "/community/", "set-cookie": await sessionCookie(env, u!.id) } });
 }

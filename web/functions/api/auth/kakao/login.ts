@@ -3,7 +3,7 @@ import { fail, setCookie, type Ctx } from "../../../../server/core";
 
 /** 로그인 후 돌아갈 주소 (같은 사이트 안의 경로만) */
 export function safeNext(v: string | null) {
-  return v && v.startsWith("/") && !v.startsWith("//") ? v : "/my-pet/";
+  return v && v.startsWith("/") && !v.startsWith("//") ? v : "/community/";
 }
 
 export async function onRequestGet({ request, env }: Ctx): Promise<Response> {

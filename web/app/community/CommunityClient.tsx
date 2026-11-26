@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { api, BOARD_LABEL, COMMUNITY_ON, timeAgo, useMe, type Board } from "@/lib/community";
 import { loadCompareIndex, type CompareRow } from "@/components/CompareBoard";
-import { KakaoButton } from "@/components/community/Bits";
+import { AccountBox } from "@/components/community/AccountBox";
 import { EmptyState } from "@/components/ui";
 import { DogFace } from "@/components/CuteIcons";
 
@@ -75,7 +75,8 @@ export function CommunityClient() {
         ) : null}
       </div>
 
-      {!me && <KakaoButton className="mt-4" label="카카오 로그인하고 글쓰기" next="/community/write/" />}
+      {/* 로그인 전: 카카오 로그인 안내, 로그인 후: 닉네임·로그아웃·탈퇴 */}
+      <AccountBox />
 
       <div className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none]" role="tablist">
         {(["all", "talk", "qna", "show"] as const).map((b) => (

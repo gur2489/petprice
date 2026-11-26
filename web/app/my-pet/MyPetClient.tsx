@@ -10,7 +10,6 @@ import { CompareToggle } from "@/components/CompareButton";
 import { removePet, savePet, selectPet, useActivePet, usePets } from "@/components/petStore";
 import { PawIcon } from "@/components/Icons";
 import { CatFace, DogFace } from "@/components/CuteIcons";
-import { AccountBox } from "@/components/community/AccountBox";
 import { track } from "@/lib/analytics";
 import { ProductImg } from "@/components/ProductImg";
 
@@ -337,7 +336,6 @@ export function MyPetClient() {
         </div>
       </div>
 
-      <AccountBox />
 
       {pets.length > 0 && !form && (
         <div className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 [scrollbar-width:none]">

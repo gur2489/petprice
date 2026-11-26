@@ -6,7 +6,7 @@ export async function onRequestGet({ request, env }: Ctx): Promise<Response> {
   const url = new URL(request.url);
   const [state, nextRaw] = (getCookie(request, "pp_state") ?? "").split("|");
   const next = safeNext(nextRaw ?? null);
-  const back = (msg: string) => Response.redirect(`${url.origin}/my-pet/?login_error=${encodeURIComponent(msg)}`, 302);
+  const back = (msg: string) => Response.redirect(`${url.origin}/community/?login_error=${encodeURIComponent(msg)}`, 302);
 
   if (url.searchParams.get("error")) return back("로그인을 취소했어요");
   const code = url.searchParams.get("code");

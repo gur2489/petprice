@@ -37,7 +37,7 @@ export default function PrivacyPage() {
       <H>3. 보관 기간과 파기</H>
       <ul className="list-disc space-y-1 pl-5">
         <li>
-          회원 탈퇴(<Link href="/my-pet/" className="underline">마이펫</Link> → 탈퇴) 시 회원 정보와 이용자가 쓴 후기·글·댓글·신고 기록을 즉시 삭제합니다.
+          회원 탈퇴(<Link href="/community/" className="underline">커뮤니티</Link> → 탈퇴) 시 회원 정보와 이용자가 쓴 후기·글·댓글·신고 기록을 즉시 삭제합니다.
         </li>
         <li>탈퇴하지 않아도 이용자는 언제든 자신의 글을 지울 수 있습니다.</li>
         <li>카카오와의 연결은 카카오 계정 설정의 ‘연결된 서비스 관리’에서 끊을 수 있습니다.</li>
