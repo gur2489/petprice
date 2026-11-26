@@ -220,7 +220,10 @@
         "keyword": "로얄캐닌 강아지 건식사료 포메라니안 어덜트",
         "linkedBy": "auto",
         "linkedAt": "2026-11-25",
-        "check": "비슷한 상품이 여럿이라 확인 필요"
+        "check": "비슷한 상품이 여럿이라 확인 필요",
+        "grams": 1500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutritionSource": {
         "site": "www.royalcanin.com",
@@ -338,7 +341,10 @@
         "name": "아카나 전연령 고양이 리지널 와일드 프레이리 건식사료",
         "keyword": "아카나 캣 와일드 프레이리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 36.0,
@@ -473,7 +479,10 @@
         "name": "아카나 홈스테드 하비스트 캣",
         "keyword": "아카나 홈스테드 하비스트 캣",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 34.0,
@@ -604,7 +613,10 @@
         "name": "로얄캐닌 인도어 변냄새감소",
         "keyword": "로얄캐닌 캣 인도어 변냄새 감소",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 27.0,
@@ -699,7 +711,10 @@
         "name": "오리젠 고양이 사료 오리지널 캣(구 캣앤키튼)",
         "keyword": "오리젠 캣 오리지널 캣앤키튼",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 40.0,
@@ -830,7 +845,10 @@
         "name": "로얄캐닌 유리너리 케어 고양이사료",
         "keyword": "로얄캐닌 캣 유리너리 케어 요로계케어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1020,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 33.0,
@@ -875,7 +893,10 @@
         "name": "로얄캐닌 헤어볼케어 애묘사료",
         "keyword": "로얄캐닌 캣 헤어볼 케어 헤어볼 배출촉진",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 8000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 34.0,
@@ -1149,7 +1170,10 @@
         "name": "로얄캐닌 헤어 & 스킨 기능성 사료 1.2kg(400g3개) 고양이사료",
         "keyword": "로얄캐닌 캣 헤어&스킨 케어 피모관리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 33.0,
@@ -1190,7 +1214,10 @@
         "name": "로얄캐닌 캣 인도어 롱헤어",
         "keyword": "로얄캐닌 캣 인도어 롱헤어 변냄새 감소",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 30.0,
@@ -1325,7 +1352,10 @@
         "name": "하림펫푸드 밥이보약 튼튼한 관절 강아지 사료",
         "keyword": "하림펫푸드 밥이보약 독 튼튼한 관절",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 520,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 24.0,
@@ -1515,7 +1545,10 @@
         "name": "윌로펫 뉴트리탑 시니어 강아지 소프트사료",
         "keyword": "윌로펫 뉴트리탑 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 23.0,
@@ -1597,7 +1630,10 @@
         "name": "로얄캐닌 미니 인도어 어덜트 건식사료",
         "keyword": "로얄캐닌 독 미니 인도어 어덜트 소화기 건강",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 19.0,
@@ -1680,7 +1716,10 @@
         "name": "로얄캐닌 강아지 푸들 어덜트 건식사료",
         "keyword": "로얄캐닌 독 푸들 어덜트 피모관리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 30.0,
@@ -1989,7 +2028,10 @@
         "name": "로얄캐닌 미니 인도어 어덜트 건식사료",
         "keyword": "로얄캐닌 미니 인도어 어덜트 퍼피 시니어 강아지 사료",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 19.0,
@@ -2120,7 +2162,10 @@
         "name": "인트라젠 반려동물 플러스 영양제",
         "keyword": "인트라젠 플러스 영양제",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 240,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -2276,7 +2321,10 @@
         "name": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료",
         "keyword": "now 그레인프리 스몰브리드 어덜트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 5440,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -2353,7 +2401,10 @@
         "name": "로얄캐닌 강아지 미니 라이트웨이트 케어 사료",
         "keyword": "로얄캐닌 미니 라이트 웨이트 케어 체중조절",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 30.0,
@@ -2471,7 +2522,10 @@
         "name": "나우 now 그레인프리 캣 피쉬 어덜트",
         "keyword": "now 그레인프리 어덜트 캣",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "moisture": 10.0,
@@ -2558,7 +2612,10 @@
         "name": "네츄럴코어 전연령용 강아지 베네 M32 건식사료",
         "keyword": "네츄럴코어 베네 M32",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6400,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -2586,7 +2643,10 @@
         "name": "하림펫푸드 더리얼 캣 그레인프리 크런치 닭고기 어덜트 / 고양이 사료",
         "keyword": "하림펫푸드 더리얼 캣 그레인프리 크런치 어덜트 닭고기",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1600,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 32.0,
@@ -2801,7 +2861,10 @@
         "name": "버박 에피오틱 귀세정제",
         "keyword": "버박 에피오틱 귀 세정제",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -2872,7 +2935,10 @@
         "name": "퍼시캣 전연령 연어 앤 치킨 레시피 건식사료",
         "keyword": "퍼시캣 연어&치킨 레시피",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 13620,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 36.0,
@@ -2915,7 +2981,10 @@
         "name": "오리젠 고양이 키튼/자묘용",
         "keyword": "오리젠 캣 키튼",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 340,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 40.0,
@@ -3137,7 +3206,10 @@
         "name": "캣 그레인프리 NOW 킹펫 나우 시니어",
         "keyword": "now 그레인프리 캣 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1813,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "moisture": 10.0,
@@ -3216,7 +3288,10 @@
         "name": "네츄럴코어 에코4 슬림다운 강아지사료",
         "keyword": "네츄럴코어 유기농 에코4 슬림다운 작은 입자",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -3244,7 +3319,10 @@
         "name": "짐펫 짐캣 몰트소프트 헤어볼",
         "keyword": "짐펫 짐캣 몰트소프트 헤어볼",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 100,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -3397,7 +3475,10 @@
         "name": "네츄럴코어 에코 9b 시니어 연어&고구마 가수분해 강아지사료 건식사료 강아지밥 9살이상 시니어사료",
         "keyword": "네츄럴코어 유기농 에코9b 시니어 연어&고구마",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 12000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 21.0,
@@ -3700,7 +3781,10 @@
         "name": "now 시니어 강아지 그레인프리 스몰브리드 건식사료",
         "keyword": "now 그레인프리 스몰브리드 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2720,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "omega6": 2.0,
@@ -3807,7 +3891,10 @@
         "name": "더헬씨 밸런스 가수분해 소프트 사료 강아지 반건조사료",
         "keyword": "더헬씨 가수분해 반건조 사료",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4027,7 +4114,10 @@
         "name": "레오나르도 시니어 고양이 그레인프리 사료",
         "keyword": "레오나르도 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 28.0,
@@ -4068,7 +4158,10 @@
         "name": "네츄럴코어 에코1 유기농 양고기 애견사료 중간입자",
         "keyword": "네츄럴코어 유기농 에코1 양고기 중간입자",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 24.0,
@@ -4109,7 +4202,10 @@
         "name": "now 그레인프리 키튼 사료",
         "keyword": "now 그레인프리 키튼",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "moisture": 10.0,
@@ -4152,7 +4248,10 @@
         "name": "인섹트도그 강아지 어덜트 미니 기능성 사료",
         "keyword": "인섹트도그 미니",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 25.0,
@@ -4249,7 +4348,10 @@
         "name": "네츄럴코어 에코2 유기농 오리고기 M(중간알) 애견사료",
         "keyword": "네츄럴코어 유기농 에코2 오리고기 중간입자",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 24.0,
@@ -4290,7 +4392,10 @@
         "name": "나인케어 캣 고양이사료 피부 피모",
         "keyword": "스마트하트 나인케어 피부&피모",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4390,7 +4495,10 @@
         "name": "닥터소프트 야채 식이섬유 전견용",
         "keyword": "닥터소프트 야채&식이섬유",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2400,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4468,7 +4576,10 @@
         "name": "스마트하트골드 나인케어 캣 인도어",
         "keyword": "스마트하트 나인케어 캣 인도어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4524,7 +4635,10 @@
         "name": "네츄럴코어 에코1 유기농 양고기 애견사료 작은입자",
         "keyword": "네츄럴코어 유기농 에코1 양고기 작은입자",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 24.0,
@@ -4565,7 +4679,10 @@
         "name": "로얄캐닌 미니 스타터 마더앤베이비 독 강아지 사료",
         "keyword": "로얄캐닌 독 미니 스타터 마더&베이비",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": "쌀, 육분   (닭, 오리), 동물성 지방 (닭, 오리), 밀 글루텐, 옥수수, 사탕무박, 혼합광물질류   합제, 동물성 유도단백질(닭, 칠면조), 대두유, 어유, 프락토올리고당, 해조유(DHA의   원료), 가수분해 효모(만난올리고당의 원료) (0.20%), 낙산나트륨, 효모 추출물(베타글루칸의   원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철,   요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제\n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -4600,7 +4717,10 @@
         "name": "후새 고양이 익스클루시브 스터럴라이즈드 사료",
         "keyword": "후새 캣 스터럴라이즈드",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4628,7 +4748,10 @@
         "name": "디어니스트키친 탈수건조 알러지 강아지 사료 터키 그레인프리 레시피",
         "keyword": "디어니스트키친 탈수건조 그레인프리 칠면조 레시피",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3180,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 29.0,
@@ -4732,7 +4855,10 @@
         "name": "로얄캐닌 페르시안 키튼 고양이사료 캣사료",
         "keyword": "로얄캐닌 캣 페르시안 키튼 피모관리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 32.0,
@@ -4777,7 +4903,10 @@
         "name": "이즈칸 어덜트 캣 퍼포먼스 건식사료",
         "keyword": "이즈칸 캣 퍼포먼스 어덜트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4805,7 +4934,10 @@
         "name": "뉴트리나 어덜트 1세이상 성견용 연어 애견사료",
         "keyword": "뉴트리나 어덜트 연어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6300,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -4833,7 +4965,10 @@
         "name": "네츄럴코어 에코6 센시티브솔루션 연어 유기농 70% 강아지 테스트사료 (작은입자)",
         "keyword": "네츄럴코어 유기농 에코6 센서티브 연어 작은입자",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1750,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 23.0,
@@ -4902,7 +5037,10 @@
         "name": "지위픽 에어드라이 소고기 고양이 사료",
         "keyword": "지위픽 에어드라이 소고기 캣",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 38.0,
@@ -4999,7 +5137,10 @@
         "name": "식스스텝 오메가3 아이슬란드 피쉬오일 370ml",
         "keyword": "식스스텝 오메가3 아이슬란드 피쉬오일",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5027,7 +5168,10 @@
         "name": "더 헬씨 반건조 사료 소프트사료 가수분해 강아지사료 밸런스 시니어 모노프로틴",
         "keyword": "더헬씨 시니어 가수분해 반건조 사료",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5055,7 +5199,10 @@
         "name": "후새 중성화묘 캣 스테럴라이즈드 고양이사료",
         "keyword": "후새 캣 스테럴라이즈드",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 29.0,
@@ -5097,7 +5244,10 @@
         "name": "닥터소프트 치킨 장건강 (노령견용)",
         "keyword": "닥터소프트 치킨&장건강 노령견용",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5125,7 +5275,10 @@
         "name": "내추럴발란스 고양이 성묘용 오리지날 울트라 그레인프리 인도어 닭 앤 연어 사료",
         "keyword": "내추럴발란스 오리지널 울트라 그레인프리 인도어 닭&연어 고양이 사료",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2400,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5181,7 +5334,10 @@
         "name": "로얄캐닌 어덜트 곡물 비숑 프리제 강아지사료",
         "keyword": "로얄캐닌 독 비숑 프리제 어덜트 요로건강",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": "육분(닭, 오리), 쌀, 옥수수, 밀, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조), 대두유, 혼합광물질류 합제, 치커리 펄프, 어유, 효모, 프락토올리고당, 차전자피식이섬유, 보리지유, 글루코사민, 금잔화 분말, 뮤코다당단백(콘드로이틴의 원료), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
@@ -5244,7 +5400,10 @@
         "name": "이나바 스고이유산균 크런키 참치포 버라이어티",
         "keyword": "이나바 스고이유산균 크런키 참치",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5300,7 +5459,10 @@
         "name": "이즈칸 시니어 캣 퍼포먼스 건식사료",
         "keyword": "이즈칸 캣 퍼포먼스 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3600,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5328,7 +5490,10 @@
         "name": "벳플러스 고양이 플루멕스 영양제",
         "keyword": "벳플러스 플루멕스",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 150,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5361,7 +5526,10 @@
         "name": "로얄캐닌 시츄 어덜트",
         "keyword": "로얄캐닌 독 시츄 어덜트 피모관리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 24.0,
@@ -5462,7 +5630,10 @@
         "name": "후새 링크스시니어 캣",
         "keyword": "후새 캣 링크스 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 37.0,
@@ -5530,7 +5701,10 @@
         "name": "now 퍼피 그레인프리 스몰브리드 건식사료",
         "keyword": "now 그레인프리 스몰브리드 퍼피",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "moisture": 10.0,
@@ -5570,7 +5744,10 @@
         "name": "퓨리나퓨리나 원 캣 키튼",
         "keyword": "퓨리나 캣 원 키튼",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1400,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5648,7 +5825,10 @@
         "name": "뉴트리나건강백서 강아지 건강한1세 건식사료",
         "keyword": "뉴트리나 건강백서 건강한 1세",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5704,7 +5884,10 @@
         "name": "힐스 인도어 고양이사료 7 어덜트",
         "keyword": "힐스 캣 어덜트 인도어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5732,7 +5915,10 @@
         "name": "뉴트리나 건강백서 6세이상 강아지사료",
         "keyword": "뉴트리나 건강백서 건강한 6세이상",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5760,7 +5946,10 @@
         "name": "블랙우드 키튼 닭고기 현미",
         "keyword": "블랙우드 캣 키튼 닭고기&현미",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 33.0,
@@ -5948,7 +6137,10 @@
         "name": "브릿 프리미엄 독 스포츠 강아지 사료",
         "keyword": "브릿 프리미엄 독 스포츠",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 15000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6004,7 +6196,10 @@
         "name": "NOW 그레인프리 스몰브리드 피쉬 어덜트 레시피",
         "keyword": "now 그레인프리 스몰브리드 어덜트 피쉬",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2720,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "moisture": 10.0,
@@ -6100,7 +6295,10 @@
         "name": "go 전연령 강아지 솔루션 LID 스몰브리드 연어 레시피 건식사료",
         "keyword": "go! 솔루션 LID 연어 레시피",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6184,7 +6382,10 @@
         "name": "로얄캐닌 강아지사료 요크셔테리어 어덜트",
         "keyword": "로얄캐닌 독 요크셔테리어 어덜트 피모관리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 28.0,
@@ -6229,7 +6430,10 @@
         "name": "블랙우드캣 닭고기완두콩 그레인프리",
         "keyword": "블랙우드 캣 그레인프리 닭고기&완두콩",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 40.0,
@@ -6383,7 +6587,10 @@
         "name": "게더 어덜트 강아지 프리에이커 치킨 레시피 건식 사료",
         "keyword": "게더 프리 에이커 치킨 레시피 어덜트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 29.0,
@@ -6525,7 +6732,10 @@
         "name": "스텔라앤츄이스 강아지 로우 코티드 키블 와일드 코트 화이트피쉬 건식사료",
         "keyword": "스텔라앤츄이스 로우 코티드 키블 와일드 코트 화이트피쉬",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 10000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 35.0,
@@ -6566,7 +6776,10 @@
         "name": "레오나르도 폴트리 고양이 사료",
         "keyword": "레오나르도 그레인프리 폴트리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6594,7 +6807,10 @@
         "name": "힐스사이언스다이어트 어덜트 고양이 기능성 사료",
         "keyword": "힐스 캣 어덜트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1580,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": "닭고기,통밀,옥수수단백질박,통옥수수,계유,계육분,쌀,건조사탕무박,대두박,천연착향료(닭간),대두유,젖산,어유,황산칼슘,염화칼륨,L-라이신,가공소금,염화콜린,통귀리,프락토올리고당(FOS),비타민합제(비타민E,비타민C),타우린,미량광물질류합제(황산제일철,산화아연),d-토코페롤,천연착향료,베타카로틴",
@@ -6644,7 +6860,10 @@
         "name": "리스펫랩 반려동물 아이케어 눈세정제",
         "keyword": "리스펫 아이케어 눈세정제",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 180,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6672,7 +6891,10 @@
         "name": "브릿 케어 캣 그레인프리 센서티브 소화케어 건식사료",
         "keyword": "브릿 케어 캣 그레인프리 센서티브 소화 케어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6728,7 +6950,10 @@
         "name": "디어니스트키친 탈수건조 홀그레인 터키 레시피",
         "keyword": "디어니스트키친 탈수건조 홀그레인 칠면조 레시피",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3180,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 22.0,
@@ -6797,7 +7022,10 @@
         "name": "페피테일 반려동물 참 포스트 플러스 영양제 닭고기 15p",
         "keyword": "페피테일 참 포스트 플러스",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 150,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6825,7 +7053,10 @@
         "name": "레오나르도 피쉬 고양이 사료",
         "keyword": "레오나르도 피쉬",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 32.0,
@@ -6866,7 +7097,10 @@
         "name": "로얄캐닌 독 미니 퍼피",
         "keyword": "로얄캐닌 독 미니 퍼피 면역증진",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": "육분 (닭,   오리), 쌀, 동물성 지방 (닭, 오리), 옥수수, 밀 글루텐, 사탕무박, 동물성 유도단백질(닭, 칠면조), 옥수수 글루텐, 혼합광물질류   합제, 대두유, 어유, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료) (0.20%), 효모   추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철,   요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카추출물, 소르빈산칼륨, 항산화제\n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -6901,7 +7135,10 @@
         "name": "마인드업 냥코케어 클리너 고양이용품 고양이클리너 냥코케어클리너 마인드업냥코케어클리너",
         "keyword": "마인드업 냥코케어 클리너",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 100,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -6985,7 +7222,10 @@
         "name": "브이펫 위스카스 1세이상 포켓 헤어볼 닭고기와 참치",
         "keyword": "위스카스 포켓 헤어볼 닭고기와 참치",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1100,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -7054,7 +7294,10 @@
         "name": "후새 고양이 방광염 기능성 사료 유리너리",
         "keyword": "후새 캣 유리너리",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1360,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -7321,7 +7564,10 @@
         "name": "후새 고양이 인도어 사료 컴플릿(크로케터 치킨)",
         "keyword": "후새 캣 컴플릿 크로케터 치킨",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1360,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 32.0,
@@ -7363,7 +7609,10 @@
         "name": "브릿 케어 캣 그레인프리 인도어 스트레스케어 건식사료",
         "keyword": "브릿 케어 캣 그레인프리 인도어 스트레스 케어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -7599,7 +7848,10 @@
         "name": "로얄캐닌 미니 어덜트",
         "keyword": "로얄캐닌 독 미니 어덜트 치석예방",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 8000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 25.0,
@@ -7647,7 +7899,10 @@
         "name": "요세라 어덜트 독 폴트리메뉴 건식사료",
         "keyword": "요세라 독 폴트리메뉴",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 900,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -7675,7 +7930,10 @@
         "name": "디어니스트키친 강아지 클러스터 골메이 그레인프리 치킨 & 슈퍼푸드 스몰브리드 건식사료",
         "keyword": "디어니스트키친 클러스터 치킨 스몰브리드",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1180,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -7731,7 +7989,10 @@
         "name": "위스카스 성묘용 포켓 오션피쉬 고양이 사료",
         "keyword": "위스카스 포켓 오션피쉬",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3600,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 30.0,
@@ -7800,7 +8061,10 @@
         "name": "이즈칸 어덜트 강아지 퍼포먼스 건식사료",
         "keyword": "이즈칸 독 퍼포먼스 어덜트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -7828,7 +8092,10 @@
         "name": "힐스사이언스다이어트 강아지 어덜트 스몰바이트 기능성 사료",
         "keyword": "힐스 독 어덜트 스몰바이트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": "닭고기,보리,현미,쌀,통밀,통옥수수,옥수수단백질박,계육분,계유,천연착향료(닭간),대두박,사탕무박,대두유,젖산,아마씨,천연착향료(돼지간),염화칼륨,가공소금,통귀리,프락토올리고당 (FOS),염화콜린,비타민제(비타민E,비타민C),탄산칼슘,타우린,미량광물질류합제(황산제일철,산화아연),d-토코페롤(혼합형),천연착향료,베타카로틴",
@@ -7878,7 +8145,10 @@
         "name": "플래티넘 미트크리스프 스테럴라이즈드 캣 치킨",
         "keyword": "플래티넘 미트 크리스프 스테럴라이즈드 치킨",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 6000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8012,7 +8282,10 @@
         "name": "플래티넘 미트크리스프 어덜트 캣 치킨",
         "keyword": "플래티넘 미트 크리스프 어덜트 치킨",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8160,7 +8433,10 @@
         "name": "뉴트리나건강백서 시니어 강아지 건식사료",
         "keyword": "뉴트리나 건강백서 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 4000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 24.0,
@@ -8229,7 +8505,10 @@
         "name": "브릿 케어 그레인프리 스테럴라이즈드 센서티브 고양이 건식사료 토끼고기",
         "keyword": "브릿 케어 캣 그레인프리 스테럴라이즈드 센서티브 케어 토끼",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8285,7 +8564,10 @@
         "name": "네이처스 버라이어티 캣 생식본능 얼티밋치킨 고양이사료",
         "keyword": "네이처스버라이어티 생식본능 얼티밋 치킨 캣",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 1800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8313,7 +8595,10 @@
         "name": "스텔라앤츄이스 로우코티드 키블 와일드코트 레시피 포 캣 사료",
         "keyword": "스텔라앤츄이스 캣 로우코티드 키블 와일드코트 살몬",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 35.0,
@@ -8354,7 +8639,10 @@
         "name": "로투스 시니어 도그 스몰바이트 건식사료",
         "keyword": "로투스 도그 오븐베이크 스몰바이트 시니어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2270,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8438,7 +8726,10 @@
         "name": "인디고포 고양이 세븐 인도어 프로틴업 사료",
         "keyword": "인디고 세븐 인도어 프로틴업 포 캣",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2800,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8466,7 +8757,10 @@
         "name": "브릿 케어 캣 그레인프리 스테럴라이즈드 다이어트 케어 고양이사료",
         "keyword": "브릿 케어 캣 그레인프리 스테럴라이즈드 다이어트 케어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8494,7 +8788,10 @@
         "name": "인섹트도그 강아지 하이프로틴 고단백 기능성사료",
         "keyword": "인섹트도그 하이프로틴",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 7500,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8522,7 +8819,10 @@
         "name": "브릿 프리미엄 독 주니어 스몰바이트",
         "keyword": "브릿 독 프리미엄 주니어 퍼피&맘 S 스몰바이트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 15000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8550,7 +8850,10 @@
         "name": "요세라 강아지 요세라독 미니 오리감자 사료",
         "keyword": "요세라 독 오리감자",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 3000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8707,7 +9010,10 @@
         "name": "브릿 케어 캣 그레인프리 스테럴라이즈드 요로케어 건식사료",
         "keyword": "브릿 케어 캣 그레인프리 스테럴라이즈드 요로 케어",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 2000,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8892,7 +9198,10 @@
         "name": "인디고포 인디고 세븐 생후 3개월 이상 인도어 팻다운 포 캣 건식사료",
         "keyword": "인디고 세븐 인도어 팻다운 포 캣",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 5200,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8996,7 +9305,10 @@
         "name": "요세라 강아지 라이트 바이탈 다이어트 저지방 사료",
         "keyword": "요세라 독 라이트바이탈",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 900,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,
@@ -9080,7 +9392,10 @@
         "name": "알로키친 코어린 엘라이신 플러스",
         "keyword": "알로키친 코어린 엘라이신 플러스",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "grams": 100,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": null,
       "ingredients": null,

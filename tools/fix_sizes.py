@@ -30,11 +30,39 @@ WEIGHT = re.compile(r"(\d+(?:\.\d+)?)\s*(kg|g)(?![a-z])", re.I)
 
 
 def grams(name: str | None) -> float | None:
-    """상품명에 적힌 용량(g). 서로 다른 용량이 여럿이거나 없으면 None."""
+    """상품명에 적힌 총 용량(g). 사이트(web/lib/units.ts parseTotalGrams)와 같은 규칙.
+
+    "…, 1kg, 4개" → 4000, "7kg x 2개" → 14000, "1.2kg(400g3개)" → 1200 (총량과 낱개가 함께 적힌 경우)
+    서로 다른 용량이 섞여 있거나(옵션 모음) 없으면 None.
+    """
     if not name or re.search(r"모아보기|골라담기|택\s*1|선택", name):
         return None
-    found = {float(n) * (1000 if u.lower() == "kg" else 1) for n, u in WEIGHT.findall(re.sub(r"exp\s*[\d.]+", " ", name, flags=re.I))}
-    return found.pop() if len(found) == 1 else None
+    cleaned = re.sub(r"exp\s*[\d.]+", " ", name, flags=re.I)
+    # 괄호 속 소분 정보("(300gx20개)")는 총량이 아니라 낱개 구성이라 뺀다 (사이트 규칙과 같음)
+    cleaned = re.sub(r"\([^)]*\)", lambda m: " " if re.search(r"[xX×*]\s*\d", m.group(0)) else m.group(0), cleaned)
+    found = [float(n) * (1000 if u.lower() == "kg" else 1) for n, u in WEIGHT.findall(cleaned)]
+    distinct = sorted(set(found))
+    if len(distinct) == 2:
+        # 총량(낱개 × 개수)이 함께 적힌 경우: 큰 값이 작은 값의 정수배면 큰 값이 총량
+        small, big = distinct
+        k = big / small
+        # 개수 앞에 'x'·'g' 가 붙어도 되게 (예: "300gx20개", "400g3개") 숫자 경계만 본다
+        if abs(k - round(k)) < 0.01 and re.search(rf"(?<!\d){round(k)}\s*(?:개|팩|봉|입)", cleaned):
+            return big
+        return None
+    if len(distinct) != 1:
+        return None
+    unit = distinct[0]
+    mult = 1
+    m = re.search(r"(\d+)\s*개\s*세트", cleaned)
+    if m:
+        mult *= int(m.group(1))
+    after = cleaned[WEIGHT.search(cleaned).start():]
+    t = re.search(r"[xX×*]\s*(\d+)", after) or re.search(r"(\d+)\s*(?:개입|팩|캔|봉|개)(?!\s*세트)", after)
+    if t:
+        mult *= int(t.group(1))
+    total = unit * mult
+    return total if 0 < total <= 100_000 else None
 
 
 def pack_sizes(name: str) -> list[str]:

@@ -37,13 +37,19 @@
       const stated = num(w[1]) * (w[2].toLowerCase() === "kg" ? 1000 : 1);
       const qty = q ? Number(q[1]) : 1;
       const near = (a) => Math.abs(a - fromUnit) / a < 0.03;
+      // 여러 개 묶음("1kg, 4개")이면 '총 중량'이 낱개 무게로 적혀 있다. 쿠팡 100g당 가격이 낱개 무게의 정수배를 가리키면 그 총량을 쓴다
+      const k = Math.round(fromUnit / stated);
       if (near(stated)) grams = stated;
       else if (near(stated * qty)) grams = stated * qty;
+      else if (k >= 2 && k <= 50 && near(stated * k)) grams = stated * k;
       else return { error: `총 중량(${w[1]}${w[2]})과 100g당 가격이 맞지 않아요` };
     }
     // 옵션 값 줄 (예: "흰살생선 × 10kg × 1개"). 제목 줄("주원료 × 개당 중량 × 수량")은 숫자가 없어 건너뛴다
     const option = (text.match(/[^\n]*×[^\n]*\d[^\n]*×[^\n]*/) || [""])[0].trim();
-    return { price, unitPrice, grams, option };
+    // 쿠팡이 보여 주는 상품명 (옵션이 붙은 이름, 예: "…, 1kg, 4개"). 사이트 상품명으로 쓴다
+    const og = document.querySelector('meta[property="og:title"]');
+    const title = ((og && og.content) || document.title || "").replace(/\s*-\s*[^-]*\|\s*(쿠팡|Coupang).*$/i, "").replace(/\s*[-|]\s*(쿠팡|Coupang).*$/i, "").trim();
+    return { price, unitPrice, grams, option, title };
   }
 
   let tries = 0;
@@ -61,7 +67,7 @@
     if (r.error) return fail(`${r.error}. 저장하지 않았어요`);
     if (!vendorItemId) return fail("주소에 쿠팡 옵션 번호가 없어요");
     chrome.runtime.sendMessage(
-      { type: "save-size", body: { vendorItemId, itemId, productId, grams: r.grams, unitPrice: r.unitPrice, price: r.price, optionText: r.option } },
+      { type: "save-size", body: { vendorItemId, itemId, productId, grams: r.grams, unitPrice: r.unitPrice, price: r.price, optionText: r.option, title: r.title } },
       (res) => {
         if (res && res.ok) {
           toast(`멍냥밥에 저장됨 ✓  ${r.grams.toLocaleString()}g · 100g당 ${r.unitPrice.toLocaleString()}원`, true);

@@ -15,8 +15,15 @@ export function parseTotalGrams(title: string): number | null {
   const weights = [...cleaned.matchAll(WEIGHT_RE)].map((m) =>
     m[2].toLowerCase() === "kg" ? parseFloat(m[1]) * 1000 : parseFloat(m[1]),
   );
-  const distinct = [...new Set(weights)];
-  // 여러 용량이 섞여 있으면(옵션 상품) 판단하지 않는다.
+  const distinct = [...new Set(weights)].sort((a, b) => a - b);
+  // 총량과 낱개가 함께 적힌 경우("1.2kg(400g3개)"): 큰 값이 작은 값의 정수배이고 그 개수가 적혀 있으면 큰 값이 총량
+  if (distinct.length === 2) {
+    const k = distinct[1] / distinct[0];
+    const n = Math.round(k);
+    if (Math.abs(k - n) < 0.01 && new RegExp(`(?<!\\d)${n}\\s*(?:개|팩|봉|입)`).test(cleaned)) return distinct[1];
+    return null;
+  }
+  // 그 밖에 여러 용량이 섞여 있으면(옵션 상품) 판단하지 않는다.
   if (distinct.length !== 1) return null;
   const unit = distinct[0];
   if (!(unit > 0)) return null;

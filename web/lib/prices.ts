@@ -11,9 +11,9 @@ type Raw = { h: [string, number][]; seen: string; rocket?: boolean };
 type RawDoc = { updatedAt: string | null; products: Record<string, Raw> };
 
 /** 이만큼 기록이 쌓이면 "최근 N일 최저가"를 보여 준다 */
-export const MIN_DAYS_FOR_LOWEST = 7;
+export const MIN_DAYS_FOR_LOWEST = 2;
 /** 이만큼 쌓이면 "평균보다 n% 싸요"를 보여 준다 */
-export const MIN_DAYS_FOR_AVG = 30;
+export const MIN_DAYS_FOR_AVG = 2;
 /** 마지막 수집 날보다 이만큼 오래 확인되지 않은 가격은 판매 중지 등으로 보고 숨긴다 */
 const STALE_DAYS = 3;
 

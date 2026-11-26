@@ -25,6 +25,16 @@ CREATE TABLE IF NOT EXISTS admin_tokens (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 )`;
 
+/** 표를 만들고, 나중에 더한 칸(title)이 없으면 더한다 */
+async function ensureSizes(env: Env) {
+  await env.DB.prepare(SIZE_SQL).run();
+  try {
+    await env.DB.prepare("ALTER TABLE coupang_sizes ADD COLUMN title TEXT").run();
+  } catch {
+    // 이미 있음
+  }
+}
+
 export async function sha256(text: string): Promise<string> {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
@@ -49,14 +59,14 @@ export function onRequestOptions(): Response {
 }
 
 export async function onRequestGet({ env }: Ctx): Promise<Response> {
-  await env.DB.prepare(SIZE_SQL).run();
+  await ensureSizes(env);
   const { results } = await env.DB.prepare(
-    "SELECT vendor_item_id AS vendorItemId, product_id AS productId, grams, unit_price AS unitPrice, price, read_at AS readAt FROM coupang_sizes",
+    "SELECT vendor_item_id AS vendorItemId, product_id AS productId, grams, unit_price AS unitPrice, price, title, read_at AS readAt FROM coupang_sizes",
   ).all();
   return json({ items: results }, 200, CORS);
 }
 
-type Body = { vendorItemId?: string; productId?: string; itemId?: string; grams?: number; unitPrice?: number; price?: number; optionText?: string };
+type Body = { vendorItemId?: string; productId?: string; itemId?: string; grams?: number; unitPrice?: number; price?: number; optionText?: string; title?: string };
 
 export async function onRequestPost({ env, request }: Ctx): Promise<Response> {
   if (!(await tokenOk(env, request))) return fail("확장 프로그램 키가 맞지 않아요", 401);
@@ -72,14 +82,23 @@ export async function onRequestPost({ env, request }: Ctx): Promise<Response> {
   // 쿠팡이 보여 준 100g당 가격과 우리가 계산한 값이 맞아야 저장한다 (반올림 차이만 허용)
   const calc = (price / grams) * 100;
   if (Math.abs(calc - unit) > Math.max(2, unit * 0.02)) return fail(`값이 서로 맞지 않아요 (계산 ${Math.round(calc)}원, 쿠팡 ${unit}원)`);
-  await env.DB.prepare(SIZE_SQL).run();
+  await ensureSizes(env);
   await env.DB.prepare(
-    `INSERT INTO coupang_sizes (vendor_item_id, product_id, item_id, grams, unit_price, price, option_text, read_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, datetime('now'))
+    `INSERT INTO coupang_sizes (vendor_item_id, product_id, item_id, grams, unit_price, price, option_text, title, read_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
      ON CONFLICT(vendor_item_id) DO UPDATE SET grams = excluded.grams, unit_price = excluded.unit_price, price = excluded.price,
-       option_text = excluded.option_text, read_at = excluded.read_at`,
+       option_text = excluded.option_text, title = excluded.title, read_at = excluded.read_at`,
   )
-    .bind(vid, String(b.productId ?? "").slice(0, 20), String(b.itemId ?? "").slice(0, 20), grams, unit, price, String(b.optionText ?? "").slice(0, 200))
+    .bind(
+      vid,
+      String(b.productId ?? "").slice(0, 20),
+      String(b.itemId ?? "").slice(0, 20),
+      grams,
+      unit,
+      price,
+      String(b.optionText ?? "").slice(0, 200),
+      String(b.title ?? "").replace(/\s+/g, " ").trim().slice(0, 200) || null,
+    )
     .run();
   return json({ ok: true, grams }, 200, CORS);
 }

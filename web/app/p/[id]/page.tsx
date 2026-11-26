@@ -11,8 +11,7 @@ import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
 import { VerdictCard } from "@/components/Verdict";
 import { PriceTag, RocketBadge, priceBadge } from "@/components/PriceTag";
-import { getPriceHistory, koDate, MIN_DAYS_FOR_AVG, type PriceSummary } from "@/lib/prices";
-import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
+import { getPriceHistory, koDate, type PriceSummary } from "@/lib/prices";
 import { won, wonUnit } from "@/lib/format";
 import { PanelSection } from "@/components/ui";
 import { PetFit } from "@/components/PetFit";
@@ -70,6 +69,10 @@ function verdictNote(pr: PriceSummary): string {
 /** 쿠팡 가격 카드: 현재가, 판정, 최저·평균·최고, 그래프 */
 function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
   const history = getPriceHistory(id).map(({ date, price }) => ({ date, price }));
+  // 직전 기록과 비교 (어제 또는 마지막으로 가격이 바뀐 날)
+  const prev = history.length >= 2 ? history[history.length - 2] : null;
+  // (기록은 하루 단위로 펼쳐져 있어 바로 앞 기록이 어제 가격이다)
+  const change = prev ? { diff: pr.current - prev.price, label: "어제" } : null;
   const badge = priceBadge(pr);
   const span = Math.min(pr.days, 90);
   return (
@@ -90,7 +93,22 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
         </div>
       ) : (
         <p className="mt-4 rounded-2xl bg-surface-2 p-3.5 text-sm leading-relaxed text-muted">
-          가격 기록 <b className="text-ink">{pr.days}일째</b>예요. {MIN_DAYS_FOR_VERDICT}일이 쌓이면 지금이 싼 때인지, {MIN_DAYS_FOR_AVG}일이 쌓이면 평균보다 얼마나 싼지 알려 드릴게요.
+          {pr.days <= 1 ? (
+            <>
+              가격 기록 <b className="text-ink">1일째</b>예요. 매일 아침 쿠팡 가격을 기록해서, 내일부터 어제와 비교한 가격 변화를 보여 드려요.
+            </>
+          ) : (
+            <>
+              최근 {pr.days}일 동안 가격이 그대로예요.
+            </>
+          )}
+        </p>
+      )}
+      {change && (
+        <p className={`mt-2 text-sm font-bold tabular ${change.diff < 0 ? "text-low" : change.diff > 0 ? "text-high" : "text-muted"}`}>
+          {change.diff === 0
+            ? `${change.label}와 같은 가격이에요`
+            : `${change.label}보다 ${won(Math.abs(change.diff))} ${change.diff < 0 ? "내렸어요" : "올랐어요"}`}
         </p>
       )}
       {pr.days >= 2 && (

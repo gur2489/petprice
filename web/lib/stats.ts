@@ -16,8 +16,8 @@ export type PriceStats = {
   position: number | null;
 };
 
-/** 판정에 필요한 최소 기록 일수 */
-export const MIN_DAYS_FOR_VERDICT = 14;
+/** 판정에 필요한 최소 기록 일수: 비교할 날이 하나라도 있으면 바로 보여 준다 (문구에 실제 기록 일수를 함께 쓴다) */
+export const MIN_DAYS_FOR_VERDICT = 2;
 const WINDOW_DAYS = 90;
 
 function daysBefore(date: string, days: number): string {
