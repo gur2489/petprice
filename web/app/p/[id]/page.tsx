@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIES, getCategoryProducts, getProduct, getProducts, type Product } from "@/lib/data";
+import { CATEGORIES, getCategoryProducts, getInactiveProducts, getProduct, getProducts, type Product } from "@/lib/data";
 import { ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
@@ -25,14 +25,39 @@ import { ShareButtons } from "@/components/KakaoShare";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getProducts().map((p) => ({ id: p.id }));
+  // 숨긴 상품도 페이지는 남긴다 (공유·검색 링크가 깨지지 않게 '지금 판매하지 않아요' 안내)
+  return [...getProducts(), ...getInactiveProducts()].map((p) => ({ id: p.id }));
+}
+
+/** 쿠팡에서 찾지 못해 숨긴 상품의 페이지: 구매 버튼 없이 안내만 */
+function GonePage({ p }: { p: Product }) {
+  const cat = CATEGORIES[p.category];
+  return (
+    <div className="px-5 py-8">
+      <div className="mx-auto max-w-[220px] opacity-60 grayscale">
+        <Thumb image={p.image} alt={p.name} brand={p.brand} category={p.category} size="md" />
+      </div>
+      <p className="mt-5 text-[13px] font-bold text-muted">{p.brand}</p>
+      <h1 className="mt-1 text-[20px] leading-snug font-extrabold">{p.name}</h1>
+      <p className="mt-4 rounded-2xl bg-surface-2 p-4 text-sm leading-relaxed">
+        <b>지금 쿠팡에서 이 상품을 찾을 수 없어요.</b> 판매가 끝났거나 잠시 품절일 수 있어요. 쿠팡에서 다시 판매되면 자동으로 돌아와요.
+      </p>
+      <Link href={`/c/${p.category}/`} className="mt-4 inline-block rounded-full bg-brand px-5 py-3 text-sm font-extrabold text-white">
+        다른 {cat.name} 보기
+      </Link>
+    </div>
+  );
 }
 
 type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const p = getProduct((await params).id);
-  if (!p) return {};
+  const id = (await params).id;
+  const p = getProduct(id);
+  if (!p) {
+    const gone = getInactiveProducts().find((x) => x.id === id);
+    return gone ? { title: `${gone.name} (판매 확인 중)`, robots: { index: false, follow: true } } : {};
+  }
   const dm = p.ing?.dryMatter;
   const summary = dm?.protein !== undefined ? ` 조단백질 ${dm.protein}%, 조지방 ${dm.fat ?? "-"}% (수분 제외).` : "";
   return {
@@ -135,8 +160,13 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
 }
 
 export default async function ProductPage({ params }: Props) {
-  const p = getProduct((await params).id);
-  if (!p) notFound();
+  const id = (await params).id;
+  const p = getProduct(id);
+  if (!p) {
+    const gone = getInactiveProducts().find((x) => x.id === id);
+    if (gone) return <GonePage p={gone} />;
+    notFound();
+  }
   const cat = CATEGORIES[p.category];
   const ing = p.ing;
   const dm = ing?.dryMatter;

@@ -131,7 +131,8 @@ class Client:
         raise ApiError("재시도 횟수 초과")
 
     def search(self, keyword: str, limit: int = SEARCH_LIMIT) -> list[Item]:
-        params = {"keyword": keyword, "limit": str(min(limit, SEARCH_LIMIT))}
+        # 쿠팡 검색어는 50자까지 (넘으면 오류가 나서 전체 수집이 멈춘다)
+        params = {"keyword": keyword.strip()[:50], "limit": str(min(limit, SEARCH_LIMIT))}
         if self.sub_id:
             params["subId"] = self.sub_id
         res = self._request("GET", f"{BASE}/products/search?{urllib.parse.urlencode(params)}")

@@ -194,7 +194,13 @@ def main() -> int:
 
     def search(keyword: str) -> list[Item]:
         if keyword not in cache:
-            cache[keyword] = client.search(keyword)
+            try:
+                cache[keyword] = client.search(keyword)
+            except RateLimited:
+                raise
+            except ApiError as e:  # 한 상품의 검색 오류로 전체 수집이 멈추지 않게 그 검색만 건너뛴다
+                print(f"  (검색 실패, 건너뜀: {keyword[:30]} - {e})")
+                cache[keyword] = []
         return cache[keyword]
 
     try:

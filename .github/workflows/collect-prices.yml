@@ -43,6 +43,14 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: python tools/pull_sizes.py
 
+      # 오늘 쿠팡에서 확인되지 않은 상품: 같은 제품의 다른 쿠팡 상품으로 다시 연결, 없으면 숨김, 30일 지나면 삭제
+      - name: 판매 확인
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python tools/lifecycle.py
+
       # 용량을 모르는 상품을, 같은 제품이면서 상품명에 용량이 적힌 쿠팡 상품으로 바꿔 100g당 가격을 채운다
       - name: 용량 채우기
         env:

@@ -22,6 +22,8 @@ export const CATEGORIES = {
 export type CategoryKey = keyof typeof CATEGORIES;
 
 type RawProduct = {
+  /** 쿠팡에서 찾지 못해 숨긴 상품 (tools/lifecycle.py 가 매일 관리) */
+  inactive?: { since: string; reason?: string } | null;
   id: string;
   category: CategoryKey;
   brand: string | null;
@@ -115,16 +117,30 @@ export type Product = {
   allergens: AllergenKey[] | null;
   /** 대상 연령 (권장 연령 문구·상품명에서 추정) */
   stages: Stage[];
+  /** 쿠팡에서 찾지 못해 숨긴 상품이면 그 날짜·이유 (목록·검색·비교에서 빠지고 상품 페이지만 안내와 함께 남는다) */
+  inactive: { since: string; reason?: string } | null;
 };
 
 let cache: Product[] | null = null;
+let all: Product[] | null = null;
 
-/** 모든 상품. 빌드 중 한 번만 읽는다. */
+/** 판매 중인 상품. 빌드 중 한 번만 읽는다. (쿠팡에서 찾지 못해 숨긴 상품은 빠진다) */
 export function getProducts(): Product[] {
   if (cache) return cache;
+  cache = loadAll().filter((p) => !p.inactive);
+  return cache;
+}
+
+/** 숨긴 상품 (상품 페이지에 '지금 판매하지 않아요' 안내만 남긴다) */
+export function getInactiveProducts(): Product[] {
+  return loadAll().filter((p) => p.inactive);
+}
+
+function loadAll(): Product[] {
+  if (all) return all;
   const file = path.join(DATA_DIR, "products.json");
   const raw: RawProduct[] = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf-8")).products : [];
-  cache = raw
+  all = raw
     .filter((r) => r.category in CATEGORIES && /^https:\/\/(link\.coupang\.com|coupa\.ng)\//.test(r.link))
     .map((r0) => {
       // 말이 안 되는 성분 수치는 보류한다 (lib/validate.ts). 원재료 목록은 그대로 둔다.
@@ -165,6 +181,7 @@ export function getProducts(): Product[] {
         kcal: r.kcal ?? null,
         energy: foodEnergy(ing?.asFed, r.kcal),
         held,
+        inactive: r.inactive ?? null,
         sizes: r.sizes ?? null,
         // 위젯은 쿠팡 파트너스 주소만 허용한다
         widget: r.widget && /^https:\/\/(coupa\.ng|ads-partners\.coupang\.com|link\.coupang\.com)\//.test(r.widget.src) ? r.widget : null,
@@ -178,7 +195,7 @@ export function getProducts(): Product[] {
         stages: productStages(ing?.age ?? r.age, r.name),
       };
     });
-  return cache;
+  return all;
 }
 
 export function getProduct(id: string): Product | undefined {

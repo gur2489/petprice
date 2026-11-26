@@ -36,7 +36,7 @@ SKIP_CATEGORY = re.compile(r"장난감|패드|모래|하우스|의류|목줄|리
 # ---------- --catalog: 성분표 목록에서 출발 ----------
 
 CATALOG = PRODUCTS.parent.parent / ".cache" / "aboutpet_catalog.json"
-TRIED = PRODUCTS.parent.parent / ".cache" / "coupang_catalog_tried.json"  # 쿠팡에서 못 찾은 제품 (다음에 건너뜀)
+TRIED = PRODUCTS.parent / "coupang-catalog-tried.json"  # 쿠팡에서 못 찾았거나 뺀 목록 제품 (다음에 건너뜀, 매주 자동 등록이 이어서 쓴다)
 # 건식 사료·영양제가 아닌 것(캔·간식 등)과 묶음·기획 상품은 뺀다 (목록 이름과 쿠팡 이름 모두에 적용)
 NOT_SINGLE = re.compile(r"캔|파우치|습식|그레이비|스튜|무스|수프|레토르트|화식|동결|트릿|간식|츄르|져키|육포|껌|모음|BEST|샘플|체험|세트|기획|묶음|증정|사은품|선물|판매자|임박|팬시피스트|시저|웨루바|퓨레|파테|엑설런스|주식|덴탈후레쉬|덴탈바이트|시그니쳐 셀렉트|\+", re.I)
 SUPPLEMENT = re.compile(r"영양제|유산균|오메가|츄어블|캡슐|파우더|타블렛|태블릿|라이신|루테인|프로바이오틱스")

@@ -23,7 +23,11 @@
     const text = document.body.innerText;
     // 판매가 바로 옆에 붙은 단위 가격: "185,000원 (100g당 1,850원)"
     const m = text.match(/([\d,]+)\s*원\s*\(\s*([\d.]+)\s*(g|kg)\s*당\s*([\d,]+)\s*원\s*\)/i);
-    if (!m) return null;
+    if (!m) {
+      // 가격 대신 품절·판매 종료 안내가 보이면 그 이유를 알린다 (매일 판매 확인이 이 상품을 다시 연결하거나 숨긴다)
+      if (/일시\s*품절|품절\s*되었|판매가?\s*종료|판매\s*중지|존재하지\s*않는\s*상품|찾을\s*수\s*없는\s*상품/.test(text)) return { error: "쿠팡에서 품절·판매 종료로 보여요" };
+      return null;
+    }
     const price = num(m[1]);
     const per = num(m[2]) * (m[3].toLowerCase() === "kg" ? 1000 : 1);
     const unitPrice = Math.round((num(m[4]) * 100) / per); // 100g당으로 맞춘다
