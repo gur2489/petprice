@@ -75,7 +75,7 @@ const METRICS: Metric[] = [
   { key: "protein", label: "단백질", better: null, hint: "나이·활동량에 따라 필요한 양이 달라요", main: true, get: (r) => r.dm.protein, fmt: pct },
   { key: "fat", label: "지방", better: null, hint: "체중 관리 중이면 눈여겨보세요", main: true, get: (r) => r.dm.fat, fmt: pct },
   { key: "carbs", label: "탄수화물", better: null, hint: "추정치", main: true, get: (r) => r.dm.carbs, fmt: pct },
-  { key: "per100g", label: "100g당 가격", better: "low", hint: "용량이 달라도 비교 가능", main: true, get: (r) => r.per100g, fmt: won },
+  { key: "per100g", label: "단위 가격", better: "low", hint: "사료 100g당 · 영양제 1g당", main: true, get: (r) => (r.per100g == null ? null : r.cat?.endsWith("supplement") ? Math.round(r.per100g) / 100 : r.per100g), fmt: (v) => `${(v < 10 ? Math.round(v * 10) / 10 : Math.round(v)).toLocaleString("ko-KR")}원` },
   { key: "price", label: "쿠팡 가격", better: "low", hint: "기록한 판매가", main: true, get: (r) => r.price, fmt: won },
   { key: "p1k", label: "단백질 (1,000kcal당)", better: null, hint: "같은 열량을 먹였을 때 든 양", main: false, get: (r) => r.per1k?.protein, fmt: (v) => `${Math.round(v)}g` },
   { key: "f1k", label: "지방 (1,000kcal당)", better: null, hint: "같은 열량을 먹였을 때 든 양", main: false, get: (r) => r.per1k?.fat, fmt: (v) => `${Math.round(v)}g` },

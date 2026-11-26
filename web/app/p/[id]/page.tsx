@@ -13,7 +13,7 @@ import { VerdictCard } from "@/components/Verdict";
 import { PriceTag, RocketBadge, priceBadge } from "@/components/PriceTag";
 import { getPriceHistory, koDate, MIN_DAYS_FOR_AVG, type PriceSummary } from "@/lib/prices";
 import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
-import { won } from "@/lib/format";
+import { won, wonUnit } from "@/lib/format";
 import { PanelSection } from "@/components/ui";
 import { PetFit } from "@/components/PetFit";
 import { NumBadge } from "@/components/NumBadge";
@@ -81,7 +81,7 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
       </div>
       {pr.unit && (
         <p className="mt-1.5 text-sm text-muted tabular">
-          {pr.unit.label} {won(pr.unit.value)}
+          {pr.unit.label} {wonUnit(pr.unit.value)}
         </p>
       )}
       {pr.verdict !== "collecting" ? (

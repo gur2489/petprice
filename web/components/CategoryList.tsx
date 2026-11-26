@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CATEGORIES, PAGE_SIZE, SORT_KEYS, SORT_LABEL, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
+import { CATEGORIES, PAGE_SIZE, SORT_KEYS, sortLabel, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
 import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductRow } from "./ProductRow";
@@ -49,7 +49,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
             href={categoryHref(category, s)}
             className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm ${s === sort ? "bg-accent font-bold text-on-accent" : "bg-surface-2 font-semibold text-muted"}`}
           >
-            {SORT_LABEL[s]}
+            {sortLabel(s, category)}
           </Link>
         ))}
         </DragRail>
@@ -57,7 +57,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
 
       <div className="space-y-2 px-5 py-3">
         <p className="text-xs text-muted">
-          <b className="text-ink">{SORT_LABEL[sort]}</b> · {SORT_NOTE[sort]}
+          <b className="text-ink">{sortLabel(sort, category)}</b> · {sort === "unit-price" && category.endsWith("supplement") ? "용량이 달라도 비교할 수 있게 1g당 가격이 낮은 순이에요." : SORT_NOTE[sort]}
           {collected && ` 가격은 ${koDate(collected)} 쿠팡 기준이며 지금과 다를 수 있어요.`}
         </p>
 

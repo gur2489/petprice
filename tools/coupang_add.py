@@ -234,7 +234,8 @@ def main() -> int:
                 scored = sorted(
                     ((catalog_score(kw, brand, src["species"], it.name), it) for it in items
                      if str(it.vendor_item_id) not in taken and it.product_id not in taken_products),
-                    key=lambda x: (-x[0], x[1].rank),
+                    # 점수가 같으면 상품명에 용량이 적힌 쿠팡 상품을 먼저 (100g당 가격을 계산할 수 있게)
+                    key=lambda x: (-x[0], 0 if re.search(r"\d(?:\.\d+)?\s*kg|\d{3,}\s*g(?![a-z])", x[1].name, re.I) else 1, x[1].rank),
                 )
                 return [it for s, it in scored if s >= CATALOG_MIN_SCORE][:1]
 

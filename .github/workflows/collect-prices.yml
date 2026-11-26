@@ -37,6 +37,21 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: python tools/collect_prices.py
 
+      # 관리자 확장 프로그램이 쿠팡 페이지에서 확인한 총 중량을 반영한다
+      - name: 확인한 용량 반영
+        env:
+          PYTHONIOENCODING: utf-8
+        run: python tools/pull_sizes.py
+
+      # 용량을 모르는 상품을, 같은 제품이면서 상품명에 용량이 적힌 쿠팡 상품으로 바꿔 100g당 가격을 채운다
+      - name: 용량 채우기
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          if [ -f .cache/aboutpet_catalog.json ] || [ -f data/products.json ]; then python tools/fix_sizes.py || true; fi
+
       - name: 기록 커밋
         id: commit
         run: |

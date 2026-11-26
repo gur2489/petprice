@@ -1,5 +1,5 @@
 import type { PriceSummary } from "@/lib/prices";
-import { won } from "@/lib/format";
+import { won, wonUnit } from "@/lib/format";
 
 /** 목록에 붙는 짧은 가격 배지: 최근 최저가 > 평균 대비 > 저점 순으로 하나만 */
 export function priceBadge(p: PriceSummary): string | null {
@@ -40,7 +40,7 @@ export function PriceTag({ price, size = "sm" }: { price: PriceSummary; size?: "
         <p className="mt-0.5 flex flex-wrap items-center gap-x-1.5 text-[11px] text-muted">
           {price.unit && (
             <span>
-              {price.unit.label} {won(price.unit.value)}
+              {price.unit.label} {wonUnit(price.unit.value)}
             </span>
           )}
           {badge && <span className="rounded bg-low-bg px-1.5 py-px text-[10px] font-bold text-low">{badge}</span>}

@@ -30,7 +30,7 @@ type RawProduct = {
   link: string;
   image: string | null;
   /** 가격 수집기가 연결한 쿠팡 옵션 (tools/collect_prices.py) */
-  coupang?: { productId: string; itemId?: string | null; vendorItemId?: string | null; name?: string | null } | null;
+  coupang?: { productId: string; itemId?: string | null; vendorItemId?: string | null; name?: string | null; grams?: number | null } | null;
   /** 제품 표기 함량 (%) */
   nutrition: Partial<Record<Nutrient, number>> | null;
   /** 원료 구성 문구 (표기 순서 그대로) */
@@ -98,6 +98,8 @@ export type Product = {
   energy: Energy | null;
   /** 성분 수치를 자동 검사에서 보류했으면 그 이유 (화면에는 수치를 보여 주지 않는다) */
   held: string | null;
+  /** 쿠팡 상품·옵션 번호 (관리자 용량 확인용) */
+  coupangIds: { productId: string; itemId: string | null; vendorItemId: string | null } | null;
   sizes: string | null;
   widget: Widget | null;
   /**
@@ -170,7 +172,8 @@ export function getProducts(): Product[] {
         ingredientsOrdered: !r.ingredientSource || r.ingredientSource.ordered === true,
         ingredientNote: sourceNote(r),
         // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
-        price: getPriceSummary(r.id, [r.coupang?.name, r.name]),
+        price: getPriceSummary(r.id, [r.coupang?.name, r.name], r.coupang?.grams, r.category.endsWith("supplement")),
+        coupangIds: r.coupang?.productId ? { productId: String(r.coupang.productId), itemId: r.coupang.itemId ? String(r.coupang.itemId) : null, vendorItemId: r.coupang.vendorItemId ? String(r.coupang.vendorItemId) : null } : null,
         allergens: findAllergens(ing?.ingredients.length ? ing.ingredients : r.ingredientsEn ? splitIngredients(r.ingredientsEn) : null),
         stages: productStages(ing?.age ?? r.age, r.name),
       };
@@ -204,6 +207,12 @@ export const SORT_LABEL = {
   "grain-free": "그레인프리",
 } as const;
 export type SortKey = keyof typeof SORT_LABEL;
+
+/** 정렬 이름 (영양제는 단위 가격을 1g당으로 쓴다) */
+export function sortLabel(sort: SortKey, category: CategoryKey): string {
+  if (sort === "unit-price" && category.endsWith("supplement")) return "1g당 가격순";
+  return SORT_LABEL[sort];
+}
 
 const PRICE_SORTS: SortKey[] = ["low-price", "unit-price"];
 

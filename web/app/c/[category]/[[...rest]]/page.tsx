@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CATEGORIES, SORT_KEYS, SORT_LABEL, type CategoryKey, type SortKey } from "@/lib/data";
+import { CATEGORIES, SORT_KEYS, sortLabel, type CategoryKey, type SortKey } from "@/lib/data";
 import { CategoryList, pageCount } from "@/components/CategoryList";
 
 // 주소 형태 (하나의 경로로 처리해서, 상품이 적어 2페이지가 없어도 빌드가 실패하지 않게 한다)
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category, rest } = await params;
   const { sort, page } = parse(rest);
   const c = CATEGORIES[category as CategoryKey];
-  const base = sort === "popular" ? `${c.name} 성분 비교` : `${c.name} ${SORT_LABEL[sort]}`;
+  const base = sort === "popular" ? `${c.name} 성분 비교` : `${c.name} ${sortLabel(sort, category as CategoryKey)}`;
   return {
     title: page > 1 ? `${base} ${page}페이지` : base,
     description: `${c.name}의 단백질·지방·탄수화물 함량과 주원료를 비교하세요.`,

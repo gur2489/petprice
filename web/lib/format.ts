@@ -1,4 +1,6 @@
 export const won = (n: number) => `${Math.round(n).toLocaleString("ko-KR")}원`;
+/** 단위 가격: 10원 미만이면 소수 한 자리까지 (영양제 1g당 가격) */
+export const wonUnit = (n: number) => `${(n < 10 ? Math.round(n * 10) / 10 : Math.round(n)).toLocaleString("ko-KR")}원`;
 
 export function shortDate(iso: string): string {
   const [y, m, d] = iso.split("-");

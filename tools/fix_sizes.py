@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import re
 import sys
@@ -23,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from coupang_api import ApiError, Client, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
 from coupang_add import CATALOG, CATALOG_MIN_SCORE, NOT_SINGLE, SKIP_CATEGORY, _base_name, catalog_score  # noqa: E402
+from fill_ingredients import same_product  # noqa: E402
 
 WEIGHT = re.compile(r"(\d+(?:\.\d+)?)\s*(kg|g)(?![a-z])", re.I)
 
@@ -33,6 +35,26 @@ def grams(name: str | None) -> float | None:
         return None
     found = {float(n) * (1000 if u.lower() == "kg" else 1) for n, u in WEIGHT.findall(re.sub(r"exp\s*[\d.]+", " ", name, flags=re.I))}
     return found.pop() if len(found) == 1 else None
+
+
+def pack_sizes(name: str) -> list[str]:
+    """상품명에 적힌 판매 용량들. '모아보기(400g/1.2/4/10kg)' 처럼 단위가 뒤에만 붙은 묶음도 읽는다."""
+    out: list[str] = []
+    for group in re.findall(r"\(([^)]*)\)", name) + [name]:
+        parts = re.split(r"[/,·]", group)
+        unit = None
+        for part in reversed(parts):  # 뒤쪽 단위를 앞쪽 숫자에 붙인다
+            m = re.search(r"(\d+(?:\.\d+)?)\s*(kg|g)?\b", part.strip(), re.I)
+            if not m:
+                continue
+            unit = (m.group(2) or unit or "").lower()
+            if unit:
+                out.append(f"{m.group(1)}{unit}")
+    return list(dict.fromkeys(out))
+
+
+# 판매 용량을 모를 때 검색어에 붙여 볼 흔한 용량 (검색어에만 쓰고, 용량 자체는 쿠팡 상품명에 적힌 값만 쓴다)
+COMMON = {"dog": ["2kg", "6kg", "1.5kg"], "cat": ["1.5kg", "2kg", "4kg"]}
 
 
 def main() -> int:
@@ -53,8 +75,15 @@ def main() -> int:
     if blocked.exists():
         taken |= set(json.loads(blocked.read_text(encoding="utf-8")).get("products", {}))
 
-    todo = [p for p in doc["products"] if p.get("coupang") and not (grams(p["coupang"].get("name")) or grams(p["name"]))]
+    # 못 찾은 상품은 7일 뒤에 다시 찾는다 (매일 전부 다시 검색하면 API 호출이 너무 많다)
+    week_ago = (dt.date.fromisoformat(today_kst()) - dt.timedelta(days=7)).isoformat()
+    todo = [
+        p for p in doc["products"]
+        if p.get("coupang") and not p["coupang"].get("grams") and not (grams(p["coupang"].get("name")) or grams(p["name"]))
+        and (p["coupang"].get("sizeTriedAt") or "") <= week_ago
+    ]
     print(f"용량을 모르는 상품 {len(todo)}개")
+    catalog_list = list(catalog.values())
     picks = []
     for p in todo:
         src = catalog.get(p.get("aboutpetId"))
@@ -62,8 +91,9 @@ def main() -> int:
         brand = (src or {}).get("brand") or p.get("brand") or ""
         species = "dog" if p["category"].startswith("dog") else "cat"
         seen: dict[str, object] = {}
-        for q in dict.fromkeys([p["coupang"].get("keyword"), base, _base_name(p["name"])]):
-            if q:
+
+        def look(queries) -> list:
+            for q in dict.fromkeys(q for q in queries if q):
                 try:
                     found = client.search(q[:50])  # 쿠팡 검색어는 50자까지
                 except ApiError as e:
@@ -71,18 +101,32 @@ def main() -> int:
                     continue
                 for it in found:
                     seen.setdefault(str(it.vendor_item_id), it)
-        cands = []
-        for it in seen.values():
-            if str(it.vendor_item_id) in taken or it.price <= 0 or SKIP_CATEGORY.search(it.category or "") or NOT_SINGLE.search(it.name):
-                continue
-            g = grams(it.name)
-            if not g or g < 300:  # 300g 미만은 체험용·습식이라 사료 단위 가격 비교에 쓰지 않는다
-                continue
-            s = catalog_score(base, brand, species, it.name)
-            if s >= CATALOG_MIN_SCORE:
-                cands.append((s, it.rank, it, g))
+            out = []
+            for it in seen.values():
+                if str(it.vendor_item_id) in taken or it.price <= 0 or SKIP_CATEGORY.search(it.category or "") or NOT_SINGLE.search(it.name):
+                    continue
+                g = grams(it.name)
+                if not g or g < 300:  # 300g 미만은 체험용·습식이라 사료 단위 가격 비교에 쓰지 않는다
+                    continue
+                s = catalog_score(base, brand, species, it.name)
+                if s >= CATALOG_MIN_SCORE:
+                    out.append((s, it.rank, it, g))
+            return out
+
+        # 1차: 상품명으로 검색
+        cands = look([p["coupang"].get("keyword"), base, _base_name(p["name"])])
+        # 2차: 판매 용량을 검색어에 붙여 '…, 4kg, 1개' 처럼 용량이 적힌 쿠팡 상품을 찾는다
+        if not cands:
+            sizes: list[str] = []
+            for c in catalog_list:
+                if src and c["species"] == src["species"] and same_product(c["name"], src["name"]):
+                    sizes += pack_sizes(c["name"])
+            sizes = [z for z in dict.fromkeys(sizes) if grams(z) and grams(z) >= 300][:4] or COMMON[species]
+            short = base[: 50 - 7]
+            cands = look([f"{short} {z}" for z in sizes])
         if not cands:
             print(f"✗ {p['name'][:50]}")
+            p["coupang"]["sizeTriedAt"] = today_kst()
             continue
         # 같은 제품이면 100g당 가격이 가장 낮은 쿠팡 상품을 고른다 (검색 순위가 높아도 비싸게 파는 곳이 있다)
         cands.sort(key=lambda x: (-x[0], x[2].price / x[3]))
@@ -93,6 +137,8 @@ def main() -> int:
 
     if args.dry_run or not picks:
         print(f"\n바꿀 상품 {len(picks)}개 (API 호출 {client.calls}회)")
+        if not args.dry_run:
+            save_products(doc)  # 못 찾은 날짜 기록
         return 0
     links = client.deeplinks([product_page_url(it) for _, it in picks])
     prices = load_prices()

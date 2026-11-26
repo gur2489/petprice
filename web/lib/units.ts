@@ -42,8 +42,13 @@ export type UnitPrice = { label: string; value: number; per100g: number };
  * 상품끼리 바로 비교할 수 있게 용량과 상관없이 늘 100g당으로 쓴다
  * (가격표시제 단위가격 표시 품목에서 반려동물 사료의 표시 단위가 100g).
  */
-export function unitPrice(price: number, grams: number | null): UnitPrice | null {
+export function unitPrice(price: number, grams: number | null, perGram = false): UnitPrice | null {
   if (!grams) return null;
   const per100g = (price / grams) * 100;
+  // 영양제는 용량이 작아 100g당으로 쓰면 판매가보다 커져서 1g당으로 쓴다 (per100g 는 정렬용으로 그대로 둔다)
+  if (perGram) {
+    const perG = price / grams;
+    return { label: "1g당", value: perG < 10 ? Math.round(perG * 10) / 10 : Math.round(perG), per100g };
+  }
   return { label: "100g당", value: Math.round(per100g), per100g };
 }

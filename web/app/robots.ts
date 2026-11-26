@@ -29,7 +29,7 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       { userAgent: AI_BOTS, disallow: "/" },
-      { userAgent: "*", allow: "/", disallow: ["/search/"] },
+      { userAgent: "*", allow: "/", disallow: ["/search/", "/admin/"] },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
   };

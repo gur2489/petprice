@@ -75,8 +75,8 @@ export function hasAnyPrice(): boolean {
   return Object.keys(load().products).length > 0;
 }
 
-/** 상품 목록·카드에 쓰는 가격 요약. 기록이 없거나 오래됐으면 null. names 는 용량을 찾을 상품명 (먼저 찾은 것 사용). */
-export function getPriceSummary(id: string, names: (string | null | undefined)[]): PriceSummary | null {
+/** 상품 목록·카드에 쓰는 가격 요약. 기록이 없거나 오래됐으면 null. names 는 용량을 찾을 상품명 (먼저 찾은 것 사용), confirmedGrams 는 쿠팡 페이지에서 확인한 총 중량. */
+export function getPriceSummary(id: string, names: (string | null | undefined)[], confirmedGrams?: number | null, perGram = false): PriceSummary | null {
   const raw = load().products[id];
   const last = lastCollected();
   if (!raw?.h.length || !last) return null;
@@ -86,7 +86,8 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
   const s = computeStats(points);
   const days = points.length;
   const current = s.current.price;
-  const grams = names.map((n) => (n ? parseTotalGrams(n) : null)).find((g) => g) ?? null;
+  // 쿠팡 상품 페이지에서 확인한 총 중량이 있으면 그 값을, 없으면 상품명에 적힌 용량을 쓴다
+  const grams = confirmedGrams || names.map((n) => (n ? parseTotalGrams(n) : null)).find((g) => g) || null;
   return {
     current,
     asOf: raw.seen,
@@ -98,7 +99,7 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
     verdict: days >= MIN_DAYS_FOR_VERDICT ? s.verdict : "collecting",
     lowestDays: days >= MIN_DAYS_FOR_LOWEST && current <= s.windowMin && s.windowMax > s.windowMin ? Math.min(days, 90) : null,
     vsAvg: days >= MIN_DAYS_FOR_AVG && s.windowAvg > 0 ? ((current - s.windowAvg) / s.windowAvg) * 100 : null,
-    unit: unitPrice(current, grams),
+    unit: unitPrice(current, grams, perGram),
   };
 }
 
