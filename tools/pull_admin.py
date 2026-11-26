@@ -13,6 +13,8 @@ data/admin-applied.json 에 남겨, 관리자 페이지가 '반영됨/반영 대
   grams       총 중량(g) → 100g당 가격 계산에 쓴다
   coupangUrl  이 쿠팡 상품 주소로 다시 연결 (파트너스 링크도 새로 만든다)
   note        관리자 메모
+  nutrition   관리자가 쿠팡 상세 성분표 이미지를 보고 확인한 성분 ({"nutrition":{...},"ingredients":"…","imageUrl":"…"})
+              이미 공식 홈페이지 성분이 있는 상품은 바꾸지 않는다 (공식 값 우선)
 """
 
 from __future__ import annotations
@@ -82,6 +84,19 @@ def main() -> int:
             c["gramsSource"] = "admin"
         elif act == "coupangUrl" and val:
             relink.append((p, val))
+        elif act == "nutrition" and val:
+            d = json.loads(val)
+            official = (p.get("nutritionSource") or {}).get("site") not in (None, "coupang-image")
+            if official and (p.get("nutrition") or {}).get("moisture"):
+                print("  (공식 홈페이지 성분이 있어 바꾸지 않음)")
+            else:
+                src = {"site": "coupang-image", "url": d["imageUrl"], "name": "쿠팡 상세페이지 성분표 (관리자 확인)"}
+                p["nutrition"] = d["nutrition"]
+                p.pop("nutritionDm", None)
+                p["nutritionSource"] = src
+                if d.get("ingredients"):
+                    p["ingredients"] = d["ingredients"]
+                    p["ingredientSource"] = {**src, "ordered": True}
         elif act == "note":
             if val:
                 p["adminNote"] = val

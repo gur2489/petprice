@@ -37,6 +37,10 @@ function slim(p: Product) {
     held: p.held,
     inactive: p.inactive,
     vendorItemId: p.coupangIds?.vendorItemId ?? null,
+    // 관리자 확인용 일반 쿠팡 주소 (파트너스 링크가 아니라 본인 클릭이 실적으로 잡히지 않는다)
+    coupangUrl: p.coupangIds?.vendorItemId
+      ? `https://www.coupang.com/vp/products/${p.coupangIds.productId}?${new URLSearchParams({ ...(p.coupangIds.itemId ? { itemId: p.coupangIds.itemId } : {}), vendorItemId: p.coupangIds.vendorItemId })}`
+      : null,
     ...p.admin,
   };
 }

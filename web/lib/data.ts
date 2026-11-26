@@ -79,6 +79,7 @@ const OFFICIAL: Record<string, string> = {
   "www.harimpetfood.com": "하림펫푸드 공식몰",
   "www.naturalcore.co.kr": "네츄럴코어 공식몰",
   "nowfresh.com": "나우 공식 홈페이지(해외)",
+  "coupang-image": "쿠팡 상세페이지 성분표 이미지(관리자가 확인)",
 };
 /** 해외 공식 홈페이지: 국내에서 파는 제품과 성분이 다를 수 있다 (2026-11-26 결정: 쓰되 알린다) */
 const FOREIGN = new Set(["apac.orijenpetfoods.com", "apac.acana.com", "nowfresh.com"]);

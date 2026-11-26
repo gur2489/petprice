@@ -3,11 +3,51 @@ const API = "https://mnbap.com/api/sizes";
 
 /** 열려 있는 멍냥밥 관리자 화면에 결과를 알린다 (목록 새로 고침, 실패 표시) */
 async function tellAdmin(result) {
-  const tabs = await chrome.tabs.query({ url: "https://mnbap.com/admin/sizes/*" }).catch(() => []);
+  const tabs = await chrome.tabs.query({ url: "https://mnbap.com/admin/*" }).catch(() => []);
   for (const t of tabs) chrome.tabs.sendMessage(t.id, { type: "size-result", ...result }).catch(() => null);
 }
 
+// ---------- 성분 이미지 읽기 (OCR) ----------
+const OCR_API = "https://mnbap.com/api/ocr";
+
+async function ensureOffscreen() {
+  if (await chrome.offscreen.hasDocument()) return;
+  await chrome.offscreen.createDocument({
+    url: "offscreen.html",
+    reasons: ["WORKERS"],
+    justification: "쿠팡 상세 이미지의 성분표 글자를 읽는다 (Tesseract OCR)",
+  });
+}
+
+/** OCR 결과 중 성분 수치가 2개 이상 나온 이미지를 관리자 확인 후보로 서버에 올린다 */
+async function postOcr(job, results) {
+  const { token } = await chrome.storage.local.get("token");
+  const good = results.filter((r) => !r.error && r.found >= 2).sort((a, b) => b.found - a.found).slice(0, 3);
+  let saved = 0;
+  for (const r of good) {
+    try {
+      const res = await fetch(OCR_API, {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${token}` },
+        body: JSON.stringify({ productId: job.ourId, vendorItemId: job.vendorItemId, ...r }),
+      });
+      if (res.ok) saved++;
+    } catch {
+      // 다음 후보
+    }
+  }
+  tellAdmin({ vendorItemId: job.vendorItemId, ok: saved > 0, ocr: true, error: saved ? "" : "성분표 글자를 찾지 못했어요" });
+}
+
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
+  if (msg?.type === "ocr" && msg.body?.urls?.length) {
+    ensureOffscreen().then(() => chrome.runtime.sendMessage({ type: "ocr-run", target: "offscreen", job: msg.body }));
+    return;
+  }
+  if (msg?.type === "ocr-done") {
+    postOcr(msg.job, msg.results || []);
+    return;
+  }
   // 저장 결과를 잠깐 보여 준 뒤 그 탭을 닫는다 (목록에서 다음 링크를 누르면 된다)
   if (msg?.type === "close-me" && sender.tab?.id) {
     setTimeout(() => chrome.tabs.remove(sender.tab.id).catch(() => null), 1500);

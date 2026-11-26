@@ -15,6 +15,7 @@ export type AdminProduct = {
   held: string | null;
   inactive: { since: string; reason?: string; manual?: boolean } | null;
   vendorItemId: string | null;
+  coupangUrl: string | null;
   linkedBy: string | null;
   linkedAt: string | null;
   gramsSource: string | null;

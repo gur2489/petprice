@@ -56,6 +56,41 @@
     return { price, unitPrice, grams, option, title };
   }
 
+  // 성분 확인 목록에서 연 페이지(#mnbap=<id>&ocr=1): 상세 이미지 주소를 모아 확장 프로그램이 뒤에서 글자를 읽게 한다
+  if (/[#&]ocr=1/.test(location.hash)) {
+    setTimeout(() => {
+      const docs = [document];
+      for (const f of document.querySelectorAll("iframe")) {
+        try {
+          if (f.contentDocument) docs.push(f.contentDocument);
+        } catch {
+          // 다른 출처의 iframe 은 읽지 않는다
+        }
+      }
+      const urls = new Set();
+      for (const d of docs) {
+        for (const img of d.querySelectorAll("img")) {
+          const src = img.currentSrc || img.src || img.getAttribute("data-src") || img.getAttribute("data-img-src") || "";
+          const url = src.startsWith("//") ? `https:${src}` : src;
+          if (!/^https:\/\/[^/]*coupangcdn\.com\//.test(url)) continue;
+          if (/\/\d{2,3}x\d{2,3}(ex|cr)?\//.test(url)) continue; // 작은 썸네일
+          if (img.naturalWidth && img.naturalWidth < 400) continue;
+          urls.add(url);
+        }
+      }
+      const list = [...urls].slice(0, 30);
+      if (!list.length) {
+        toast("멍냥밥: 이 페이지에서 상세 이미지를 찾지 못했어요", false);
+        chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: "상세 이미지를 찾지 못했어요" });
+        return;
+      }
+      chrome.runtime.sendMessage({ type: "ocr", body: { ourId: ours, vendorItemId, urls: list } });
+      toast(`멍냥밥: 상세 이미지 ${list.length}장의 성분표를 뒤에서 읽고 있어요. 탭을 닫아도 돼요`, true);
+      chrome.runtime.sendMessage({ type: "close-me" });
+    }, 4000);
+    return;
+  }
+
   let tries = 0;
   const timer = setInterval(() => {
     tries++;
