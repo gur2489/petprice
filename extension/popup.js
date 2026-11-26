@@ -31,7 +31,8 @@ async function load() {
     a.querySelector("span").textContent = t.name;
     a.addEventListener("click", (e) => {
       e.preventDefault();
-      chrome.tabs.create({ url: t.url, active: true });
+      // 목록 창이 닫히지 않게 뒤쪽 탭으로 연다 (여러 개를 연달아 누를 수 있다)
+      chrome.tabs.create({ url: t.url, active: false });
       a.classList.add("done");
     });
     li.appendChild(a);
