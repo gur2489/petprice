@@ -1,4 +1,5 @@
 import { CATEGORIES, getProducts } from "@/lib/data";
+import { canCompare } from "@/lib/compare-basis";
 
 export const dynamic = "force-static";
 
@@ -11,7 +12,7 @@ export function GET() {
     CATEGORIES[p.category].name,
     p.ing?.dryMatter.protein ?? null,
     p.ing?.dryMatter.fat ?? null,
-    p.ing?.dryMatter.protein !== undefined ? 1 : 0,
+    canCompare(p) ? 1 : 0,
     p.image ?? "",
     p.price?.current ?? null,
   ]);

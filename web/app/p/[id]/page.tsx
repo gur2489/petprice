@@ -7,6 +7,7 @@ import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
 import { PetDaily } from "@/components/PetDaily";
 import { CompareToggle, RecordView, SaveToggle } from "@/components/CompareButton";
+import { canCompare, kcalBasis } from "@/lib/compare-basis";
 import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
 import { VerdictCard } from "@/components/Verdict";
@@ -302,7 +303,9 @@ export default async function ProductPage({ params }: Props) {
               // 수분 값이 확인되지 않으면 추정하지 않는다: 포장 표기 값만 보여 준다
               <p className="rounded-2xl bg-surface-2 p-3.5 text-sm leading-relaxed">
                 <b>수분 표기를 확인하지 못했어요.</b> 수분 값 없이는 수분 제외 값을 정확히 계산할 수 없어서, 아래에는 성분표에 적힌 값만 보여 드려요.
-                다른 사료와의 비교에서도 빠져요.
+                {kcalBasis(p)
+                  ? " 열량 표기가 있어서 다른 사료와는 '1,000kcal당' 양으로 비교할 수 있어요."
+                  : " 열량 표기도 없어 다른 사료와의 비교에서는 빠져요."}
               </p>
             )}
             <div className="mt-6">
@@ -486,7 +489,7 @@ export default async function ProductPage({ params }: Props) {
 
       {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}
       <div className="sticky bottom-[60px] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface px-5">
-        {dm?.protein !== undefined && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
+        {canCompare(p) && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
         <a
           href={p.link}
           target="_blank"

@@ -187,7 +187,7 @@ def load_state(date: str) -> dict:
 
 
 def save_state(s: dict) -> None:
-    STATE.write_text(json.dumps(s, ensure_ascii=False) + "\n", encoding="utf-8")
+    STATE.write_text(json.dumps(s, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def collected_today() -> bool:

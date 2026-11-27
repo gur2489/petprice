@@ -1,4 +1,5 @@
 import { CATEGORIES, getInactiveProducts, getProducts, type Product } from "@/lib/data";
+import { canCompare } from "@/lib/compare-basis";
 import { getPriceHistory, lastCollected } from "@/lib/prices";
 import fs from "node:fs";
 import path from "node:path";
@@ -33,7 +34,7 @@ function slim(p: Product) {
     priceAsOf: p.price?.asOf ?? null,
     unit: p.price?.unit ? `${p.price.unit.label} ${p.price.unit.value.toLocaleString("ko-KR")}원` : null,
     hasIngredients: !!p.ing,
-    comparable: p.ing?.dryMatter.protein !== undefined,
+    comparable: canCompare(p),
     held: p.held,
     inactive: p.inactive,
     vendorItemId: p.coupangIds?.vendorItemId ?? null,
@@ -76,7 +77,7 @@ export function GET() {
     noPrice: active.filter((p) => !p.price).map((p) => ({ id: p.id, name: p.name })),
     noSize: active.filter((p) => p.price && !p.price.unit).length,
     noIngredients: active.filter((p) => !p.ing).length,
-    notComparable: active.filter((p) => p.ing && p.ing.dryMatter.protein === undefined).length,
+    notComparable: active.filter((p) => p.ing && !canCompare(p)).length,
     total: active.length,
     appliedLastId: appliedLastId(),
   };

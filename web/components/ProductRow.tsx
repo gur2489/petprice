@@ -4,6 +4,7 @@ import { Thumb } from "./Thumb";
 import { CompareToggle, SaveToggle } from "./CompareButton";
 import { PriceTag } from "./PriceTag";
 import { Tags } from "./ProductTags";
+import { kcalBasis } from "@/lib/compare-basis";
 
 const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%`);
 
@@ -19,6 +20,7 @@ const tone = (label: string, v: number | undefined) =>
  */
 export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; highlight?: string | null }) {
   const dm = p.ing?.dryMatter;
+  const k1 = kcalBasis(p);
   const href = `/p/${p.id}/`;
   return (
     <div className="relative py-4">
@@ -55,12 +57,28 @@ export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; 
               </div>
             ))}
           </dl>
+        ) : k1 ? (
+          // 수분 표기가 없는 사료: 표기 열량으로 1,000kcal당 g (수분을 짐작하지 않는다)
+          <dl className="grid flex-1 grid-cols-3 rounded-xl bg-surface-2 py-2 tabular" title="수분 표기가 없어 1,000kcal당 양으로 보여 드려요">
+            <div className="flex items-center justify-center text-[11px] leading-tight font-semibold text-muted">1,000kcal당</div>
+            {(
+              [
+                ["단백질", k1.protein],
+                ["지방", k1.fat],
+              ] as const
+            ).map(([label, v]) => (
+              <div key={label} className="flex items-baseline justify-center gap-1.5 border-l border-line">
+                <dt className="text-[12px] font-semibold text-muted">{label}</dt>
+                <dd className="text-[16px] leading-tight font-black">{Math.round(v)}g</dd>
+              </div>
+            ))}
+          </dl>
         ) : (
           <p className="flex flex-1 items-center justify-center rounded-xl bg-surface-2 py-2 text-[12px] text-muted">
-            {p.ing?.asFed.protein !== undefined ? "수분 표기가 없어 비교할 수 없어요" : "성분표를 정리하고 있어요"}
+            {p.ing?.asFed.protein !== undefined ? "수분·열량 표기가 없어 비교할 수 없어요" : "성분표를 정리하고 있어요"}
           </p>
         )}
-        {dm?.protein !== undefined && <CompareToggle id={p.id} size="row" />}
+        {(dm?.protein !== undefined || k1) && <CompareToggle id={p.id} size="row" />}
       </div>
       <SaveToggle id={p.id} className="absolute -right-1.5 top-2.5" />
     </div>

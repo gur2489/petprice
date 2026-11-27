@@ -182,7 +182,7 @@ def main() -> int:
             save_prices(prices)
         picks.clear()
         if not args.dry_run:
-            DONE.write_text(json.dumps(done, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+            DONE.write_text(json.dumps(done, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
     try:
         for q in queries:

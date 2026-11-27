@@ -5,6 +5,7 @@ import { DragRail } from "./DragRail";
 import { RocketBadge } from "./PriceTag";
 import { won } from "@/lib/format";
 import { CompareToggle } from "./CompareButton";
+import { canCompare, kcalBasis } from "@/lib/compare-basis";
 
 const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}`);
 
@@ -15,6 +16,31 @@ const tone = (k: "protein" | "fat" | "carbs", v: number | undefined) =>
 /** 카드 아래 성분 세 칸 (수분 제외). 값이 없어도 같은 높이를 차지해 카드끼리 줄이 맞는다. */
 export function NutrientLine({ p }: { p: Product }) {
   const dm = p.ing?.dryMatter;
+  const k1 = kcalBasis(p);
+  if (dm?.protein === undefined && k1)
+    return (
+      <dl className="grid h-[42px] grid-cols-3 items-center rounded-xl bg-surface-2 tabular" title="수분 표기가 없어 1,000kcal당 양으로 보여 드려요">
+        <div className="text-center text-[10px] leading-tight font-semibold text-muted">
+          1,000
+          <br />
+          kcal당
+        </div>
+        {(
+          [
+            ["단백질", k1.protein],
+            ["지방", k1.fat],
+          ] as const
+        ).map(([label, v]) => (
+          <div key={label} className="border-l border-line text-center">
+            <dt className="text-[10px] leading-tight font-semibold text-muted">{label}</dt>
+            <dd className="text-[14px] leading-tight font-black">
+              {Math.round(v)}
+              <span className="text-[10px]">g</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    );
   if (dm?.protein === undefined)
     return (
       <p className="flex h-[42px] items-center justify-center rounded-xl bg-surface-2 text-[11px] text-muted">
@@ -73,7 +99,7 @@ export function ProductCard({ p, rank }: { p: Product; rank?: number }) {
           <NutrientLine p={p} />
         </div>
       </Link>
-      {p.ing?.dryMatter.protein !== undefined && (
+      {canCompare(p) && (
         <div className="pointer-events-none absolute inset-x-0 top-0 aspect-square">
           <CompareToggle id={p.id} size="icon" className="pointer-events-auto absolute bottom-2 right-2" />
         </div>

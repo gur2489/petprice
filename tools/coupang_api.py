@@ -74,13 +74,13 @@ def searches_left() -> int:
 
 def _note_search() -> None:
     times = _recent_searches() + [round(time.time(), 1)]
-    USAGE_FILE.write_text(json.dumps(times) + "\n", encoding="utf-8")
+    USAGE_FILE.write_text(json.dumps(times) + "\n", encoding="utf-8", newline="\n")
 
 
 def _note_block(message: str) -> None:
     m = re.search(r"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})", message)
     until = dt.datetime.fromisoformat(m.group(1)).replace(tzinfo=KST) if m else dt.datetime.now(KST) + dt.timedelta(hours=1)
-    BLOCK_FILE.write_text(json.dumps({"until": until.isoformat(), "message": message[:300]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    BLOCK_FILE.write_text(json.dumps({"until": until.isoformat(), "message": message[:300]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 def keys() -> tuple[str, str] | None:
