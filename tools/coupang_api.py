@@ -20,12 +20,26 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import datetime as dt
 from dataclasses import dataclass
+from pathlib import Path
 
 DOMAIN = "https://api-gateway.coupang.com"
 BASE = "/v2/providers/affiliate_open_api/apis/openapi"
 SEARCH_LIMIT = 10  # 검색 API가 한 번에 돌려주는 최대 상품 수
-MIN_INTERVAL = 1.5  # 호출 간격(초). 쿠팡 호출 한도(분당 수십 회)보다 넉넉하게 둔다.
+MIN_INTERVAL = 1.5  # 호출 간격(초)
+
+# 쿠팡 검색 API에는 '시간당 사용 횟수' 한도가 있고, 넘으면 하루 동안 막히며 3번 넘으면 파트너스 이용이 제한된다
+# (2026-11-27 한 시간에 약 100회 검색해서 1회 초과로 막힘). 그래서:
+# - 최근 1시간 검색 횟수를 data/coupang-api-usage.json 에 남겨 실행이 달라도 함께 센다 (기본 시간당 50회)
+# - 한도 초과 응답을 받으면 다시 시도하지 않고 바로 멈추고, 풀리는 시각을 data/coupang-api-block.json 에 남겨
+#   그때까지는 어떤 실행도 쿠팡에 검색을 보내지 않는다
+DATA = Path(__file__).resolve().parent.parent / "data"
+USAGE_FILE = DATA / "coupang-api-usage.json"
+BLOCK_FILE = DATA / "coupang-api-block.json"
+SEARCH_PER_HOUR = int(os.environ.get("COUPANG_SEARCH_PER_HOUR") or 50)
+KST = dt.timezone(dt.timedelta(hours=9))
+LIMIT_TEXT = re.compile(r"사용\s*횟수|초과|limit|too many", re.I)
 
 
 class ApiError(Exception):
@@ -33,7 +47,40 @@ class ApiError(Exception):
 
 
 class RateLimited(ApiError):
-    pass
+    """쿠팡 한도에 걸렸거나, 이번 시간 검색 몫을 다 써서 더 부르지 않는다. 받은 쪽은 여기까지 한 일만 저장하고 멈춘다."""
+
+
+def blocked_until() -> dt.datetime | None:
+    try:
+        until = dt.datetime.fromisoformat(json.loads(BLOCK_FILE.read_text(encoding="utf-8"))["until"])
+    except (OSError, ValueError, KeyError):
+        return None
+    return until if until > dt.datetime.now(KST) else None
+
+
+def _recent_searches() -> list[float]:
+    try:
+        times = json.loads(USAGE_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        times = []
+    now = time.time()
+    return [t for t in times if now - t < 3600]
+
+
+def searches_left() -> int:
+    """이번 1시간 동안 더 할 수 있는 검색 수 (막혀 있으면 0)"""
+    return 0 if blocked_until() else max(SEARCH_PER_HOUR - len(_recent_searches()), 0)
+
+
+def _note_search() -> None:
+    times = _recent_searches() + [round(time.time(), 1)]
+    USAGE_FILE.write_text(json.dumps(times) + "\n", encoding="utf-8")
+
+
+def _note_block(message: str) -> None:
+    m = re.search(r"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})", message)
+    until = dt.datetime.fromisoformat(m.group(1)).replace(tzinfo=KST) if m else dt.datetime.now(KST) + dt.timedelta(hours=1)
+    BLOCK_FILE.write_text(json.dumps({"until": until.isoformat(), "message": message[:300]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def keys() -> tuple[str, str] | None:
@@ -68,6 +115,28 @@ class Item:
     rank: int
 
 
+def items_from(rows: list[dict]) -> list[Item]:
+    out = []
+    for i, d in enumerate(rows):
+        pid, item_id, vendor_item_id = _ids_from_url(d.get("productUrl", ""))
+        out.append(
+            Item(
+                product_id=str(d.get("productId") or pid or ""),
+                item_id=item_id,
+                vendor_item_id=vendor_item_id,
+                name=d.get("productName", ""),
+                price=int(d.get("productPrice") or 0),
+                image=d.get("productImage", ""),
+                url=d.get("productUrl", ""),
+                rocket=bool(d.get("isRocket")),
+                free_shipping=bool(d.get("isFreeShipping")),
+                category=d.get("categoryName"),
+                rank=int(d.get("rank") or i + 1),
+            )
+        )
+    return out
+
+
 def _ids_from_url(url: str) -> tuple[str | None, str | None, str | None]:
     q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
     pid = (q.get("pageKey") or [None])[0]
@@ -90,12 +159,21 @@ class Client:
         return cls(*k) if k else None
 
     def _request(self, method: str, path_with_query: str, body: dict | None = None) -> dict:
+        counted = "/products/search" in path_with_query or "/products/bestcategories/" in path_with_query
+        if counted:
+            until = blocked_until()
+            if until:
+                raise RateLimited(f"쿠팡 검색이 {until:%m-%d %H:%M}까지 막혀 있어 부르지 않습니다")
+            if len(_recent_searches()) >= SEARCH_PER_HOUR:
+                raise RateLimited(f"이번 1시간 검색 몫({SEARCH_PER_HOUR}회)을 다 써서 멈춥니다. 다음 실행에서 이어서 합니다")
         for attempt in range(4):
             wait = MIN_INTERVAL - (time.time() - self._last)
             if wait > 0:
                 time.sleep(wait)
             self._last = time.time()
             self.calls += 1
+            if counted:
+                _note_search()
             data = json.dumps(body).encode() if body is not None else None
             req = urllib.request.Request(DOMAIN + path_with_query, data=data, method=method)
             req.add_header("Authorization", authorization(method, path_with_query, self.ak, self.sk))
@@ -105,11 +183,10 @@ class Client:
                     res = json.loads(r.read().decode("utf-8"))
             except urllib.error.HTTPError as e:
                 text = e.read().decode("utf-8", "replace")[:300]
-                if e.code == 429 or "limit" in text.lower():
-                    if attempt < 3:
-                        time.sleep(30 * (attempt + 1))
-                        continue
-                    raise RateLimited(f"호출 한도 초과: {text}") from e
+                if e.code == 429 or LIMIT_TEXT.search(text):
+                    # 한도 초과는 다시 시도하지 않는다 (다시 부르면 초과 횟수가 늘어날 수 있다)
+                    _note_block(text)
+                    raise RateLimited(f"쿠팡 호출 한도 초과: {text}") from e
                 if e.code in (401, 403):
                     raise ApiError(f"인증 실패({e.code}). 키를 확인하세요: {text}") from e
                 if e.code >= 500 and attempt < 3:
@@ -122,10 +199,10 @@ class Client:
                     continue
                 raise ApiError(f"연결 실패: {e}") from e
             if str(res.get("rCode", "0")) != "0":
-                msg = res.get("rMessage") or res
-                if "limit" in str(msg).lower() and attempt < 3:
-                    time.sleep(30 * (attempt + 1))
-                    continue
+                msg = str(res.get("rMessage") or res)
+                if LIMIT_TEXT.search(msg):
+                    _note_block(msg)
+                    raise RateLimited(f"쿠팡 호출 한도 초과: {msg}")
                 raise ApiError(f"쿠팡 응답 오류: {msg}")
             return res
         raise ApiError("재시도 횟수 초과")
@@ -136,26 +213,12 @@ class Client:
         if self.sub_id:
             params["subId"] = self.sub_id
         res = self._request("GET", f"{BASE}/products/search?{urllib.parse.urlencode(params)}")
-        data = res.get("data") or {}
-        out = []
-        for i, d in enumerate(data.get("productData") or []):
-            pid, item_id, vendor_item_id = _ids_from_url(d.get("productUrl", ""))
-            out.append(
-                Item(
-                    product_id=str(d.get("productId") or pid or ""),
-                    item_id=item_id,
-                    vendor_item_id=vendor_item_id,
-                    name=d.get("productName", ""),
-                    price=int(d.get("productPrice") or 0),
-                    image=d.get("productImage", ""),
-                    url=d.get("productUrl", ""),
-                    rocket=bool(d.get("isRocket")),
-                    free_shipping=bool(d.get("isFreeShipping")),
-                    category=d.get("categoryName"),
-                    rank=int(d.get("rank") or i + 1),
-                )
-            )
-        return out
+        return items_from((res.get("data") or {}).get("productData") or [])
+
+    def best(self, category_id: int, limit: int = 100) -> list[Item]:
+        """쿠팡 분야별 인기 상품 (예: 1029 반려동물용품)"""
+        res = self._request("GET", f"{BASE}/products/bestcategories/{category_id}?limit={limit}")
+        return items_from(res.get("data") or [])
 
     def deeplinks(self, urls: list[str]) -> dict[str, str]:
         """쿠팡 상품 주소 → 짧은 파트너스 링크(https://link.coupang.com/a/xxxx). 한 번에 최대 20개."""
