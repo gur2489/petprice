@@ -138,7 +138,7 @@ export function PricesClient() {
       </p>
       <ExtStatus />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
-        확장 프로그램 2.1.0 이상이 필요해요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
+        확장 프로그램 2.2.0 이상이 필요해요. 쿠팡 차단을 막으려고 4초에 하나씩, 동시에 3개까지만 열려요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
       </p>
 
       {todo === null ? (

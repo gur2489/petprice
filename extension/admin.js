@@ -36,8 +36,33 @@ document.addEventListener(
   true,
 );
 
+// 대기 중인 쿠팡 탭 수와 차단 안내 (화면 아래쪽에 작게)
+function showQueue(waiting, pausedUntil) {
+  let chip = document.getElementById("mnbap-queue");
+  if (!chip) {
+    chip = document.createElement("div");
+    chip.id = "mnbap-queue";
+    chip.style.cssText = "position:fixed;z-index:2147483647;left:16px;bottom:16px;max-width:340px;padding:10px 14px;border-radius:12px;font:600 13px/1.45 sans-serif;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.2)";
+    document.body.appendChild(chip);
+  }
+  if (pausedUntil && pausedUntil > Date.now()) {
+    const t = new Date(pausedUntil);
+    chip.style.background = "#e5483d";
+    chip.textContent = `쿠팡이 접속을 잠시 막았어요. ${t.getHours()}:${String(t.getMinutes()).padStart(2, "0")}까지 쿠팡 링크를 열지 않아요. 열려 있는 쿠팡 탭은 닫아 주세요.`;
+    chip.style.display = "block";
+  } else if (waiting > 0) {
+    chip.style.background = "#2b2320";
+    chip.textContent = `쿠팡 탭 ${waiting}개 대기 중 · 4초에 하나씩 열어요 (쿠팡 차단 방지)`;
+    chip.style.display = "block";
+  } else chip.style.display = "none";
+}
+
 // 저장 결과 받기: 성공하면 화면 목록을 새로 고치고, 실패하면 그 상품 버튼에 이유를 남긴다
 chrome.runtime.onMessage.addListener((msg) => {
+  if (msg?.type === "queue") {
+    showQueue(msg.waiting, msg.pausedUntil);
+    return;
+  }
   if (msg?.type !== "size-result" || !msg.vendorItemId) return;
   const a = document.querySelector(`a[href*="vendorItemId=${msg.vendorItemId}"][href*="#mnbap"]`);
   if (msg.ok) {

@@ -113,7 +113,8 @@ async function load() {
     a.querySelector("span").textContent = t.name;
     a.addEventListener("click", (e) => {
       e.preventDefault();
-      chrome.tabs.create({ url: t.url, active: false }); // 목록 창이 닫히지 않게 뒤쪽 탭으로 연다
+      // 목록 창이 닫히지 않게 뒤쪽 탭으로, 천천히 줄 세워 연다 (쿠팡 차단 방지, background.js)
+      chrome.runtime.sendMessage({ type: "open-bg", url: t.url });
       a.classList.add("done");
     });
     li.appendChild(a);

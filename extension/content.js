@@ -60,6 +60,13 @@
   const priceMode = location.hash.match(/mnbap-price=([\w-]+)(?:&p=(\d+))?/);
   if (!sizeMode && !priceMode) return;
 
+  // 쿠팡 보안 시스템이 접속을 막은 화면: 더 열지 않도록 알리고 멈춘다 (계속 열면 차단이 길어질 수 있다)
+  if (/Access Denied/i.test(document.title) || /You don't have permission to access/i.test(document.body.innerText)) {
+    toast("멍냥밥: 쿠팡이 접속을 잠시 막았어요. 1시간 동안 목록에서 새로 열지 않아요.", false);
+    chrome.runtime.sendMessage({ type: "blocked" });
+    return;
+  }
+
   const fail = (why) => {
     toast(`멍냥밥: ${why}`, false);
     chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: why });
