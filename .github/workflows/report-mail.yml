@@ -1,0 +1,36 @@
+name: report-mail
+
+# 결과 메일 시험 보내기 (쿠팡 API를 부르지 않음, 저장소 파일만 읽음).
+# Actions 탭 → report-mail → Run workflow 로 언제든 지금 상태를 메일로 받을 수 있다.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/report-mail.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 결과 메일 보내기
+        env:
+          PYTHONIOENCODING: utf-8
+          REPORT_REQUIRE: "1"
+          COLLECT_RESULT: "시험 발송"
+          DEPLOY_RESULT: "시험 발송"
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPORT_GMAIL_USER: ${{ secrets.REPORT_GMAIL_USER }}
+          REPORT_GMAIL_PASSWORD: ${{ secrets.REPORT_GMAIL_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+        run: python tools/report_mail.py

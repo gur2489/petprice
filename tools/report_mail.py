@@ -91,7 +91,7 @@ def build() -> tuple[str, str]:
                 lines.append(f"   [{title}] " + ", ".join(p["name"] for p in group[:15]) + (f" 외 {len(group) - 15}개" if len(group) > 15 else ""))
     lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]
 
-    head = "정상" if ok and state.get("complete") else ("쿠팡 API 막힘" if until else ("진행 중" if collect == "success" else "확인 필요"))
+    head = "시험 메일" if collect == "시험 발송" else "정상" if ok and state.get("complete") else ("쿠팡 API 막힘" if until else ("진행 중" if collect == "success" else "확인 필요"))
     subject = f"[멍냥밥] {today} 수집 {head} · 가격 {len(state.get('done', []))}/{len(active)}"
     return subject, "\n".join(lines)
 
@@ -102,8 +102,9 @@ def main() -> int:
     print(body)
     user, password, to = (os.environ.get(k, "").strip() for k in ("REPORT_GMAIL_USER", "REPORT_GMAIL_PASSWORD", "REPORT_TO"))
     if not (user and password and to):
-        print("\n메일 설정(secrets)이 없어 보내지 않았습니다.")
-        return 0
+        missing = [k for k, v in (("REPORT_GMAIL_USER", user), ("REPORT_GMAIL_PASSWORD", password), ("REPORT_TO", to)) if not v]
+        print(f"\n메일 설정(secrets)이 없어 보내지 않았습니다: {', '.join(missing)}")
+        return 1 if os.environ.get("REPORT_REQUIRE") == "1" else 0
     msg = MIMEText(body, "plain", "utf-8")
     msg["Subject"] = subject
     msg["From"] = user
