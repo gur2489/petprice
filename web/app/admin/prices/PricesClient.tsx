@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
 import { openedLast, useOpened } from "../useOpened";
 
@@ -10,16 +10,17 @@ type Saved = { vendorItemId: string; readDate: string; price: number | null; sol
 /** 한국 날짜 (YYYY-MM-DD) */
 const kstDate = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 
-/**
- * 관리자: 가격 직접 확인.
- * 쿠팡 검색 API에는 시간당 한도가 있어 자동 수집이 하루에 다 못 도는 상품이 있다.
- * [쿠팡에서 열기]를 누르면 쿠팡 상품 페이지가 뒤쪽 탭으로 열리고, 멍냥밥 확장 프로그램이 판매가를 읽어 저장한 뒤 탭을 닫는다.
- * 저장한 가격은 매시간 작업이 가격 기록에 넣는다 (자동 수집과 똑같이 그래프에 쌓인다).
- */
+/** minMs ~ maxMs 사이의 랜덤 밀리초 반환 (1500 ~ 2500 -> 1.50초 ~ 2.50초) */
+const getRandomDelayMs = (minMs = 1500, maxMs = 2500) =>
+  Math.floor(Math.random() * (maxMs - minMs + 1)) + minMs;
+
 export function PricesClient() {
   const [todo, setTodo] = useState<Todo[] | null>(null);
   const [saved, setSaved] = useState<Record<string, Saved>>({});
   const [show, setShow] = useState(30);
+  const [autoOpen, setAutoOpen] = useState(false);
+  const [lastWaitSec, setLastWaitSec] = useState<string | null>(null);
+  const clickedIdsRef = useRef<Set<string>>(new Set());
 
   const refresh = () =>
     fetch("/api/manual-prices", { cache: "no-store" })
@@ -42,12 +43,91 @@ export function PricesClient() {
   }, []);
 
   const today = kstDate();
-  // 오늘 이미 자동으로 확인한 상품은 뺀다 (목록은 하루 두 번 배포 때 새로 만들어진다)
   const left = todo?.filter((t) => t.seen !== today && !saved[t.vendorItemId]) ?? [];
   const doneToday = todo?.filter((t) => saved[t.vendorItemId]) ?? [];
-  // [쿠팡에서 열기]를 누른 상품은 목록 맨 뒤로 (저장되면 다음 새로 고침 때 목록에서 빠진다)
   const opened = useOpened();
   const { rows, rest } = openedLast(left, opened, show);
+
+  const leftRef = useRef(left);
+  const rowsRef = useRef(rows);
+  const openedRef = useRef(opened);
+
+  useEffect(() => {
+    leftRef.current = left;
+    rowsRef.current = rows;
+    openedRef.current = opened;
+  }, [left, rows, opened]);
+
+  useEffect(() => {
+    if (!autoOpen) return;
+
+    let cancelled = false;
+    let timeoutId: number | undefined;
+
+    const scheduleNextClick = () => {
+      if (cancelled) return;
+
+      const delayMs = getRandomDelayMs(1500, 2500);
+
+      timeoutId = window.setTimeout(() => {
+        if (cancelled) return;
+
+        setLastWaitSec((delayMs / 1000).toFixed(2));
+
+        const currentLeft = leftRef.current;
+        const currentRows = rowsRef.current;
+        const currentOpened = openedRef.current;
+        const openedSet = new Set(currentOpened);
+
+        const isUnopened = (id: string) => !clickedIdsRef.current.has(id) && !openedSet.has(id);
+
+        let targetItem = currentRows.find((r) => isUnopened(r.id));
+
+        if (!targetItem) {
+          targetItem = currentLeft.find((t) => isUnopened(t.id));
+          if (targetItem) {
+            setShow((prev) => Math.max(prev, currentOpened.length + 30));
+          }
+        }
+
+        if (!targetItem) {
+          setAutoOpen(false);
+          setLastWaitSec(null);
+          return;
+        }
+
+        const linkEl = document.querySelector<HTMLAnchorElement>(`a[data-open-id="${targetItem.id}"]`);
+        if (linkEl) {
+          clickedIdsRef.current.add(targetItem.id);
+          linkEl.click();
+        } else {
+          scheduleNextClick();
+          return;
+        }
+
+        scheduleNextClick();
+      }, delayMs);
+    };
+
+    scheduleNextClick();
+
+    return () => {
+      cancelled = true;
+      if (timeoutId !== undefined) {
+        window.clearTimeout(timeoutId);
+      }
+    };
+  }, [autoOpen]);
+
+  const handleToggleAutoOpen = () => {
+    setAutoOpen((prev) => {
+      const next = !prev;
+      if (!next) {
+        setLastWaitSec(null);
+      }
+      return next;
+    });
+  };
 
   return (
     <div className="px-5 py-6">
@@ -65,10 +145,29 @@ export function PricesClient() {
         <p className="py-10 text-center text-sm text-muted">불러오는 중…</p>
       ) : (
         <>
-          <h2 className="mt-6 text-[17px] font-extrabold">
-            확인할 상품 <span className="text-brand">{left.length}</span>개
-            <span className="ml-2 text-[13px] font-semibold text-muted">오늘 직접 확인 {doneToday.length}개</span>
-          </h2>
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-[17px] font-extrabold">
+              확인할 상품 <span className="text-brand">{left.length}</span>개
+              <span className="ml-2 text-[13px] font-semibold text-muted">오늘 직접 확인 {doneToday.length}개</span>
+            </h2>
+
+            <div className="flex items-center gap-2">
+              {autoOpen && lastWaitSec && (
+                <span className="text-xs font-bold text-muted">대기 {lastWaitSec}초</span>
+              )}
+
+              <button
+                type="button"
+                onClick={handleToggleAutoOpen}
+                className={`rounded-xl px-3.5 py-2 text-xs font-extrabold text-white ${
+                  autoOpen ? "bg-neutral-800" : "bg-[#e52528]"
+                }`}
+              >
+                {autoOpen ? "자동 열기 중지" : "보이는 목록 자동 열기"}
+              </button>
+            </div>
+          </div>
+
           <ul className="mt-2 divide-y divide-line">
             {rows.map((t) => (
               <li key={t.id} className={`flex items-center gap-3 py-3 ${opened.includes(t.id) ? "opacity-50" : ""}`}>
