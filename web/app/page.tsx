@@ -14,7 +14,7 @@ import { InstallHint } from "@/components/InstallHint";
 import { NumBadge } from "@/components/NumBadge";
 import { shortName, vsPairs, vsSlug } from "@/lib/similar";
 import { BellIcon, DropIcon, TrophyIcon } from "@/components/Icons";
-import { Capsule, CatCheese, CatFace, DogFace, DogSamoyed, Feather, GrainDown, KibbleBowl, Leaves, Meat, OpenBook, Scale } from "@/components/CuteIcons";
+import { BoneTreat, Capsule, CatCheese, CatFace, DogFace, DogSamoyed, Feather, KibbleBowl, Leaves, Meat, Scale, ToyBall } from "@/components/CuteIcons";
 
 export const metadata: Metadata = { alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/rss.xml", title: "멍냥밥" }] } } };
 
@@ -36,16 +36,18 @@ function menuFor(species: "dog" | "cat"): MenuItem[] {
   const food = `${species}-food` as CategoryKey;
   const supp = `${species}-supplement` as CategoryKey;
   const soon = (k: CategoryKey) => (getCategoryProducts(k).length ? undefined : "곧 오픈");
+  // 1줄: 무엇을 사나 (강아지·고양이 화면의 타일과 같은 순서), 2줄: 어떻게 고르나 (2026-11-27)
+  // 간식·용품은 상품이 들어오면 주소를 연결한다 (지금은 '준비 중')
   return [
     { href: `/c/${food}/`, label: "사료", sub: soon(food), icon: <KibbleBowl className={ico} />, tone: "bg-brand-soft" },
+    { href: null, label: "간식", sub: "준비 중", icon: <BoneTreat className={ico} />, tone: "bg-butter-soft" },
     { href: `/c/${supp}/`, label: "영양제", sub: soon(supp), icon: <Capsule className={ico} />, tone: "bg-butter-soft" },
-    // 성분 조건은 설명이 있는 조건별 순위 페이지로
+    { href: null, label: "용품", sub: "준비 중", icon: <ToyBall className={ico} />, tone: "bg-sky-soft" },
+    // 성분 조건은 설명이 있는 조건별 순위 페이지로 (저탄수는 사료 목록의 정렬·필터에 남아 있다)
     { href: `/best/${species}-high-protein/`, label: "고단백", icon: <Meat className={ico} />, tone: "bg-brand-soft" },
     { href: `/best/${species}-low-fat/`, label: "저지방", icon: <Feather className={ico} />, tone: "bg-sky-soft" },
-    { href: `/best/${species}-low-carb/`, label: "저탄수", icon: <GrainDown className={ico} />, tone: "bg-lilac-soft" },
     { href: `/best/${species}-grain-free/`, label: "그레인프리", icon: <Leaves className={ico} />, tone: "bg-mint-soft" },
     { href: "/tools/feeding/", label: "급여량 계산", icon: <Scale className={ico} />, tone: "bg-lilac-soft" },
-    { href: "/guide/", label: "가이드", icon: <OpenBook className={ico} />, tone: "bg-mint-soft" },
   ];
 }
 

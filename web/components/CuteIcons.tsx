@@ -139,3 +139,28 @@ export const Scale = ({ className }: P) => (
     <circle cx="24" cy="30.5" r="1.4" fill="#7c5ce0" />
   </svg>
 );
+
+/** 간식: 뼈다귀 비스킷 */
+export const BoneTreat = ({ className }: P) => (
+  <svg {...svg(className)}>
+    <g transform="rotate(-30 24 24)">
+      <circle cx="11" cy="19.5" r="5.2" fill="#d99a5b" />
+      <circle cx="11" cy="28.5" r="5.2" fill="#d99a5b" />
+      <circle cx="37" cy="19.5" r="5.2" fill="#d99a5b" />
+      <circle cx="37" cy="28.5" r="5.2" fill="#d99a5b" />
+      <rect x="11" y="18" width="26" height="12" rx="4" fill="#e8b27a" />
+      <path d="M17 22.5h3M24 25.5h3M30 22.5h2" stroke="#c27a45" strokeWidth="1.8" strokeLinecap="round" />
+    </g>
+    <circle cx="38" cy="38" r="3.2" fill="#ff8a94" />
+  </svg>
+);
+
+/** 용품: 공 장난감 */
+export const ToyBall = ({ className }: P) => (
+  <svg {...svg(className)}>
+    <circle cx="24" cy="25" r="14" fill="#2f7fd8" />
+    <path d="M11.5 19c7.5 3.2 17.5 3.2 25 0M11.5 31c7.5-3.2 17.5-3.2 25 0" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" fill="none" />
+    <circle cx="18.5" cy="17.5" r="2.4" fill="#fff" opacity=".55" />
+    <path d="M36 9.5l1.2 2.6 2.8.4-2 2 .5 2.8-2.5-1.3-2.5 1.3.5-2.8-2-2 2.8-.4Z" fill="#f2b33a" />
+  </svg>
+);

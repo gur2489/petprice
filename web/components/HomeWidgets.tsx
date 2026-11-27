@@ -60,7 +60,8 @@ export function Carousel({ slides }: { slides: React.ReactNode[] }) {
   );
 }
 
-export type MenuItem = { href: string; label: string; sub?: string; icon: React.ReactNode; tone: string };
+/** href 가 null 이면 아직 준비 중인 칸 (누를 수 없고 흐리게) */
+export type MenuItem = { href: string | null; label: string; sub?: string; icon: React.ReactNode; tone: string };
 
 /** 강아지/고양이 탭 + 둥근 아이콘 메뉴. 상품이 없는 동물은 안내 카드를 보여 준다. */
 export function SpeciesMenu({ tabs }: { tabs: { label: string; face?: React.ReactNode; items: MenuItem[]; empty?: React.ReactNode }[] }) {
@@ -86,16 +87,26 @@ export function SpeciesMenu({ tabs }: { tabs: { label: string; face?: React.Reac
         <ul className="mt-4 grid grid-cols-4 gap-2">
           {tab.items.map((it) => (
             <li key={it.label}>
-              <Link
-                href={it.href}
-                className={`group relative flex h-[92px] flex-col items-center justify-center gap-1 rounded-2xl text-center transition hover:-translate-y-0.5 sm:h-[104px] ${it.tone}`}
-              >
-                <span className="transition group-hover:scale-110">{it.icon}</span>
-                <span className="text-[13px] font-extrabold">{it.label}</span>
-                {it.sub && (
-                  <span className="absolute right-1.5 top-1.5 rounded-full bg-chip/90 px-1.5 py-px text-[10px] font-bold text-muted">{it.sub}</span>
-                )}
-              </Link>
+              {it.href ? (
+                <Link
+                  href={it.href}
+                  className={`group relative flex h-[92px] flex-col items-center justify-center gap-1 rounded-2xl text-center transition hover:-translate-y-0.5 sm:h-[104px] ${it.tone}`}
+                >
+                  <span className="transition group-hover:scale-110">{it.icon}</span>
+                  <span className="text-[13px] font-extrabold">{it.label}</span>
+                  {it.sub && (
+                    <span className="absolute right-1.5 top-1.5 rounded-full bg-chip/90 px-1.5 py-px text-[10px] font-bold text-muted">{it.sub}</span>
+                  )}
+                </Link>
+              ) : (
+                <div aria-disabled="true" className={`relative flex h-[92px] flex-col items-center justify-center gap-1 rounded-2xl text-center opacity-60 sm:h-[104px] ${it.tone}`}>
+                  <span>{it.icon}</span>
+                  <span className="text-[13px] font-extrabold">{it.label}</span>
+                  {it.sub && (
+                    <span className="absolute right-1.5 top-1.5 rounded-full bg-chip/90 px-1.5 py-px text-[10px] font-bold text-muted">{it.sub}</span>
+                  )}
+                </div>
+              )}
             </li>
           ))}
         </ul>
