@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from "react";
 
-const NEED = "2.2.0";
+export const NEED = "2.3.0";
 
 /** "2.0.0" < "2.1.0" 비교 */
-const older = (a: string, b: string) => {
+export const older = (a: string, b: string) => {
   const x = a.split(".").map(Number);
   const y = b.split(".").map(Number);
   for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) < (y[i] ?? 0);

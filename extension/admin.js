@@ -30,14 +30,14 @@ document.addEventListener(
       alert("멍냥밥 확장 프로그램이 업데이트됐어요. 이 화면을 새로고침(F5)한 뒤 다시 눌러 주세요.");
       return;
     }
-    a.textContent = "여는 중 ✓";
+    a.textContent = "대기 중 ✓";
     a.style.opacity = "0.5";
   },
   true,
 );
 
-// 대기 중인 쿠팡 탭 수와 차단 안내 (화면 아래쪽에 작게)
-function showQueue(waiting, pausedUntil) {
+// 대기 중인 쿠팡 탭 수·남은 시간·오늘 연 수, 차단·하루 상한 안내 (화면 왼쪽 아래에 작게)
+function showQueue(m) {
   let chip = document.getElementById("mnbap-queue");
   if (!chip) {
     chip = document.createElement("div");
@@ -45,22 +45,41 @@ function showQueue(waiting, pausedUntil) {
     chip.style.cssText = "position:fixed;z-index:2147483647;left:16px;bottom:16px;max-width:340px;padding:10px 14px;border-radius:12px;font:600 13px/1.45 sans-serif;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.2)";
     document.body.appendChild(chip);
   }
-  if (pausedUntil && pausedUntil > Date.now()) {
-    const t = new Date(pausedUntil);
+  const today = `오늘 ${m.today || 0}/${m.max || 150}개 열었어요`;
+  if (m.pausedUntil && m.pausedUntil > Date.now()) {
+    const t = new Date(m.pausedUntil);
     chip.style.background = "#e5483d";
     chip.textContent = `쿠팡이 접속을 잠시 막았어요. ${t.getHours()}:${String(t.getMinutes()).padStart(2, "0")}까지 쿠팡 링크를 열지 않아요. 열려 있는 쿠팡 탭은 닫아 주세요.`;
-    chip.style.display = "block";
-  } else if (waiting > 0) {
+  } else if (m.max && m.today >= m.max) {
+    chip.style.background = "#e5483d";
+    chip.textContent = `${today}. 쿠팡 차단을 막으려고 오늘은 더 열지 않아요. 내일 이어서 해 주세요.`;
+  } else if (m.waiting > 0) {
+    // 하나 여는 데 평균 약 12초 (8~15초 간격 + 탭이 닫히길 기다리는 시간)
+    const min = Math.max(1, Math.round((m.waiting * 12) / 60));
     chip.style.background = "#2b2320";
-    chip.textContent = `쿠팡 탭 ${waiting}개 대기 중 · 4초에 하나씩 열어요 (쿠팡 차단 방지)`;
-    chip.style.display = "block";
-  } else chip.style.display = "none";
+    chip.textContent = `쿠팡 탭 ${m.waiting}개 대기 중 · 약 ${min}분 남음 · ${today} (천천히 열어요, 이 화면은 그대로 두세요)`;
+  } else {
+    chip.style.display = "none";
+    return;
+  }
+  chip.style.display = "block";
 }
+// 화면을 열었을 때 이미 줄 서 있는 게 있으면 바로 보여 주고, 이 화면이 열려 있는 동안 15초마다 줄을 깨운다
+// (브라우저가 확장 프로그램을 잠깐 쉬게 해도 줄이 멈추지 않게)
+function nudge() {
+  try {
+    chrome.runtime.sendMessage({ type: "queue-status" });
+  } catch {
+    clearInterval(nudger); // 확장 프로그램을 새로 고친 직후: 이 화면을 새로 고쳐야 다시 이어진다
+  }
+}
+const nudger = setInterval(nudge, 15000);
+nudge();
 
 // 저장 결과 받기: 성공하면 화면 목록을 새로 고치고, 실패하면 그 상품 버튼에 이유를 남긴다
 chrome.runtime.onMessage.addListener((msg) => {
   if (msg?.type === "queue") {
-    showQueue(msg.waiting, msg.pausedUntil);
+    showQueue(msg);
     return;
   }
   if (msg?.type !== "size-result" || !msg.vendorItemId) return;

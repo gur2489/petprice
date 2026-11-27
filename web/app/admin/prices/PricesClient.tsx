@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ExtStatus } from "../ExtStatus";
+import { ExtStatus, NEED, older } from "../ExtStatus";
 import { openedLast, useOpened } from "../useOpened";
 
 type Todo = { id: string; name: string; brand: string | null; seen: string; price: number; vendorItemId: string; url: string };
@@ -120,6 +120,13 @@ export function PricesClient() {
   }, [autoOpen]);
 
   const handleToggleAutoOpen = () => {
+    // 확장 프로그램이 꺼져 있거나 이전 버전이면 클릭마다 진짜 새 탭이 열려 쿠팡이 IP를 막을 수 있다 (2026-11-27 겪음).
+    // 확장 프로그램이 있으면 클릭은 줄에 들어가고, 실제로는 8~15초 간격·동시에 2개·하루 150개로 천천히 열린다.
+    const ver = document.documentElement.getAttribute("data-mnbap-ext");
+    if (!autoOpen && (!ver || older(ver, NEED))) {
+      alert(`멍냥밥 확장 프로그램 ${NEED} 이상이 이 화면에서 켜져 있어야 자동 열기를 쓸 수 있어요. 확장 프로그램을 새로고침(↻)한 뒤 이 화면도 새로고침해 주세요.`);
+      return;
+    }
     setAutoOpen((prev) => {
       const next = !prev;
       if (!next) {
@@ -138,7 +145,7 @@ export function PricesClient() {
       </p>
       <ExtStatus />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
-        확장 프로그램 2.2.0 이상이 필요해요. 쿠팡 차단을 막으려고 4초에 하나씩, 동시에 3개까지만 열려요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
+        확장 프로그램 2.3.0 이상이 필요해요. 쿠팡 차단을 막으려고 8~15초에 하나씩, 동시에 2개까지, 하루 150개까지만 열려요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
       </p>
 
       {todo === null ? (
@@ -153,7 +160,9 @@ export function PricesClient() {
 
             <div className="flex items-center gap-2">
               {autoOpen && lastWaitSec && (
-                <span className="text-xs font-bold text-muted">대기 {lastWaitSec}초</span>
+                <span className="text-xs font-bold text-muted" title="줄에 넣는 간격이에요. 실제로 쿠팡 탭이 열리는 간격은 확장 프로그램이 8~15초로 정해요">
+                  줄 넣기 {lastWaitSec}초
+                </span>
               )}
 
               <button

@@ -53,7 +53,7 @@ export function AddsClient() {
       </ol>
       <ExtStatus />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
-        확장 프로그램 2.2.0 이상이 필요해요. 쿠팡 차단을 막으려고 4초에 하나씩, 동시에 3개까지만 열려요. 습식·간식·묶음(+증정) 상품은 비교가 어려워서 건식 사료·영양제 단품을 골라 주세요.
+        확장 프로그램 2.3.0 이상이 필요해요. 습식·간식·묶음(+증정) 상품은 비교가 어려워서 건식 사료·영양제 단품을 골라 주세요.
       </p>
 
       <div className="mt-5 flex gap-2">

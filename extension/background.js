@@ -1,13 +1,16 @@
 // 쿠팡 페이지에서 읽은 값을 멍냥밥 서버에 보내고, 관리자 목록에서 누른 쿠팡 링크를 천천히 연다.
 //
 // 쿠팡 페이지를 짧은 시간에 많이 열면 쿠팡 보안 시스템이 IP를 잠시 막는다 (2026-11-27 "Access Denied"를 겪음).
-// 그래서 관리자가 링크를 빨리 눌러도:
-//   - 4초에 하나씩만 열고, 멍냥밥이 연 쿠팡 탭은 동시에 최대 3개까지만 둔다 (나머지는 줄 서서 기다린다)
+// 그래서 관리자가 링크를 많이 눌러 놔도(또는 [다음 20개 줄 세우기]):
+//   - 8~15초 사이 무작위 간격으로 하나씩 열고, 멍냥밥이 연 쿠팡 탭은 동시에 최대 2개까지만 둔다 (사람이 둘러보는 속도)
+//   - 하루에 150개까지만 연다 (한국 날짜 기준)
 //   - 쿠팡이 "Access Denied"를 보이면 줄을 비우고 1시간 동안 새로 열지 않는다
 // 줄은 chrome.storage.session 에 두어, 확장 프로그램이 잠깐 쉬었다 깨어나도 이어서 연다.
 const SITE = "https://mnbap.com";
-const GAP_MS = 4000;
-const MAX_OPEN = 3;
+const GAP_MIN_MS = 8000;
+const GAP_MAX_MS = 15000;
+const MAX_OPEN = 2;
+const MAX_PER_DAY = 150;
 const PAUSE_MS = 60 * 60 * 1000;
 const OURS = /^https:\/\/www\.coupang\.com\/vp\/products\/\d+.*#mnbap(-price)?=/;
 
@@ -36,8 +39,25 @@ async function post(path, body) {
 // ---------- 천천히 열기 ----------
 
 async function getState() {
-  const s = await chrome.storage.session.get(["queue", "lastOpen", "pausedUntil"]);
-  return { queue: s.queue || [], lastOpen: s.lastOpen || 0, pausedUntil: s.pausedUntil || 0 };
+  const s = await chrome.storage.session.get(["queue", "nextAt", "pausedUntil"]);
+  return { queue: s.queue || [], nextAt: s.nextAt || 0, pausedUntil: s.pausedUntil || 0 };
+}
+
+/** 한국 날짜 */
+const kstDay = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+
+/** 오늘 연 개수 (브라우저를 껐다 켜도 남게 storage.local) */
+async function openedToday() {
+  const { daily } = await chrome.storage.local.get("daily");
+  return daily && daily.day === kstDay() ? daily.count : 0;
+}
+async function countOpen() {
+  await chrome.storage.local.set({ daily: { day: kstDay(), count: (await openedToday()) + 1 } });
+}
+
+/** 관리자 화면에 대기 수·남은 시간·오늘 연 수를 알린다 */
+async function report(st) {
+  tellAdmin({ type: "queue", waiting: st.queue.length, pausedUntil: st.pausedUntil, today: await openedToday(), max: MAX_PER_DAY });
 }
 
 async function openCount() {
@@ -54,19 +74,26 @@ async function pump() {
       const st = await getState();
       if (Date.now() < st.pausedUntil) {
         if (st.queue.length) await chrome.storage.session.set({ queue: [] });
-        tellAdmin({ type: "queue", waiting: 0, pausedUntil: st.pausedUntil });
+        await report({ ...st, queue: [] });
         return;
       }
-      tellAdmin({ type: "queue", waiting: st.queue.length });
+      if (st.queue.length && (await openedToday()) >= MAX_PER_DAY) {
+        await chrome.storage.session.set({ queue: [] }); // 오늘 몫을 다 열었다: 줄을 비운다
+        await report({ ...st, queue: [] });
+        return;
+      }
+      await report(st);
       if (!st.queue.length) return;
       if ((await openCount()) >= MAX_OPEN) return; // 탭이 닫히면(onRemoved) 다시 돈다
-      const wait = GAP_MS - (Date.now() - st.lastOpen);
+      const wait = st.nextAt - Date.now();
       if (wait > 0) {
-        await new Promise((r) => setTimeout(r, wait));
+        await new Promise((r) => setTimeout(r, Math.min(wait, 20000)));
         continue;
       }
       const [url, ...rest] = st.queue;
-      await chrome.storage.session.set({ queue: rest, lastOpen: Date.now() });
+      const gap = GAP_MIN_MS + Math.random() * (GAP_MAX_MS - GAP_MIN_MS);
+      await chrome.storage.session.set({ queue: rest, nextAt: Date.now() + gap });
+      await countOpen();
       await chrome.tabs.create({ url, active: false });
     }
   } finally {
@@ -76,8 +103,8 @@ async function pump() {
 
 async function enqueue(url) {
   const st = await getState();
-  if (Date.now() < st.pausedUntil) {
-    tellAdmin({ type: "queue", waiting: 0, pausedUntil: st.pausedUntil });
+  if (Date.now() < st.pausedUntil || (await openedToday()) >= MAX_PER_DAY) {
+    await report({ ...st, queue: [] });
     return;
   }
   if (!st.queue.includes(url)) await chrome.storage.session.set({ queue: [...st.queue, url] });
@@ -97,8 +124,15 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   // 쿠팡이 접속을 막았다: 줄을 비우고 한동안 열지 않는다
   if (msg?.type === "blocked") {
     const until = Date.now() + PAUSE_MS;
-    chrome.storage.session.set({ queue: [], pausedUntil: until }).then(() => tellAdmin({ type: "queue", waiting: 0, pausedUntil: until }));
+    chrome.storage.session.set({ queue: [], pausedUntil: until }).then(() => report({ queue: [], pausedUntil: until }));
     if (sender.tab?.id) setTimeout(() => chrome.tabs.remove(sender.tab.id).catch(() => null), 3000);
+    return;
+  }
+  // 관리자 화면이 열리면 지금 대기 상태를 다시 알려 준다
+  // (확장 프로그램이 잠깐 쉬었다 깨어난 경우 줄을 이어서 연다)
+  if (msg?.type === "queue-status") {
+    getState().then(report);
+    pump();
     return;
   }
   // 쿠팡 페이지에서 값을 못 읽은 경우: 관리자 화면에 실패로 표시
