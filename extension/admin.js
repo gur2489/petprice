@@ -45,7 +45,7 @@ function showQueue(m) {
     chip.style.cssText = "position:fixed;z-index:2147483647;left:16px;bottom:16px;max-width:340px;padding:10px 14px;border-radius:12px;font:600 13px/1.45 sans-serif;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.2)";
     document.body.appendChild(chip);
   }
-  const today = `오늘 ${m.today || 0}/${m.max || 150}개 열었어요`;
+  const today = `오늘 ${m.today || 0}/${m.max || 30}개 열었어요`;
   if (m.pausedUntil && m.pausedUntil > Date.now()) {
     const t = new Date(m.pausedUntil);
     chip.style.background = "#e5483d";

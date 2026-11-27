@@ -3,7 +3,7 @@
 // 쿠팡 페이지를 짧은 시간에 많이 열면 쿠팡 보안 시스템이 IP를 잠시 막는다 (2026-11-27 "Access Denied"를 겪음).
 // 그래서 관리자가 링크를 많이 눌러 놔도(또는 [다음 20개 줄 세우기]):
 //   - 8~15초 사이 무작위 간격으로 하나씩 열고, 멍냥밥이 연 쿠팡 탭은 동시에 최대 2개까지만 둔다 (사람이 둘러보는 속도)
-//   - 하루에 150개까지만 연다 (한국 날짜 기준)
+//   - 하루에 30개까지만 연다 (한국 날짜 기준)
 //   - 쿠팡이 차단 화면("Access Denied", "사용권한이 없습니다")을 보이면 줄을 비우고 3시간 동안 새로 열지 않는다
 //     (차단 화면이 다른 주소로 넘어가 content.js 가 못 볼 때를 위해, 멍냥밥이 연 탭의 제목·주소도 여기서 본다)
 // 줄은 chrome.storage.session 에 두어, 확장 프로그램이 잠깐 쉬었다 깨어나도 이어서 연다.
@@ -11,7 +11,7 @@ const SITE = "https://mnbap.com";
 const GAP_MIN_MS = 8000;
 const GAP_MAX_MS = 15000;
 const MAX_OPEN = 2;
-const MAX_PER_DAY = 150;
+const MAX_PER_DAY = 30; // 2026-11-28 천천히 자동으로 열어도 쿠팡이 IP를 막아서 150 → 30
 const PAUSE_MS = 3 * 60 * 60 * 1000; // 차단 화면을 보면 3시간 쉰다
 const OURS = /^https:\/\/www\.coupang\.com\/vp\/products\/\d+.*#mnbap(-price)?=/;
 

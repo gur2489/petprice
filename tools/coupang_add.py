@@ -124,7 +124,7 @@ def short_query(base: str, brand: str) -> str | None:
 
 
 CATALOG_MIN_SCORE = 0.8
-MAX_PRODUCTS = int(__import__("os").environ.get("MNBAP_MAX_PRODUCTS") or 500)
+MAX_PRODUCTS = int(__import__("os").environ.get("MNBAP_MAX_PRODUCTS") or 1000)  # 하루 확인에 검색 약 1.2회씩 → 1,000개면 1분 40회로 약 30분
 
 
 def guess_brand(name: str, known: list[str]) -> str | None:

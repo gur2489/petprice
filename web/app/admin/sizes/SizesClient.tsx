@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
 import { openedLast, useOpened } from "../useOpened";
-import { AutoOpenButton } from "../AutoOpenButton";
 
 type Todo = { id: string; name: string; brand: string | null; price: number; vendorItemId: string; url: string };
 type Saved = { vendorItemId: string; grams: number; unitPrice: number; readAt: string };
@@ -81,7 +80,6 @@ export function SizesClient() {
             <h2 className="text-[17px] font-extrabold">
               확인할 상품 <span className="text-brand">{left.length}</span>개
             </h2>
-            <AutoOpenButton rows={rows} left={left} opened={opened} />
           </div>
           <ul className="mt-2 divide-y divide-line">
             {rows.map((t) => (

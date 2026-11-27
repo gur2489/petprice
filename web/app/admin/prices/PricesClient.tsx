@@ -1,9 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
 import { ApplyNow } from "../ApplyNow";
-import { AutoOpenButton } from "../AutoOpenButton";
 import { openedLast, useOpened } from "../useOpened";
 
 type Todo = { id: string; name: string; brand: string | null; seen: string; price: number; vendorItemId: string; url: string };
@@ -49,19 +48,17 @@ export function PricesClient() {
   const opened = useOpened();
   const { rows, rest } = openedLast(left, opened, show);
 
-  const needMore = useCallback((n: number) => setShow((prev) => Math.max(prev, n)), []);
-
   return (
     <div className="px-5 py-6">
       <h1 className="text-[24px] font-black tracking-tight">가격 확인</h1>
       <p className="mt-1 text-sm leading-relaxed text-muted">
-        쿠팡 검색 API 한도 때문에 자동 수집이 다 못 도는 상품이에요. 오래 확인하지 않은 상품부터 보여요. [쿠팡에서 열기]를 누르면 뒤쪽 탭에서 판매가를 읽어
-        저장하고 탭이 닫혀요. 여러 개를 연달아 눌러도 돼요. 저장한 가격은 다음 정각 작업에서 가격 기록에 들어가요.
+        <b>가격은 매일 아침 쿠팡 API가 모든 상품을 자동으로 확인해요.</b> 이 화면은 자동 확인에서 빠진 상품을 꼭 필요할 때만 하나씩 확인하는 곳이에요.
+        쿠팡 페이지를 짧은 시간에 여러 개 열면 쿠팡이 접속(IP)을 막아요 (2026-11-27·28 두 번 겪음). 하루 30개까지만 열려요.
       </p>
       <ExtStatus />
       <ApplyNow />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
-        <b>쿠팡에서 로그아웃한 상태(또는 쿠팡에 로그인하지 않은 브라우저 프로필)에서 써 주세요.</b> 로그인하면 와우 회원가가 보여 일반 가격과 섞여서, 로그인 상태에서는 저장하지 않아요. 확장 프로그램 2.3.2 이상이 필요해요. 쿠팡 차단을 막으려고 8~15초에 하나씩, 동시에 2개까지, 하루 150개까지만 열려요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
+        <b>쿠팡에서 로그아웃한 상태(또는 쿠팡에 로그인하지 않은 브라우저 프로필)에서 써 주세요.</b> 로그인하면 와우 회원가가 보여 일반 가격과 섞여서, 로그인 상태에서는 저장하지 않아요. 확장 프로그램 2.4.0 이상이 필요해요. 쿠팡 차단을 막으려고 8~15초에 하나씩, 동시에 2개까지, 하루 30개까지만 열려요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
       </p>
 
       {todo === null ? (
@@ -73,8 +70,6 @@ export function PricesClient() {
               확인할 상품 <span className="text-brand">{left.length}</span>개
               <span className="ml-2 text-[13px] font-semibold text-muted">오늘 직접 확인 {doneToday.length}개</span>
             </h2>
-
-            <AutoOpenButton rows={rows} left={left} opened={opened} onNeedMore={needMore} />
           </div>
 
           <ul className="mt-2 divide-y divide-line">

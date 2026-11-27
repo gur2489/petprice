@@ -29,16 +29,19 @@ BASE = "/v2/providers/affiliate_open_api/apis/openapi"
 SEARCH_LIMIT = 10  # 검색 API가 한 번에 돌려주는 최대 상품 수
 MIN_INTERVAL = 1.5  # 호출 간격(초)
 
-# 쿠팡 검색 API에는 '시간당 사용 횟수' 한도가 있고, 넘으면 하루 동안 막히며 3번 넘으면 파트너스 이용이 제한된다
-# (2026-11-27 한 시간에 약 100회 검색해서 1회 초과로 막힘). 그래서:
-# - 최근 1시간 검색 횟수를 data/coupang-api-usage.json 에 남겨 실행이 달라도 함께 센다 (기본 시간당 50회)
+# 쿠팡 파트너스 공식 답변 (2026-11-28): 검색 API 1분당 50회, 모든 API 합쳐 1분당 100회, 리포트 API 1시간당 500회.
+# 넘으면 경고와 함께 24시간 막히고, 경고가 3번 쌓이면 이용이 제한된다. 상품 정보는 하루 단위로 바뀌므로 자주 부를 필요가 없다.
+# (2026-11-27 경고 1회: 가격 수집과 시험 실행이 동시에 돌아 합쳐서 1분에 50회를 넘음)
+# 그래서:
+# - 최근 1분 호출 시각을 data/coupang-api-usage.json 에 남겨, 실행이 달라도(동시에 돌아도) 함께 센다
+# - 검색은 1분에 40회, 모든 API 합쳐 1분에 80회를 넘기 전에 몫이 빌 때까지 기다린다 (공식 한도보다 여유를 둠)
 # - 한도 초과 응답을 받으면 다시 시도하지 않고 바로 멈추고, 풀리는 시각을 data/coupang-api-block.json 에 남겨
-#   그때까지는 어떤 실행도 쿠팡에 검색을 보내지 않는다
+#   그때까지는 어떤 실행도 쿠팡 API를 부르지 않는다
 DATA = Path(__file__).resolve().parent.parent / "data"
 USAGE_FILE = DATA / "coupang-api-usage.json"
 BLOCK_FILE = DATA / "coupang-api-block.json"
-# 쿠팡에 공식 한도를 문의 중 (2026-11-27). 답이 오기 전까지는 외부 글에 나온 가장 낮은 기준(시간당 10회)보다 적게 쓴다.
-SEARCH_PER_HOUR = int(os.environ.get("COUPANG_SEARCH_PER_HOUR") or 9)
+SEARCH_PER_MIN = int(os.environ.get("COUPANG_SEARCH_PER_MIN") or 40)
+ALL_PER_MIN = int(os.environ.get("COUPANG_ALL_PER_MIN") or 80)
 KST = dt.timezone(dt.timedelta(hours=9))
 LIMIT_TEXT = re.compile(r"사용\s*횟수|초과|limit|too many", re.I)
 
@@ -59,23 +62,41 @@ def blocked_until() -> dt.datetime | None:
     return until if until > dt.datetime.now(KST) else None
 
 
-def _recent_searches() -> list[float]:
+def _usage() -> dict:
+    """최근 1분 호출 시각 {"search": [...], "all": [...]}"""
     try:
-        times = json.loads(USAGE_FILE.read_text(encoding="utf-8"))
+        u = json.loads(USAGE_FILE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        times = []
+        u = {}
+    if not isinstance(u, dict):  # 예전 형식(검색 시각 목록)
+        u = {}
     now = time.time()
-    return [t for t in times if now - t < 3600]
+    return {k: [t for t in u.get(k, []) if now - t < 60] for k in ("search", "all")}
 
 
 def searches_left() -> int:
-    """이번 1시간 동안 더 할 수 있는 검색 수 (막혀 있으면 0)"""
-    return 0 if blocked_until() else max(SEARCH_PER_HOUR - len(_recent_searches()), 0)
+    """지금 1분 안에 더 할 수 있는 검색 수 (막혀 있으면 0)"""
+    return 0 if blocked_until() else max(SEARCH_PER_MIN - len(_usage()["search"]), 0)
 
 
-def _note_search() -> None:
-    times = _recent_searches() + [round(time.time(), 1)]
-    USAGE_FILE.write_text(json.dumps(times) + "\n", encoding="utf-8", newline="\n")
+def _wait_for_room(search: bool) -> None:
+    """1분 몫이 찼으면 빌 때까지 기다린다 (다른 실행이 동시에 부르고 있어도 함께 센다)"""
+    while True:
+        u = _usage()
+        full = [k for k, cap in (("all", ALL_PER_MIN), ("search", SEARCH_PER_MIN)) if (k == "all" or search) and len(u[k]) >= cap]
+        if not full:
+            return
+        wait = max(60 - (time.time() - min(u[k][0] for k in full)), 0.5)
+        time.sleep(min(wait + 0.5, 61))
+
+
+def _note_call(search: bool) -> None:
+    u = _usage()
+    now = round(time.time(), 2)
+    u["all"].append(now)
+    if search:
+        u["search"].append(now)
+    USAGE_FILE.write_text(json.dumps(u) + "\n", encoding="utf-8", newline="\n")
 
 
 def _note_block(message: str) -> None:
@@ -160,21 +181,19 @@ class Client:
         return cls(*k) if k else None
 
     def _request(self, method: str, path_with_query: str, body: dict | None = None) -> dict:
+        # 검색 API 한도(1분 50회)에 드는 호출. 인기 상품(bestcategories)도 상품 API라 함께 센다
         counted = "/products/search" in path_with_query or "/products/bestcategories/" in path_with_query
-        if counted:
-            until = blocked_until()
-            if until:
-                raise RateLimited(f"쿠팡 검색이 {until:%m-%d %H:%M}까지 막혀 있어 부르지 않습니다")
-            if len(_recent_searches()) >= SEARCH_PER_HOUR:
-                raise RateLimited(f"이번 1시간 검색 몫({SEARCH_PER_HOUR}회)을 다 써서 멈춥니다. 다음 실행에서 이어서 합니다")
+        until = blocked_until()
+        if until:
+            raise RateLimited(f"쿠팡 API가 {until:%m-%d %H:%M}까지 막혀 있어 부르지 않습니다")
         for attempt in range(4):
+            _wait_for_room(counted)
             wait = MIN_INTERVAL - (time.time() - self._last)
             if wait > 0:
                 time.sleep(wait)
             self._last = time.time()
             self.calls += 1
-            if counted:
-                _note_search()
+            _note_call(counted)
             data = json.dumps(body).encode() if body is not None else None
             req = urllib.request.Request(DOMAIN + path_with_query, data=data, method=method)
             req.add_header("Authorization", authorization(method, path_with_query, self.ak, self.sk))

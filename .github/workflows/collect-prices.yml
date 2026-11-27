@@ -1,22 +1,19 @@
 name: collect-prices
 
-# 쿠팡 검색 API에는 '시간당 사용 횟수' 한도가 있고, 넘으면 하루 동안 막히며 3번 넘으면 파트너스 이용이 제한된다.
-# 그래서 하루 일을 매시간(04~15시, 한국 시간) 나눠서 한다. 한 시간에 검색은 최대 50회 (tools/coupang_api.py 가 실행 간에 함께 센다).
-#   1) 관리자 수정 반영
-#   2) 가격 수집: 오늘 아직 확인하지 않은 상품부터 (data/collect-state.json)
-#   3) 오늘 모든 상품을 확인했으면: 판매 확인(다시 연결·숨김·삭제) → 용량 채우기 → 새 상품 등록(어바웃펫 목록 → 쿠팡 기준 찾기) → 성분 채우기
-#   4) 오늘 수집이 끝났고 상품 데이터가 바뀌었으면 배포
-# 쿠팡 검색이 막혀 있으면(data/coupang-api-block.json) 검색하는 단계는 모두 건너뛴다.
+# 매일 쿠팡 파트너스 API로 등록 상품의 가격을 확인하고, 판매 확인·용량 채우기·새 상품 등록·성분 채우기를 한 뒤 배포한다.
 #
-# [안전 모드, 2026-11-27~] 쿠팡에 공식 한도를 문의 중이라 답이 올 때까지:
-#   - 검색은 시간당 9회만 (외부 글의 가장 낮은 기준 '시간당 10회'보다 적게)
-#   - 가격 확인만 하고, 판매 확인·용량 채우기·새 상품 등록은 멈춘다 (SAFE_MODE)
-#   - 하루에 다 확인하지 못하므로 매시간 돌며, 오래 확인하지 않은 상품부터 확인한다
-#   - 배포는 하루 두 번 (12시·21시)
-# 답이 오면 SAFE_MODE 와 COUPANG_SEARCH_PER_HOUR 를 바꾼다.
+# 쿠팡 공식 한도 (2026-11-28 답변): 검색 API 1분당 50회, 모든 API 1분당 100회. 넘으면 24시간 막히고 경고 3회면 이용 제한.
+# tools/coupang_api.py 가 검색 1분 40회·전체 1분 80회를 넘지 않게 기다리며 부른다 (실행이 겹쳐도 함께 셈).
+# 상품 정보는 하루 단위로 바뀌어 하루 한 번이면 충분하다. GitHub 예약 실행은 몇 시간 늦게 시작하기도 해서 예비 실행을 하나 더 둔다.
+#   1) 관리자 수정·추가 상품·직접 확인한 가격 반영
+#   2) 가격 수집: 오늘 아직 확인하지 않은 상품 (data/collect-state.json, 중간에 멈춰도 이어서)
+#   3) 오늘 모든 상품을 확인했으면: 판매 확인(다시 연결·숨김·삭제) → 용량 채우기 → 새 상품 등록 → 성분 채우기
+#   4) 오늘 수집이 끝났고 상품 데이터가 바뀌었으면 배포
+# 쿠팡 API가 막혀 있으면(data/coupang-api-block.json) 쿠팡 API를 부르는 단계는 모두 건너뛴다.
 on:
   schedule:
-    - cron: "0 * * * *" # 매시간
+    - cron: "0 19 * * *" # 매일 04:00 (한국 시간)
+    - cron: "0 2 * * *" # 매일 11:00 (한국 시간) 예비: 앞 실행이 늦거나 멈췄을 때 이어서
   workflow_dispatch:
 
 permissions:
@@ -29,7 +26,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     outputs:
       deploy: ${{ steps.commit.outputs.deploy }}
     env:
@@ -37,8 +34,6 @@ jobs:
       COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
       MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
       PYTHONIOENCODING: utf-8
-      SAFE_MODE: "1"
-      COUPANG_SEARCH_PER_HOUR: "9"
     steps:
       - uses: actions/checkout@v5
         with:
@@ -64,7 +59,7 @@ jobs:
           import coupang_api, collect_prices
           until = coupang_api.blocked_until()
           done = collect_prices.collected_today()
-          print(f"쿠팡 검색 {'막힘: ' + str(until) if until else '가능'} · 이번 시간 남은 검색 {coupang_api.searches_left()}회 · 오늘 수집 {'끝' if done else '진행 중'}")
+          print(f"쿠팡 API {'막힘: ' + str(until) if until else '가능'} · 오늘 수집 {'끝' if done else '진행 중'}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"blocked={'true' if until else 'false'}\n")
           EOF
@@ -103,16 +98,16 @@ jobs:
 
       # 오늘 쿠팡에서 확인되지 않은 상품: 같은 제품의 다른 쿠팡 상품으로 다시 연결, 없으면 숨김, 30일 지나면 삭제
       - name: 판매 확인
-        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
+        if: steps.after.outputs.go == 'true'
         run: python tools/lifecycle.py
 
       - name: 용량 채우기
-        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
+        if: steps.after.outputs.go == 'true'
         run: python tools/fix_sizes.py || true
 
       # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기 (상품 수 상한 500개)
       - name: 새 상품 등록
-        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
+        if: steps.after.outputs.go == 'true'
         run: |
           python -c "import sys; sys.path.insert(0, 'tools'); import fill_ingredients as f; print(len(f.load_catalog()), '개 목록')"
           python tools/coupang_add.py --catalog || true
@@ -120,7 +115,7 @@ jobs:
 
       # 새 상품이 들어왔을 때 (자동 등록 또는 관리자 추가): 공식 홈페이지·어바웃펫에서 성분 찾기 (쿠팡 API 안 씀)
       - name: 성분 채우기
-        if: (steps.after.outputs.go == 'true' && env.SAFE_MODE != '1') || steps.adds.outputs.added != ''
+        if: (steps.after.outputs.go == 'true') || steps.adds.outputs.added != ''
         run: |
           python tools/fill_ingredients.py || true
           python tools/fill_official.py || true

@@ -55,7 +55,7 @@ export function AddsClient() {
       <ExtStatus />
       <ApplyNow />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
-        확장 프로그램 2.3.2 이상이 필요해요. 습식·간식·묶음(+증정) 상품은 비교가 어려워서 건식 사료·영양제 단품을 골라 주세요.
+        확장 프로그램 2.4.0 이상이 필요해요. 쿠팡 페이지는 하루 30개 안에서 천천히 열어 주세요 (많이 열면 쿠팡이 접속을 막아요). 습식·간식·묶음(+증정) 상품은 비교가 어려워서 건식 사료·영양제 단품을 골라 주세요.
       </p>
 
       <div className="mt-5 flex gap-2">
