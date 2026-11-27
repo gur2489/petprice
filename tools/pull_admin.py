@@ -61,6 +61,8 @@ def main() -> int:
     blocked = json.loads(BLOCKED.read_text(encoding="utf-8")) if BLOCKED.exists() else {"products": {}}
     by_id = {p["id"]: p for p in doc["products"]}
     relink: list[tuple[dict, str]] = []
+    relink_ids: list[int] = []
+    applied_to = max(int(e["id"]) for e in todo)
     for e in todo:
         p = by_id.get(e["productId"])
         act, val = e["action"], e.get("value")
@@ -87,6 +89,7 @@ def main() -> int:
             c["gramsSource"] = "admin"
         elif act == "coupangUrl" and val:
             relink.append((p, val))
+            relink_ids.append(int(e["id"]))
         elif act == "note":
             if val:
                 p["adminNote"] = val
@@ -98,11 +101,17 @@ def main() -> int:
 
     # 쿠팡 주소로 다시 연결: 파트너스 링크를 새로 만들고, 다음 가격 수집이 그 옵션으로 연결한다 (coupangUrl)
     if relink:
-        from coupang_api import Client, _ids_from_url
+        from coupang_api import ApiError, Client, _ids_from_url
 
         client = Client.from_env()
-        if client:
-            links = client.deeplinks([u for _, u in relink])
+        try:
+            links = client.deeplinks([u for _, u in relink]) if client else {}
+        except ApiError as e:
+            # 쿠팡 API가 막혔거나 실패: 다른 수정은 반영하고, 주소 다시 연결부터는 다음 실행에서 다시 한다
+            # (그 뒤 요청들도 다시 처리되지만 숨김·이름 같은 수정은 같은 결과라 괜찮다)
+            print(f"::warning::쿠팡 링크를 만들지 못해 주소 다시 연결은 다음 실행으로 미룹니다: {e}")
+            links, applied_to = {}, min(relink_ids) - 1
+        if client and links:
             for p, u in relink:
                 short = links.get(u)
                 if not short or not re.match(r"https://link\.coupang\.com/a/\w+", short):
@@ -113,13 +122,13 @@ def main() -> int:
                 p["coupangUrl"] = u
                 p["coupang"] = {"productId": pid, "itemId": item_id, "vendorItemId": vid, "keyword": (p.get("coupang") or {}).get("keyword"), "linkedBy": "admin", "linkedAt": today_kst()}
                 prices["products"].pop(p["id"], None)  # 다른 쿠팡 상품이라 가격 기록을 새로 시작한다
-        else:
+        elif not client:
             print("::warning::쿠팡 API 키가 없어 쿠팡 주소 다시 연결은 건너뜁니다.")
 
     save_products(doc)
     save_prices(prices)
     BLOCKED.write_text(json.dumps(blocked, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    APPLIED.write_text(json.dumps({"lastId": max(int(e["id"]) for e in todo), "at": today_kst()}) + "\n", encoding="utf-8", newline="\n")
+    APPLIED.write_text(json.dumps({"lastId": applied_to, "at": today_kst()}) + "\n", encoding="utf-8", newline="\n")
     print(f"관리자 수정 {len(todo)}건 반영")
     return 0
 

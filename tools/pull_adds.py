@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
 from coupang_add import guess_brand  # noqa: E402
-from coupang_api import Client, Item, product_page_url  # noqa: E402
+from coupang_api import ApiError, Client, Item, product_page_url  # noqa: E402
 
 import re  # noqa: E402
 
@@ -79,7 +79,12 @@ def main() -> int:
         return 1
     added = 0
     if picks:
-        links = client.deeplinks([product_page_url(it) for _, it in picks])
+        try:
+            links = client.deeplinks([product_page_url(it) for _, it in picks])
+        except ApiError as e:
+            # 쿠팡 API가 막혔거나 실패: 아무것도 등록하지 않고(반영 표시도 하지 않음) 다음 실행에서 다시 한다
+            print(f"::warning::쿠팡 링크를 만들지 못해 추가 상품 등록을 다음 실행으로 미룹니다: {e}")
+            return 0
         prices = load_prices()
         date = today_kst()
         for r, it in picks:

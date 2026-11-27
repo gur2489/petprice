@@ -41,12 +41,20 @@ MIN_INTERVAL = 2.0  # 호출 간격(초): 한 실행이 아무리 빨라도 1분
 # 4) 한 번 실행에 최대 2,500회 (무언가 잘못돼 계속 부르는 일을 막는다)
 # 5) 한도 초과·403·429 응답을 받으면 다시 시도하지 않고 바로 멈추고, 풀리는 시각을 data/coupang-api-block.json 에 남겨
 #    그때까지는 어떤 실행도 쿠팡 API를 부르지 않는다 (작업이 실패해도 이 기록은 커밋된다: 워크플로 if: always())
+# 6) GitHub 작업이 새로 시작하면 첫 호출 전에 61초 쉰다: 바로 앞 작업이 마지막 1분에 부른 기록이 커밋되지 못했어도
+#    (작업 시간 초과 등) 두 작업의 호출이 같은 1분에 겹치지 않는다
+# 7) 파트너스 링크 만들기(deeplink)는 상품 주소를 1분에 30개까지만 (공식 답변의 '링크 생성 1분 50회'가 API에도
+#    해당하는지 확실하지 않아 그 기준도 넘지 않게 한다)
+# 8) 작업 마감 시각(MNBAP_DEADLINE, 워크플로가 정함)이 지나면 더 부르지 않는다: 작업이 시간 초과로 강제 종료되면
+#    차단·사용 기록이 커밋되지 못할 수 있어, 그 전에 스스로 멈춘다
 DATA = Path(__file__).resolve().parent.parent / "data"
 USAGE_FILE = DATA / "coupang-api-usage.json"
 BLOCK_FILE = DATA / "coupang-api-block.json"
 SEARCH_PER_MIN = min(int(os.environ.get("COUPANG_SEARCH_PER_MIN") or 30), 30)  # 환경 변수로도 30을 넘길 수 없다
 ALL_PER_MIN = min(int(os.environ.get("COUPANG_ALL_PER_MIN") or 60), 60)
 RUN_CAP = 2500
+LINKS_PER_MIN = 30  # 링크 만들기: 1분에 상품 주소 30개
+COLD_START = 61  # 새 작업의 첫 호출 전 쉬는 시간(초)
 
 
 def _where_ok() -> str | None:
@@ -75,7 +83,7 @@ def blocked_until() -> dt.datetime | None:
 
 
 def _usage() -> dict:
-    """최근 1분 호출 시각 {"search": [...], "all": [...]}"""
+    """최근 1분 호출 시각 {"search": [...], "all": [...], "link": [...], "run": 작업 번호}. link 는 링크로 만든 상품 주소 하나당 한 번"""
     try:
         u = json.loads(USAGE_FILE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -83,7 +91,30 @@ def _usage() -> dict:
     if not isinstance(u, dict):  # 예전 형식(검색 시각 목록)
         u = {}
     now = time.time()
-    return {k: [t for t in u.get(k, []) if now - t < 60] for k in ("search", "all")}
+    out: dict = {k: [t for t in u.get(k, []) if isinstance(t, (int, float)) and now - t < 60] for k in ("search", "all", "link")}
+    out["run"] = u.get("run")
+    return out
+
+
+def _run_id() -> str:
+    return f"{os.environ.get('GITHUB_RUN_ID', 'local')}-{os.environ.get('GITHUB_RUN_ATTEMPT', '1')}"
+
+
+def _cold_start() -> None:
+    """이 작업에서 처음 부르는 거면 61초 쉰다 (같은 작업 안의 다음 프로그램들은 사용 기록 파일로 이어서 센다)"""
+    u = _usage()
+    if u.get("run") == _run_id():
+        return
+    print(f"(쿠팡 API: 앞 작업과 1분이 겹치지 않게 {COLD_START}초 쉬고 시작합니다)", flush=True)
+    time.sleep(COLD_START)
+    u = _usage()
+    u["run"] = _run_id()
+    USAGE_FILE.write_text(json.dumps(u) + "\n", encoding="utf-8", newline="\n")
+
+
+def _deadline_passed() -> bool:
+    d = os.environ.get("MNBAP_DEADLINE")
+    return bool(d and d.isdigit() and time.time() > int(d))
 
 
 def searches_left() -> int:
@@ -91,23 +122,26 @@ def searches_left() -> int:
     return 0 if blocked_until() else max(SEARCH_PER_MIN - len(_usage()["search"]), 0)
 
 
-def _wait_for_room(search: bool) -> None:
+def _wait_for_room(search: bool, links: int = 0) -> None:
     """1분 몫이 찼으면 빌 때까지 기다린다 (다른 실행이 동시에 부르고 있어도 함께 센다)"""
     while True:
         u = _usage()
-        full = [k for k, cap in (("all", ALL_PER_MIN), ("search", SEARCH_PER_MIN)) if (k == "all" or search) and len(u[k]) >= cap]
+        full = [k for k, cap, need in (("all", ALL_PER_MIN, 1), ("search", SEARCH_PER_MIN, 1 if search else 0), ("link", LINKS_PER_MIN, links))
+                if need and len(u[k]) + need > cap]
         if not full:
             return
         wait = max(60 - (time.time() - min(u[k][0] for k in full)), 0.5)
         time.sleep(min(wait + 0.5, 61))
 
 
-def _note_call(search: bool) -> None:
+def _note_call(search: bool, links: int = 0) -> None:
     u = _usage()
     now = round(time.time(), 2)
     u["all"].append(now)
     if search:
         u["search"].append(now)
+    u["link"].extend([now] * links)
+    u["run"] = _run_id()
     USAGE_FILE.write_text(json.dumps(u) + "\n", encoding="utf-8", newline="\n")
 
 
@@ -196,22 +230,30 @@ class Client:
     def _request(self, method: str, path_with_query: str, body: dict | None = None) -> dict:
         # 검색 API 한도(1분 50회)에 드는 호출. 인기 상품(bestcategories)도 상품 API라 함께 센다
         counted = "/products/search" in path_with_query or "/products/bestcategories/" in path_with_query
+        links = len((body or {}).get("coupangUrls") or [])
         where = _where_ok()
         if where:
             raise RateLimited(where)
         until = blocked_until()
         if until:
             raise RateLimited(f"쿠팡 API가 {until:%m-%d %H:%M}까지 막혀 있어 부르지 않습니다")
-        if self.calls >= RUN_CAP:
-            raise RateLimited(f"이번 실행의 호출 상한({RUN_CAP}회)에 이르러 멈춥니다")
+        _cold_start()
         for attempt in range(4):
-            _wait_for_room(counted)
+            # 재시도할 때도 매번 다시 확인한다
+            until = blocked_until()
+            if until:
+                raise RateLimited(f"쿠팡 API가 {until:%m-%d %H:%M}까지 막혀 있어 부르지 않습니다")
+            if self.calls >= RUN_CAP:
+                raise RateLimited(f"이번 실행의 호출 상한({RUN_CAP}회)에 이르러 멈춥니다")
+            if _deadline_passed():
+                raise RateLimited("작업 마감 시각이 지나 더 부르지 않습니다 (남은 일은 다음 실행에서)")
+            _wait_for_room(counted, links)
             wait = MIN_INTERVAL - (time.time() - self._last)
             if wait > 0:
                 time.sleep(wait)
             self._last = time.time()
             self.calls += 1
-            _note_call(counted)
+            _note_call(counted, links)
             data = json.dumps(body).encode() if body is not None else None
             req = urllib.request.Request(DOMAIN + path_with_query, data=data, method=method)
             req.add_header("Authorization", authorization(method, path_with_query, self.ak, self.sk))
@@ -231,7 +273,7 @@ class Client:
                     time.sleep(5 * (attempt + 1))
                     continue
                 raise ApiError(f"HTTP {e.code}: {text}") from e
-            except urllib.error.URLError as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:  # 응답을 읽다 시간이 지나도 다시 시도 (호출은 이미 셈)
                 if attempt < 3:
                     time.sleep(5 * (attempt + 1))
                     continue
@@ -259,10 +301,10 @@ class Client:
         return items_from(res.get("data") or [])
 
     def deeplinks(self, urls: list[str]) -> dict[str, str]:
-        """쿠팡 상품 주소 → 짧은 파트너스 링크(https://link.coupang.com/a/xxxx). 한 번에 최대 20개."""
+        """쿠팡 상품 주소 → 짧은 파트너스 링크(https://link.coupang.com/a/xxxx). 한 번에 10개씩 (1분 30개 몫 안에서)."""
         out: dict[str, str] = {}
-        for i in range(0, len(urls), 20):
-            body = {"coupangUrls": urls[i : i + 20]}
+        for i in range(0, len(urls), 10):
+            body = {"coupangUrls": urls[i : i + 10]}
             if self.sub_id:
                 body["subId"] = self.sub_id
             res = self._request("POST", f"{BASE}/v1/deeplink", body)

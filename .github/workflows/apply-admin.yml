@@ -20,6 +20,10 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
+      # 쿠팡 API 마감: 작업 시작 10분 뒤에는 더 부르지 않는다 (15분 시간 초과 전에 기록을 커밋하려고)
+      - name: 쿠팡 API 마감 시각
+        run: echo "MNBAP_DEADLINE=$(( $(date +%s) + 10 * 60 ))" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v5
         with:
           ref: main
@@ -63,6 +67,24 @@ jobs:
           python tools/fill_ingredients.py || true
           python tools/fill_official.py || true
           python tools/make_add_todo.py
+
+      # 쿠팡 차단·사용 기록은 다른 데이터와 따로 먼저 올린다: 아래 커밋이 충돌로 실패해도 다음 실행이 차단 중에 쿠팡을 부르지 않게
+      - name: 쿠팡 차단·사용 기록 먼저 올리기
+        if: always()
+        run: |
+          files="data/coupang-api-block.json data/coupang-api-usage.json"
+          if [ -z "$(git status --porcelain -- $files)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- $files
+          git commit -m "쿠팡 API 사용 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          echo "::error::쿠팡 차단·사용 기록을 올리지 못했습니다. 다음 실행 전에 확인해 주세요."
+          exit 1
 
       # 앞 단계가 실패해도 커밋한다: 쿠팡 차단 기록(data/coupang-api-block.json)이 남아야 다음 실행이 쿠팡을 다시 부르지 않는다
       - name: 기록 커밋
