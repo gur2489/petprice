@@ -2894,7 +2894,12 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000555"
+      "aboutpetId": "PI000000555",
+      "inactive": {
+        "since": "2026-11-27",
+        "reason": "사료·영양제가 아님 (세정제·용품)",
+        "manual": true
+      }
     },
     {
       "id": "iXNMFaQwOO",
@@ -6800,7 +6805,12 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000755"
+      "aboutpetId": "PI000000755",
+      "inactive": {
+        "since": "2026-11-27",
+        "reason": "사료·영양제가 아님 (세정제·용품)",
+        "manual": true
+      }
     },
     {
       "id": "iXOEBKFojY",
@@ -6959,7 +6969,12 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GI251069002"
+      "aboutpetId": "GI251069002",
+      "inactive": {
+        "since": "2026-11-27",
+        "reason": "사료·영양제가 아님 (세정제·용품)",
+        "manual": true
+      }
     },
     {
       "id": "iXOECblGx2",
@@ -7248,7 +7263,12 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000521"
+      "aboutpetId": "PI000000521",
+      "inactive": {
+        "since": "2026-11-27",
+        "reason": "사료·영양제가 아님 (세정제·용품)",
+        "manual": true
+      }
     },
     {
       "id": "iXOMl5Nbci",
@@ -9129,7 +9149,12 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GI251096279"
+      "aboutpetId": "GI251096279",
+      "inactive": {
+        "since": "2026-11-27",
+        "reason": "사료·영양제가 아님 (세정제·용품)",
+        "manual": true
+      }
     },
     {
       "id": "iXPiIrVsS4",
