@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import urllib.parse
 from pathlib import Path
@@ -20,6 +21,11 @@ from coupang_add import CATALOG, TRIED, catalog_jobs  # noqa: E402
 import coupang_discover as disc  # noqa: E402
 
 OUT = PRODUCTS.parent / "add-todo.json"
+
+
+def everyday() -> list[str]:
+    f = PRODUCTS.parent / "brand-priority.json"
+    return json.loads(f.read_text(encoding="utf-8")).get("everyday", []) if f.exists() else []
 
 
 def search_url(q: str) -> str:
@@ -40,9 +46,23 @@ def main() -> int:
         done = {p.get("aboutpetId") for p in doc["products"]} | tried
         for category, base, brand, c in catalog_jobs(done):
             catalog.append({"aboutpetId": c["id"], "brand": brand, "name": base, "category": category, "url": search_url(base)})
+    # 일반 가정에서 많이 먹이는 대중 브랜드를 먼저 (data/brand-priority.json)
+    every = everyday()
+    rank = lambda brand: every.index(brand) if brand in every else len(every)  # noqa: E731
+    catalog.sort(key=lambda c: rank(c["brand"]))
     used = json.loads(disc.DONE.read_text(encoding="utf-8")) if disc.DONE.exists() else {}
     queries = []
-    for q in [*disc.GENERIC, *(f"{b} {s} 사료" for b in disc.brands_to_search(doc) for s in ("강아지", "고양이"))]:
+    def kinds(b: str) -> tuple[str, ...]:
+        # 이름에 대상이 드러나는 브랜드는 그쪽만 (예: 캐츠랑 → 고양이, 도그랑 → 강아지)
+        if re.search(r"캣|캐츠|냥|나비랑", b):
+            return ("고양이",)
+        if re.search(r"도그|독$|해피랑|닥터소프트|닥터도비|맛잘알", b):
+            return ("강아지",)
+        return ("강아지", "고양이")
+
+    first = [f"{b} {s} 사료" for b in every for s in kinds(b)]
+    later = [f"{b} {s} 사료" for b in disc.brands_to_search(doc) for s in kinds(b)]
+    for q in dict.fromkeys([*first, *disc.GENERIC, *later]):
         if q not in used:
             queries.append({"query": q, "url": search_url(q)})
     OUT.write_text(json.dumps({"catalog": catalog, "queries": queries}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")

@@ -69,8 +69,11 @@ def _words(name: str) -> list[str]:
 def catalog_jobs(tried: set[str]) -> list[tuple[str, str, str, dict]]:
     """(분류, 검색어, 브랜드, 목록 항목). 리뷰 많은 순, 같은 이름은 하나만."""
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    # 일반 가정에서 많이 먹이는 대중 브랜드 먼저, 그 안에서는 리뷰 많은 순 (data/brand-priority.json)
+    f = PRODUCTS.parent / "brand-priority.json"
+    every = json.loads(f.read_text(encoding="utf-8")).get("everyday", []) if f.exists() else []
     seen, jobs = set(), []
-    for c in sorted(catalog, key=lambda x: -x["reviews"]):
+    for c in sorted(catalog, key=lambda x: (0 if (x.get("brand") or "").strip() in every else 1, -x["reviews"])):
         brand = (c.get("brand") or "").strip()
         base = _base_name(c["name"])
         if NOT_SINGLE.search(c["name"]) or not brand or unify(brand).replace(" ", "") not in base.replace(" ", ""):

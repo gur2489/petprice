@@ -110,7 +110,11 @@ def brands_to_search(doc: dict) -> list[str]:
                 seen[b] = seen.get(b, 0) + 1 + int(c.get("reviews") or 0) // 500
     for b in COUPANG_ONLY:
         seen[b] = 10**6
-    return [b for b, _ in sorted(seen.items(), key=lambda x: -x[1])]
+    # 일반 가정에서 많이 먹이는 대중 브랜드를 맨 앞에 (data/brand-priority.json)
+    f = PRODUCTS.parent / "brand-priority.json"
+    every = json.loads(f.read_text(encoding="utf-8")).get("everyday", []) if f.exists() else []
+    rest = [b for b, _ in sorted(seen.items(), key=lambda x: -x[1]) if b not in every]
+    return [*every, *rest]
 
 
 def main() -> int:
