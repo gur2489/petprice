@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ExtStatus } from "../ExtStatus";
 
 type Todo = { id: string; name: string; brand: string | null; price: number; vendorItemId: string; url: string };
 type Saved = { vendorItemId: string; grams: number; unitPrice: number; readAt: string };
@@ -53,6 +54,7 @@ export function SizesClient() {
         &lsquo;멍냥밥에 저장됨&rsquo;이 뜨면 탭을 닫으면 돼요. 저장한 값은 다음 날 아침에 사이트에 반영돼요.
       </p>
 
+      <ExtStatus />
       <div className="mt-4 rounded-2xl bg-surface-2 p-4 text-sm">
         <b>확장 프로그램 키</b>
         <p className="mt-1 text-muted">처음 한 번만: 키를 만들어 확장 프로그램 설정에 붙여 넣어 주세요. 키는 지금 한 번만 보여요.</p>

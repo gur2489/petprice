@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ExtStatus } from "../ExtStatus";
 
 type CatalogItem = { aboutpetId: string; brand: string; name: string; category: string; url: string };
 type QueryItem = { query: string; url: string };
@@ -50,6 +51,7 @@ export function AddsClient() {
         <li>맞는 상품을 열고 용량 옵션까지 고른 뒤, 브라우저의 멍냥밥 확장 프로그램 아이콘을 눌러 [멍냥밥에 추가]를 눌러요.</li>
         <li>다음 정각 작업(또는 대시보드의 [지금 반영])에서 사이트에 들어가고, 성분표가 있으면 자동으로 채워져요.</li>
       </ol>
+      <ExtStatus />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
         확장 프로그램 2.1.0 이상이 필요해요. 습식·간식·묶음(+증정) 상품은 비교가 어려워서 건식 사료·영양제 단품을 골라 주세요.
       </p>

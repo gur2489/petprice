@@ -3,6 +3,9 @@
 //    (웹페이지는 새 탭을 뒤로 열 수 없어서 확장 프로그램이 대신 연다. 열린 탭에서 content.js 가 값을 읽어 저장하고 탭을 닫는다)
 // 2) 상품 추가 목록의 [쿠팡에서 찾기]: 어떤 후보를 찾으러 가는지(브랜드·분류·어바웃펫 제품 번호) 기억해 둔다.
 //    쿠팡에서 맞는 상품을 열고 확장 프로그램 창의 [멍냥밥에 추가]를 누르면 그 정보가 함께 채워진다.
+// 관리자 화면이 확장 프로그램이 켜져 있는지·버전이 맞는지 알 수 있게 표시해 둔다
+document.documentElement.setAttribute("data-mnbap-ext", chrome.runtime.getManifest().version);
+
 document.addEventListener(
   "click",
   (e) => {
@@ -20,7 +23,13 @@ document.addEventListener(
     if (!a) return;
     e.preventDefault();
     e.stopPropagation();
-    chrome.runtime.sendMessage({ type: "open-bg", url: a.href });
+    try {
+      chrome.runtime.sendMessage({ type: "open-bg", url: a.href });
+    } catch {
+      // 확장 프로그램을 새로 고친 뒤 이 화면을 새로 고치지 않으면 연결이 끊겨 있다
+      alert("멍냥밥 확장 프로그램이 업데이트됐어요. 이 화면을 새로고침(F5)한 뒤 다시 눌러 주세요.");
+      return;
+    }
     a.textContent = "여는 중 ✓";
     a.style.opacity = "0.5";
   },
