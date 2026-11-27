@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
 import { openedLast, useOpened } from "../useOpened";
-import { QueueButton } from "../QueueButton";
+import { AutoOpenButton } from "../AutoOpenButton";
 
 type Todo = { id: string; name: string; brand: string | null; price: number; vendorItemId: string; url: string };
 type Saved = { vendorItemId: string; grams: number; unitPrice: number; readAt: string };
@@ -77,10 +77,12 @@ export function SizesClient() {
         <p className="py-10 text-center text-sm text-muted">불러오는 중…</p>
       ) : (
         <>
-          <h2 className="mt-6 text-[17px] font-extrabold">
-            확인할 상품 <span className="text-brand">{left.length}</span>개
-          </h2>
-          <QueueButton />
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-[17px] font-extrabold">
+              확인할 상품 <span className="text-brand">{left.length}</span>개
+            </h2>
+            <AutoOpenButton rows={rows} left={left} opened={opened} />
+          </div>
           <ul className="mt-2 divide-y divide-line">
             {rows.map((t) => (
               <li key={t.id} className={`flex items-center gap-3 py-3 ${opened.includes(t.id) ? "opacity-50" : ""}`}>

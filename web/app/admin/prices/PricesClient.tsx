@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { ExtStatus, NEED, older } from "../ExtStatus";
+import { useCallback, useEffect, useState } from "react";
+import { ExtStatus } from "../ExtStatus";
+import { AutoOpenButton } from "../AutoOpenButton";
 import { openedLast, useOpened } from "../useOpened";
 
 type Todo = { id: string; name: string; brand: string | null; seen: string; price: number; vendorItemId: string; url: string };
@@ -10,17 +11,10 @@ type Saved = { vendorItemId: string; readDate: string; price: number | null; sol
 /** 한국 날짜 (YYYY-MM-DD) */
 const kstDate = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 
-/** minMs ~ maxMs 사이의 랜덤 밀리초 반환 (1500 ~ 2500 -> 1.50초 ~ 2.50초) */
-const getRandomDelayMs = (minMs = 1500, maxMs = 2500) =>
-  Math.floor(Math.random() * (maxMs - minMs + 1)) + minMs;
-
 export function PricesClient() {
   const [todo, setTodo] = useState<Todo[] | null>(null);
   const [saved, setSaved] = useState<Record<string, Saved>>({});
   const [show, setShow] = useState(30);
-  const [autoOpen, setAutoOpen] = useState(false);
-  const [lastWaitSec, setLastWaitSec] = useState<string | null>(null);
-  const clickedIdsRef = useRef<Set<string>>(new Set());
 
   const refresh = () =>
     fetch("/api/manual-prices", { cache: "no-store" })
@@ -48,93 +42,7 @@ export function PricesClient() {
   const opened = useOpened();
   const { rows, rest } = openedLast(left, opened, show);
 
-  const leftRef = useRef(left);
-  const rowsRef = useRef(rows);
-  const openedRef = useRef(opened);
-
-  useEffect(() => {
-    leftRef.current = left;
-    rowsRef.current = rows;
-    openedRef.current = opened;
-  }, [left, rows, opened]);
-
-  useEffect(() => {
-    if (!autoOpen) return;
-
-    let cancelled = false;
-    let timeoutId: number | undefined;
-
-    const scheduleNextClick = () => {
-      if (cancelled) return;
-
-      const delayMs = getRandomDelayMs(1500, 2500);
-
-      timeoutId = window.setTimeout(() => {
-        if (cancelled) return;
-
-        setLastWaitSec((delayMs / 1000).toFixed(2));
-
-        const currentLeft = leftRef.current;
-        const currentRows = rowsRef.current;
-        const currentOpened = openedRef.current;
-        const openedSet = new Set(currentOpened);
-
-        const isUnopened = (id: string) => !clickedIdsRef.current.has(id) && !openedSet.has(id);
-
-        let targetItem = currentRows.find((r) => isUnopened(r.id));
-
-        if (!targetItem) {
-          targetItem = currentLeft.find((t) => isUnopened(t.id));
-          if (targetItem) {
-            setShow((prev) => Math.max(prev, currentOpened.length + 30));
-          }
-        }
-
-        if (!targetItem) {
-          setAutoOpen(false);
-          setLastWaitSec(null);
-          return;
-        }
-
-        const linkEl = document.querySelector<HTMLAnchorElement>(`a[data-open-id="${targetItem.id}"]`);
-        if (linkEl) {
-          clickedIdsRef.current.add(targetItem.id);
-          linkEl.click();
-        } else {
-          scheduleNextClick();
-          return;
-        }
-
-        scheduleNextClick();
-      }, delayMs);
-    };
-
-    scheduleNextClick();
-
-    return () => {
-      cancelled = true;
-      if (timeoutId !== undefined) {
-        window.clearTimeout(timeoutId);
-      }
-    };
-  }, [autoOpen]);
-
-  const handleToggleAutoOpen = () => {
-    // 확장 프로그램이 꺼져 있거나 이전 버전이면 클릭마다 진짜 새 탭이 열려 쿠팡이 IP를 막을 수 있다 (2026-11-27 겪음).
-    // 확장 프로그램이 있으면 클릭은 줄에 들어가고, 실제로는 8~15초 간격·동시에 2개·하루 150개로 천천히 열린다.
-    const ver = document.documentElement.getAttribute("data-mnbap-ext");
-    if (!autoOpen && (!ver || older(ver, NEED))) {
-      alert(`멍냥밥 확장 프로그램 ${NEED} 이상이 이 화면에서 켜져 있어야 자동 열기를 쓸 수 있어요. 확장 프로그램을 새로고침(↻)한 뒤 이 화면도 새로고침해 주세요.`);
-      return;
-    }
-    setAutoOpen((prev) => {
-      const next = !prev;
-      if (!next) {
-        setLastWaitSec(null);
-      }
-      return next;
-    });
-  };
+  const needMore = useCallback((n: number) => setShow((prev) => Math.max(prev, n)), []);
 
   return (
     <div className="px-5 py-6">
@@ -158,23 +66,7 @@ export function PricesClient() {
               <span className="ml-2 text-[13px] font-semibold text-muted">오늘 직접 확인 {doneToday.length}개</span>
             </h2>
 
-            <div className="flex items-center gap-2">
-              {autoOpen && lastWaitSec && (
-                <span className="text-xs font-bold text-muted" title="줄에 넣는 간격이에요. 실제로 쿠팡 탭이 열리는 간격은 확장 프로그램이 8~15초로 정해요">
-                  줄 넣기 {lastWaitSec}초
-                </span>
-              )}
-
-              <button
-                type="button"
-                onClick={handleToggleAutoOpen}
-                className={`rounded-xl px-3.5 py-2 text-xs font-extrabold text-white ${
-                  autoOpen ? "bg-neutral-800" : "bg-[#e52528]"
-                }`}
-              >
-                {autoOpen ? "자동 열기 중지" : "보이는 목록 자동 열기"}
-              </button>
-            </div>
+            <AutoOpenButton rows={rows} left={left} opened={opened} onNeedMore={needMore} />
           </div>
 
           <ul className="mt-2 divide-y divide-line">
