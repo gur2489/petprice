@@ -4,7 +4,7 @@
 "products": {
   "iPh0zD3p7c": {"h":[["2026-11-25",26000]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iPh1uSaytg": {"h":[["2026-11-25",12710]],"seen":"2026-11-25","rocket":false},
-  "iPhWbQza44": {"h":[["2026-11-26",76900]],"seen":"2026-11-26","rocket":false},
+  "iPhWbQza44": {"h":[["2026-11-26",76900],["2026-11-27",83100]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iPhXwAjecC": {"h":[["2026-11-26",264000]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iPhYGwftsG": {"h":[["2026-11-26",102310]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iPhZGkBgCy": {"h":[["2026-11-26",161700]],"seen":"2026-11-27","rocket":false,"via":"manual"},
@@ -107,7 +107,7 @@
   "iXNURzYZs4": {"h":[["2026-11-26",148000]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iXNsA467pc": {"h":[["2026-11-26",85800]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iXNsA95oiq": {"h":[["2026-11-25",35510],["2026-11-26",35290]],"seen":"2026-11-26","rocket":false},
-  "iXNsAFubuu": {"h":[["2026-11-25",75650],["2026-11-26",73970]],"seen":"2026-11-26","rocket":true},
+  "iXNsAFubuu": {"h":[["2026-11-25",75650],["2026-11-26",73970],["2026-11-27",72330]],"seen":"2026-11-27","rocket":true,"via":"manual"},
   "iXNsAKX0Ka": {"h":[["2026-11-26",12980]],"seen":"2026-11-27","rocket":false,"via":"manual"},
   "iXNsAQu4jY": {"h":[["2026-11-26",31100]],"seen":"2026-11-26","rocket":false},
   "iXNsAZryns": {"h":[["2026-11-25",36900]],"seen":"2026-11-26","rocket":false},
