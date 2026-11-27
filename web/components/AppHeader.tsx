@@ -7,15 +7,15 @@ import { DragRail } from "./DragRail";
 import { isActive } from "./BottomNav";
 import { COMMUNITY_ON } from "@/lib/community";
 
+// 위쪽 메뉴는 6개만 (2026-11-27 시안 A). 강아지·고양이 안에서 사료·간식·영양제·용품을 고른다 (SpeciesTiles)
+// match: 이 주소로 시작하면 그 탭에 불이 들어온다 (강아지 → 강아지 사료·영양제 모두)
 const TABS = [
-  { href: "/", label: "홈" },
-  { href: "/ranking/", label: "랭킹" },
-  { href: "/c/dog-food/", label: "강아지 사료" },
-  { href: "/c/dog-supplement/", label: "강아지 영양제" },
-  { href: "/c/cat-food/", label: "고양이 사료" },
-  { href: "/c/cat-supplement/", label: "고양이 영양제" },
-  { href: "/guide/", label: "가이드" },
-  ...(COMMUNITY_ON ? [{ href: "/community/", label: "커뮤니티" }] : []),
+  { href: "/", label: "홈", match: "/" },
+  { href: "/ranking/", label: "랭킹", match: "/ranking/" },
+  { href: "/c/dog-food/", label: "강아지", match: "/c/dog-" },
+  { href: "/c/cat-food/", label: "고양이", match: "/c/cat-" },
+  { href: "/guide/", label: "가이드", match: "/guide/" },
+  ...(COMMUNITY_ON ? [{ href: "/community/", label: "커뮤니티", match: "/community/" }] : []),
 ];
 
 /** 앱 화면 머리: 로고·검색 + 탭 (높이 97px 고정: 분류 페이지의 정렬 바가 이 아래에 붙는다) */
@@ -45,7 +45,7 @@ export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
             <Link
               key={t.href}
               href={t.href}
-              className={`flex items-end border-b-[2.5px] px-2 pb-2 ${isActive(path, t.href) ? "border-ink font-extrabold text-ink" : "border-transparent text-muted"}`}
+              className={`flex items-end border-b-[2.5px] px-2 pb-2 ${isActive(path, t.match) ? "border-ink font-extrabold text-ink" : "border-transparent text-muted"}`}
             >
               {t.label}
             </Link>

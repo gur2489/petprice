@@ -5,6 +5,7 @@ import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductRow } from "./ProductRow";
 import { AllergyFilterList } from "./AllergyFilter";
 import { DragRail } from "./DragRail";
+import { SpeciesTiles } from "./SpeciesTiles";
 
 export function categoryHref(category: CategoryKey, sort: SortKey, page = 1): string {
   const base = sort === "popular" ? `/c/${category}/` : `/c/${category}/s/${sort}/`;
@@ -36,10 +37,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
 
   return (
     <div className="min-h-full">
-      <div className="px-5 pb-3 pt-6">
-        <h1 className="text-[26px] font-black tracking-tight">{CATEGORIES[category].name}</h1>
-        <p className="text-sm text-muted">{all.length.toLocaleString()}개 상품</p>
-      </div>
+      <SpeciesTiles category={category} count={all.length} />
 
       <div className="sticky top-[97px] z-10 bg-bg">
         <DragRail className="flex gap-2 overflow-x-auto px-5 py-2.5">
