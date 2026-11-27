@@ -8,6 +8,7 @@ import { CONCERN_LABEL, LEVEL_LABEL, dailyKcal, recommend, type Concern, type Pe
 import { loadCompareIndex } from "@/components/CompareBoard";
 import { CompareToggle } from "@/components/CompareButton";
 import { removePet, savePet, selectPet, useActivePet, usePets } from "@/components/petStore";
+import { loginHref, useMe } from "@/lib/community";
 import { PawIcon } from "@/components/Icons";
 import { CatFace, DogFace } from "@/components/CuteIcons";
 import { track } from "@/lib/analytics";
@@ -316,7 +317,37 @@ function Recommendations({ pet }: { pet: Pet }) {
   );
 }
 
+/** 마이펫은 카카오 로그인한 사람만 쓸 수 있다 (2026-11-27 결정) */
 export function MyPetClient() {
+  const { me, loaded } = useMe();
+  if (!loaded) return <p className="px-5 py-16 text-center text-sm text-muted">확인하는 중…</p>;
+  if (!me)
+    return (
+      <div className="px-5 py-6">
+        <div className="flex items-center gap-3">
+          <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-soft text-brand">
+            <PawIcon className="h-7 w-7" />
+          </span>
+          <div>
+            <h1 className="text-[24px] font-black tracking-tight">마이펫</h1>
+            <p className="text-[13px] text-muted">우리 아이 정보로 맞는 사료를 골라 드려요</p>
+          </div>
+        </div>
+        <div className="mt-6 rounded-3xl bg-surface-2 p-5 text-center">
+          <p className="text-[16px] font-extrabold">마이펫은 로그인하고 쓸 수 있어요</p>
+          <p className="mt-1.5 text-[13px] leading-relaxed text-muted">
+            아이의 나이·몸무게·알레르기를 등록하면 맞는 사료와 하루 급여량, 1일 섭취 성분을 계산해 드려요. 등록한 정보는 이 기기에만 저장돼요.
+          </p>
+          <a href={loginHref("/my-pet/")} className="mt-4 inline-block rounded-full bg-[#FEE500] px-5 py-2.5 text-[15px] font-bold text-black/85">
+            카카오로 로그인
+          </a>
+        </div>
+      </div>
+    );
+  return <MyPetMain />;
+}
+
+function MyPetMain() {
   const { pets } = usePets();
   const pet = useActivePet();
   const [editing, setEditing] = useState<Pet | null>(null);
