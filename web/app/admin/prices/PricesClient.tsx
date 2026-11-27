@@ -7,7 +7,7 @@ import { AutoOpenButton } from "../AutoOpenButton";
 import { openedLast, useOpened } from "../useOpened";
 
 type Todo = { id: string; name: string; brand: string | null; seen: string; price: number; vendorItemId: string; url: string };
-type Saved = { vendorItemId: string; readDate: string; price: number | null; soldOut: number };
+type Saved = { vendorItemId: string; readDate: string; readAt: string; price: number | null; soldOut: number };
 
 /** 한국 날짜 (YYYY-MM-DD) */
 const kstDate = () => new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
@@ -16,6 +16,7 @@ export function PricesClient() {
   const [todo, setTodo] = useState<Todo[] | null>(null);
   const [saved, setSaved] = useState<Record<string, Saved>>({});
   const [show, setShow] = useState(30);
+  const [ignoreBefore, setIgnoreBefore] = useState("");
 
   const refresh = () =>
     fetch("/api/manual-prices", { cache: "no-store" })
@@ -29,7 +30,10 @@ export function PricesClient() {
   useEffect(() => {
     fetch("/price-todo.json")
       .then((r) => r.json())
-      .then((d: { items: Todo[] }) => setTodo(d.items))
+      .then((d: { items: Todo[]; ignoreBefore?: string }) => {
+        setTodo(d.items);
+        setIgnoreBefore(d.ignoreBefore ?? "");
+      })
       .catch(() => setTodo([]));
     refresh();
     const onFocus = () => refresh();
@@ -38,8 +42,10 @@ export function PricesClient() {
   }, []);
 
   const today = kstDate();
-  const left = todo?.filter((t) => t.seen !== today && !saved[t.vendorItemId]) ?? [];
-  const doneToday = todo?.filter((t) => saved[t.vendorItemId]) ?? [];
+  // 무시하기로 한 시각(ignoreBefore) 전에 저장된 값은 '확인함'으로 치지 않는다 (와우 회원가로 읽힌 값 등)
+  const valid = (vid: string) => !!saved[vid] && (!ignoreBefore || saved[vid].readAt >= ignoreBefore);
+  const left = todo?.filter((t) => t.seen !== today && !valid(t.vendorItemId)) ?? [];
+  const doneToday = todo?.filter((t) => valid(t.vendorItemId)) ?? [];
   const opened = useOpened();
   const { rows, rest } = openedLast(left, opened, show);
 

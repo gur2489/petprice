@@ -29,5 +29,8 @@ export function GET() {
       };
     })
     .sort((a, b) => a.seen.localeCompare(b.seen));
-  return Response.json({ items });
+  // 이 시각 전에 저장된 직접 확인 가격은 쓰지 않는다 (data/manual-ignore.json, 2026-11-27 와우 회원가 섞임)
+  const ig = path.join(process.cwd(), "..", "data", "manual-ignore.json");
+  const ignoreBefore: string = fs.existsSync(ig) ? (JSON.parse(fs.readFileSync(ig, "utf-8")).before ?? "") : "";
+  return Response.json({ items, ignoreBefore });
 }

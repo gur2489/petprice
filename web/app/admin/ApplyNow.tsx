@@ -21,8 +21,9 @@ async function loadExtra(): Promise<Extra> {
   const get = (u: string) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [manual, todo, adds, report] = await Promise.all([get("/api/manual-prices"), get("/price-todo.json"), get("/api/adds"), get("/admin-report.json")]);
   const seen = new Map<string, string>(((todo?.items ?? []) as { vendorItemId: string; seen: string }[]).map((x) => [String(x.vendorItemId), x.seen]));
-  const prices = ((manual?.items ?? []) as { vendorItemId: string; readDate: string; soldOut: number }[]).filter(
-    (x) => !x.soldOut && seen.has(String(x.vendorItemId)) && x.readDate > (seen.get(String(x.vendorItemId)) || ""),
+  const ignoreBefore: string = todo?.ignoreBefore ?? ""; // 이 시각 전에 저장된 직접 확인 가격은 쓰지 않는다
+  const prices = ((manual?.items ?? []) as { vendorItemId: string; readDate: string; readAt: string; soldOut: number }[]).filter(
+    (x) => !x.soldOut && x.readAt >= ignoreBefore && seen.has(String(x.vendorItemId)) && x.readDate > (seen.get(String(x.vendorItemId)) || ""),
   ).length;
   const appliedAdds = report?.issues?.addsAppliedLastId ?? 0;
   const addsN = ((adds?.items ?? []) as { id: number }[]).filter((x) => x.id > appliedAdds).length;
