@@ -72,8 +72,16 @@
     chrome.runtime.sendMessage({ type: "size-fail", vendorItemId, error: why });
   };
 
+  // 쿠팡에 로그인한 채로 보면 와우 회원가 등 회원 가격이 보일 수 있다. 자동 수집(쿠팡 API)은 일반 판매가라
+  // 섞이면 가격 기록이 틀어진다 (2026-11-27 겪음). 로그인 상태(화면에 '로그아웃'이 보임)에서는 가격을 저장하지 않는다.
+  const loggedIn = () => /로그아웃/.test(document.body.innerText);
+
   // 2) 가격 확인
   if (priceMode) {
+    if (loggedIn()) {
+      fail("쿠팡에 로그인된 상태라 와우 회원가가 보일 수 있어 저장하지 않았어요. 쿠팡에서 로그아웃하거나 로그인하지 않은 브라우저 프로필에서 열어 주세요");
+      return;
+    }
     const last = Number(priceMode[2] || 0);
     let tries = 0;
     const timer = setInterval(() => {
@@ -141,7 +149,8 @@
     if (r.error) return fail(`${r.error}. 저장하지 않았어요`);
     if (!vendorItemId) return fail("주소에 쿠팡 옵션 번호가 없어요");
     chrome.runtime.sendMessage(
-      { type: "save-size", body: { vendorItemId, itemId, productId, grams: r.grams, unitPrice: r.unitPrice, price: r.price, optionText: r.option, title: title() } },
+      // 로그인 상태면 용량만 저장하고 판매가는 가격 기록으로 보내지 않는다 (회원가일 수 있음)
+      { type: "save-size", body: { vendorItemId, itemId, productId, grams: r.grams, unitPrice: r.unitPrice, price: r.price, optionText: r.option, title: title(), priceOk: !loggedIn() } },
       (res) => {
         if (res && res.ok) {
           toast(`멍냥밥에 저장됨 ✓  ${r.grams.toLocaleString()}g · 100g당 ${r.unitPrice.toLocaleString()}원`, true);

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-export const NEED = "2.3.0";
+export const NEED = "2.3.1";
 
 /** "2.0.0" < "2.1.0" 비교 */
 export const older = (a: string, b: string) => {

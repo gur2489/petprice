@@ -149,7 +149,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   if (msg?.type === "save-size") {
     const b = msg.body || {};
     post("/api/sizes", b).then(async (res) => {
-      if (res.ok && b.price) await post("/api/manual-prices", { vendorItemId: b.vendorItemId, itemId: b.itemId, productId: b.productId, price: b.price, title: b.title });
+      if (res.ok && b.price && b.priceOk !== false) await post("/api/manual-prices", { vendorItemId: b.vendorItemId, itemId: b.itemId, productId: b.productId, price: b.price, title: b.title });
       tellAdmin({ type: "size-result", vendorItemId: b.vendorItemId, ...res });
       reply(res);
     });
