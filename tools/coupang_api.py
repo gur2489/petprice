@@ -27,21 +27,33 @@ from pathlib import Path
 DOMAIN = "https://api-gateway.coupang.com"
 BASE = "/v2/providers/affiliate_open_api/apis/openapi"
 SEARCH_LIMIT = 10  # 검색 API가 한 번에 돌려주는 최대 상품 수
-MIN_INTERVAL = 1.5  # 호출 간격(초)
+MIN_INTERVAL = 2.0  # 호출 간격(초): 한 실행이 아무리 빨라도 1분에 30회를 넘지 못한다
 
 # 쿠팡 파트너스 공식 답변 (2026-11-28): 검색 API 1분당 50회, 모든 API 합쳐 1분당 100회, 리포트 API 1시간당 500회.
-# 넘으면 경고와 함께 24시간 막히고, 경고가 3번 쌓이면 이용이 제한된다. 상품 정보는 하루 단위로 바뀌므로 자주 부를 필요가 없다.
-# (2026-11-27 경고 1회: 가격 수집과 시험 실행이 동시에 돌아 합쳐서 1분에 50회를 넘음)
-# 그래서:
-# - 최근 1분 호출 시각을 data/coupang-api-usage.json 에 남겨, 실행이 달라도(동시에 돌아도) 함께 센다
-# - 검색은 1분에 40회, 모든 API 합쳐 1분에 80회를 넘기 전에 몫이 빌 때까지 기다린다 (공식 한도보다 여유를 둠)
-# - 한도 초과 응답을 받으면 다시 시도하지 않고 바로 멈추고, 풀리는 시각을 data/coupang-api-block.json 에 남겨
-#   그때까지는 어떤 실행도 쿠팡 API를 부르지 않는다
+# 넘으면 경고와 함께 24시간 막히고, 경고가 3번 쌓이면 이용이 제한된다 (2026-11-27 경고 1회 받음 → 남은 기회 2번).
+# 상품 정보는 하루 단위로 바뀌므로 자주 부를 필요가 없다.
+# 경고 1회의 원인: 가격 수집(GitHub)과 시험 실행(로컬)이 동시에 돌아 합쳐서 1분에 50회를 넘음.
+# '절대 넘지 않는다'를 위해 겹겹이 막는다:
+# 1) 쿠팡 API는 GitHub 작업에서만 부른다. GitHub 작업은 한 번에 하나만 돈다(concurrency: collect-prices).
+#    로컬에서 부르면 GitHub 작업과 동시에 돌 수 있어 막는다 (꼭 필요하면 MNBAP_LOCAL_COUPANG=1, GitHub 작업이 돌지 않을 때만)
+# 2) 공식 한도의 60%만 쓴다: 검색 1분 30회, 전체 1분 60회. 최근 1분 호출을 data/coupang-api-usage.json 에 남겨 함께 센다
+# 3) 호출 사이 최소 2초 → 한 실행은 구조상 1분에 30회를 넘을 수 없다
+# 4) 한 번 실행에 최대 2,500회 (무언가 잘못돼 계속 부르는 일을 막는다)
+# 5) 한도 초과·403·429 응답을 받으면 다시 시도하지 않고 바로 멈추고, 풀리는 시각을 data/coupang-api-block.json 에 남겨
+#    그때까지는 어떤 실행도 쿠팡 API를 부르지 않는다 (작업이 실패해도 이 기록은 커밋된다: 워크플로 if: always())
 DATA = Path(__file__).resolve().parent.parent / "data"
 USAGE_FILE = DATA / "coupang-api-usage.json"
 BLOCK_FILE = DATA / "coupang-api-block.json"
-SEARCH_PER_MIN = int(os.environ.get("COUPANG_SEARCH_PER_MIN") or 40)
-ALL_PER_MIN = int(os.environ.get("COUPANG_ALL_PER_MIN") or 80)
+SEARCH_PER_MIN = min(int(os.environ.get("COUPANG_SEARCH_PER_MIN") or 30), 30)  # 환경 변수로도 30을 넘길 수 없다
+ALL_PER_MIN = min(int(os.environ.get("COUPANG_ALL_PER_MIN") or 60), 60)
+RUN_CAP = 2500
+
+
+def _where_ok() -> str | None:
+    """쿠팡 API를 불러도 되는 곳인지. 안 되면 이유"""
+    if os.environ.get("GITHUB_ACTIONS") == "true" or os.environ.get("MNBAP_LOCAL_COUPANG") == "1":
+        return None
+    return "쿠팡 API는 GitHub 작업에서만 부릅니다 (로컬과 동시에 돌면 한도를 넘을 수 있어요). GitHub Actions에서 실행해 주세요"
 KST = dt.timezone(dt.timedelta(hours=9))
 LIMIT_TEXT = re.compile(r"사용\s*횟수|초과|limit|too many", re.I)
 
@@ -101,7 +113,8 @@ def _note_call(search: bool) -> None:
 
 def _note_block(message: str) -> None:
     m = re.search(r"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})", message)
-    until = dt.datetime.fromisoformat(m.group(1)).replace(tzinfo=KST) if m else dt.datetime.now(KST) + dt.timedelta(hours=1)
+    # 풀리는 시각이 적혀 있지 않으면 쿠팡 안내대로 24시간 뒤로 본다 (짧게 잡았다가 다시 부르면 경고가 쌓인다)
+    until = dt.datetime.fromisoformat(m.group(1)).replace(tzinfo=KST) if m else dt.datetime.now(KST) + dt.timedelta(hours=24)
     BLOCK_FILE.write_text(json.dumps({"until": until.isoformat(), "message": message[:300]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
@@ -183,9 +196,14 @@ class Client:
     def _request(self, method: str, path_with_query: str, body: dict | None = None) -> dict:
         # 검색 API 한도(1분 50회)에 드는 호출. 인기 상품(bestcategories)도 상품 API라 함께 센다
         counted = "/products/search" in path_with_query or "/products/bestcategories/" in path_with_query
+        where = _where_ok()
+        if where:
+            raise RateLimited(where)
         until = blocked_until()
         if until:
             raise RateLimited(f"쿠팡 API가 {until:%m-%d %H:%M}까지 막혀 있어 부르지 않습니다")
+        if self.calls >= RUN_CAP:
+            raise RateLimited(f"이번 실행의 호출 상한({RUN_CAP}회)에 이르러 멈춥니다")
         for attempt in range(4):
             _wait_for_room(counted)
             wait = MIN_INTERVAL - (time.time() - self._last)
@@ -203,11 +221,11 @@ class Client:
                     res = json.loads(r.read().decode("utf-8"))
             except urllib.error.HTTPError as e:
                 text = e.read().decode("utf-8", "replace")[:300]
-                if e.code == 429 or LIMIT_TEXT.search(text):
-                    # 한도 초과는 다시 시도하지 않는다 (다시 부르면 초과 횟수가 늘어날 수 있다)
+                if e.code in (403, 429) or LIMIT_TEXT.search(text):
+                    # 한도 초과(403·429 포함)는 다시 시도하지 않고, 풀리는 시각(없으면 24시간 뒤)까지 모든 호출을 막는다
                     _note_block(text)
-                    raise RateLimited(f"쿠팡 호출 한도 초과: {text}") from e
-                if e.code in (401, 403):
+                    raise RateLimited(f"쿠팡 호출 한도 초과 또는 거부({e.code}): {text}") from e
+                if e.code == 401:
                     raise ApiError(f"인증 실패({e.code}). 키를 확인하세요: {text}") from e
                 if e.code >= 500 and attempt < 3:
                     time.sleep(5 * (attempt + 1))

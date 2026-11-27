@@ -64,8 +64,10 @@ jobs:
           python tools/fill_official.py || true
           python tools/make_add_todo.py
 
+      # 앞 단계가 실패해도 커밋한다: 쿠팡 차단 기록(data/coupang-api-block.json)이 남아야 다음 실행이 쿠팡을 다시 부르지 않는다
       - name: 기록 커밋
         id: commit
+        if: always()
         run: |
           if [ -z "$(git status --porcelain -- data)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
