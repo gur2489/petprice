@@ -72,6 +72,15 @@ jobs:
       - name: 관리자 수정 반영
         run: python tools/pull_admin.py
 
+      # 관리자가 확장 프로그램으로 [멍냥밥에 추가]한 쿠팡 상품 등록 (검색 API를 쓰지 않음, 딥링크만)
+      - name: 관리자 추가 상품 등록
+        id: adds
+        run: python tools/pull_adds.py
+
+      # 관리자가 쿠팡 페이지를 직접 열어 확인한 가격 (확인한 상품은 오늘 자동 수집에서 빠진다)
+      - name: 직접 확인한 가격 반영
+        run: python tools/pull_manual.py
+
       - name: 쿠팡 가격 수집
         if: steps.state.outputs.blocked != 'true'
         run: python tools/collect_prices.py
@@ -109,14 +118,21 @@ jobs:
           python tools/coupang_add.py --catalog || true
           python tools/coupang_discover.py || true
 
+      # 새 상품이 들어왔을 때 (자동 등록 또는 관리자 추가): 공식 홈페이지·어바웃펫에서 성분 찾기 (쿠팡 API 안 씀)
       - name: 성분 채우기
-        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
+        if: (steps.after.outputs.go == 'true' && env.SAFE_MODE != '1') || steps.adds.outputs.added != ''
         run: |
           python tools/fill_ingredients.py || true
           python tools/fill_official.py || true
 
+      # 관리자 상품 추가 목록 새로 만들기 (쿠팡 API 안 씀)
+      - name: 상품 추가 후보 목록
+        run: python tools/make_add_todo.py
+
       - name: 기록 커밋
         id: commit
+        env:
+          ADDED: ${{ steps.adds.outputs.added }}
         run: |
           if [ -z "$(git status --porcelain -- data)" ]; then
             echo "deploy=false" >> "$GITHUB_OUTPUT"
@@ -132,8 +148,8 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
           hour=$(TZ=Asia/Seoul date +%H)
-          # 오늘 수집이 끝났거나, 하루 두 번(12시·21시)은 그때까지 모은 가격으로 배포
-          if [ -n "$visible" ] && { [ -n "$done" ] || [ "$hour" = "12" ] || [ "$hour" = "21" ]; }; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
+          # 오늘 수집이 끝났거나, 관리자가 상품을 추가했거나, 하루 두 번(12시·21시)은 그때까지 모은 가격으로 배포
+          if [ -n "$visible" ] && { [ -n "$done" ] || [ -n "$ADDED" ] || [ "$hour" = "12" ] || [ "$hour" = "21" ]; }; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
 
   # 봇이 올린 커밋은 다른 워크플로를 깨우지 않으므로 배포를 직접 부른다
   deploy:

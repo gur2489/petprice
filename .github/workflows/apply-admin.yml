@@ -1,7 +1,7 @@
 name: apply-admin
 
 # 관리자 페이지의 [지금 반영] 버튼이 실행한다 (Cloudflare 서버가 GitHub API로 이 작업을 시작).
-# 관리자 수정 요청(숨김·되살림·제외·이름·용량·쿠팡 주소·메모)을 상품 데이터에 반영하고 바로 배포한다.
+# 관리자 수정 요청(숨김·되살림·제외·이름·용량·쿠팡 주소·메모), 직접 확인한 가격, [멍냥밥에 추가]한 상품을 반영하고 바로 배포한다.
 # 매일 아침 가격 수집에서도 같은 반영을 하므로, 버튼을 누르지 않아도 다음 날 아침에는 반영된다.
 on:
   workflow_dispatch:
@@ -34,7 +34,35 @@ jobs:
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
           PYTHONIOENCODING: utf-8
-        run: python tools/pull_admin.py
+        run: |
+          python tools/pull_admin.py
+          python tools/pull_manual.py
+
+      # 확장 프로그램으로 [멍냥밥에 추가]한 상품 등록 (검색 API 안 씀) → 성분 채우기
+      - name: 관리자 추가 상품 등록
+        id: adds
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        run: python tools/pull_adds.py
+
+      - uses: actions/cache@v4
+        if: steps.adds.outputs.added != ''
+        with:
+          path: .cache
+          key: mnbap-cache-${{ github.run_id }}
+          restore-keys: mnbap-cache-
+
+      - name: 성분 채우기
+        if: steps.adds.outputs.added != ''
+        env:
+          PYTHONIOENCODING: utf-8
+        run: |
+          python tools/fill_ingredients.py || true
+          python tools/fill_official.py || true
+          python tools/make_add_todo.py
 
       - name: 기록 커밋
         id: commit

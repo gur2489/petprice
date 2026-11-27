@@ -6,24 +6,54 @@
       body { width: 380px; margin: 0; font: 13px/1.45 sans-serif; color: #2b2320; }
       header { position: sticky; top: 0; background: #fff; padding: 12px 14px 8px; border-bottom: 1px solid #eee; }
       h1 { margin: 0; font-size: 15px; }
+      h2 { margin: 0 0 6px; font-size: 14px; }
       #sub { margin: 2px 0 0; color: #8a817c; }
-      ul { list-style: none; margin: 0; padding: 4px 0; max-height: 480px; overflow-y: auto; }
+      ul { list-style: none; margin: 0; padding: 4px 0; max-height: 360px; overflow-y: auto; }
       li { border-bottom: 1px solid #f2efed; }
       a { display: block; padding: 9px 14px; color: inherit; text-decoration: none; }
       a:hover { background: #fff3ee; }
       a b { display: block; font-size: 11px; color: #8a817c; }
       a.done { opacity: 0.45; }
-      a.done::after { content: " ✓ 저장됨"; color: #12a594; font-weight: 700; }
+      a.done::after { content: " ✓ 여는 중"; color: #12a594; font-weight: 700; }
       .empty { padding: 24px 14px; text-align: center; color: #8a817c; }
       .warn { margin: 8px 14px; padding: 8px 10px; border-radius: 8px; background: #fdecea; color: #c0392b; }
+      #add { display: none; margin: 10px 14px; padding: 12px; border-radius: 12px; background: #fff3ee; }
+      #add .t { font-weight: 700; }
+      #add .muted { color: #8a817c; font-size: 12px; }
+      #add label { display: block; margin-top: 8px; font-size: 12px; color: #8a817c; }
+      #add select, #add input[type="text"] { width: 100%; box-sizing: border-box; margin-top: 3px; padding: 6px 8px; border: 1px solid #e3dcd8; border-radius: 8px; font: inherit; }
+      #add button { margin-top: 10px; width: 100%; padding: 9px; border: 0; border-radius: 999px; background: #ff6a3d; color: #fff; font: 700 14px sans-serif; cursor: pointer; }
+      #add button:disabled { opacity: 0.5; cursor: default; }
+      #addMsg { margin-top: 8px; font-weight: 700; }
     </style>
   </head>
   <body>
     <header>
-      <h1>멍냥밥 · 용량 확인할 쿠팡 상품</h1>
+      <h1>멍냥밥 관리자 도구</h1>
       <p id="sub">불러오는 중…</p>
     </header>
     <div id="warn"></div>
+
+    <section id="add">
+      <h2>지금 보는 쿠팡 상품을 멍냥밥에 추가</h2>
+      <p class="t" id="addTitle"></p>
+      <p class="muted" id="addPrice"></p>
+      <label>분류
+        <select id="addCat">
+          <option value="">골라 주세요</option>
+          <option value="dog-food">강아지 사료</option>
+          <option value="cat-food">고양이 사료</option>
+          <option value="dog-supplement">강아지 영양제</option>
+          <option value="cat-supplement">고양이 영양제</option>
+        </select>
+      </label>
+      <label>브랜드 <input type="text" id="addBrand" /></label>
+      <p class="muted" id="addPending"></p>
+      <button id="addBtn" type="button">멍냥밥에 추가</button>
+      <p id="addMsg"></p>
+    </section>
+
+    <h2 style="margin: 10px 14px 0">용량 확인할 상품</h2>
     <ul id="list"></ul>
     <script src="popup.js"></script>
   </body>

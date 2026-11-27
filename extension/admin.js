@@ -1,10 +1,23 @@
-// 멍냥밥 관리자 화면(/admin/sizes/)에서 [쿠팡에서 열기]를 누르면 지금 화면은 그대로 두고 쿠팡 페이지를 뒤쪽 탭으로 연다.
-// (웹페이지는 새 탭을 뒤로 열 수 없어서 확장 프로그램이 대신 연다. 열린 탭에서 content.js 가 값을 읽어 저장하고 탭을 닫는다)
+// 멍냥밥 관리자 화면에서 확장 프로그램이 돕는 일
+// 1) 용량 확인·가격 확인 목록의 [쿠팡에서 열기]: 지금 화면은 그대로 두고 쿠팡 페이지를 뒤쪽 탭으로 연다.
+//    (웹페이지는 새 탭을 뒤로 열 수 없어서 확장 프로그램이 대신 연다. 열린 탭에서 content.js 가 값을 읽어 저장하고 탭을 닫는다)
+// 2) 상품 추가 목록의 [쿠팡에서 찾기]: 어떤 후보를 찾으러 가는지(브랜드·분류·어바웃펫 제품 번호) 기억해 둔다.
+//    쿠팡에서 맞는 상품을 열고 확장 프로그램 창의 [멍냥밥에 추가]를 누르면 그 정보가 함께 채워진다.
 document.addEventListener(
   "click",
   (e) => {
-    const a = e.target.closest && e.target.closest('a[href*="coupang.com/vp/products/"][href*="#mnbap="]');
-    if (!a || e.button !== 0) return;
+    if (e.button !== 0) return;
+    const add = e.target.closest && e.target.closest("a[data-mnbap-add]");
+    if (add) {
+      try {
+        chrome.storage.local.set({ pendingAdd: { ...JSON.parse(add.dataset.mnbapAdd), at: Date.now() } });
+      } catch {
+        // 정보가 깨져 있으면 기억하지 않는다
+      }
+      return; // 쿠팡 검색 화면은 평소처럼 새 탭으로 연다
+    }
+    const a = e.target.closest && e.target.closest('a[href*="coupang.com/vp/products/"][href*="#mnbap"]');
+    if (!a) return;
     e.preventDefault();
     e.stopPropagation();
     chrome.runtime.sendMessage({ type: "open-bg", url: a.href });
@@ -17,7 +30,7 @@ document.addEventListener(
 // 저장 결과 받기: 성공하면 화면 목록을 새로 고치고, 실패하면 그 상품 버튼에 이유를 남긴다
 chrome.runtime.onMessage.addListener((msg) => {
   if (msg?.type !== "size-result" || !msg.vendorItemId) return;
-  const a = document.querySelector(`a[href*="vendorItemId=${msg.vendorItemId}"][href*="#mnbap="]`);
+  const a = document.querySelector(`a[href*="vendorItemId=${msg.vendorItemId}"][href*="#mnbap"]`);
   if (msg.ok) {
     // 관리자 화면은 창이 다시 활성화될 때 목록을 새로 받는다. 그 신호를 보내 '저장됨'으로 옮긴다
     window.dispatchEvent(new Event("focus"));
@@ -26,7 +39,6 @@ chrome.runtime.onMessage.addListener((msg) => {
     a.title = msg.error || "";
     a.style.opacity = "1";
     a.style.background = "#8a817c";
-    // 실패 이유를 버튼 아래에 글자로 보여 준다
     const box = a.parentElement;
     let note = box && box.querySelector(".mnbap-why");
     if (box && !note) {

@@ -6,7 +6,8 @@ export async function onRequest(ctx: Ctx): Promise<Response> {
   if (!env.DB || !env.SESSION_SECRET) return fail("서버를 준비하고 있어요", 503);
   // /api/sizes 는 쿠키가 아니라 관리자 키(Authorization 헤더)로만 쓰기를 허용한다. 확장 프로그램이 다른 출처에서 보낸다.
   const path = new URL(request.url).pathname;
-  const tokenOnly = path === "/api/sizes";
+  // /api/manual-prices, /api/adds 도 같다 (확장 프로그램이 관리자 키로 보낸다)
+  const tokenOnly = path === "/api/sizes" || path === "/api/manual-prices" || path === "/api/adds";
   if (request.method !== "GET" && request.method !== "HEAD" && request.method !== "OPTIONS" && !tokenOnly) {
     // 쿠키 로그인을 쓰므로, 다른 사이트에서 몰래 보낸 쓰기 요청을 막는다
     const origin = request.headers.get("origin");
