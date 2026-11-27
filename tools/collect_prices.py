@@ -231,7 +231,9 @@ def main() -> int:
     # 검색 한도 때문에 하루 수집을 여러 번(매시간)에 나눠 한다. 오늘 이미 확인한 상품은 건너뛴다.
     state = load_state(date)
     done = set(state["done"])
-    todo = [p for p in doc["products"] if p["id"] not in done]
+    # 하루에 다 확인하지 못할 수 있어(검색 한도) 오래 확인하지 않은 상품부터 한다. 그래야 며칠에 걸쳐 모든 상품이 돌아간다
+    last_seen = lambda p: (prices["products"].get(p["id"]) or {}).get("seen") or ""  # noqa: E731
+    todo = sorted((p for p in doc["products"] if p["id"] not in done), key=last_seen)
     print(f"오늘 확인할 상품 {len(todo)}개 (이미 확인 {len(done)}개)")
 
     try:

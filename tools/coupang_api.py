@@ -37,7 +37,8 @@ MIN_INTERVAL = 1.5  # 호출 간격(초)
 DATA = Path(__file__).resolve().parent.parent / "data"
 USAGE_FILE = DATA / "coupang-api-usage.json"
 BLOCK_FILE = DATA / "coupang-api-block.json"
-SEARCH_PER_HOUR = int(os.environ.get("COUPANG_SEARCH_PER_HOUR") or 50)
+# 쿠팡에 공식 한도를 문의 중 (2026-11-27). 답이 오기 전까지는 외부 글에 나온 가장 낮은 기준(시간당 10회)보다 적게 쓴다.
+SEARCH_PER_HOUR = int(os.environ.get("COUPANG_SEARCH_PER_HOUR") or 9)
 KST = dt.timezone(dt.timedelta(hours=9))
 LIMIT_TEXT = re.compile(r"사용\s*횟수|초과|limit|too many", re.I)
 

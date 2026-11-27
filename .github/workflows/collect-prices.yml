@@ -7,10 +7,16 @@ name: collect-prices
 #   3) 오늘 모든 상품을 확인했으면: 판매 확인(다시 연결·숨김·삭제) → 용량 채우기 → 새 상품 등록(어바웃펫 목록 → 쿠팡 기준 찾기) → 성분 채우기
 #   4) 오늘 수집이 끝났고 상품 데이터가 바뀌었으면 배포
 # 쿠팡 검색이 막혀 있으면(data/coupang-api-block.json) 검색하는 단계는 모두 건너뛴다.
+#
+# [안전 모드, 2026-11-27~] 쿠팡에 공식 한도를 문의 중이라 답이 올 때까지:
+#   - 검색은 시간당 9회만 (외부 글의 가장 낮은 기준 '시간당 10회'보다 적게)
+#   - 가격 확인만 하고, 판매 확인·용량 채우기·새 상품 등록은 멈춘다 (SAFE_MODE)
+#   - 하루에 다 확인하지 못하므로 매시간 돌며, 오래 확인하지 않은 상품부터 확인한다
+#   - 배포는 하루 두 번 (12시·21시)
+# 답이 오면 SAFE_MODE 와 COUPANG_SEARCH_PER_HOUR 를 바꾼다.
 on:
   schedule:
-    - cron: "0 19-23 * * *" # 04~08시 (한국 시간)
-    - cron: "0 0-6 * * *" # 09~15시 (한국 시간)
+    - cron: "0 * * * *" # 매시간
   workflow_dispatch:
 
 permissions:
@@ -31,6 +37,8 @@ jobs:
       COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
       MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
       PYTHONIOENCODING: utf-8
+      SAFE_MODE: "1"
+      COUPANG_SEARCH_PER_HOUR: "9"
     steps:
       - uses: actions/checkout@v5
         with:
@@ -86,23 +94,23 @@ jobs:
 
       # 오늘 쿠팡에서 확인되지 않은 상품: 같은 제품의 다른 쿠팡 상품으로 다시 연결, 없으면 숨김, 30일 지나면 삭제
       - name: 판매 확인
-        if: steps.after.outputs.go == 'true'
+        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
         run: python tools/lifecycle.py
 
       - name: 용량 채우기
-        if: steps.after.outputs.go == 'true'
+        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
         run: python tools/fix_sizes.py || true
 
       # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기 (상품 수 상한 500개)
       - name: 새 상품 등록
-        if: steps.after.outputs.go == 'true'
+        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
         run: |
           python -c "import sys; sys.path.insert(0, 'tools'); import fill_ingredients as f; print(len(f.load_catalog()), '개 목록')"
           python tools/coupang_add.py --catalog || true
           python tools/coupang_discover.py || true
 
       - name: 성분 채우기
-        if: steps.after.outputs.go == 'true'
+        if: steps.after.outputs.go == 'true' && env.SAFE_MODE != '1'
         run: |
           python tools/fill_ingredients.py || true
           python tools/fill_official.py || true
@@ -123,7 +131,9 @@ jobs:
           git commit -m "쿠팡 가격 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H시'))"
           git pull --rebase origin main
           git push origin HEAD:main
-          if [ -n "$visible" ] && [ -n "$done" ]; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
+          hour=$(TZ=Asia/Seoul date +%H)
+          # 오늘 수집이 끝났거나, 하루 두 번(12시·21시)은 그때까지 모은 가격으로 배포
+          if [ -n "$visible" ] && { [ -n "$done" ] || [ "$hour" = "12" ] || [ "$hour" = "21" ]; }; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
 
   # 봇이 올린 커밋은 다른 워크플로를 깨우지 않으므로 배포를 직접 부른다
   deploy:
