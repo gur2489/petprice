@@ -413,7 +413,10 @@ def naturalcore_catalog() -> list[dict]:
 # 'Dietary Fibre'(총식이섬유)는 조섬유와 다른 측정값이고 'Total Carbohydrate'는 자체 계산값이라 쓰지 않는다.
 
 NOW = "https://nowfresh.com"
-NOW_GA = [(r"^protein", "protein"), (r"^fat", "fat"), (r"^moisture", "moisture"), (r"^calcium", "calcium"), (r"^phosphorus", "phosphorus"), (r"omega-6", "omega6"), (r"omega-3", "omega3")]
+# 공식 표기: "Crude protein (min) 30%", "Crude fibre (max) 3.5%", "Ash (max) 6%", "*Omega-3 (min) 0.8%"
+# 두 번째 표기("Protein (min) 24% 26.4 g")도 읽는다. "Dietary Fibre"(식이섬유 총량)는 조섬유와 다른 값이라 읽지 않는다.
+NOW_GA = [("protein", r"\b(?:Crude )?protein"), ("fat", r"\b(?:Crude )?fat"), ("fiber", r"Crude fib(?:re|er)"), ("moisture", r"Moisture"),
+          ("ash", r"\bAsh"), ("calcium", r"Calcium"), ("phosphorus", r"Phosphorus"), ("omega6", r"Omega-6"), ("omega3", r"Omega-3")]
 
 
 def parse_now(page: str, url: str) -> dict | None:
@@ -424,17 +427,20 @@ def parse_now(page: str, url: str) -> dict | None:
         return None
     facts = t[i : i + 1500]
     nutrition: dict[str, float] = {}
-    for label, num in re.findall(r"\*?([A-Za-z][A-Za-z0-9\- ]*?)\s*\((?:min|max)\)\s*(\d+(?:\.\d+)?)\s*%", facts):
-        key = next((k for pat, k in NOW_GA if re.search(pat, label.strip().lower())), None)
-        if key and key not in nutrition:
-            nutrition[key] = float(num)
-    cal = re.search(r"Calories \(calculated\) = ([\d,]+) kcal/cup \((\d+(?:\.\d+)?) g\)", t)
-    kcal = round(int(cal.group(1).replace(",", "")) / float(cal.group(2)) * 1000) if cal else None
+    for key, label in NOW_GA:
+        m = re.search(label + r"\s*\((?:min|max)\)\s*(\d+(?:\.\d+)?)\s*%", facts, re.I)
+        if m:
+            nutrition[key] = float(m.group(1))
+    # 단백질·지방·수분이 모두 읽혀야 쓴다 (일부만 읽힌 값은 비교를 틀리게 만든다)
+    if not all(k in nutrition for k in ("protein", "fat", "moisture")):
+        nutrition = {}
+    cal = re.search(r"ME \(calculated\) = ([\d,]+) kcal/kg", t)
+    cup = re.search(r"Calories \(calculated\) = ([\d,]+) kcal/cup \((\d+(?:\.\d+)?) g\)", t)
+    kcal = int(cal.group(1).replace(",", "")) if cal else round(int(cup.group(1).replace(",", "")) / float(cup.group(2)) * 1000) if cup else None
     ing = None
-    c = t.find("Calorie Content")
-    j = t.rfind("Ingredients ", 0, c) if c > 0 else -1
-    if j >= 0:
-        text = t[j + len("Ingredients ") : c].strip()
+    m = re.search(r'<p class="ingredientDetail_text[^"]*">([\s\S]*?)</p>', page)
+    if m:
+        text = text_of(re.sub(r'<span class="dots">[\s\S]*?</span>', "", m.group(1))).strip()
         ing = text if text.count(",") >= 5 else None
     return {
         "url": url,
@@ -457,6 +463,103 @@ def now_catalog() -> list[dict]:
         if r and r["nutrition"]:
             rows.append(r)
     return rows
+
+
+# ---------- 브릿 (체코 본사, 해외 공식 홈페이지) ----------
+# 제품 페이지에 'Analytical components' 표(조단백·조지방·조섬유·조회분·수분·칼슘·인)와 kcal/kg, 원재료(Composition)가 글자로 있다.
+
+BRIT = "https://brit.pet"
+BRIT_GA = [("protein", r"Crude protein"), ("fat", r"Crude fat"), ("fiber", r"Crude fibres?|Crude fibers?"), ("ash", r"Crude ash"),
+           ("moisture", r"Moisture"), ("calcium", r"Calcium"), ("phosphorus", r"Phosphorus"), ("omega3", r"Omega-3"), ("omega6", r"Omega-6")]
+# 건식 사료가 아닌 것 (습식·간식·용품·묶음)
+BRIT_NOT_DRY = re.compile(r"pouch|fillets|mousse|paste|snack|pate|loaf|soup|gravy|jelly|box|calendar|toy|cube|bowl|barrel|stick|treat|chew|can\b|value-pack|multipack|sausage|plate|with-raw|meaty", re.I)
+
+
+def parse_brit(page: str, url: str) -> dict | None:
+    t = text_of(page)
+    h1 = re.search(r"<h1[^>]*>([\s\S]*?)</h1>", page)
+    i = t.find("Analytical components")
+    if not h1 or i < 0:
+        return None
+    facts = t[i : i + 600]
+    nutrition: dict[str, float] = {}
+    for key, label in BRIT_GA:
+        m = re.search(r"(?:" + label + r")\s*(\d+(?:\.\d+)?)\s*%", facts, re.I)
+        if m:
+            nutrition[key] = float(m.group(1))
+    if not all(k in nutrition for k in ("protein", "fat", "moisture")):
+        nutrition = {}
+    me = re.search(r"Metabolizable energy:?\s*([\d\s.,]+?)\s*kcal/kg", facts, re.I)
+    kcal = int(re.sub(r"[^\d]", "", me.group(1))) if me else None
+    ing = None
+    c = t.rfind("Composition ", 0, i)
+    if c >= 0:
+        end = t.find("Nutritional additives", c)
+        text = t[c + len("Composition ") : end if 0 < end < i else i].strip()
+        text = re.sub(r"^([A-Z]) ([a-z])", r"\1\2", text)  # 첫 글자를 크게 꾸민 페이지: "C hicken" → "Chicken"
+        ing = text if text.count(",") >= 5 else None
+    slug = url.rsplit("/", 1)[-1]
+    return {
+        "url": url,
+        "brand": "브릿",
+        "species": "cat" if re.search(r"-cat-", slug) else "dog",
+        "name": text_of(h1.group(1)),
+        "nutrition": nutrition or None,
+        "ingredientsEn": ing,
+        "kcal": kcal,
+    }
+
+
+def brit_catalog() -> list[dict]:
+    sitemap = fetch(f"{BRIT}/en/sitemap_products.xml")
+    urls = [u for u in re.findall(r"<loc>([^<]+)</loc>", sitemap)
+            if re.match(rf"{BRIT}/en/products/brit-(care-(cat|dog)|premium-by-nature)-", u) and not BRIT_NOT_DRY.search(u.rsplit("/", 1)[-1])]
+    print(f"  브릿 상품 페이지 {len(urls)}개를 읽습니다", file=sys.stderr)
+    rows = []
+    for u in urls:
+        r = parse_brit(fetch(u), u)
+        if r and r["nutrition"]:
+            rows.append(r)
+    return rows
+
+
+# 브릿: 우리말 이름과 공식 주소의 '기능·대상' 낱말 묶음이 똑같아야 같은 제품으로 본다
+# (단백질 이름은 공식 주소에 없는 경우가 많아 비교하지 않는다. 대신 같은 묶음이 여럿이고 성분이 다르면 짝짓지 않는다)
+BRIT_KO = [("스테럴라이즈드", "sterilized"), ("스테릴라이즈드", "sterilized"), ("중성화", "sterilized"), ("센서티브", "sensitive"),
+           ("소화", "digestion"), ("인도어", "indoor"), ("스트레스", "stress"), ("다이어트", "weight"), ("체중", "weight"),
+           ("라이트", "light"), ("요로", "urinary"), ("유리너리", "urinary"), ("키튼", "kitten"), ("주니어", "junior"), ("퍼피", "junior"),
+           ("시니어", "senior"), ("스포츠", "sport"), ("헤어", "haircare"), ("피모", "haircare"), ("인섹트", "insect"), ("곤충", "insect"),
+           ("하이포알러제닉", "hypoallergenic"), ("저알러지", "hypoallergenic"), ("액티비티", "activity"), ("그레인프리", "grainfree"),
+           ("스몰", "small"), ("소형", "small"), ("미디엄", "medium"), ("중형", "medium"), ("라지", "large"), ("대형", "large"),
+           ("케어", "care"), ("프리미엄", "premium")]
+BRIT_EN = [(r"sterili[sz]ed", "sterilized"), (r"sensitive", "sensitive"), (r"digestion", "digestion"), (r"indoor", "indoor"),
+           (r"stress", "stress"), (r"weight", "weight"), (r"\blight\b", "light"), (r"urinary", "urinary"), (r"kitten", "kitten"),
+           (r"junior|puppy", "junior"), (r"senior", "senior"), (r"\bsport\b", "sport"), (r"haircare|hair-skin|coat", "haircare"),
+           (r"insect", "insect"), (r"hypoallergenic", "hypoallergenic"), (r"activity", "activity"), (r"grain-free", "grainfree"),
+           (r"-s$|-s-m$|small", "small"), (r"-m$|medium", "medium"), (r"-l$|-l-xl$|-xl$|large", "large"),
+           (r"brit-care", "care"), (r"brit-premium", "premium")]
+
+
+def brit_words_ko(name: str) -> set[str]:
+    rest = re.sub(r"\s+", "", name)
+    out = set()
+    for ko, en in BRIT_KO:
+        if ko in rest:
+            out.add(en)
+            rest = rest.replace(ko, " ")
+    # '요로케어' '다이어트 케어' 처럼 기능 뒤에 붙는 '케어'는 제품 줄(브릿 케어)이 아니다
+    if "care" in out and not re.search(r"브릿\s*케어", name):
+        out.discard("care")
+    return out
+
+
+def brit_words_en(url: str) -> set[str]:
+    slug = re.sub(r"-\d+-kg-\d+(?:-\d+)?-k?g-for-free$", "", url.rsplit("/", 1)[-1])  # 덤 증정 묶음은 같은 제품
+    return {w for pat, w in BRIT_EN if re.search(pat, slug)}
+
+
+def score_brit(product: dict, cand: dict) -> float:
+    return 1.0 if brit_words_ko(product["name"]) == brit_words_en(cand["url"]) else 0.0
 
 
 # ---------- 쿠팡 상품명 ↔ 공식 상품 짝짓기 ----------
@@ -564,7 +667,7 @@ def best_match(product: dict, catalog: list[dict]) -> tuple[float, dict | None]:
         if stages(c["name"] + " " + c["url"]) != want_stage or is_wet(c["name"] + " " + c["url"]) != want_wet:
             continue
         cp = {**c, "name": prep(c["name"])}
-        s = score_en(product, cp) if c["brand"] in ("오리젠", "아카나", "now") else score_both(product, cp) if c["brand"] in ("로얄캐닌", "하림펫푸드", "네츄럴코어") else score_ko(product, cp)
+        s = score_brit(product, cp) if c["brand"] == "브릿" else score_en(product, cp) if c["brand"] in ("오리젠", "아카나", "now") else score_both(product, cp) if c["brand"] in ("로얄캐닌", "하림펫푸드", "네츄럴코어") else score_ko(product, cp)
         if s > 0:
             scored.append((s, c))
     if not scored:
@@ -598,7 +701,8 @@ def apply(p: dict, c: dict, prefer_official: bool = True) -> tuple[list[str], li
     # 건식 사료에 습식 수치(단백질 15% 미만 또는 수분 20% 초과)가 들어 있으면 잘못 짝지어진 값이라 공식 값으로 바꾼다
     if has_korean and looks_wet(p):
         prefer_official = True
-    if c.get("nutrition"):
+    # 단백질·지방·수분 중 하나라도 빠진 공식 값은 쓰지 않는다 (일부만 읽힌 값이 온전한 국내 값을 덮어쓰지 않게)
+    if c.get("nutrition") and all(c["nutrition"].get(k) is not None for k in ("protein", "fat", "moisture")):
         diff = differs(p.get("nutrition"), c["nutrition"])
         conflicts = [f"{k} 국내 {p['nutrition'][k]} / 공식 {c['nutrition'][k]}" for k in diff]
         if diff and not prefer_official:
@@ -654,6 +758,8 @@ def main() -> int:
             catalog += cached("naturalcore", naturalcore_catalog, args.refresh)
         if "now" in brands:
             catalog += cached("now", now_catalog, args.refresh)
+        if "브릿" in brands:
+            catalog += cached("brit", brit_catalog, args.refresh)
     except Blocked as e:
         print(f"[중단] {e}", file=sys.stderr)
         return 2

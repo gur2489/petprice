@@ -2546,7 +2546,11 @@
         "gramsAt": "2026-11-26"
       },
       "nutrition": {
+        "protein": 30.0,
+        "fat": 19.0,
+        "fiber": 3.5,
         "moisture": 10.0,
+        "ash": 6.0,
         "phosphorus": 0.5,
         "omega6": 2.2,
         "omega3": 0.8
@@ -2566,7 +2570,8 @@
         "url": "https://nowfresh.com/en/cat-food/dry/grain-free-adult-recipe-with-trout-salmon-herring",
         "name": "Adult Cat Trout, Salmon & Herring Grain-Free Dry Cat Food"
       },
-      "ingredientsEn": "View less de-boned trout, potatoes, peas, whole dried egg, potato flour, pea flour, natural flavour, canola oil (preserved with mixed tocopherols), flaxseed, coconut oil ( ... preserved with mixed tocopherols), de-boned salmon, de-boned herring, calcium carbonate, salt, tomato, suncured alfalfa, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, phosphoric acid, DL-methionine, choline chloride, dried chicory root, taurine, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, L-carnitine, dried rosemary de-boned trout, potatoes, peas, whole dried egg, potato flour, pea flour, natural flavour, canola oil (preserved with mixed tocopherols), flaxseed, coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned herring, calcium carbonate, salt, tomato, suncured alfalfa, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, phosphoric acid, DL-methionine, choline chloride, dried chicory root, taurine, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned trout, potatoes, peas, whole dried egg, potato flour, pea flour, natural flavour, canola oil (preserved with mixed tocopherols), flaxseed, coconut oil ( preserved with mixed tocopherols), de-boned salmon, de-boned herring, calcium carbonate, salt, tomato, suncured alfalfa, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, phosphoric acid, DL-methionine, choline chloride, dried chicory root, taurine, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, L-carnitine, dried rosemary",
+      "kcal": 3895
     },
     {
       "id": "iXNMEfmsRE",
@@ -3230,7 +3235,11 @@
         "gramsAt": "2026-11-26"
       },
       "nutrition": {
+        "protein": 30.0,
+        "fat": 14.0,
+        "fiber": 5.5,
         "moisture": 10.0,
+        "ash": 6.5,
         "phosphorus": 0.5,
         "omega6": 2.4,
         "omega3": 0.9
@@ -3250,7 +3259,8 @@
         "url": "https://nowfresh.com/en/cat-food/dry/grain-free-senior-recipe-with-turkey-salmon-duck",
         "name": "Senior Cat Turkey, Salmon & Duck Grain-Free Dry Cat Food"
       },
-      "ingredientsEn": "View less de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned sal ... mon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned sal mon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary",
+      "kcal": 3528
     },
     {
       "id": "iXNUQnkuf6",
@@ -3817,6 +3827,10 @@
         "gramsAt": "2026-11-26"
       },
       "nutrition": {
+        "protein": 24.0,
+        "fat": 12.0,
+        "moisture": 10.0,
+        "phosphorus": 0.4,
         "omega6": 2.0,
         "omega3": 0.7
       },
@@ -3831,7 +3845,7 @@
         "name": "Small Breed Senior Turkey, Salmon & Duck Grain-Free Dry Dog Food"
       },
       "kcal": 3309,
-      "ingredientsEn": "View less de-boned turkey, potatoes, peas, potato flour, pea flour, whole dried egg, flaxseed, natural flavour, canola oil (preserved with mixed tocopherols), de-boned sal ... mon, de-boned duck, pea fibre, calcium carbonate, apples, tomato, coconut oil (preserved with mixed tocopherols), suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, sodium tripolyphosphate, dried chicory root, salt, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, monocalcium phosphate, glucosamine hydrochloride, New Zealand green mussels, chondroitin sulphate, parsley, peppermint, green tea extract, L-carnitine, dried rosemary de-boned turkey, potatoes, peas, potato flour, pea flour, whole dried egg, flaxseed, natural flavour, canola oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, pea fibre, calcium carbonate, apples, tomato, coconut oil (preserved with mixed tocopherols), suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, sodium tripolyphosphate, dried chicory root, salt, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, monocalcium phosphate, glucosamine hydrochloride, New Zealand green mussels, chondroitin sulphate, parsley, peppermint, green tea extract, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned turkey, potatoes, peas, potato flour, pea flour, whole dried egg, flaxseed, natural flavour, canola oil (preserved with mixed tocopherols), de-boned sal mon, de-boned duck, pea fibre, calcium carbonate, apples, tomato, coconut oil (preserved with mixed tocopherols), suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, sodium tripolyphosphate, dried chicory root, salt, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, monocalcium phosphate, glucosamine hydrochloride, New Zealand green mussels, chondroitin sulphate, parsley, peppermint, green tea extract, L-carnitine, dried rosemary"
     },
     {
       "id": "iXN29oMpxI",
@@ -4238,7 +4252,11 @@
         "gramsAt": "2026-11-26"
       },
       "nutrition": {
+        "protein": 33.0,
+        "fat": 20.0,
+        "fiber": 2.5,
         "moisture": 10.0,
+        "ash": 7.0,
         "omega6": 3.2,
         "omega3": 1.0
       },
@@ -4257,7 +4275,8 @@
         "url": "https://nowfresh.com/en/cat-food/dry/grain-free-kitten-recipe-with-turkey-salmon-duck",
         "name": "Kitten Turkey, Salmon & Duck Grain-Free Dry Cat Food"
       },
-      "ingredientsEn": "View less de-boned turkey, whole dried egg, peas, potatoes, potato flour, pea flour, natural flavour, canola oil (preserved with mixed tocopherols), flaxseed, coconut oil ... (preserved with mixed tocopherols), de-boned salmon, de-boned duck, calcium carbonate, monocalcium phosphate, phosphoric acid, suncured alfalfa, pea fibre, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, salt, choline chloride, DL-methionine, taurine, dried chicory root, potassium chloride, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, yucca schidigera extract, L-carnitine, dried rosemary de-boned turkey, whole dried egg, peas, potatoes, potato flour, pea flour, natural flavour, canola oil (preserved with mixed tocopherols), flaxseed, coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, calcium carbonate, monocalcium phosphate, phosphoric acid, suncured alfalfa, pea fibre, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, salt, choline chloride, DL-methionine, taurine, dried chicory root, potassium chloride, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, yucca schidigera extract, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned turkey, whole dried egg, peas, potatoes, potato flour, pea flour, natural flavour, canola oil (preserved with mixed tocopherols), flaxseed, coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, calcium carbonate, monocalcium phosphate, phosphoric acid, suncured alfalfa, pea fibre, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, salt, choline chloride, DL-methionine, taurine, dried chicory root, potassium chloride, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, yucca schidigera extract, L-carnitine, dried rosemary",
+      "kcal": 3972
     },
     {
       "id": "iXN3a0yHSu",
@@ -4456,7 +4475,11 @@
         "linkedAt": "2026-11-25"
       },
       "nutrition": {
+        "protein": 30.0,
+        "fat": 14.0,
+        "fiber": 5.5,
         "moisture": 10.0,
+        "ash": 6.5,
         "phosphorus": 0.5,
         "omega6": 2.4,
         "omega3": 0.9
@@ -4476,7 +4499,8 @@
         "url": "https://nowfresh.com/en/cat-food/dry/grain-free-senior-recipe-with-turkey-salmon-duck",
         "name": "Senior Cat Turkey, Salmon & Duck Grain-Free Dry Cat Food"
       },
-      "ingredientsEn": "View less de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned sal ... mon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned sal mon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary",
+      "kcal": 3528
     },
     {
       "id": "iXN9Hbqc44",
@@ -5741,6 +5765,9 @@
         "gramsAt": "2026-11-26"
       },
       "nutrition": {
+        "protein": 28.0,
+        "fat": 18.0,
+        "fiber": 4.0,
         "moisture": 10.0,
         "calcium": 1.1,
         "phosphorus": 1.0,
@@ -5757,7 +5784,8 @@
         "url": "https://nowfresh.com/en/dog-food/dry/grain-free-small-breed-puppy-recipe-with-turkey-salmon-duck",
         "name": "Small Breed Puppy Turkey, Salmon & Duck Grain-Free Dry Dog Food"
       },
-      "ingredientsEn": "View less de-boned turkey, whole dried egg, peas, pea flour, potatoes, potato flour, canola oil (preserved with mixed tocopherols), natural flavour, monocalcium phosphate, ... coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, flaxseed, apples, pea fibre, calcium carbonate, suncured alfalfa, tomato, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, marine microalgae oil, dried chicory root, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, potassium chloride, L-carnitine, dried rosemary de-boned turkey, whole dried egg, peas, pea flour, potatoes, potato flour, canola oil (preserved with mixed tocopherols), natural flavour, monocalcium phosphate, coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, flaxseed, apples, pea fibre, calcium carbonate, suncured alfalfa, tomato, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, marine microalgae oil, dried chicory root, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, potassium chloride, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned turkey, whole dried egg, peas, pea flour, potatoes, potato flour, canola oil (preserved with mixed tocopherols), natural flavour, monocalcium phosphate, coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, flaxseed, apples, pea fibre, calcium carbonate, suncured alfalfa, tomato, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, marine microalgae oil, dried chicory root, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, potassium chloride, L-carnitine, dried rosemary",
+      "kcal": 3773
     },
     {
       "id": "iXOpdu5nyK",
@@ -6180,12 +6208,27 @@
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 31.0,
+        "fat": 22.0,
+        "fiber": 1.5,
+        "ash": 7.0,
+        "moisture": 10.0,
+        "calcium": 1.5,
+        "phosphorus": 1.1
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251126112"
+      "aboutpetId": "GP251126112",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-premium-by-nature-sport",
+        "name": "Brit Premium by Nature Sport"
+      },
+      "kcal": 4200,
+      "ingredientsEn": "Chicken 50% (dehydrated 30%, deboned 20%), oats, chicken fat (preserved with mixed tocopherols), wheat, corn, salmon oil (2%), hydrolyzed chicken liver, brewer´s yeast, apples dried, collagen, crustacean shells (a source of glucosamine, 260 mg/kg), cartilage (a source of chondroitin, 180 mg/kg), herbs & fruit (cloves, citrus, rosemary, curcuma, 150 mg/kg), mannan-oligosaccharides (150 mg/kg), fructo-oligosaccharides (100 mg/kg), Mojave yucca (100 mg/kg), chamomile dried (90 mg/kg), green-lipped mussels (a source of glycosaminoglycans, 60 mg/kg), blueberries dried (60 mg/kg)."
     },
     {
       "id": "iXOxKe95sO",
@@ -6240,6 +6283,9 @@
         "gramsAt": "2026-11-26"
       },
       "nutrition": {
+        "protein": 26.0,
+        "fat": 16.0,
+        "fiber": 4.5,
         "moisture": 10.0,
         "calcium": 0.9,
         "phosphorus": 0.5,
@@ -6256,7 +6302,8 @@
         "url": "https://nowfresh.com/en/dog-food/dry/grain-free-small-breed-adult-recipe-with-trout-salmon-herring",
         "name": "Small Breed Adult Trout, Salmon & Herring Grain-Free Dry Dog Food"
       },
-      "ingredientsEn": "View less de-boned trout, whole dried egg, potatoes, peas, potato flour, pea flour, flaxseed, canola oil (preserved with mixed tocopherols), natural flavour, de-boned salm ... on, de-boned herring, coconut oil (preserved with mixed tocopherols), calcium carbonate, pea fibre, apples, monocalcium phosphate, tomato, suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, sodium tripolyphosphate, dried chicory root, choline chloride, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), taurine, dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, parsley, peppermint, green tea extract, yucca schidigera extract, dried rosemary de-boned trout, whole dried egg, potatoes, peas, potato flour, pea flour, flaxseed, canola oil (preserved with mixed tocopherols), natural flavour, de-boned salmon, de-boned herring, coconut oil (preserved with mixed tocopherols), calcium carbonate, pea fibre, apples, monocalcium phosphate, tomato, suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, sodium tripolyphosphate, dried chicory root, choline chloride, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), taurine, dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, parsley, peppermint, green tea extract, yucca schidigera extract, dried rosemary"
+      "ingredientsEn": "de-boned trout, whole dried egg, potatoes, peas, potato flour, pea flour, flaxseed, canola oil (preserved with mixed tocopherols), natural flavour, de-boned salm on, de-boned herring, coconut oil (preserved with mixed tocopherols), calcium carbonate, pea fibre, apples, monocalcium phosphate, tomato, suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, sodium tripolyphosphate, dried chicory root, choline chloride, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), taurine, dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, parsley, peppermint, green tea extract, yucca schidigera extract, dried rosemary",
+      "kcal": 3657
     },
     {
       "id": "iXOxKraGHY",
@@ -6938,12 +6985,29 @@
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 16.0,
+        "fiber": 1.5,
+        "ash": 7.5,
+        "moisture": 10.0,
+        "calcium": 1.2,
+        "phosphorus": 0.9,
+        "omega3": 0.5,
+        "omega6": 2.0
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251125231"
+      "aboutpetId": "GP251125231",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sensitive-healthy-digestion-delicate-taste",
+        "name": "Brit Care Cat Grain-Free Sensitive Healthy Digestion & Delicate Taste"
+      },
+      "kcal": 3860,
+      "ingredientsEn": "Fresh turkey meat (26%), dehydrated salmon (26%), yellow peas (16%), chickpeas (11%), poultry fat (preserved with tocopherols, 8%), dried chicory root (2.5%), dried apples (2%), salmon oil (2%), hydrolyzed chicken liver (2%), brewer´s yeast (2%), linseed (1%), dried chamomile (0.5%), minerals, dried sea buckthorn (0.3%), dried cranberries (0.2%), fructo-oligosaccharides (0.015%), mannan-oligosaccharides (0.015%), Mojave yucca (0.008%), Lactobacillus acidophilus HA – 122 inactivated (15x109 cells/kg)."
     },
     {
       "id": "iXOECgvV8e",
@@ -8561,12 +8625,29 @@
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 31.0,
+        "fat": 13.0,
+        "fiber": 3.0,
+        "ash": 8.8,
+        "moisture": 10.0,
+        "calcium": 0.8,
+        "phosphorus": 0.7,
+        "omega3": 0.4,
+        "omega6": 1.2
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251125233"
+      "aboutpetId": "GP251125233",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sterilized-sensitive-7-kg-800-kg-for-free",
+        "name": "Brit Care Cat Grain-Free Sterilized Sensitive 7 kg + 800 kg FOR FREE"
+      },
+      "kcal": 3610,
+      "ingredientsEn": "Fresh rabbit meat (26%), dehydrated rabbit (26%), yellow peas (16%), chickpeas (10%), poultry fat (preserved with tocopherols, 6%), dried apples (6%), salmon oil (2%), hydrolyzed chicken liver (2%), brewer´s yeast (2%), psyllium husk and seeds (1%), linseed (1%), dried nasturtium (0.5%), dried chamomile (0.5%), minerals, dried sea buckthorn (0.3%), dried cranberries (0.2%), fructo-oligosaccharides (0.015%), mannan-oligosaccharides (0.015%), Mojave yucca (0.008%), Lactobacillus acidophilus HA – 122 inactivated (15x109 cells/kg)."
     },
     {
       "id": "iXO0LUWbzU",
@@ -8817,12 +8898,29 @@
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 12.0,
+        "fiber": 4.0,
+        "ash": 9.0,
+        "moisture": 10.0,
+        "calcium": 0.9,
+        "phosphorus": 0.7,
+        "omega3": 0.3,
+        "omega6": 1.6
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GI251102566"
+      "aboutpetId": "GI251102566",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sterilized-weight-control-7-kg-800-g-for-free",
+        "name": "Brit Care Cat Grain-Free Sterilized Weight Control 7 kg + 800 g FOR FREE"
+      },
+      "kcal": 3520,
+      "ingredientsEn": "Fresh duck meat (26%), dehydrated turkey (26%), yellow peas (16%), chickpeas (10%), dried apples (7%), poultry fat (preserved with tocopherols, 4%), salmon oil (2%), hydrolyzed chicken liver (2%), psyllium husk and seeds (2%), brewer´s yeast (2%), linseed (1%), dried nasturtium (0.5%), dried chamomile (0.5%), minerals, dried sea buckthorn (0.3%), dried cranberries (0.2%), fructo-oligosaccharides (0.015%), mannan-oligosaccharides (0.015%), Mojave yucca (0.008%), Lactobacillus acidophilus HA – 122 inactivated (15x109 cells/kg)."
     },
     {
       "id": "iXPiHYc10K",
@@ -8879,12 +8977,27 @@
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 20.0,
+        "fiber": 2.0,
+        "ash": 6.8,
+        "moisture": 10.0,
+        "calcium": 1.5,
+        "phosphorus": 1.1
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GI251089579"
+      "aboutpetId": "GI251089579",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-premium-by-nature-junior-s",
+        "name": "Brit Premium by Nature Junior S"
+      },
+      "kcal": 4050,
+      "ingredientsEn": "Chicken 55% (dehydrated 30%, deboned 25%), chicken fat (preserved with mixed tocopherols), oats, wheat, salmon oil (2%), corn, apples dried, hydrolyzed chicken liver, brewer´s yeast, collagen, crustacean shells (a source of glucosamine, 260 mg/kg), cartilage (a source of chondroitin, 180 mg/kg), herbs & fruit (cloves, citrus, rosemary, curcuma, 150 mg/kg), mannan-oligosaccharides (150 mg/kg), fructo-oligosaccharides (100 mg/kg), Mojave yucca (100 mg/kg), chamomile dried (90 mg/kg), green-lipped mussels (a source of glycosaminoglycans, 60 mg/kg), blueberries dried (60 mg/kg)."
     },
     {
       "id": "iXPiH7LWEu",
@@ -9070,12 +9183,29 @@
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 13.0,
+        "fiber": 3.5,
+        "ash": 9.0,
+        "moisture": 10.0,
+        "calcium": 0.8,
+        "phosphorus": 0.7,
+        "omega3": 0.3,
+        "omega6": 1.5
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GI251102564"
+      "aboutpetId": "GI251102564",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sterilized-urinary-health",
+        "name": "Brit Care Cat Grain-Free Sterilized Urinary Health"
+      },
+      "kcal": 3590,
+      "ingredientsEn": "Fresh chicken meat (26%), dehydrated chicken (26%), yellow peas (18%), chickpeas (8%), dried apples (7%), poultry fat (preserved with tocopherols, 5%), salmon oil (2%), hydrolyzed chicken liver (2%), brewer´s yeast (2%), psyllium husk and seeds (1%), linseed (1%), dried nasturtium (0.5%), dried chamomile (0.5%), minerals, dried sea buckthorn (0.3%), dried cranberries (0.2%), fructo-oligosaccharides (0.015%), mannan-oligosaccharides (0.015%), Mojave yucca (0.008%), Lactobacillus acidophilus HA – 122 inactivated (15x109 cells/kg)."
     },
     {
       "id": "iXPiIC5gJ2",
