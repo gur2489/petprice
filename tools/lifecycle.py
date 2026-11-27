@@ -24,8 +24,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coupang_api import ApiError, Client, product_page_url  # noqa: E402
-from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
+from coupang_api import ApiError, Client, RateLimited, product_page_url  # noqa: E402
+from collect_prices import PRODUCTS, link_info, load_prices, load_state, record, save_prices, save_products, save_state, today_kst  # noqa: E402
 from coupang_add import CATALOG_MIN_SCORE, NOT_SINGLE, SKIP_CATEGORY, _base_name, catalog_score  # noqa: E402
 from fix_sizes import grams  # noqa: E402
 from fill_ingredients import unify  # noqa: E402
@@ -74,10 +74,20 @@ def main() -> int:
     today = today_kst()
     doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
     prices = load_prices()
+    # 오늘 모든 상품의 가격 확인이 끝나야 '쿠팡에서 안 보이는 상품'을 가릴 수 있다 (수집은 매시간 나눠서 한다)
+    state = load_state(today)
+    if not state.get("complete"):
+        print("오늘 가격 수집이 아직 끝나지 않아 판매 확인은 다음에 합니다.")
+        return 0
+    if state.get("lifecycleDone"):
+        print("오늘 판매 확인은 이미 끝났어요.")
+        return 0
+    checked = set(state.get("checked") or [])
     seen_today = sum(1 for p in doc["products"] if (prices["products"].get(p["id"]) or {}).get("seen") == today)
     if seen_today < len(doc["products"]) / 2:
-        print(f"::warning::오늘 확인한 상품이 {seen_today}/{len(doc['products'])}개뿐이라 가격 수집이 중간에 멈춘 것 같아요. 오늘은 숨기거나 지우지 않습니다.")
+        print(f"::warning::오늘 확인한 상품이 {seen_today}/{len(doc['products'])}개뿐이라 쿠팡 검색에 문제가 있는 것 같아요. 오늘은 숨기거나 지우지 않습니다.")
         return 0
+    out_of_budget = False
 
     blocked_file = PRODUCTS.parent / "coupang-blocked.json"
     blocked = set(json.loads(blocked_file.read_text(encoding="utf-8")).get("products", {})) if blocked_file.exists() else set()
@@ -99,6 +109,11 @@ def main() -> int:
             keep.append(p)
             continue
 
+        # 오늘 이미 처리했거나, 이번 시간 검색 몫을 다 썼으면 그대로 두고 다음 실행에서 한다
+        if p["id"] in checked or out_of_budget:
+            keep.append(p)
+            continue
+
         # 오늘 쿠팡에서 확인되지 않음: 같은 제품의 다른 쿠팡 상품을 찾는다
         c = p.get("coupang") or {}
         base = _base_name(p["name"])
@@ -109,8 +124,16 @@ def main() -> int:
             try:
                 for it in client.search(q[:50]):
                     found.setdefault(str(it.vendor_item_id), it)
+            except RateLimited as e:
+                print(f"  ({e})")
+                out_of_budget = True
+                break
             except ApiError as e:
                 print(f"  (검색 실패: {e})")
+        if out_of_budget:
+            keep.append(p)
+            continue
+        checked.add(p["id"])
         # 이전 100g당 가격 (다른 쿠팡 상품이 지나치게 비싸거나 싸면 다른 상품·재판매로 본다)
         old_g = c.get("grams") or grams(c.get("name")) or grams(p["name"])
         old_h = (prices["products"].get(p["id"]) or {}).get("h") or []
@@ -178,6 +201,11 @@ def main() -> int:
     doc["products"] = keep
     save_products(doc)
     save_prices(prices)
+    state["checked"] = sorted(checked)
+    state["lifecycleDone"] = not out_of_budget
+    save_state(state)
+    if out_of_budget:
+        print("::notice::검색 몫을 다 써서 나머지 판매 확인은 다음 실행에서 이어서 합니다.")
     return 0
 
 

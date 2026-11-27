@@ -169,6 +169,31 @@ def apply_image(p: dict, item: Item) -> bool:
     return False
 
 
+# ---------- 하루 수집 상태 (여러 번에 나눠 수집) ----------
+
+STATE = PRODUCTS.parent / "collect-state.json"
+
+
+def load_state(date: str) -> dict:
+    """오늘 확인을 마친 상품 id. 날짜가 바뀌면 새로 시작한다.
+    complete: 오늘 모든 상품을 확인함 → 판매 확인(lifecycle)·용량 채우기·새 상품 찾기를 해도 된다."""
+    try:
+        s = json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        s = {}
+    if s.get("date") != date:
+        s = {"date": date, "done": [], "complete": False, "after": []}
+    return s
+
+
+def save_state(s: dict) -> None:
+    STATE.write_text(json.dumps(s, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def collected_today() -> bool:
+    return load_state(today_kst()).get("complete", False)
+
+
 # ---------- 실행 ----------
 
 
@@ -203,8 +228,14 @@ def main() -> int:
                 cache[keyword] = []
         return cache[keyword]
 
+    # 검색 한도 때문에 하루 수집을 여러 번(매시간)에 나눠 한다. 오늘 이미 확인한 상품은 건너뛴다.
+    state = load_state(date)
+    done = set(state["done"])
+    todo = [p for p in doc["products"] if p["id"] not in done]
+    print(f"오늘 확인할 상품 {len(todo)}개 (이미 확인 {len(done)}개)")
+
     try:
-        for p in doc["products"]:
+        for p in todo:
             c = p.get("coupang")
             # coupangUrl 이 적혀 있으면 그 옵션이 정답이다
             if p.get("coupangUrl"):
@@ -238,6 +269,7 @@ def main() -> int:
                         p["coupang"]["check"] = "비슷한 상품이 여럿이라 확인 필요"
                         review[-1] += "  ⚠ 비슷한 후보가 더 있음"
 
+            done.add(p["id"])
             if not hit:
                 stats["miss"] += 1
                 print(f"✗ {p['id']} 쿠팡 검색에서 못 찾음: {p['name']} (검색어: {keyword})")
@@ -249,10 +281,14 @@ def main() -> int:
             stats["ok"] += 1
             print(f"✓ {p['id']} {hit.price:>9,}원 ({note}) {p['name']}")
     except RateLimited as e:
-        print(f"::warning::{e} 여기까지 수집한 값만 저장합니다.")
+        print(f"::notice::{e} 여기까지 수집한 값만 저장합니다.")
     except ApiError as e:
         print(f"::error::{e}")
         return 1
+
+    state["done"] = sorted(done)
+    state["complete"] = all(p["id"] in done for p in doc["products"])
+    print(f"오늘 수집 {'끝' if state['complete'] else '진행 중'}: {len(done)}/{len(doc['products'])}개")
 
     print(f"\n가격 기록 {stats['ok']}개, 새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개 (API 호출 {client.calls}회)")
     if review:
@@ -267,6 +303,7 @@ def main() -> int:
         save_prices(prices)
     if products_changed:
         save_products(doc)
+    save_state(state)
     return 0
 
 

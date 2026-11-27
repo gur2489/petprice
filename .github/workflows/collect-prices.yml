@@ -1,14 +1,16 @@
 name: collect-prices
 
-# 매일 아침 쿠팡 파트너스 API로 등록 상품의 가격을 기록하고(data/prices.json), 바뀌었으면 사이트를 다시 배포한다.
-# - 저장소 Secrets 에 COUPANG_ACCESS_KEY, COUPANG_SECRET_KEY 를 넣기 전에는 아무것도 하지 않고 끝난다.
-# - Actions 탭에서 "Run workflow"로 바로 돌려 볼 수도 있다.
+# 쿠팡 검색 API에는 '시간당 사용 횟수' 한도가 있고, 넘으면 하루 동안 막히며 3번 넘으면 파트너스 이용이 제한된다.
+# 그래서 하루 일을 매시간(04~15시, 한국 시간) 나눠서 한다. 한 시간에 검색은 최대 50회 (tools/coupang_api.py 가 실행 간에 함께 센다).
+#   1) 관리자 수정 반영
+#   2) 가격 수집: 오늘 아직 확인하지 않은 상품부터 (data/collect-state.json)
+#   3) 오늘 모든 상품을 확인했으면: 판매 확인(다시 연결·숨김·삭제) → 용량 채우기 → 새 상품 등록(어바웃펫 목록 → 쿠팡 기준 찾기) → 성분 채우기
+#   4) 오늘 수집이 끝났고 상품 데이터가 바뀌었으면 배포
+# 쿠팡 검색이 막혀 있으면(data/coupang-api-block.json) 검색하는 단계는 모두 건너뛴다.
 on:
-  # GitHub 예약 실행은 붐빌 때 몇 시간씩 늦게 시작한다. 이른 시각에 걸고, 늦게 한 번 더 걸어 둔다.
-  # 두 번째 실행은 오늘 이미 수집했으면 건너뛴다.
   schedule:
-    - cron: "0 19 * * *" # 매일 04:00 (한국 시간)
-    - cron: "0 2 * * *" # 매일 11:00 (한국 시간) 예비
+    - cron: "0 19-23 * * *" # 04~08시 (한국 시간)
+    - cron: "0 0-6 * * *" # 09~15시 (한국 시간)
   workflow_dispatch:
 
 permissions:
@@ -19,31 +21,16 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check:
-    runs-on: ubuntu-latest
-    outputs:
-      skip: ${{ steps.done.outputs.skip }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
-          fetch-depth: 50
-      - name: 오늘 이미 수집했는지 확인
-        id: done
-        run: |
-          today=$(TZ=Asia/Seoul date +%Y-%m-%d)
-          if [ "${{ github.event_name }}" = "schedule" ] && git log --format=%s | grep -qF "쿠팡 가격 기록 ($today)"; then
-            echo "오늘($today) 이미 수집해서 건너뜁니다"
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
-
   collect:
-    needs: check
-    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 45
     outputs:
-      changed: ${{ steps.commit.outputs.changed }}
+      deploy: ${{ steps.commit.outputs.deploy }}
+    env:
+      COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+      COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v5
         with:
@@ -53,63 +40,94 @@ jobs:
         with:
           python-version: "3.12"
 
-      # 관리자 페이지에서 저장한 상품 수정(숨김·되살림·제외·이름·용량·쿠팡 주소·메모)을 먼저 반영한다
+      # 어바웃펫 상품 목록·공식 홈페이지 성분 캐시 (매번 다시 받지 않게)
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: mnbap-cache-${{ github.run_id }}
+          restore-keys: mnbap-cache-
+
+      - name: 오늘 상태
+        id: state
+        run: |
+          python - <<'EOF'
+          import os, sys
+          sys.path.insert(0, "tools")
+          import coupang_api, collect_prices
+          until = coupang_api.blocked_until()
+          done = collect_prices.collected_today()
+          print(f"쿠팡 검색 {'막힘: ' + str(until) if until else '가능'} · 이번 시간 남은 검색 {coupang_api.searches_left()}회 · 오늘 수집 {'끝' if done else '진행 중'}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"blocked={'true' if until else 'false'}\n")
+          EOF
+
       - name: 관리자 수정 반영
-        env:
-          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
-          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-          MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
-          PYTHONIOENCODING: utf-8
         run: python tools/pull_admin.py
 
       - name: 쿠팡 가격 수집
-        env:
-          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
-          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-          PYTHONIOENCODING: utf-8
+        if: steps.state.outputs.blocked != 'true'
         run: python tools/collect_prices.py
 
-      # 관리자 확장 프로그램이 쿠팡 페이지에서 확인한 총 중량을 반영한다
+      # 관리자 확장 프로그램이 쿠팡 페이지에서 확인한 총 중량
       - name: 확인한 용량 반영
-        env:
-          PYTHONIOENCODING: utf-8
         run: python tools/pull_sizes.py
+
+      - name: 오늘 수집이 끝났는지
+        id: after
+        run: |
+          python - <<'EOF'
+          import os, sys
+          sys.path.insert(0, "tools")
+          import coupang_api, collect_prices
+          ok = collect_prices.collected_today() and not coupang_api.blocked_until()
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"go={'true' if ok else 'false'}\n")
+          EOF
 
       # 오늘 쿠팡에서 확인되지 않은 상품: 같은 제품의 다른 쿠팡 상품으로 다시 연결, 없으면 숨김, 30일 지나면 삭제
       - name: 판매 확인
-        env:
-          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
-          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-          PYTHONIOENCODING: utf-8
+        if: steps.after.outputs.go == 'true'
         run: python tools/lifecycle.py
 
-      # 용량을 모르는 상품을, 같은 제품이면서 상품명에 용량이 적힌 쿠팡 상품으로 바꿔 100g당 가격을 채운다
       - name: 용량 채우기
-        env:
-          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
-          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-          PYTHONIOENCODING: utf-8
+        if: steps.after.outputs.go == 'true'
+        run: python tools/fix_sizes.py || true
+
+      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기 (상품 수 상한 500개)
+      - name: 새 상품 등록
+        if: steps.after.outputs.go == 'true'
         run: |
-          if [ -f .cache/aboutpet_catalog.json ] || [ -f data/products.json ]; then python tools/fix_sizes.py || true; fi
+          python -c "import sys; sys.path.insert(0, 'tools'); import fill_ingredients as f; print(len(f.load_catalog()), '개 목록')"
+          python tools/coupang_add.py --catalog || true
+          python tools/coupang_discover.py || true
+
+      - name: 성분 채우기
+        if: steps.after.outputs.go == 'true'
+        run: |
+          python tools/fill_ingredients.py || true
+          python tools/fill_official.py || true
 
       - name: 기록 커밋
         id: commit
         run: |
           if [ -z "$(git status --porcelain -- data)" ]; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # 사이트에 보이는 데이터가 바뀌었고 오늘 수집이 끝났을 때만 배포 (검색 기록·수집 진행 파일만 바뀐 경우는 배포하지 않음)
+          visible=$(git status --porcelain -- data ':!data/coupang-api-usage.json' ':!data/collect-state.json')
+          done=$(python -c "import sys; sys.path.insert(0, 'tools'); import collect_prices as c; print('1' if c.collected_today() else '')")
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git commit -m "쿠팡 가격 기록 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git commit -m "쿠팡 가격 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H시'))"
           git pull --rebase origin main
           git push origin HEAD:main
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          if [ -n "$visible" ] && [ -n "$done" ]; then echo "deploy=true" >> "$GITHUB_OUTPUT"; else echo "deploy=false" >> "$GITHUB_OUTPUT"; fi
 
   # 봇이 올린 커밋은 다른 워크플로를 깨우지 않으므로 배포를 직접 부른다
   deploy:
     needs: collect
-    if: needs.collect.outputs.changed == 'true'
+    if: needs.collect.outputs.deploy == 'true'
     uses: ./.github/workflows/deploy.yml
     secrets: inherit

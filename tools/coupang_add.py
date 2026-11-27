@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coupang_api import Client, product_page_url  # noqa: E402
+from coupang_api import Client, RateLimited, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
 from fill_ingredients import unify  # noqa: E402
 
@@ -121,6 +121,7 @@ def short_query(base: str, brand: str) -> str | None:
 
 
 CATALOG_MIN_SCORE = 0.8
+MAX_PRODUCTS = int(__import__("os").environ.get("MNBAP_MAX_PRODUCTS") or 500)
 
 
 def guess_brand(name: str, known: list[str]) -> str | None:
@@ -179,6 +180,11 @@ def main() -> int:
         jobs = [(args.category, k, args.brand, None) for k in args.keywords]
     if args.limit:
         jobs = jobs[: args.limit]
+    # 상품 하나마다 매일 가격 확인에 검색 1회가 든다. 하루 검색 몫으로 확인할 수 있는 만큼만 둔다
+    room = MAX_PRODUCTS - len(doc["products"])
+    if args.catalog and len(jobs) > room:
+        jobs = jobs[: max(room, 0)]
+        print(f"상품 수 상한({MAX_PRODUCTS}개) 때문에 {len(jobs)}개만 찾습니다.")
     print(f"{len(jobs)}개를 검색합니다.")
 
     prices = load_prices()
@@ -266,6 +272,8 @@ def main() -> int:
                 picks.append((category, kw_used if src else kw, brand, src, it))
             if len(picks) >= 20:
                 flush()
+    except RateLimited as e:  # 이번 시간 검색 몫을 다 쓰면 여기까지만 등록하고 다음 실행에서 이어서
+        print(f"::notice::{e}")
     finally:
         flush()
     if args.dry_run:

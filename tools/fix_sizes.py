@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coupang_api import ApiError, Client, product_page_url  # noqa: E402
+from coupang_api import ApiError, Client, RateLimited, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
 from coupang_add import CATALOG, CATALOG_MIN_SCORE, NOT_SINGLE, SKIP_CATEGORY, _base_name, catalog_score  # noqa: E402
 from fill_ingredients import same_product  # noqa: E402
@@ -113,55 +113,64 @@ def main() -> int:
     print(f"용량을 모르는 상품 {len(todo)}개")
     catalog_list = list(catalog.values())
     picks = []
+    def pick_size(p) -> None:
+            src = catalog.get(p.get("aboutpetId"))
+            base = _base_name(src["name"]) if src else _base_name(p["name"])
+            brand = (src or {}).get("brand") or p.get("brand") or ""
+            species = "dog" if p["category"].startswith("dog") else "cat"
+            seen: dict[str, object] = {}
+
+            def look(queries) -> list:
+                for q in dict.fromkeys(q for q in queries if q):
+                    try:
+                        found = client.search(q[:50])  # 쿠팡 검색어는 50자까지
+                    except RateLimited:
+                        raise
+                    except ApiError as e:
+                        print(f"  (검색 실패, 건너뜀: {e})")
+                        continue
+                    for it in found:
+                        seen.setdefault(str(it.vendor_item_id), it)
+                out = []
+                for it in seen.values():
+                    if str(it.vendor_item_id) in taken or it.price <= 0 or SKIP_CATEGORY.search(it.category or "") or NOT_SINGLE.search(it.name):
+                        continue
+                    g = grams(it.name)
+                    if not g or g < 300:  # 300g 미만은 체험용·습식이라 사료 단위 가격 비교에 쓰지 않는다
+                        continue
+                    s = catalog_score(base, brand, species, it.name)
+                    if s >= CATALOG_MIN_SCORE:
+                        out.append((s, it.rank, it, g))
+                return out
+
+            # 1차: 상품명으로 검색
+            cands = look([p["coupang"].get("keyword"), base, _base_name(p["name"])])
+            # 2차: 판매 용량을 검색어에 붙여 '…, 4kg, 1개' 처럼 용량이 적힌 쿠팡 상품을 찾는다
+            if not cands:
+                sizes: list[str] = []
+                for c in catalog_list:
+                    if src and c["species"] == src["species"] and same_product(c["name"], src["name"]):
+                        sizes += pack_sizes(c["name"])
+                sizes = [z for z in dict.fromkeys(sizes) if grams(z) and grams(z) >= 300][:4] or COMMON[species]
+                short = base[: 50 - 7]
+                cands = look([f"{short} {z}" for z in sizes])
+            if not cands:
+                print(f"✗ {p['name'][:50]}")
+                p["coupang"]["sizeTriedAt"] = today_kst()
+                return
+            # 같은 제품이면 100g당 가격이 가장 낮은 쿠팡 상품을 고른다 (검색 순위가 높아도 비싸게 파는 곳이 있다)
+            cands.sort(key=lambda x: (-x[0], x[2].price / x[3]))
+            s, _, it, g = cands[0]
+            taken.add(str(it.vendor_item_id))
+            picks.append((p, it))
+            print(f"✓ {p['name'][:50]}\n    → {it.price:,}원 {it.name}  ({g:g}g, 일치도 {s:.0%})")
+
     for p in todo:
-        src = catalog.get(p.get("aboutpetId"))
-        base = _base_name(src["name"]) if src else _base_name(p["name"])
-        brand = (src or {}).get("brand") or p.get("brand") or ""
-        species = "dog" if p["category"].startswith("dog") else "cat"
-        seen: dict[str, object] = {}
-
-        def look(queries) -> list:
-            for q in dict.fromkeys(q for q in queries if q):
-                try:
-                    found = client.search(q[:50])  # 쿠팡 검색어는 50자까지
-                except ApiError as e:
-                    print(f"  (검색 실패, 건너뜀: {e})")
-                    continue
-                for it in found:
-                    seen.setdefault(str(it.vendor_item_id), it)
-            out = []
-            for it in seen.values():
-                if str(it.vendor_item_id) in taken or it.price <= 0 or SKIP_CATEGORY.search(it.category or "") or NOT_SINGLE.search(it.name):
-                    continue
-                g = grams(it.name)
-                if not g or g < 300:  # 300g 미만은 체험용·습식이라 사료 단위 가격 비교에 쓰지 않는다
-                    continue
-                s = catalog_score(base, brand, species, it.name)
-                if s >= CATALOG_MIN_SCORE:
-                    out.append((s, it.rank, it, g))
-            return out
-
-        # 1차: 상품명으로 검색
-        cands = look([p["coupang"].get("keyword"), base, _base_name(p["name"])])
-        # 2차: 판매 용량을 검색어에 붙여 '…, 4kg, 1개' 처럼 용량이 적힌 쿠팡 상품을 찾는다
-        if not cands:
-            sizes: list[str] = []
-            for c in catalog_list:
-                if src and c["species"] == src["species"] and same_product(c["name"], src["name"]):
-                    sizes += pack_sizes(c["name"])
-            sizes = [z for z in dict.fromkeys(sizes) if grams(z) and grams(z) >= 300][:4] or COMMON[species]
-            short = base[: 50 - 7]
-            cands = look([f"{short} {z}" for z in sizes])
-        if not cands:
-            print(f"✗ {p['name'][:50]}")
-            p["coupang"]["sizeTriedAt"] = today_kst()
-            continue
-        # 같은 제품이면 100g당 가격이 가장 낮은 쿠팡 상품을 고른다 (검색 순위가 높아도 비싸게 파는 곳이 있다)
-        cands.sort(key=lambda x: (-x[0], x[2].price / x[3]))
-        s, _, it, g = cands[0]
-        taken.add(str(it.vendor_item_id))
-        picks.append((p, it))
-        print(f"✓ {p['name'][:50]}\n    → {it.price:,}원 {it.name}  ({g:g}g, 일치도 {s:.0%})")
+        try:
+            pick_size(p)
+        except RateLimited as e:  # 이번 시간 검색 몫을 다 쓰면 여기까지 찾은 것만 반영하고 나머지는 다음 실행에서
+            print(f"::notice::{e}")
+            break
 
     if args.dry_run or not picks:
         print(f"\n바꿀 상품 {len(picks)}개 (API 호출 {client.calls}회)")
