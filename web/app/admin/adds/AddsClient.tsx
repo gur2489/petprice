@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
+import { ApplyNow } from "../ApplyNow";
 
 type CatalogItem = { aboutpetId: string; brand: string; name: string; category: string; url: string };
 type QueryItem = { query: string; url: string };
@@ -52,6 +53,7 @@ export function AddsClient() {
         <li>다음 정각 작업(또는 대시보드의 [지금 반영])에서 사이트에 들어가고, 성분표가 있으면 자동으로 채워져요.</li>
       </ol>
       <ExtStatus />
+      <ApplyNow />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
         확장 프로그램 2.3.0 이상이 필요해요. 습식·간식·묶음(+증정) 상품은 비교가 어려워서 건식 사료·영양제 단품을 골라 주세요.
       </p>

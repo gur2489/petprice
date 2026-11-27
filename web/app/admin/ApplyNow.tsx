@@ -12,16 +12,40 @@ const STATUS: Record<string, string> = {
   completed: "끝남",
 };
 
-/** [지금 반영]: 관리자 수정을 바로 상품 데이터에 반영하고 배포한다 (GitHub apply-admin 작업) */
-export function ApplyNow({ pending }: { pending: number }) {
+type Extra = { prices: number; adds: number };
+
+/** 아직 사이트에 반영되지 않은 '직접 확인한 가격'과 '추가한 상품' 수.
+ *  가격: 오늘 저장한 값 중 사이트의 마지막 확인 날짜보다 새것 (price-todo.json 은 배포 때 만들어진다)
+ *  상품: 추가 요청 번호가 마지막으로 반영한 번호(admin-report.json)보다 큰 것 */
+async function loadExtra(): Promise<Extra> {
+  const get = (u: string) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [manual, todo, adds, report] = await Promise.all([get("/api/manual-prices"), get("/price-todo.json"), get("/api/adds"), get("/admin-report.json")]);
+  const seen = new Map<string, string>(((todo?.items ?? []) as { vendorItemId: string; seen: string }[]).map((x) => [String(x.vendorItemId), x.seen]));
+  const prices = ((manual?.items ?? []) as { vendorItemId: string; readDate: string; soldOut: number }[]).filter(
+    (x) => !x.soldOut && seen.has(String(x.vendorItemId)) && x.readDate > (seen.get(String(x.vendorItemId)) || ""),
+  ).length;
+  const appliedAdds = report?.issues?.addsAppliedLastId ?? 0;
+  const addsN = ((adds?.items ?? []) as { id: number }[]).filter((x) => x.id > appliedAdds).length;
+  return { prices, adds: addsN };
+}
+
+/** [지금 반영]: 관리자 수정·직접 확인한 가격·추가한 상품을 바로 상품 데이터에 반영하고 배포한다 (GitHub apply-admin 작업)
+ *  pending: 상품 관리 화면이 아는 '반영 대기 수정' 수 (다른 화면에서는 생략) */
+export function ApplyNow({ pending = 0 }: { pending?: number }) {
   const [st, setSt] = useState<State | null>(null);
   const [msg, setMsg] = useState("");
   const [busy, setBusy] = useState(false);
+  const [extra, setExtra] = useState<Extra>({ prices: 0, adds: 0 });
 
   const load = useCallback(() => api<State>("/api/admin/apply").then(setSt).catch(() => null), []);
   useEffect(() => {
     load();
+    const refreshExtra = () => loadExtra().then(setExtra);
+    refreshExtra();
+    window.addEventListener("focus", refreshExtra);
+    return () => window.removeEventListener("focus", refreshExtra);
   }, [load]);
+  const total = pending + extra.prices + extra.adds;
   // 진행 중이면 15초마다 상태를 다시 본다
   const running = st?.run && st.run.status !== "completed";
   useEffect(() => {
@@ -53,11 +77,16 @@ export function ApplyNow({ pending }: { pending: number }) {
       <button
         type="button"
         onClick={start}
-        disabled={busy || !!running || pending === 0}
+        disabled={busy || !!running || total === 0}
         className="rounded-full bg-brand px-4 py-2 text-sm font-extrabold text-white disabled:opacity-40"
       >
         {running ? "반영하는 중…" : "지금 반영"}
       </button>
+      <p className="mt-1.5 text-xs text-muted">
+        {total === 0
+          ? "반영할 것이 없어요."
+          : `반영 대기: ${[pending && `수정 ${pending}건`, extra.prices && `직접 확인한 가격 ${extra.prices}개`, extra.adds && `추가한 상품 ${extra.adds}개`].filter(Boolean).join(" · ")}`}
+      </p>
       {r && (
         <p className="mt-1.5 text-xs text-muted">
           마지막 반영 작업: {new Date(r.createdAt).toLocaleString("ko-KR")} · {STATUS[r.status] ?? r.status}

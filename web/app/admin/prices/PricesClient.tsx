@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
+import { ApplyNow } from "../ApplyNow";
 import { AutoOpenButton } from "../AutoOpenButton";
 import { openedLast, useOpened } from "../useOpened";
 
@@ -52,6 +53,7 @@ export function PricesClient() {
         저장하고 탭이 닫혀요. 여러 개를 연달아 눌러도 돼요. 저장한 가격은 다음 정각 작업에서 가격 기록에 들어가요.
       </p>
       <ExtStatus />
+      <ApplyNow />
       <p className="mt-2 rounded-2xl bg-surface-2 p-3 text-[13px] leading-relaxed text-muted">
         확장 프로그램 2.3.0 이상이 필요해요. 쿠팡 차단을 막으려고 8~15초에 하나씩, 동시에 2개까지, 하루 150개까지만 열려요. 읽은 가격이 지난 기록의 절반보다 낮거나 두 배보다 높으면 다른 옵션일 수 있어 저장하지 않아요.
       </p>

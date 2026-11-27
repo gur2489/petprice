@@ -4,10 +4,10 @@ import { getPriceHistory, lastCollected } from "@/lib/prices";
 import fs from "node:fs";
 import path from "node:path";
 
-/** 매일 작업이 관리자 수정 요청을 몇 번까지 반영했는지 (data/admin-applied.json) */
-function appliedLastId(): number {
+/** 작업이 관리자 요청을 몇 번까지 반영했는지 (data/admin-applied.json: 수정, data/adds-applied.json: 상품 추가) */
+function appliedLastId(file = "admin-applied.json"): number {
   try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "..", "data", "admin-applied.json"), "utf-8")).lastId ?? 0;
+    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "..", "data", file), "utf-8")).lastId ?? 0;
   } catch {
     return 0;
   }
@@ -80,6 +80,7 @@ export function GET() {
     notComparable: active.filter((p) => p.ing && !canCompare(p)).length,
     total: active.length,
     appliedLastId: appliedLastId(),
+    addsAppliedLastId: appliedLastId("adds-applied.json"),
   };
   return Response.json({ issues, products: [...active, ...hidden].map(slim) });
 }
