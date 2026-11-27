@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
+import { openedLast, useOpened } from "../useOpened";
 
 type Todo = { id: string; name: string; brand: string | null; seen: string; price: number; vendorItemId: string; url: string };
 type Saved = { vendorItemId: string; readDate: string; price: number | null; soldOut: number };
@@ -44,6 +45,9 @@ export function PricesClient() {
   // 오늘 이미 자동으로 확인한 상품은 뺀다 (목록은 하루 두 번 배포 때 새로 만들어진다)
   const left = todo?.filter((t) => t.seen !== today && !saved[t.vendorItemId]) ?? [];
   const doneToday = todo?.filter((t) => saved[t.vendorItemId]) ?? [];
+  // [쿠팡에서 열기]를 누른 상품은 목록 맨 뒤로 (저장되면 다음 새로 고침 때 목록에서 빠진다)
+  const opened = useOpened();
+  const { rows, rest } = openedLast(left, opened, show);
 
   return (
     <div className="px-5 py-6">
@@ -66,8 +70,8 @@ export function PricesClient() {
             <span className="ml-2 text-[13px] font-semibold text-muted">오늘 직접 확인 {doneToday.length}개</span>
           </h2>
           <ul className="mt-2 divide-y divide-line">
-            {left.slice(0, show).map((t) => (
-              <li key={t.id} className="flex items-center gap-3 py-3">
+            {rows.map((t) => (
+              <li key={t.id} className={`flex items-center gap-3 py-3 ${opened.includes(t.id) ? "opacity-50" : ""}`}>
                 <div className="min-w-0 flex-1">
                   <p className="text-[12px] font-bold text-muted">
                     {t.brand} · 마지막 확인 {t.seen || "없음"}
@@ -75,15 +79,15 @@ export function PricesClient() {
                   </p>
                   <p className="truncate text-[14px]">{t.name}</p>
                 </div>
-                <a href={t.url} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-full bg-[#e52528] px-3.5 py-2 text-[13px] font-extrabold text-white">
+                <a href={t.url} data-open-id={t.id} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-full bg-[#e52528] px-3.5 py-2 text-[13px] font-extrabold text-white">
                   쿠팡에서 열기
                 </a>
               </li>
             ))}
           </ul>
-          {left.length > show && (
+          {rest > 0 && (
             <button type="button" onClick={() => setShow(show + 30)} className="mt-2 w-full rounded-xl border border-line py-2.5 text-sm font-bold">
-              30개 더 보기 ({left.length - show}개 남음)
+              30개 더 보기 ({rest}개 남음)
             </button>
           )}
         </>

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ExtStatus } from "../ExtStatus";
+import { openedLast, useOpened } from "../useOpened";
 
 type Todo = { id: string; name: string; brand: string | null; price: number; vendorItemId: string; url: string };
 type Saved = { vendorItemId: string; grams: number; unitPrice: number; readAt: string };
@@ -44,6 +45,9 @@ export function SizesClient() {
   };
 
   const left = todo?.filter((t) => !saved[t.vendorItemId]) ?? [];
+  // [쿠팡에서 열기]를 누른 상품은 목록 맨 뒤로 (저장되면 '저장됨'으로 옮겨진다)
+  const opened = useOpened();
+  const { rows } = openedLast(left, opened);
   const done = todo?.filter((t) => saved[t.vendorItemId]) ?? [];
 
   return (
@@ -76,13 +80,13 @@ export function SizesClient() {
             확인할 상품 <span className="text-brand">{left.length}</span>개
           </h2>
           <ul className="mt-2 divide-y divide-line">
-            {left.map((t) => (
-              <li key={t.id} className="flex items-center gap-3 py-3">
+            {rows.map((t) => (
+              <li key={t.id} className={`flex items-center gap-3 py-3 ${opened.includes(t.id) ? "opacity-50" : ""}`}>
                 <div className="min-w-0 flex-1">
                   <p className="text-[12px] font-bold text-muted">{t.brand}</p>
                   <p className="truncate text-[14px]">{t.name}</p>
                 </div>
-                <a href={t.url} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-full bg-[#e52528] px-3.5 py-2 text-[13px] font-extrabold text-white">
+                <a href={t.url} data-open-id={t.id} target="_blank" rel="noopener noreferrer" className="shrink-0 rounded-full bg-[#e52528] px-3.5 py-2 text-[13px] font-extrabold text-white">
                   쿠팡에서 열기
                 </a>
               </li>
