@@ -1,0 +1,119 @@
+"""가격 수집 작업이 끝나면 결과를 메일로 보낸다 (쿠팡 API를 부르지 않음, 저장소 파일만 읽음).
+
+필요한 GitHub secrets (없으면 보내지 않고 화면에만 출력):
+  REPORT_GMAIL_USER      보내는 Gmail 주소
+  REPORT_GMAIL_PASSWORD  그 계정의 앱 비밀번호 (Google 계정 → 보안 → 2단계 인증 → 앱 비밀번호)
+  REPORT_TO              받는 주소
+작업 결과는 환경 변수 COLLECT_RESULT, DEPLOY_RESULT, RUN_URL 로 받는다.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import smtplib
+import subprocess
+import sys
+from email.mime.text import MIMEText
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import collect_prices  # noqa: E402
+import coupang_api  # noqa: E402
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+RESULT_KO = {"success": "성공", "failure": "실패", "cancelled": "취소됨", "skipped": "건너뜀 (바뀐 데이터 없음)", "": "알 수 없음"}
+
+
+def load(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def old_products() -> list[dict]:
+    """24시간 전 커밋의 상품 목록 (비교용)."""
+    try:
+        rev = subprocess.run(["git", "rev-list", "-1", "--before=24 hours ago", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        if not rev:
+            return []
+        raw = subprocess.run(["git", "show", f"{rev}:data/products.json"], capture_output=True, check=True).stdout
+        return json.loads(raw.decode("utf-8")).get("products", [])
+    except (subprocess.CalledProcessError, ValueError):
+        return []
+
+
+def build() -> tuple[str, str]:
+    today = collect_prices.today_kst()
+    collect = os.environ.get("COLLECT_RESULT", "")
+    deploy = os.environ.get("DEPLOY_RESULT", "")
+    products = load(DATA / "products.json").get("products", [])
+    prices = load(DATA / "prices.json").get("products", {})
+    state = collect_prices.load_state(today)
+    until = coupang_api.blocked_until()
+    block = load(DATA / "coupang-api-block.json")
+
+    active = [p for p in products if not p.get("inactive")]
+    seen_today = [pid for pid, x in prices.items() if x.get("seen") == today]
+    api_today = [pid for pid in seen_today if prices[pid].get("via") == "api"]
+    changed = [pid for pid in seen_today if prices[pid].get("h") and prices[pid]["h"][-1][0] == today and len(prices[pid]["h"]) > 1]
+
+    old = {p["id"]: p for p in old_products()}
+    now = {p["id"]: p for p in products}
+    added = [p for pid, p in now.items() if old and pid not in old]
+    removed = [p for pid, p in old.items() if pid not in now]
+    newly_hidden = [p for pid, p in now.items() if p.get("inactive") and old.get(pid) and not old[pid].get("inactive")]
+    revived = [p for pid, p in now.items() if not p.get("inactive") and old.get(pid, {}).get("inactive")]
+
+    ok = collect == "success" and not until
+    lines = [
+        f"멍냥밥 수집 결과 ({today})",
+        "",
+        f"■ 작업: 수집 {RESULT_KO.get(collect, collect)} · 배포 {RESULT_KO.get(deploy, deploy)}",
+    ]
+    if until:
+        lines.append(f"■ 쿠팡 API: 막힘 ({until:%m-%d %H:%M}까지) — 그때까지 쿠팡 API를 부르지 않습니다")
+        strikes = re.search(r"현재\s*(\d+)회\s*초과", block.get("message", ""))
+        if strikes:
+            lines.append(f"   쿠팡 경고 누적: {strikes.group(1)}회 / 3회")
+    else:
+        lines.append("■ 쿠팡 API: 정상 (차단 기록 없음)")
+    lines += [
+        f"■ 오늘 가격 확인: {len(state.get('done', []))} / {len(active)}개 {'(전체 완료)' if state.get('complete') else '(아직 진행 중)'}",
+        f"   API로 확인 {len(api_today)}개 · 가격이 바뀐 상품 {len(changed)}개",
+        f"■ 상품 수: 전체 {len(products)}개 (보이는 상품 {len(active)}개, 숨김 {len(products) - len(active)}개)",
+    ]
+    if old:
+        lines.append(f"■ 지난 24시간: 새로 등록 {len(added)}개 · 숨김 {len(newly_hidden)}개 · 다시 보임 {len(revived)}개 · 삭제 {len(removed)}개")
+        for title, group in (("새로 등록", added), ("숨김", newly_hidden)):
+            if group:
+                lines.append(f"   [{title}] " + ", ".join(p["name"] for p in group[:15]) + (f" 외 {len(group) - 15}개" if len(group) > 15 else ""))
+    lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]
+
+    head = "정상" if ok and state.get("complete") else ("쿠팡 API 막힘" if until else ("진행 중" if collect == "success" else "확인 필요"))
+    subject = f"[멍냥밥] {today} 수집 {head} · 가격 {len(state.get('done', []))}/{len(active)}"
+    return subject, "\n".join(lines)
+
+
+def main() -> int:
+    subject, body = build()
+    print(subject)
+    print(body)
+    user, password, to = (os.environ.get(k, "").strip() for k in ("REPORT_GMAIL_USER", "REPORT_GMAIL_PASSWORD", "REPORT_TO"))
+    if not (user and password and to):
+        print("\n메일 설정(secrets)이 없어 보내지 않았습니다.")
+        return 0
+    msg = MIMEText(body, "plain", "utf-8")
+    msg["Subject"] = subject
+    msg["From"] = user
+    msg["To"] = to
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
+        s.login(user, password.replace(" ", ""))
+        s.send_message(msg)
+    print("\n메일을 보냈습니다.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

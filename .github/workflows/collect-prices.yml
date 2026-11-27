@@ -3,7 +3,7 @@ name: collect-prices
 # 매일 쿠팡 파트너스 API로 등록 상품의 가격을 확인하고, 판매 확인·용량 채우기·새 상품 등록·성분 채우기를 한 뒤 배포한다.
 #
 # 쿠팡 공식 한도 (2026-11-28 답변): 검색 API 1분당 50회, 모든 API 1분당 100회. 넘으면 24시간 막히고 경고 3회면 이용 제한.
-# tools/coupang_api.py 가 검색 1분 40회·전체 1분 80회를 넘지 않게 기다리며 부른다 (실행이 겹쳐도 함께 셈).
+# tools/coupang_api.py 가 검색 1분 30회·전체 1분 60회(공식 한도의 60%)를 넘지 않게 기다리며 부른다 (실행이 겹쳐도 함께 셈).
 # 상품 정보는 하루 단위로 바뀌어 하루 한 번이면 충분하다. GitHub 예약 실행은 몇 시간 늦게 시작하기도 해서 예비 실행을 하나 더 둔다.
 #   1) 관리자 수정·추가 상품·직접 확인한 가격 반영
 #   2) 가격 수집: 오늘 아직 확인하지 않은 상품 (data/collect-state.json, 중간에 멈춰도 이어서)
@@ -105,7 +105,7 @@ jobs:
         if: steps.after.outputs.go == 'true'
         run: python tools/fix_sizes.py || true
 
-      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기 (상품 수 상한 500개)
+      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기 (상품 수 상한 1,000개)
       - name: 새 상품 등록
         if: steps.after.outputs.go == 'true'
         run: |
@@ -154,3 +154,28 @@ jobs:
     if: needs.collect.outputs.deploy == 'true'
     uses: ./.github/workflows/deploy.yml
     secrets: inherit
+
+  # 결과 메일 (쿠팡 API를 부르지 않음). secrets REPORT_GMAIL_USER·REPORT_GMAIL_PASSWORD·REPORT_TO 가 없으면 보내지 않는다
+  report:
+    needs: [collect, deploy]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 결과 메일 보내기
+        env:
+          PYTHONIOENCODING: utf-8
+          COLLECT_RESULT: ${{ needs.collect.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPORT_GMAIL_USER: ${{ secrets.REPORT_GMAIL_USER }}
+          REPORT_GMAIL_PASSWORD: ${{ secrets.REPORT_GMAIL_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+        run: python tools/report_mail.py
