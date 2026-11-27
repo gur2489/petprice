@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { CategoryKey } from "@/lib/data";
+import { getCategoryProducts, type CategoryKey } from "@/lib/data";
 
 type Tile = { key: string; label: string; href: string | null; icon: React.ReactNode };
 
@@ -28,13 +28,16 @@ const ball = (
   </svg>
 );
 
-/** 강아지·고양이 화면 위쪽: 사료·간식·영양제·용품 타일 (시안 A). 간식·용품은 상품이 들어오면 주소를 연결한다 */
+/** 상품이 하나라도 있는 분류만 주소를 연결한다 (간식·용품은 상품이 들어오면 자동으로 열린다) */
+const link = (key: string) => (getCategoryProducts(key as CategoryKey).length ? `/c/${key}/` : null);
+
+/** 강아지·고양이 화면 위쪽: 사료·간식·영양제·용품 타일 (시안 A) */
 function tiles(species: "dog" | "cat"): Tile[] {
   return [
     { key: `${species}-food`, label: "사료", href: `/c/${species}-food/`, icon: bowl },
-    { key: `${species}-treat`, label: "간식", href: null, icon: bone },
+    { key: `${species}-treat`, label: "간식", href: link(`${species}-treat`), icon: bone },
     { key: `${species}-supplement`, label: "영양제", href: `/c/${species}-supplement/`, icon: pill },
-    { key: `${species}-goods`, label: "용품", href: null, icon: ball },
+    { key: `${species}-goods`, label: "용품", href: link(`${species}-goods`), icon: ball },
   ];
 }
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CATEGORIES, PAGE_SIZE, SORT_KEYS, sortLabel, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
+import { CATEGORIES, PAGE_SIZE, categoryKind, sortKeysFor, sortLabel, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
 import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductRow } from "./ProductRow";
@@ -31,6 +31,15 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
   const pages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
   const items = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const coupang = coupangCategoryLink(category);
+  const kind = categoryKind(category);
+  const note =
+    sort === "unit-price" && kind === "supplement"
+      ? "용량이 달라도 비교할 수 있게 1g당 가격이 낮은 순이에요."
+      : sort === "popular" && kind === "goods"
+        ? "쿠팡에서 많이 찾는 상품을 모았어요."
+        : sort === "popular" && kind === "treat"
+          ? "성분표를 확인한 간식부터 보여 드려요."
+          : SORT_NOTE[sort];
   const collected = hasAnyPrice() ? lastCollected() : null;
   const from = Math.max(1, Math.min(page - 2, pages - 4));
   const nums = Array.from({ length: Math.min(5, pages) }, (_, i) => from + i);
@@ -41,7 +50,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
 
       <div className="sticky top-[97px] z-10 bg-bg">
         <DragRail className="flex gap-2 overflow-x-auto px-5 py-2.5">
-        {SORT_KEYS.map((s) => (
+        {sortKeysFor(category).map((s) => (
           <Link
             key={s}
             href={categoryHref(category, s)}
@@ -55,11 +64,18 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
 
       <div className="space-y-2 px-5 py-3">
         <p className="text-xs text-muted">
-          <b className="text-ink">{sortLabel(sort, category)}</b> · {sort === "unit-price" && category.endsWith("supplement") ? "용량이 달라도 비교할 수 있게 1g당 가격이 낮은 순이에요." : SORT_NOTE[sort]}
+          <b className="text-ink">{sortLabel(sort, category)}</b> · {note}
           {collected && ` 가격은 ${koDate(collected)} 쿠팡 기준이며 지금과 다를 수 있어요.`}
         </p>
 
-        {items.length ? (
+        {items.length && kind === "goods" ? (
+          // 용품은 알레르기·연령 필터가 맞지 않아 목록만 보여 준다
+          <div className="divide-y divide-line">
+            {items.map((p) => (
+              <ProductRow key={p.id} p={p} />
+            ))}
+          </div>
+        ) : items.length ? (
           <AllergyFilterList
             young={category.startsWith("dog") ? "퍼피" : "키튼"}
             items={items.map((p) => ({
@@ -73,10 +89,10 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
           <div className="rounded-2xl bg-surface p-6 text-center text-sm text-muted">
             {sortedCategoryProducts(category, "popular").length
               ? "아직 이 조건에 맞는 상품이 없어요."
-              : `${CATEGORIES[category].name}는 준비 중이에요. 곧 상품을 추가할게요.`}
+              : `${CATEGORIES[category].name}은 준비 중이에요. 매일 조금씩 상품을 추가하고 있어요.`}
             <div className="mt-4">
-              <Link href="/c/dog-food/" className="rounded-full bg-brand px-4 py-2 font-bold text-white">
-                강아지 사료 보러 가기
+              <Link href={`/c/${category.startsWith("dog") ? "dog" : "cat"}-food/`} className="rounded-full bg-brand px-4 py-2 font-bold text-white">
+                {CATEGORIES[category].species} 사료 보러 가기
               </Link>
             </div>
           </div>

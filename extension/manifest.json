@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "멍냥밥 관리자 도구",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "description": "멍냥밥 관리자용: 관리자 목록에서 연 쿠팡 상품 페이지의 용량·가격을 읽어 저장하고, 보고 있는 쿠팡 상품을 멍냥밥에 추가합니다.",
   "permissions": [
     "storage",

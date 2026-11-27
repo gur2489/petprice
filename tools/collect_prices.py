@@ -178,7 +178,7 @@ GROUP_MIN = 3  # 아직 확인하지 않은 우리 상품이 이만큼 이상 �
 
 def group_query(p: dict) -> str:
     species = "강아지" if p["category"].startswith("dog") else "고양이"
-    kind = "영양제" if p["category"].endswith("supplement") else "사료"
+    kind = {"supplement": "영양제", "treat": "간식", "goods": "용품"}.get(p["category"].rsplit("-", 1)[-1], "사료")
     return f"{p['brand']} {species} {kind}"
 
 

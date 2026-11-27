@@ -18,8 +18,20 @@ export const CATEGORIES = {
   "dog-supplement": { name: "강아지 영양제", species: "강아지", kind: "영양제" },
   "cat-food": { name: "고양이 사료", species: "고양이", kind: "사료" },
   "cat-supplement": { name: "고양이 영양제", species: "고양이", kind: "영양제" },
+  "dog-treat": { name: "강아지 간식", species: "강아지", kind: "간식" },
+  "cat-treat": { name: "고양이 간식", species: "고양이", kind: "간식" },
+  "dog-goods": { name: "강아지 용품", species: "강아지", kind: "용품" },
+  "cat-goods": { name: "고양이 용품", species: "고양이", kind: "용품" },
 } as const;
 export type CategoryKey = keyof typeof CATEGORIES;
+
+/** 분류의 종류: 사료·영양제·간식은 성분을, 용품은 가격만 비교한다 */
+export type CategoryKind = "food" | "supplement" | "treat" | "goods";
+export function categoryKind(category: string): CategoryKind {
+  return category.endsWith("supplement") ? "supplement" : category.endsWith("treat") ? "treat" : category.endsWith("goods") ? "goods" : "food";
+}
+/** 용품: 성분표가 없고 가격만 비교한다 */
+export const isGoods = (category: string) => categoryKind(category) === "goods";
 
 type RawProduct = {
   /** 쿠팡에서 찾지 못해 숨긴 상품 (tools/lifecycle.py 가 매일 관리) */
@@ -284,7 +296,8 @@ function loadAll(): Product[] {
         ingredientsOrdered: !r.ingredientSource || r.ingredientSource.ordered === true,
         ingredientNote: sourceNote(r),
         // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
-        price: getPriceSummary(r.id, [r.coupang?.name, r.name], r.coupang?.grams, r.category.endsWith("supplement")),
+        // 용량 단위 가격: 사료·간식은 100g당, 영양제는 1g당, 용품은 단위가 제각각(매·개·L)이라 계산하지 않는다
+        price: getPriceSummary(r.id, isGoods(r.category) ? [] : [r.coupang?.name, r.name], isGoods(r.category) ? null : r.coupang?.grams, r.category.endsWith("supplement")),
         admin: {
           linkedBy: r.coupang?.linkedBy ?? null,
           linkedAt: r.coupang?.linkedAt ?? null,
@@ -337,6 +350,14 @@ const PRICE_SORTS: SortKey[] = ["low-price", "unit-price"];
 
 /** 보여 줄 정렬. 가격 정렬은 가격 기록이 생긴 뒤에만 나타난다. */
 export const SORT_KEYS: SortKey[] = (Object.keys(SORT_LABEL) as SortKey[]).filter((k) => hasAnyPrice() || !PRICE_SORTS.includes(k));
+
+/** 분류마다 쓸 수 있는 정렬: 용품은 성분이 없어 가격순만, 간식은 탄수화물·그레인프리 정렬을 빼고 */
+export function sortKeysFor(category: CategoryKey): SortKey[] {
+  const kind = categoryKind(category);
+  if (kind === "goods") return SORT_KEYS.filter((k) => k === "popular" || k === "low-price");
+  if (kind === "treat") return SORT_KEYS.filter((k) => k !== "low-carb" && k !== "grain-free");
+  return SORT_KEYS;
+}
 
 /** 정렬·필터된 분류 상품. 성분 기준 정렬은 성분표가 있는 상품만 (수분 제외 함량으로 비교). */
 export function sortedCategoryProducts(category: CategoryKey, sort: SortKey): Product[] {

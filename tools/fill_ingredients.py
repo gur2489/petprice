@@ -254,8 +254,10 @@ def main() -> int:
         sys.stderr.reconfigure(encoding="utf-8")
 
     doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
-    todo = [p for p in doc["products"] if not p.get("nutrition") and not p.get("ingredients")]
-    need_image = [p for p in doc["products"] if not p.get("image")]
+    # 어바웃펫 목록은 사료·영양제라 간식·용품에는 쓰지 않는다 (엉뚱한 성분표가 붙지 않게)
+    foodlike = [p for p in doc["products"] if p["category"].rsplit("-", 1)[-1] in ("food", "supplement")]
+    todo = [p for p in foodlike if not p.get("nutrition") and not p.get("ingredients")]
+    need_image = [p for p in foodlike if not p.get("image")]
     if not todo and not need_image:
         print("성분표와 이미지가 비어 있는 상품이 없습니다.")
         return 0

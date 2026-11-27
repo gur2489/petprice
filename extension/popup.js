@@ -7,13 +7,16 @@ const $ = (id) => document.getElementById(id);
 const DOG = /강아지|반려견|애견|도그|\bdog\b|퍼피/i;
 const CAT = /고양이|반려묘|캣|\bcat\b|키튼/i;
 const SUPP = /영양제|유산균|오메가|츄어블|캡슐|파우더|타블렛|태블릿|라이신|루테인|프로바이오틱스/;
+// tools/coupang_discover.py 의 GOODS·TREAT 와 같은 기준
+const GOODS = /배변|패드|모래(?!집|주머니)|화장실|장난감|노즈워크|방석|쿠션|하우스|숨숨집|캣타워|스크래쳐|급식기|급수기|식기|밥그릇|물그릇|정수기|샴푸|린스|브러쉬|빗|발톱|미용|치약|칫솔|물티슈|탈취|세정제|목줄|하네스|리드줄|가슴줄|이동장|캐리어|유모차|울타리|안전문|매트|켄넬|의류|넥카라|보관통|스쿱/;
+const TREAT = /간식|츄르|져키|저키|육포|트릿|개껌|덴탈껌|껌|비스킷|쿠키|동결건조|사사미|스낵|큐브/;
 
 /** 상품명으로 분류 짐작 (강아지·고양이가 둘 다 있거나 없으면 비워 두고 관리자가 고른다) */
 function guessCategory(title) {
   const dog = DOG.test(title);
   const cat = CAT.test(title);
   if (dog === cat) return "";
-  const kind = /사료/.test(title) ? "food" : SUPP.test(title) ? "supplement" : "food";
+  const kind = GOODS.test(title) ? "goods" : SUPP.test(title) ? "supplement" : TREAT.test(title) ? "treat" : "food";
   return `${dog ? "dog" : "cat"}-${kind}`;
 }
 

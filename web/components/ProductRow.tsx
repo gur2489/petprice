@@ -1,10 +1,10 @@
 import Link from "next/link";
-import type { Product } from "@/lib/data";
+import { isGoods, type Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
 import { CompareToggle, SaveToggle } from "./CompareButton";
 import { PriceTag } from "./PriceTag";
 import { Tags } from "./ProductTags";
-import { kcalBasis } from "@/lib/compare-basis";
+import { canCompare, kcalBasis } from "@/lib/compare-basis";
 
 const r = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v)}%`);
 
@@ -41,6 +41,8 @@ export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; 
           </div>
         </Link>
       </div>
+      {/* 용품은 성분표가 없어 성분 칸을 두지 않는다 */}
+      {!isGoods(p.category) && (
       <div className="mt-3 flex items-stretch gap-1.5">
         {dm?.protein !== undefined ? (
           <dl className="grid flex-1 grid-cols-3 rounded-xl bg-surface-2 py-2 tabular">
@@ -78,8 +80,9 @@ export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; 
             {p.ing?.asFed.protein !== undefined ? "수분·열량 표기가 없어 비교할 수 없어요" : "성분표를 정리하고 있어요"}
           </p>
         )}
-        {(dm?.protein !== undefined || k1) && <CompareToggle id={p.id} size="row" />}
+        {canCompare(p) && <CompareToggle id={p.id} size="row" />}
       </div>
+      )}
       <SaveToggle id={p.id} className="absolute -right-1.5 top-2.5" />
     </div>
   );

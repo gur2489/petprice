@@ -28,7 +28,13 @@ from coupang_api import Client, RateLimited, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
 from fill_ingredients import unify  # noqa: E402
 
-CATEGORIES = ("dog-food", "dog-supplement", "cat-food", "cat-supplement")
+CATEGORIES = ("dog-food", "dog-supplement", "cat-food", "cat-supplement", "dog-treat", "cat-treat", "dog-goods", "cat-goods")
+# 성분표가 있는 분류 (성분 채우기·용량 찾기·같은 제품 다시 연결은 이 분류만 한다)
+FOODLIKE = ("food", "supplement")
+
+
+def is_foodlike(category: str) -> bool:
+    return category.rsplit("-", 1)[-1] in FOODLIKE
 # 사료·영양제가 아닌 상품(장난감, 배변패드 등)은 쿠팡 분류 이름으로 거른다
 SKIP_CATEGORY = re.compile(r"장난감|패드|모래|하우스|의류|목줄|리드줄|위생|미용|급식기|이동장")
 

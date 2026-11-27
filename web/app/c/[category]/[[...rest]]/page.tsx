@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CATEGORIES, SORT_KEYS, sortLabel, type CategoryKey, type SortKey } from "@/lib/data";
+import { CATEGORIES, getCategoryProducts, isGoods, sortKeysFor, sortLabel, type CategoryKey, type SortKey } from "@/lib/data";
 import { CategoryList, pageCount } from "@/components/CategoryList";
 
 // 주소 형태 (하나의 경로로 처리해서, 상품이 적어 2페이지가 없어도 빌드가 실패하지 않게 한다)
@@ -11,7 +11,7 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return (Object.keys(CATEGORIES) as CategoryKey[]).flatMap((category) =>
-    SORT_KEYS.flatMap((sort) => {
+    sortKeysFor(category).flatMap((sort) => {
       const prefix = sort === "popular" ? [] : ["s", sort];
       return Array.from({ length: pageCount(category, sort) }, (_, i) => ({
         category,
@@ -32,11 +32,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category, rest } = await params;
   const { sort, page } = parse(rest);
   const c = CATEGORIES[category as CategoryKey];
-  const base = sort === "popular" ? `${c.name} 성분 비교` : `${c.name} ${sortLabel(sort, category as CategoryKey)}`;
+  const goods = isGoods(category);
+  const base = sort === "popular" ? `${c.name} ${goods ? "가격" : "성분"} 비교` : `${c.name} ${sortLabel(sort, category as CategoryKey)}`;
+  // 아직 상품이 없는 분류(간식·용품 준비 중)는 검색에 올리지 않는다
+  const empty = getCategoryProducts(category as CategoryKey).length === 0;
   return {
     title: page > 1 ? `${base} ${page}페이지` : base,
-    description: `${c.name}의 단백질·지방·탄수화물 함량과 주원료를 비교하세요.`,
-    robots: page > 1 || sort !== "popular" ? { index: false } : undefined,
+    description: goods ? `${c.name}의 쿠팡 가격을 비교하세요.` : `${c.name}의 단백질·지방·탄수화물 함량과 주원료를 비교하세요.`,
+    robots: empty || page > 1 || sort !== "popular" ? { index: false } : undefined,
     // 정렬만 다른 페이지는 기본(추천순) 페이지를 대표 주소로 둔다
     alternates: { canonical: sort === "popular" && page > 1 ? `/c/${category}/${page}/` : `/c/${category}/` },
   };

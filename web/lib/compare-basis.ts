@@ -18,5 +18,6 @@ export function kcalBasis(p: Product): { protein: number; fat: number } | null {
   return { protein: per1000kcal(a.protein, e.kcal)!, fat: per1000kcal(a.fat, e.kcal)! };
 }
 
-/** 비교함에 담을 수 있는 사료 (수분 제외 값 또는 1,000kcal당 값이 있음) */
-export const canCompare = (p: Product) => p.ing?.dryMatter.protein !== undefined || kcalBasis(p) !== null;
+/** 비교함에 담을 수 있는 사료·영양제 (수분 제외 값 또는 1,000kcal당 값이 있음). 간식·용품은 사료와 섞어 비교하지 않는다 */
+export const canCompare = (p: Product) =>
+  !/-(treat|goods)$/.test(p.category) && (p.ing?.dryMatter.protein !== undefined || kcalBasis(p) !== null);

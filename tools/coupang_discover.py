@@ -1,4 +1,4 @@
-"""쿠팡에 있는 사료·영양제를 쿠팡 기준으로 찾아 data/products.json 에 등록한다.
+"""쿠팡에 있는 사료·영양제·간식·용품을 쿠팡 기준으로 찾아 data/products.json 에 등록한다.
 
   python tools/coupang_discover.py --dry-run          저장하지 않고 등록 후보만 보기
   python tools/coupang_discover.py                     등록
@@ -7,7 +7,8 @@
 - 검색어: 브랜드별 "○○ 강아지 사료" / "○○ 고양이 사료" (어바웃펫 목록·이미 등록된 상품·쿠팡 전용 브랜드의 브랜드 이름),
   분류 검색어(강아지 건식사료, 고양이 유산균 …), 쿠팡 반려동물 분야 인기 상품.
 - 한 번 쓴 검색어는 data/coupang-discover-done.json 에 날짜를 남기고 30일 동안 다시 쓰지 않는다 (매주 실행하면 조금씩 돈다).
-- 건식 사료·영양제 단품만 등록한다 (습식·간식·용품·묶음·기획 상품, 강아지/고양이를 정할 수 없는 상품은 뺀다).
+- 건식 사료·영양제·간식·용품 단품만 등록한다 (습식·묶음·기획 상품, 의약품, 강아지/고양이를 정할 수 없는 상품은 뺀다).
+  간식·용품은 2026-11-27 추가: 간식은 성분표를 아직 채우지 않고(가격 비교), 용품은 가격만 비교한다.
 - 같은 쿠팡 상품(다른 용량 옵션 포함)이나 이름이 같은 제품은 한 번만 등록한다. 사이트에서 뺀 상품(coupang-blocked.json)은 다시 넣지 않는다.
 - 성분은 여기서 채우지 않는다. 등록 뒤 fill_official.py(브랜드 공식 홈페이지) → fill_ingredients.py(어바웃펫 같은 제품)가 채우고,
   어디에도 없으면 '성분표 준비 중'으로 둔다. 가격 비교는 등록 즉시 된다.
@@ -44,6 +45,28 @@ GENERIC = [
     "강아지 심장 영양제", "강아지 간 영양제", "고양이 구내염 영양제", "강아지 치아 영양제",
 ]
 
+# 간식·용품 검색어 (2026-11-27 추가). 강아지/고양이가 이름에 들어가야 분류할 수 있어 종을 붙인다
+TREAT_QUERIES = [
+    "강아지 간식", "고양이 간식", "고양이 츄르", "고양이 짜먹는 간식", "강아지 져키", "강아지 육포", "강아지 개껌", "강아지 덴탈껌",
+    "강아지 동결건조 간식", "고양이 동결건조 간식", "강아지 트릿", "고양이 트릿", "강아지 비스킷", "고양이 스낵", "강아지 노견 간식", "고양이 헤어볼 간식",
+]
+GOODS_QUERIES = [
+    "강아지 배변패드", "고양이 모래", "고양이 화장실", "강아지 장난감", "고양이 장난감", "강아지 노즈워크", "강아지 방석", "고양이 숨숨집",
+    "고양이 스크래쳐", "캣타워", "강아지 하네스", "강아지 리드줄", "강아지 샴푸", "고양이 샴푸", "강아지 이동장", "고양이 이동장",
+    "강아지 급식기", "고양이 급수기", "고양이 정수기", "강아지 물티슈", "강아지 치약", "강아지 하우스", "강아지 브러쉬", "고양이 브러쉬",
+]
+
+# 용품으로 보는 말 / 간식으로 보는 말 (extension/popup.js 의 GOODS·TREAT 와 같은 기준)
+GOODS = re.compile(
+    r"배변|패드|모래(?!집|주머니)|화장실|장난감|노즈워크|방석|쿠션|하우스|숨숨집|캣타워|스크래쳐|급식기|급수기|식기|밥그릇|물그릇|정수기|"
+    r"샴푸|린스|브러쉬|빗|발톱|미용|치약|칫솔|물티슈|탈취|세정제|목줄|하네스|리드줄|가슴줄|이동장|캐리어|유모차|울타리|안전문|매트|켄넬|의류|넥카라|보관통|스쿱"
+)
+TREAT = re.compile(r"간식|츄르|져키|저키|육포|트릿|개껌|덴탈껌|껌|비스킷|쿠키|동결건조|사사미|스낵|큐브")
+# 의약품은 등록하지 않는다
+MEDICAL = re.compile(r"구충|진드기|기생충|심장사상충|의약품|연고|안약|넥스가드|레볼루션|브라벡토|프론트라인|애드보킷")
+# 간식·용품의 묶음·기획 상품 (사료용 NOT_SINGLE 은 간식 낱말이 들어 있어 따로 둔다)
+BUNDLE = re.compile(r"세트|모음|기획|묶음|증정|사은품|샘플|체험|임박|랜덤|\+")
+
 # 사료·영양제가 아닌 것 (쿠팡 분류가 '반려동물용품'으로 같아서 이름으로 거른다)
 NOT_FOOD = re.compile(
     r"모래|패드|샴푸|린스|치약|칫솔|장난감|방석|쿠션|하우스|급식기|급수기|물그릇|밥그릇|식기|물티슈|탈취|세정|클리너|브러쉬|빗|"
@@ -61,10 +84,16 @@ def species_of(name: str) -> str | None:
 
 
 def kind_of(name: str) -> str | None:
-    if "사료" in name:
-        return "food"
+    if MEDICAL.search(name):
+        return None
+    if GOODS.search(name):
+        return "goods"
     if SUPPLEMENT.search(name):
         return "supplement"
+    if TREAT.search(name):
+        return "treat"
+    if "사료" in name:
+        return "food"
     return None
 
 
@@ -75,12 +104,15 @@ def grams_in(name: str) -> list[float]:
 def classify(item, known: list[str]) -> tuple[str, str] | None:
     """(분류, 브랜드). 등록하지 않을 상품이면 None"""
     name = item.name
-    if item.price <= 0 or SKIP_CATEGORY.search(item.category or "") or not re.search(r"반려|애완", item.category or ""):
-        return None
-    if NOT_SINGLE.search(name) or NOT_FOOD.search(name):
+    if item.price <= 0 or not re.search(r"반려|애완", item.category or ""):
         return None
     sp, kind = species_of(name), kind_of(name)
     if not sp or not kind:
+        return None
+    if kind in ("treat", "goods"):
+        if BUNDLE.search(name):
+            return None
+    elif SKIP_CATEGORY.search(item.category or "") or NOT_SINGLE.search(name) or NOT_FOOD.search(name):
         return None
     g = grams_in(name)
     if kind == "food" and g and max(g) <= 200:  # 체험용 소포장·습식
@@ -142,7 +174,8 @@ def main() -> int:
 
     done: dict[str, str] = json.loads(DONE.read_text(encoding="utf-8")) if DONE.exists() else {}
     cutoff = (dt.date.fromisoformat(today_kst()) - dt.timedelta(days=REUSE_DAYS)).isoformat()
-    queries = [q for q in ["@best", *GENERIC, *(f"{b} {s} {k}" for b in brands_to_search(doc) for s in ("강아지", "고양이") for k in ("사료",))]
+    # 간식·용품은 새로 연 분류라 먼저 채운다 (2026-11-27)
+    queries = [q for q in ["@best", *TREAT_QUERIES, *GOODS_QUERIES, *GENERIC, *(f"{b} {s} {k}" for b in brands_to_search(doc) for s in ("강아지", "고양이") for k in ("사료",))]
                if done.get(q, "") < cutoff]
     # 영양제 브랜드는 '사료' 검색으로 잘 안 나오므로 영양제가 등록된 브랜드는 영양제로도 찾는다
     supp_brands = sorted({p["brand"] for p in doc["products"] if p.get("brand") and p["category"].endswith("supplement")})

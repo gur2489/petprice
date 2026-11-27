@@ -8,7 +8,10 @@ type CatalogItem = { aboutpetId: string; brand: string; name: string; category: 
 type QueryItem = { query: string; url: string };
 type Added = { id: number; vendorItemId: string; title: string; price: number; category: string; brand: string | null; aboutpetId: string | null; createdAt: string };
 
-const CAT_LABEL: Record<string, string> = { "dog-food": "강아지 사료", "cat-food": "고양이 사료", "dog-supplement": "강아지 영양제", "cat-supplement": "고양이 영양제" };
+const CAT_LABEL: Record<string, string> = {
+  "dog-food": "강아지 사료", "cat-food": "고양이 사료", "dog-supplement": "강아지 영양제", "cat-supplement": "고양이 영양제",
+  "dog-treat": "강아지 간식", "cat-treat": "고양이 간식", "dog-goods": "강아지 용품", "cat-goods": "고양이 용품",
+};
 
 /**
  * 관리자: 상품 직접 추가.

@@ -120,7 +120,9 @@ def main() -> int:
         brand = p.get("brand") or ""
         species = "dog" if p["category"].startswith("dog") else "cat"
         found = {}
-        for q in dict.fromkeys(x for x in [c.get("keyword"), base] if x):
+        # 간식·용품은 같은 제품 판단 기준(종·연령·주원료)이 맞지 않아 다른 쿠팡 상품으로 다시 연결하지 않는다 (숨김만)
+        foodlike = p["category"].rsplit("-", 1)[-1] in ("food", "supplement")
+        for q in dict.fromkeys(x for x in [c.get("keyword"), base] if x and foodlike):
             try:
                 for it in client.search(q[:50]):
                     found.setdefault(str(it.vendor_item_id), it)

@@ -23,7 +23,7 @@ CREATE TABLE IF NOT EXISTS coupang_adds (
   created_at     TEXT    NOT NULL DEFAULT (datetime('now'))
 )`;
 const ready = (env: Env) => env.DB.prepare(SQL).run();
-const CATEGORIES = new Set(["dog-food", "cat-food", "dog-supplement", "cat-supplement"]);
+const CATEGORIES = new Set(["dog-food", "cat-food", "dog-supplement", "cat-supplement", "dog-treat", "cat-treat", "dog-goods", "cat-goods"]);
 
 const CORS = {
   "access-control-allow-origin": "*",
@@ -69,7 +69,7 @@ export async function onRequestPost({ env, request }: Ctx): Promise<Response> {
   if (!/^\d{5,20}$/.test(vid) || !/^\d{3,20}$/.test(pid)) return fail("쿠팡 상품·옵션 번호를 읽지 못했어요. 상품 옵션을 고른 뒤 다시 눌러 주세요");
   if (!title) return fail("상품명을 읽지 못했어요");
   if (!(price >= 100 && price <= 5_000_000)) return fail("가격을 읽지 못했어요");
-  if (!CATEGORIES.has(category)) return fail("분류(강아지/고양이, 사료/영양제)를 골라 주세요");
+  if (!CATEGORIES.has(category)) return fail("분류(강아지/고양이, 사료/영양제/간식/용품)를 골라 주세요");
   const image = String(b.image ?? "");
   await ready(env);
   try {

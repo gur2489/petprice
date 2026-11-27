@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIES, getAllActiveProducts, getCategoryProducts, getInactiveProducts, getProduct, type Product } from "@/lib/data";
+import { CATEGORIES, isGoods, getAllActiveProducts, getCategoryProducts, getInactiveProducts, getProduct, type Product } from "@/lib/data";
 import { ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
@@ -62,9 +62,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const dm = p.ing?.dryMatter;
   const summary = dm?.protein !== undefined ? ` 조단백질 ${dm.protein}%, 조지방 ${dm.fat ?? "-"}% (수분 제외).` : "";
+  const goods = isGoods(p.category);
   return {
-    title: `${p.name} 성분·원료 분석`,
-    description: `${p.name}의 영양 성분과 원료 구성을 확인하고 다른 ${CATEGORIES[p.category].kind}와 비교하세요.${summary}`,
+    title: goods ? `${p.name} 가격 비교` : `${p.name} 성분·원료 분석`,
+    description: goods
+      ? `${p.name}의 쿠팡 가격 변화를 확인하고 다른 ${CATEGORIES[p.category].name}과 비교하세요.`
+      : `${p.name}의 영양 성분과 원료 구성을 확인하고 다른 ${CATEGORIES[p.category].kind}와 비교하세요.${summary}`,
     // 같은 제품의 다른 용량·판매처 페이지는 대표 페이지를 원본으로 알린다 (검색 결과 중복 방지)
     alternates: { canonical: `/p/${p.representative ?? p.id}/` },
     // 공유 이미지: 성분 그래프 (app/og/p). 상품 사진은 권리 문제로 쓰지 않는다
@@ -171,6 +174,8 @@ export default async function ProductPage({ params }: Props) {
     notFound();
   }
   const cat = CATEGORIES[p.category];
+  // 용품은 성분표가 없다: 성분·반려동물 맞춤 칸을 빼고 가격만 보여 준다
+  const goods = isGoods(p.category);
   const ing = p.ing;
   const dm = ing?.dryMatter;
   const avg = categoryAverage(p);
@@ -240,9 +245,11 @@ export default async function ProductPage({ params }: Props) {
               </>
             )}
 
-            <div className="mt-4">
-              <PetFit id={p.id} />
-            </div>
+            {!goods && (
+              <div className="mt-4">
+                <PetFit id={p.id} />
+              </div>
+            )}
 
             {facts.length > 0 && (
               <dl className="mt-4 divide-y divide-line border-y border-line text-[15px]">
@@ -292,7 +299,7 @@ export default async function ProductPage({ params }: Props) {
           </PanelSection>
         )}
 
-        {ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
+        {goods ? null : ing && (ing.dryMatter.protein !== undefined || ing.asFed.protein !== undefined) ? (
           <PanelSection title="영양 성분" sub="사료끼리는 수분이 달라서 '수분 제외' 값으로 비교하는 게 정확해요">
             {ing.dryMatter.protein !== undefined ? (
               <div>
@@ -483,8 +490,14 @@ export default async function ProductPage({ params }: Props) {
       )}
 
       <p className="border-t-[10px] border-surface-2 px-5 pt-6 text-xs leading-relaxed text-muted">
-        {p.ingredientNote ?? "성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것이에요."} 제품 리뉴얼에 따라 다를 수 있으니 정확한 내용은 제품 포장을 확인하세요.
-        반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
+        {goods ? (
+          "가격은 쿠팡 판매가를 매일 확인한 값이라 지금과 다를 수 있어요. 정확한 구성과 크기는 쿠팡 상품 페이지를 확인하세요."
+        ) : (
+          <>
+            {p.ingredientNote ?? "성분 정보는 제품 상세페이지의 성분표를 옮겨 적은 것이에요."} 제품 리뉴얼에 따라 다를 수 있으니 정확한 내용은 제품 포장을 확인하세요.
+            반려동물의 건강 상태에 맞는 사료는 수의사와 상담하세요.
+          </>
+        )}
       </p>
 
       {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}

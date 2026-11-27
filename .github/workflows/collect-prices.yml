@@ -105,7 +105,7 @@ jobs:
         if: steps.after.outputs.go == 'true'
         run: python tools/fix_sizes.py || true
 
-      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기 (상품 수 상한 1,000개)
+      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기(간식·용품 먼저, 그다음 사료·영양제) (상품 수 상한 1,000개)
       - name: 새 상품 등록
         if: steps.after.outputs.go == 'true'
         run: |

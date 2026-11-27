@@ -768,6 +768,8 @@ def main() -> int:
     done = 0
     review: list[dict] = []
     for p in doc["products"]:
+        if p["category"].rsplit("-", 1)[-1] not in ("food", "supplement"):  # 공식 사료 목록이라 간식·용품에는 쓰지 않는다
+            continue
         manual = bool(p.get("nutrition")) and not p.get("ingredientSource") and not p.get("nutritionSource")
         if manual and not args.overwrite:
             continue

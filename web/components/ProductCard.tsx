@@ -44,7 +44,7 @@ export function NutrientLine({ p }: { p: Product }) {
   if (dm?.protein === undefined)
     return (
       <p className="flex h-[42px] items-center justify-center rounded-xl bg-surface-2 text-[11px] text-muted">
-        {p.ing?.asFed.protein !== undefined ? "수분 표기 없음" : "성분표 준비 중"}
+        {p.category.endsWith("goods") ? "용품 · 가격 비교" : p.ing?.asFed.protein !== undefined ? "수분 표기 없음" : "성분표 준비 중"}
       </p>
     );
   return (

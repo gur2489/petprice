@@ -83,6 +83,8 @@ def build() -> tuple[str, str]:
         f"■ 오늘 가격 확인: {len(state.get('done', []))} / {len(active)}개 {'(전체 완료)' if state.get('complete') else '(아직 진행 중)'}",
         f"   API로 확인 {len(api_today)}개 · 가격이 바뀐 상품 {len(changed)}개",
         f"■ 상품 수: 전체 {len(products)}개 (보이는 상품 {len(active)}개, 숨김 {len(products) - len(active)}개)",
+        "   " + " · ".join(f"{label} {sum(1 for p in active if p['category'].endswith(k))}개"
+                          for k, label in (("food", "사료"), ("supplement", "영양제"), ("treat", "간식"), ("goods", "용품"))),
     ]
     if old:
         lines.append(f"■ 지난 24시간: 새로 등록 {len(added)}개 · 숨김 {len(newly_hidden)}개 · 다시 보임 {len(revived)}개 · 삭제 {len(removed)}개")

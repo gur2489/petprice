@@ -107,7 +107,8 @@ def main() -> int:
     week_ago = (dt.date.fromisoformat(today_kst()) - dt.timedelta(days=7)).isoformat()
     todo = [
         p for p in doc["products"]
-        if p.get("coupang") and not p["coupang"].get("grams") and not (grams(p["coupang"].get("name")) or grams(p["name"]))
+        if p["category"].rsplit("-", 1)[-1] in ("food", "supplement")  # 간식·용품은 용량 찾기를 하지 않는다
+        and p.get("coupang") and not p["coupang"].get("grams") and not (grams(p["coupang"].get("name")) or grams(p["name"]))
         and (p["coupang"].get("sizeTriedAt") or "") <= week_ago
     ]
     print(f"용량을 모르는 상품 {len(todo)}개")
