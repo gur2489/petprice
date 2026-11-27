@@ -46,7 +46,12 @@ def main() -> int:
     done = set(state["done"])
     recorded = sold_out = 0
     products_changed = False
+    # 이 시각 전에 저장된 값은 쓰지 않는다 (2026-11-27: 쿠팡 와우 회원으로 로그인한 채 읽어 일반 가격과 섞임)
+    ignore = PRODUCTS.parent / "manual-ignore.json"
+    before = json.loads(ignore.read_text(encoding="utf-8")).get("before", "") if ignore.exists() else ""
     for row in rows:
+        if before and str(row.get("readAt") or "") < before:
+            continue
         p = by_vid.get(str(row.get("vendorItemId")))
         if not p:
             continue
