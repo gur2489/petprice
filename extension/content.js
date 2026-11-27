@@ -10,6 +10,8 @@
   const itemId = params.get("itemId");
   const productId = (location.pathname.match(/products\/(\d+)/) || [])[1];
 
+  // 쿠팡이 접속을 막은 화면 (영어: 보안 시스템, 한글: 쿠팡 차단 안내)
+  const BLOCKED = /Access Denied|You don't have permission to access|사용권한이 없습니다|사용권한이 제한된 페이지/i;
   const SOLD = /일시\s*품절|품절\s*되었|판매가?\s*종료|판매\s*중지|존재하지\s*않는\s*상품|찾을\s*수\s*없는\s*상품/;
   const num = (s) => Number(String(s).replace(/[^\d.]/g, ""));
 
@@ -61,7 +63,7 @@
   if (!sizeMode && !priceMode) return;
 
   // 쿠팡 보안 시스템이 접속을 막은 화면: 더 열지 않도록 알리고 멈춘다 (계속 열면 차단이 길어질 수 있다)
-  if (/Access Denied/i.test(document.title) || /You don't have permission to access/i.test(document.body.innerText)) {
+  if (BLOCKED.test(document.title) || BLOCKED.test(document.body.innerText)) {
     toast("멍냥밥: 쿠팡이 접속을 잠시 막았어요. 1시간 동안 목록에서 새로 열지 않아요.", false);
     chrome.runtime.sendMessage({ type: "blocked" });
     return;

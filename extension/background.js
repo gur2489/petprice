@@ -4,14 +4,15 @@
 // 그래서 관리자가 링크를 많이 눌러 놔도(또는 [다음 20개 줄 세우기]):
 //   - 8~15초 사이 무작위 간격으로 하나씩 열고, 멍냥밥이 연 쿠팡 탭은 동시에 최대 2개까지만 둔다 (사람이 둘러보는 속도)
 //   - 하루에 150개까지만 연다 (한국 날짜 기준)
-//   - 쿠팡이 "Access Denied"를 보이면 줄을 비우고 1시간 동안 새로 열지 않는다
+//   - 쿠팡이 차단 화면("Access Denied", "사용권한이 없습니다")을 보이면 줄을 비우고 3시간 동안 새로 열지 않는다
+//     (차단 화면이 다른 주소로 넘어가 content.js 가 못 볼 때를 위해, 멍냥밥이 연 탭의 제목·주소도 여기서 본다)
 // 줄은 chrome.storage.session 에 두어, 확장 프로그램이 잠깐 쉬었다 깨어나도 이어서 연다.
 const SITE = "https://mnbap.com";
 const GAP_MIN_MS = 8000;
 const GAP_MAX_MS = 15000;
 const MAX_OPEN = 2;
 const MAX_PER_DAY = 150;
-const PAUSE_MS = 60 * 60 * 1000;
+const PAUSE_MS = 3 * 60 * 60 * 1000; // 차단 화면을 보면 3시간 쉰다
 const OURS = /^https:\/\/www\.coupang\.com\/vp\/products\/\d+.*#mnbap(-price)?=/;
 
 /** 열려 있는 멍냥밥 관리자 화면에 알린다 (결과·대기 수·차단) */
@@ -94,7 +95,9 @@ async function pump() {
       const gap = GAP_MIN_MS + Math.random() * (GAP_MAX_MS - GAP_MIN_MS);
       await chrome.storage.session.set({ queue: rest, nextAt: Date.now() + gap });
       await countOpen();
-      await chrome.tabs.create({ url, active: false });
+      const tab = await chrome.tabs.create({ url, active: false });
+      const { ours = [] } = await chrome.storage.session.get("ours");
+      await chrome.storage.session.set({ ours: [...ours.slice(-50), tab.id] });
     }
   } finally {
     pumping = false;
@@ -113,6 +116,23 @@ async function enqueue(url) {
 
 chrome.tabs.onRemoved.addListener(() => pump());
 
+// 멍냥밥이 연 탭이 차단 화면으로 넘어갔는지 본다 (한글 차단 안내는 상품 주소가 아닌 곳으로 넘어갈 수 있다)
+const BLOCKED = /Access Denied|사용권한|권한이 없습니다/i;
+async function pause(tabId) {
+  const until = Date.now() + PAUSE_MS;
+  await chrome.storage.session.set({ queue: [], pausedUntil: until });
+  await report({ queue: [], pausedUntil: until });
+  if (tabId) setTimeout(() => chrome.tabs.remove(tabId).catch(() => null), 3000);
+}
+chrome.tabs.onUpdated.addListener(async (tabId, info, tab) => {
+  if (info.status !== "complete") return;
+  const { ours = [] } = await chrome.storage.session.get("ours");
+  if (!ours.includes(tabId)) return;
+  const url = tab.url || "";
+  const offPage = /coupang\.com/.test(url) && !/coupang\.com\/vp\/products\//.test(url);
+  if (BLOCKED.test(tab.title || "") || offPage) pause(tabId);
+});
+
 // ---------- 메시지 ----------
 
 chrome.runtime.onMessage.addListener((msg, sender, reply) => {
@@ -123,9 +143,7 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   }
   // 쿠팡이 접속을 막았다: 줄을 비우고 한동안 열지 않는다
   if (msg?.type === "blocked") {
-    const until = Date.now() + PAUSE_MS;
-    chrome.storage.session.set({ queue: [], pausedUntil: until }).then(() => report({ queue: [], pausedUntil: until }));
-    if (sender.tab?.id) setTimeout(() => chrome.tabs.remove(sender.tab.id).catch(() => null), 3000);
+    pause(sender.tab?.id);
     return;
   }
   // 관리자 화면이 열리면 지금 대기 상태를 다시 알려 준다
