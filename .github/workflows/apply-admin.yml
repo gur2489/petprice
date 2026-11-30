@@ -76,11 +76,18 @@ jobs:
           if [ -z "$(git status --porcelain -- $files)" ]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- $files
-          git commit -m "쿠팡 API 사용 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+          # 작업 폴더(다른 데이터가 바뀐 상태)는 건드리지 않고, 따로 꺼낸 최신 main 에서 이 두 파일만 올린다.
+          # (2026-11-30: 예전 --autostash 방식은 바뀐 products.json 을 되돌려 얹다 충돌 표시가 남았고, 그게 그대로 커밋됐다)
+          wt="$RUNNER_TEMP/usage-wt"
           for i in 1 2 3; do
-            if git pull --rebase --autostash origin main && git push origin HEAD:main; then exit 0; fi
-            git rebase --abort 2>/dev/null || true
+            git worktree remove --force "$wt" 2>/dev/null || true
+            git fetch -q origin main
+            git worktree add -q --detach "$wt" origin/main
+            for f in $files; do if [ -f "$f" ]; then cp "$f" "$wt/$f"; fi; done
+            if [ -z "$(git -C "$wt" status --porcelain -- $files)" ]; then git worktree remove --force "$wt"; exit 0; fi
+            git -C "$wt" add -- $files
+            git -C "$wt" commit -q -m "쿠팡 API 사용 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+            if git -C "$wt" push origin HEAD:main; then git worktree remove --force "$wt"; exit 0; fi
             sleep 5
           done
           echo "::error::쿠팡 차단·사용 기록을 올리지 못했습니다. 다음 실행 전에 확인해 주세요."
@@ -95,13 +102,22 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # 데이터 파일이 깨졌으면(JSON 오류·충돌 표시) 올리지 않는다
+          python tools/check_data.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git commit -m "관리자 수정 반영 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
-          git pull --rebase origin main
-          git push origin HEAD:main
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          for i in 1 2 3; do
+            if { git pull --rebase origin main || python tools/json_merge.py; } && python tools/check_data.py && git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true  # 합칠 수 없는 충돌이면 되돌리고 다시 받아 본다
+            sleep 10
+          done
+          echo "::error::관리자 수정 기록을 올리지 못했습니다. 다음 가격 수집 때 다시 반영합니다."
+          exit 1
 
   # [지금 반영]은 데이터가 바뀌지 않았어도 배포한다: 매시간 작업이 이미 데이터에는 넣었지만 아직 배포하지 않은 값
   # (직접 확인한 가격 등)이 있을 수 있어서, 누르면 사이트가 바로 최신이 되게 한다

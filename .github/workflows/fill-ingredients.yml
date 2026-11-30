@@ -61,16 +61,18 @@ jobs:
             echo "deploy=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          # 데이터 파일이 깨졌으면(JSON 오류·충돌 표시) 올리지 않는다
+          if ! python tools/check_data.py; then echo "deploy=false" >> "$GITHUB_OUTPUT"; exit 1; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/products.json
           git commit -m "성분표 채우기 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H시'))"
           for i in 1 2 3; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
+            if { git pull --rebase origin main || python tools/json_merge.py; } && python tools/check_data.py && git push origin HEAD:main; then
               echo "deploy=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            git rebase --abort 2>/dev/null || true
+            git rebase --abort 2>/dev/null || true  # 합칠 수 없는 충돌이면 되돌리고 다시 받아 본다
             sleep 10
           done
           echo "::error::성분표 기록을 올리지 못했습니다 (다른 작업과 충돌). 다음 실행에서 다시 채웁니다."

@@ -166,11 +166,18 @@ jobs:
           if [ -z "$(git status --porcelain -- $files)" ]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- $files
-          git commit -m "쿠팡 API 사용 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+          # 작업 폴더(다른 데이터가 바뀐 상태)는 건드리지 않고, 따로 꺼낸 최신 main 에서 이 두 파일만 올린다.
+          # (2026-11-30: 예전 --autostash 방식은 바뀐 products.json 을 되돌려 얹다 충돌 표시가 남았고, 그게 그대로 커밋됐다)
+          wt="$RUNNER_TEMP/usage-wt"
           for i in 1 2 3; do
-            if git pull --rebase --autostash origin main && git push origin HEAD:main; then exit 0; fi
-            git rebase --abort 2>/dev/null || true
+            git worktree remove --force "$wt" 2>/dev/null || true
+            git fetch -q origin main
+            git worktree add -q --detach "$wt" origin/main
+            for f in $files; do if [ -f "$f" ]; then cp "$f" "$wt/$f"; fi; done
+            if [ -z "$(git -C "$wt" status --porcelain -- $files)" ]; then git worktree remove --force "$wt"; exit 0; fi
+            git -C "$wt" add -- $files
+            git -C "$wt" commit -q -m "쿠팡 API 사용 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
+            if git -C "$wt" push origin HEAD:main; then git worktree remove --force "$wt"; exit 0; fi
             sleep 5
           done
           echo "::error::쿠팡 차단·사용 기록을 올리지 못했습니다. 다음 실행 전에 확인해 주세요."
@@ -190,15 +197,17 @@ jobs:
           # 사이트에 보이는 데이터가 바뀌었고 오늘 수집이 끝났을 때만 배포 (검색 기록·수집 진행 파일만 바뀐 경우는 배포하지 않음)
           visible=$(git status --porcelain -- data ':!data/coupang-api-usage.json' ':!data/collect-state.json')
           done=$(python -c "import sys; sys.path.insert(0, 'tools'); import collect_prices as c; print('1' if c.collected_today() else '')")
+          # 데이터 파일이 깨졌으면(JSON 오류·충돌 표시) 올리지 않는다
+          if ! python tools/check_data.py; then echo "deploy=false" >> "$GITHUB_OUTPUT"; exit 1; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git commit -m "쿠팡 가격 기록 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M'))"
-          # 성분 채우기 작업(fill-ingredients)이 같은 때 올리면 밀릴 수 있어 세 번까지 다시 받아서 올린다
+          # 성분 채우기 작업(fill-ingredients)이 같은 때 올리면 밀릴 수 있어 세 번까지 다시 받아서 올린다 (합친 결과도 검사)
           pushed=""
           for i in 1 2 3; do
-            if git pull --rebase origin main && git push origin HEAD:main; then pushed=1; break; fi
-            git rebase --abort 2>/dev/null || true
+            if { git pull --rebase origin main || python tools/json_merge.py; } && python tools/check_data.py && git push origin HEAD:main; then pushed=1; break; fi
+            git rebase --abort 2>/dev/null || true  # 합칠 수 없는 충돌이면 되돌리고 다시 받아 본다
             sleep 10
           done
           if [ -z "$pushed" ]; then
