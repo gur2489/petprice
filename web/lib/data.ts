@@ -306,7 +306,12 @@ function loadAll(): Product[] {
         ingredientNote: sourceNote(r),
         // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
         // 용량 단위 가격: 사료·간식은 100g당, 영양제는 1g당, 용품은 단위가 제각각(매·개·L)이라 계산하지 않는다
-        price: getPriceSummary(r.id, isGoods(r.category) ? [] : [r.coupang?.name, r.name], isGoods(r.category) ? null : r.coupang?.grams, r.category.endsWith("supplement")),
+        // 옵션만 연결되고 링크는 예전 것인 상품(auto)은 링크가 다른 용량 화면으로 열릴 수 있어 가격을 보여 주지 않는다
+        // (다음 수집이 그 옵션으로 링크를 다시 만들면 보인다. 2026-11-30 로얄캐닌 포메라니안 26,000원 / 쿠팡 44,500원)
+        price:
+          r.coupang?.linkedBy === "auto"
+            ? null
+            : getPriceSummary(r.id, isGoods(r.category) ? [] : [r.coupang?.name, r.name], isGoods(r.category) ? null : r.coupang?.grams, r.category.endsWith("supplement")),
         priceHeld: null,
         priceOk: r.priceOk ?? null,
         admin: {
