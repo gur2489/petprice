@@ -14,7 +14,9 @@
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import html
+import os
 import json
 import re
 import sys
@@ -32,6 +34,10 @@ CACHE_DAYS = 7
 BASE = "https://aboutpet.co.kr"
 UA = "MnbapBot/0.1 (ingredient lookup; +https://mnbap.com)"
 DELAY = 4.0
+# 한 번 실행에 쓰는 시간 (분). 다 못 하면 여기까지 저장하고 남은 상품은 다음 실행에서 이어 한다
+BUDGET_MIN = float(os.environ.get("MNBAP_FILL_MINUTES") or 8)
+# 성분표를 못 찾은 상품은 이 기간 동안 다시 찾지 않는다 (같은 상품만 되풀이하다 뒤 상품까지 못 가지 않게)
+RETRY_DAYS = 14
 
 # 어바웃펫 사료·영양제 소분류 (대분류, 중분류, 소분류) — 2026-11-20 확인
 DOG, CAT = "12564", "12565"
@@ -254,9 +260,25 @@ def main() -> int:
         sys.stderr.reconfigure(encoding="utf-8")
 
     doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
+    started = time.time()
+    today = dt.date.today()
+
+    def out_of_time() -> bool:
+        return time.time() - started > BUDGET_MIN * 60
+
+    def save() -> None:
+        if not args.dry_run:
+            PRODUCTS.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+    def tried_recently(p: dict) -> bool:
+        at = p.get("ingredientTriedAt")
+        return bool(at) and (today - dt.date.fromisoformat(at)).days < RETRY_DAYS
+
     # 어바웃펫 목록은 사료·영양제라 간식·용품에는 쓰지 않는다 (엉뚱한 성분표가 붙지 않게)
-    foodlike = [p for p in doc["products"] if p["category"].rsplit("-", 1)[-1] in ("food", "supplement")]
-    todo = [p for p in foodlike if not p.get("nutrition") and not p.get("ingredients")]
+    foodlike = [p for p in doc["products"] if p["category"].rsplit("-", 1)[-1] in ("food", "supplement") and not p.get("inactive")]
+    todo = [p for p in foodlike if not p.get("nutrition") and not p.get("ingredients") and not tried_recently(p)]
+    # 어바웃펫 목록에서 출발한 상품(같은 제품이 확실함)과 한 번도 시도하지 않은 상품을 먼저
+    todo.sort(key=lambda p: (not p.get("aboutpetId"), bool(p.get("ingredientTriedAt"))))
     need_image = [p for p in foodlike if not p.get("image")]
     if not todo and not need_image:
         print("성분표와 이미지가 비어 있는 상품이 없습니다.")
@@ -278,7 +300,14 @@ def main() -> int:
 
         cache: dict[str, tuple[str, dict] | None] = {}
         by_id = {c["id"]: c for c in catalog}
-        for p in todo:
+        filled = tried = 0
+        for i, p in enumerate(todo):
+            if out_of_time():
+                print(f"[시간] {BUDGET_MIN:g}분이 지나 여기까지 저장합니다. 남은 {len(todo) - i}개는 다음 실행에서.")
+                break
+            if i and i % 20 == 0:
+                save()  # 중간에 멈춰도 찾은 성분표는 남게
+            tried += 1
             candidates = match(p, catalog)
             # coupang_add.py --catalog 로 등록한 상품은 출발한 목록 제품을 먼저 시도한다
             if p.get("aboutpetId") in by_id:
@@ -287,6 +316,8 @@ def main() -> int:
                 candidates = [start] + [c for c in candidates if c["id"] != start["id"] and same_product(c["name"], start["name"])]
             if not candidates:
                 print(f"✗ 못 찾음   {p['name']}")
+                if not args.dry_run:
+                    p["ingredientTriedAt"] = today.isoformat()
                 continue
             print(f"→ {p['name']}")
             for c in candidates:
@@ -300,16 +331,21 @@ def main() -> int:
                     print("      성분표 없음, 다음 후보")
                     continue
                 apply(p, c["name"], got[0], got[1])
+                p.pop("ingredientTriedAt", None)
+                filled += 1
                 print(f"    ✓ 단백질 {p['nutrition'].get('protein') if p['nutrition'] else '-'}%, 원료 {'있음' if p['ingredients'] else '없음'}")
                 break
             else:
                 if not args.dry_run:
                     print("    ✗ 후보 모두 성분표 없음")
+                    p["ingredientTriedAt"] = today.isoformat()
+        print(f"성분표 채움 {filled}개 / 시도 {tried}개 (대상 {len(todo)}개)")
     except Blocked as e:
         print(f"[중단] 차단 신호: {e}", file=sys.stderr)
+        save()  # 여기까지 찾은 것은 남긴다
         return 2
     if not args.dry_run:
-        PRODUCTS.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        save()
         print("저장: data/products.json")
     return 0
 

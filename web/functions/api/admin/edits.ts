@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS admin_edits (
   user_id    INTEGER NOT NULL,
   created_at TEXT    NOT NULL DEFAULT (datetime('now'))
 )`;
-const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note"]);
+const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note", "priceOk"]);
 const ready = (env: Env) => env.DB.prepare(SQL).run();
 
 export async function onRequestGet({ env, request, data }: Ctx): Promise<Response> {
@@ -50,6 +50,7 @@ export async function onRequestPost({ env, request, data }: Ctx): Promise<Respon
   if (action === "coupangUrl" && !/^https:\/\/(www\.)?coupang\.com\/vp\/products\/\d+(\?[^\s]*)?$/.test(value ?? ""))
     return fail("쿠팡 상품 주소(https://www.coupang.com/vp/products/…)를 넣어 주세요");
   if (action === "note") value = (value ?? "").slice(0, 300);
+  if (action === "priceOk" && !/^\d{1,9}$/.test(value ?? "")) return fail("확인한 가격(원)이 없어요");
   await ready(env);
   await env.DB.prepare("INSERT INTO admin_edits (product_id, action, value, user_id) VALUES (?, ?, ?, ?)").bind(pid, action, value, data.user!.id).run();
   return json({ ok: true });

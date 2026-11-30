@@ -10,6 +10,7 @@ import { findAllergens, type AllergenKey } from "./allergens";
 import { productStages, type Stage } from "./lifestage";
 import { foodEnergy, type Energy } from "./energy";
 import { ingredientProblem, nutritionProblem } from "./validate";
+import { findPriceOutliers } from "./price-guard";
 
 const DATA_DIR = path.join(process.cwd(), "..", "data");
 
@@ -56,6 +57,8 @@ type RawProduct = {
   } | null;
   /** 관리자 메모 (관리자 페이지에서만 보인다) */
   adminNote?: string | null;
+  /** 관리자가 '이 가격 맞음'으로 확인한 가격 (가격 이상 검사에서 그 가격만 통과) */
+  priceOk?: number | null;
   /** 제품 표기 함량 (%) */
   nutrition: Partial<Record<Nutrient, number>> | null;
   /** 원료 구성 문구 (표기 순서 그대로) */
@@ -137,8 +140,12 @@ export type Product = {
   ingredientsOrdered: boolean;
   /** 자동으로 가져온 성분표의 출처 설명 */
   ingredientNote: string | null;
-  /** 쿠팡 API로 기록한 가격 요약 (키 등록 전이나 기록이 없으면 null) */
+  /** 쿠팡 API로 기록한 가격 요약 (키 등록 전이나 기록이 없거나, 가격 이상으로 보류했으면 null) */
   price: PriceSummary | null;
+  /** 가격이 같은 분류 보통 수준과 너무 달라 화면에서 뺐으면 그 이유와 원래 가격 (관리자 페이지용, lib/price-guard.ts) */
+  priceHeld: { reason: string; price: number } | null;
+  /** 관리자가 '이 가격 맞음'으로 확인한 가격 */
+  priceOk: number | null;
   /** 원료 목록에 든 알레르기 주의 원료 (원료 정보가 없으면 null) */
   allergens: AllergenKey[] | null;
   /** 대상 연령 (권장 연령 문구·상품명에서 추정) */
@@ -298,6 +305,8 @@ function loadAll(): Product[] {
         // 용량은 쿠팡 옵션 이름(예: "…, 6kg, 1개")에서 먼저 찾는다
         // 용량 단위 가격: 사료·간식은 100g당, 영양제는 1g당, 용품은 단위가 제각각(매·개·L)이라 계산하지 않는다
         price: getPriceSummary(r.id, isGoods(r.category) ? [] : [r.coupang?.name, r.name], isGoods(r.category) ? null : r.coupang?.grams, r.category.endsWith("supplement")),
+        priceHeld: null,
+        priceOk: r.priceOk ?? null,
         admin: {
           linkedBy: r.coupang?.linkedBy ?? null,
           linkedAt: r.coupang?.linkedAt ?? null,
@@ -309,6 +318,16 @@ function loadAll(): Product[] {
         stages: productStages(ing?.age ?? r.age, r.name),
       };
     });
+  // 가격 이상: 판매 중인 상품끼리 분류별로 비교해, 너무 비싸거나 싼 가격은 관리자가 확인할 때까지 보여 주지 않는다
+  const odd = findPriceOutliers(all.filter((p) => !p.inactive));
+  for (const p of all) {
+    const reason = odd.get(p.id);
+    if (reason && p.price) {
+      console.warn(`[가격 보류] ${p.id} ${p.name}: ${reason}`);
+      p.priceHeld = { reason, price: p.price.current };
+      p.price = null;
+    }
+  }
   groupVariants(all);
   return all;
 }

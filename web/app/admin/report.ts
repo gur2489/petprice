@@ -9,6 +9,8 @@ export type AdminProduct = {
   link: string;
   price: number | null;
   priceAsOf: string | null;
+  /** 가격 이상으로 화면에서 뺀 가격과 이유 */
+  priceHeld: { reason: string; price: number } | null;
   unit: string | null;
   hasIngredients: boolean;
   comparable: boolean;
@@ -30,6 +32,7 @@ export type Issues = {
   relinkedToday: Ref[];
   priceJumps: (Ref & { prev: number; cur: number; pct: number })[];
   noPrice: Ref[];
+  priceHeld?: (Ref & { price: number; reason: string })[];
   noSize: number;
   noIngredients: number;
   notComparable: number;
@@ -47,6 +50,7 @@ export const ACTION_LABEL: Record<string, string> = {
   grams: "총 중량",
   coupangUrl: "쿠팡 주소 다시 연결",
   note: "메모",
+  priceOk: "가격 맞음",
 };
 
 export const loadReport = (): Promise<Report> => fetch("/admin-report.json", { cache: "no-store" }).then((r) => r.json());

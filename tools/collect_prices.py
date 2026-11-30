@@ -69,8 +69,10 @@ def save_prices(doc: dict) -> None:
     PRICES.write_text(text, encoding="utf-8", newline="\n")
 
 
-def record(prices: dict, pid: str, date: str, item: Item) -> str:
-    """오늘 가격을 기록하고 변화를 설명하는 짧은 문자열을 돌려준다."""
+def record(prices: dict, pid: str, date: str, item: Item, how: str | None = None) -> str:
+    """오늘 가격을 기록하고 변화를 설명하는 짧은 문자열을 돌려준다.
+    how: 쿠팡 검색 결과와 맞춘 방식 (vendor: 연결한 판매 옵션 그대로, item: 같은 옵션의 다른 판매자, product: 상품 번호만).
+    vendor 가 아니면 가격이 쿠팡 화면(연결한 판매자)과 다를 수 있어 그 판매 옵션 번호도 함께 남긴다 (m, mv)."""
     e = prices["products"].setdefault(pid, {"h": []})
     h = e["h"]
     note = "첫 기록"
@@ -90,6 +92,11 @@ def record(prices: dict, pid: str, date: str, item: Item) -> str:
     e["seen"] = date
     e["rocket"] = item.rocket
     e["via"] = "api"  # 관리자가 직접 확인한 가격은 pull_manual.py 가 "manual" 로 바꾼다
+    e.pop("m", None)
+    e.pop("mv", None)
+    if how and how != "vendor":
+        e["m"] = how
+        e["mv"] = item.vendor_item_id
     return note
 
 
@@ -135,17 +142,18 @@ def name_score(p: dict, item: Item) -> float:
     return sum(1 for t in want if t.lower() in hay) / len(want)
 
 
-def find_linked(c: dict, items: list[Item]) -> Item | None:
-    """연결된 옵션을 검색 결과에서 찾는다. 옵션(vendorItem) → 상품 옵션(item) → 상품 순으로 맞춘다."""
-    for key, attr in (("vendorItemId", "vendor_item_id"), ("itemId", "item_id")):
+def find_linked(c: dict, items: list[Item]) -> tuple[Item | None, str | None]:
+    """연결된 옵션을 검색 결과에서 찾는다. 판매 옵션(vendorItem) → 상품 옵션(item) → 상품 순으로 맞추고, 맞춘 방식을 함께 돌려준다."""
+    for key, attr, how in (("vendorItemId", "vendor_item_id", "vendor"), ("itemId", "item_id", "item")):
         if c.get(key):
             hit = next((it for it in items if getattr(it, attr) == str(c[key])), None)
             if hit:
-                return hit
+                return hit, how
     # 옵션 번호를 모를 때만 상품 번호로 맞춘다 (옵션이 다르면 용량이 달라 가격이 틀릴 수 있다)
     if not c.get("vendorItemId") and not c.get("itemId"):
-        return next((it for it in items if it.product_id == str(c.get("productId"))), None)
-    return None
+        hit = next((it for it in items if it.product_id == str(c.get("productId"))), None)
+        return hit, ("product" if hit else None)
+    return None, None
 
 
 def link_info(item: Item, keyword: str, by: str) -> dict:
@@ -168,40 +176,6 @@ def apply_image(p: dict, item: Item) -> bool:
         p["imageSource"] = {"site": "coupang", "id": item.product_id, "name": item.name}
         return True
     return False
-
-
-# ---------- 묶어서 검색 ----------
-
-GROUPS = PRODUCTS.parent / "collect-groups.json"
-GROUP_MIN = 3  # 아직 확인하지 않은 우리 상품이 이만큼 이상 모인 묶음만 검색한다
-
-
-def group_query(p: dict) -> str:
-    species = "강아지" if p["category"].startswith("dog") else "고양이"
-    kind = {"supplement": "영양제", "treat": "간식", "goods": "용품"}.get(p["category"].rsplit("-", 1)[-1], "사료")
-    return f"{p['brand']} {species} {kind}"
-
-
-def group_worth(last: dict | None, date: str) -> bool:
-    """오늘 이미 했거나, 최근에 해 봤는데 우리 상품이 하나도 안 나온 묶음(7일 안)은 건너뛴다"""
-    if not last:
-        return True
-    if last.get("at") == date:
-        return False
-    if last.get("hits", 0) == 0:
-        return (dt.date.fromisoformat(date) - dt.date.fromisoformat(last["at"])).days >= 7
-    return True
-
-
-def load_groups() -> dict:
-    try:
-        return json.loads(GROUPS.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
-
-
-def save_groups(g: dict) -> None:
-    GROUPS.write_text(json.dumps(g, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
 
 # ---------- 하루 수집 상태 (여러 번에 나눠 수집) ----------
@@ -271,43 +245,12 @@ def main() -> int:
     todo = sorted((p for p in doc["products"] if p["id"] not in done), key=last_seen)
     print(f"오늘 확인할 상품 {len(todo)}개 (이미 확인 {len(done)}개)")
 
-    # 묶어서 검색: 검색 한 번에 결과가 10개 오므로 "브랜드 + 강아지/고양이 + 사료/영양제"로 먼저 찾아,
-    # 결과에 나온 우리 상품(같은 쿠팡 옵션)의 가격을 한꺼번에 기록한다. 검색 횟수를 아끼려는 것.
-    groups_log = load_groups()
-    by_group: dict[str, list[dict]] = {}
-    for p in todo:
-        if (p.get("coupang") or {}).get("vendorItemId") and p.get("brand") and not p.get("coupangUrl"):
-            by_group.setdefault(group_query(p), []).append(p)
-    stop = False
-    for q, members in sorted(by_group.items(), key=lambda x: -len(x[1])):
-        if len(members) < GROUP_MIN or not group_worth(groups_log.get(q), date):
-            continue
-        try:
-            items = client.search(q)
-        except RateLimited as e:
-            print(f"::notice::{e} 여기까지 수집한 값만 저장합니다.")
-            stop = True
-            break
-        except ApiError as e:
-            print(f"  (묶음 검색 실패: {q} - {e})")
-            continue
-        hits = 0
-        for p in members:
-            hit = find_linked(p["coupang"], items)
-            if hit:
-                if apply_image(p, hit):
-                    products_changed = True
-                note = record(prices, p["id"], date, hit)
-                done.add(p["id"])
-                hits += 1
-                stats["ok"] += 1
-                print(f"✓ {p['id']} {hit.price:>9,}원 ({note}) {p['name']}  [묶음: {q}]")
-        groups_log[q] = {"at": date, "hits": hits}
-        print(f"  묶음 검색 '{q}': 우리 상품 {len(members)}개 중 {hits}개 확인")
-    todo = [p for p in todo if p["id"] not in done]
+    # 묶어서 검색(브랜드+사료로 한 번 검색해 여러 상품 가격 기록)은 2026-11-30 뺐다:
+    # 묶음 검색을 처음 쓴 11-28에 가격이 바뀐 비율이 개별 검색보다 높았고(46% 대 27%), 쿠팡 화면 가격과 다르다는 제보가 있었다.
+    # 지금 검색 한도(1분 30회)로는 상품마다 개별 검색해도 하루에 충분히 돈다.
 
     try:
-        for p in ([] if stop else todo):
+        for p in todo:
             c = p.get("coupang")
             # coupangUrl 이 적혀 있으면 그 옵션이 정답이다
             if p.get("coupangUrl"):
@@ -320,10 +263,14 @@ def main() -> int:
             items = search(keyword)
             hit: Item | None = None
 
+            how: str | None = None
             if c:
-                hit = find_linked(c, items)
-                if not hit and c.get("name") and c["name"] != keyword:
-                    hit = find_linked(c, search(c["name"]))  # 쿠팡 상품명 그대로 한 번 더 찾아 본다
+                hit, how = find_linked(c, items)
+                if how != "vendor" and c.get("name") and c["name"] != keyword:
+                    # 연결한 판매 옵션이 안 나왔으면 쿠팡 상품명 그대로 한 번 더 찾아 본다 (다른 판매자 가격보다 연결한 옵션을 먼저)
+                    hit2, how2 = find_linked(c, search(c["name"]))
+                    if hit2 and (how2 == "vendor" or not hit):
+                        hit, how = hit2, how2
                 if hit and (c.get("name") != hit.name or not c.get("keyword")):
                     c["name"] = hit.name
                     c["keyword"] = c.get("keyword") or keyword
@@ -333,6 +280,7 @@ def main() -> int:
                 if scored and scored[0][0] >= AUTO_LINK_MIN_SCORE:
                     hit = scored[0][1]
                     p["coupang"] = link_info(hit, keyword, "auto")
+                    how = "vendor"
                     products_changed = True
                     stats["linked"] += 1
                     review.append(f"{p['id']}  {p['name']}\n      → {hit.name} (vendorItem {hit.vendor_item_id}, 일치도 {scored[0][0]:.0%})")
@@ -349,22 +297,22 @@ def main() -> int:
 
             if apply_image(p, hit):
                 products_changed = True
-            note = record(prices, p["id"], date, hit)
+            note = record(prices, p["id"], date, hit, how)
             stats["ok"] += 1
-            print(f"✓ {p['id']} {hit.price:>9,}원 ({note}) {p['name']}")
+            stats[how or "vendor"] = stats.get(how or "vendor", 0) + 1
+            print(f"✓ {p['id']} {hit.price:>9,}원 ({note}) {p['name']}" + ("" if how in (None, "vendor") else f"  [⚠ {how}: 연결한 판매 옵션이 아니라 {hit.vendor_item_id}]"))
     except RateLimited as e:
         print(f"::notice::{e} 여기까지 수집한 값만 저장합니다.")
     except ApiError as e:
         print(f"::error::{e}")
         return 1
 
-    if not args.dry_run:
-        save_groups(groups_log)
     state["done"] = sorted(done)
     state["complete"] = all(p["id"] in done for p in doc["products"])
     print(f"오늘 수집 {'끝' if state['complete'] else '진행 중'}: {len(done)}/{len(doc['products'])}개")
 
-    print(f"\n가격 기록 {stats['ok']}개, 새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개 (API 호출 {client.calls}회)")
+    print(f"\n가격 기록 {stats['ok']}개 (연결한 판매 옵션 그대로 {stats.get('vendor', 0)}, 같은 옵션 다른 판매자 {stats.get('item', 0)}, 상품 번호만 {stats.get('product', 0)}), "
+          f"새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개 (API 호출 {client.calls}회)")
     if review:
         print("\n자동 연결 (틀렸으면 products.json 의 coupang 항목을 지우고 coupangUrl 을 적어 주세요):")
         for r in review:

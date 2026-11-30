@@ -14,6 +14,7 @@ const FILTERS = [
   ["noing", "성분표 없음"],
   ["nocmp", "비교 불가(수분 없음)"],
   ["nosize", "용량 미확인"],
+  ["priceheld", "가격 이상"],
   ["noprice", "가격 없음"],
   ["note", "메모 있음"],
 ] as const;
@@ -29,7 +30,8 @@ const match: Record<Filter, (p: Row) => boolean> = {
   noing: (p) => !p.hasIngredients,
   nocmp: (p) => p.hasIngredients && !p.comparable,
   nosize: (p) => p.price !== null && !p.unit,
-  noprice: (p) => p.price === null && !p.inactive,
+  priceheld: (p) => !!p.priceHeld && !p.inactive,
+  noprice: (p) => p.price === null && !p.priceHeld && !p.inactive,
   note: (p) => !!p.note,
 };
 
@@ -163,6 +165,7 @@ export function ProductsAdmin() {
                   <p className="mt-1 flex flex-wrap gap-1 text-[11px] font-bold">
                     {p.inactive && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">숨김 {p.inactive.manual ? "(관리자)" : "(쿠팡에서 못 찾음)"}</span>}
                     {p.held && <span className="rounded bg-low-bg px-1.5 py-0.5 text-low">성분 보류</span>}
+                    {p.priceHeld && <span className="rounded bg-low-bg px-1.5 py-0.5 text-low">가격 이상 (숨김)</span>}
                     {!p.hasIngredients && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">성분표 없음</span>}
                     {p.hasIngredients && !p.comparable && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">수분 없음</span>}
                     {p.price !== null && !p.unit && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">용량 미확인</span>}
@@ -171,7 +174,7 @@ export function ProductsAdmin() {
                   </p>
                 </div>
                 <span className="shrink-0 text-right text-[13px] font-bold tabular">
-                  {p.price !== null ? `${p.price.toLocaleString()}원` : "-"}
+                  {p.price !== null ? `${p.price.toLocaleString()}원` : p.priceHeld ? <span className="text-low line-through">{p.priceHeld.price.toLocaleString()}원</span> : "-"}
                   {p.unit && <span className="block text-[11px] font-normal text-muted">{p.unit}</span>}
                 </span>
               </button>
@@ -187,6 +190,14 @@ export function ProductsAdmin() {
                     </dd>
                     <dt className="text-muted">용량 출처</dt>
                     <dd>{p.gramsSource ?? (p.unit ? "상품명" : "-")}</dd>
+                    {p.priceHeld && (
+                      <>
+                        <dt className="text-muted">가격 이상</dt>
+                        <dd className="text-low">
+                          {p.priceHeld.reason}. 쿠팡 링크에서 실제 가격을 확인하고, 맞으면 [가격 맞음], 다른 옵션이면 [쿠팡 주소 바꾸기]를 눌러 주세요.
+                        </dd>
+                      </>
+                    )}
                     {p.held && (
                       <>
                         <dt className="text-muted">보류 이유</dt>
@@ -215,6 +226,17 @@ export function ProductsAdmin() {
                     <a href={p.link} target="_blank" rel="noopener noreferrer" className="rounded-full bg-surface px-3 py-1.5 font-bold">
                       쿠팡 링크
                     </a>
+                    {p.priceHeld && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (window.confirm(`쿠팡에서 ${p.priceHeld!.price.toLocaleString()}원이 맞나요? 맞으면 이 가격을 사이트에 다시 보여 줘요.`)) save(p.id, "priceOk", String(p.priceHeld!.price));
+                        }}
+                        className="rounded-full bg-mint px-3 py-1.5 font-bold text-white"
+                      >
+                        가격 맞음
+                      </button>
+                    )}
                     {p.inactive ? (
                       <button type="button" onClick={() => save(p.id, "show")} className="rounded-full bg-mint px-3 py-1.5 font-bold text-white">
                         되살리기

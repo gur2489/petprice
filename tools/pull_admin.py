@@ -13,6 +13,7 @@ data/admin-applied.json 에 남겨, 관리자 페이지가 '반영됨/반영 대
   grams       총 중량(g) → 100g당 가격 계산에 쓴다
   coupangUrl  이 쿠팡 상품 주소로 다시 연결 (파트너스 링크도 새로 만든다)
   note        관리자 메모
+  priceOk     가격 이상으로 숨긴 가격을 관리자가 쿠팡에서 확인함 (그 가격일 때만 다시 보인다)
 """
 
 from __future__ import annotations
@@ -90,6 +91,8 @@ def main() -> int:
         elif act == "coupangUrl" and val:
             relink.append((p, val))
             relink_ids.append(int(e["id"]))
+        elif act == "priceOk" and val and str(val).isdigit():
+            p["priceOk"] = int(val)
         elif act == "note":
             if val:
                 p["adminNote"] = val

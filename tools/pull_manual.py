@@ -4,7 +4,7 @@
   python tools/pull_manual.py --dry-run  반영할 것만 보기
 
 - 쿠팡 옵션 번호(vendorItemId)가 같은 상품에만 넣는다.
-- 그날 쿠팡 API로 이미 확인한 상품은 API 값을 그대로 둔다.
+- 같은 날 쿠팡 API 값이 있어도 화면에서 읽은 값을 쓴다 (다르면 API 값을 apiDiff 로 남긴다).
 - 오늘 확인한 상품은 오늘 수집 목록에서 '확인함'으로 표시해, 검색 API를 아낀다.
 - 품절로 보인 상품은 가격을 넣지 않고 표시만 한다 (판매 확인이 다시 켜지면 그쪽이 처리한다).
 """
@@ -66,11 +66,11 @@ def main() -> int:
             if date == today:
                 done.add(p["id"])
             continue
-        # 그날 API로 확인한 값이 있으면 그대로 둔다 (같은 날 직접 확인과 API가 다르면 API를 믿는다)
-        if e.get("seen") == date and (e.get("via") or "api") == "api":
-            if date == today:
-                done.add(p["id"])
-            continue
+        # 같은 날 API 값이 있어도 쿠팡 화면에서 직접 읽은 값을 믿는다 (2026-11-30: API 가격이 쿠팡 화면과 다르다는 제보).
+        # 차이를 나중에 살펴볼 수 있게 그날 API 값을 apiDiff 로 남긴다.
+        api_same_day = None
+        if e.get("seen") == date and (e.get("via") or "api") == "api" and e.get("h"):
+            api_same_day = e["h"][-1][1]
         if e.get("seen") and e["seen"] > date:
             continue  # 더 최근 기록이 이미 있다
         price = int(row.get("price") or 0)
@@ -84,6 +84,9 @@ def main() -> int:
         else:
             note = record(prices, p["id"], date, it)
             prices["products"][p["id"]]["via"] = "manual"
+            if api_same_day and api_same_day != price:
+                prices["products"][p["id"]]["apiDiff"] = [date, api_same_day]
+                note += f", 같은 날 API {api_same_day:,}원"
             print(f"✓ {p['id']} {price:>9,}원 ({note}, {date} 직접 확인) {p['name'][:40]}")
         if p["coupang"].pop("soldOutAt", None):
             products_changed = True
