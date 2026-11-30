@@ -12,7 +12,7 @@ import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
 import { VerdictCard } from "@/components/Verdict";
 import { PriceTag, RocketBadge, priceBadge } from "@/components/PriceTag";
-import { getPriceHistory, koDate, type PriceSummary } from "@/lib/prices";
+import { getPriceHistory, koDateTime, type PriceSummary } from "@/lib/prices";
 import { won, wonUnit } from "@/lib/format";
 import { PanelSection } from "@/components/ui";
 import { PetFit } from "@/components/PetFit";
@@ -107,7 +107,7 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
   const badge = priceBadge(pr);
   const span = Math.min(pr.days, 90);
   return (
-    <PanelSection title="쿠팡 가격" sub={`${koDate(pr.asOf)} 쿠팡 기준이에요. 지금 가격과 다를 수 있어요.`}>
+    <PanelSection title="쿠팡 가격" sub={`${koDateTime(pr.asOf, pr.asOfTime)} 쿠팡 기준이에요. 쿠팡 가격은 하루에도 여러 번 바뀌어 지금과 다를 수 있으니, 최종 가격은 쿠팡에서 확인해 주세요.`}>
       <div className="flex flex-wrap items-end gap-x-2 gap-y-1 tabular">
         <p className="text-[32px] leading-none font-black tracking-tight">{won(pr.current)}</p>
         {pr.rocket && <RocketBadge className="mb-1 text-xs" />}

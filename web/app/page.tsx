@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { bargainProducts, CATEGORIES, getCategoryProducts, sortedCategoryProducts, type CategoryKey, type Product, type SortKey } from "@/lib/data";
-import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
+import { hasAnyPrice, lastCollectedLabel } from "@/lib/prices";
 import { GUIDES } from "@/lib/guides";
 import { ProductList } from "@/components/ProductRow";
 import { ProductGrid, ProductRail } from "@/components/ProductCard";
@@ -251,7 +251,7 @@ export default function Home() {
                 지금 <Em>평소보다 싼</Em> 사료
               </>
             }
-            sub={`매일 기록한 쿠팡 가격 기준 · ${koDate(lastCollected()!)} 확인`}
+            sub={`쿠팡 가격 기록 기준 · 마지막 확인 ${lastCollectedLabel()}`}
           >
             <ProductRail products={bargains} />
           </Section>

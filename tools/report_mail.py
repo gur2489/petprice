@@ -91,6 +91,14 @@ def build() -> tuple[str, str]:
         for title, group in (("새로 등록", added), ("숨김", newly_hidden)):
             if group:
                 lines.append(f"   [{title}] " + ", ".join(p["name"] for p in group[:15]) + (f" 외 {len(group) - 15}개" if len(group) > 15 else ""))
+    started = os.environ.get("COLLECT_STARTED", "")
+    if started.isdigit():
+        import datetime as _dt
+        t0 = _dt.datetime.fromtimestamp(int(started), _dt.timezone(_dt.timedelta(hours=9)))
+        mins = (_dt.datetime.now(_dt.timezone.utc) - t0).total_seconds() / 60
+        lines.append(f"■ 이 실행: {t0:%m-%d %H:%M} 시작 · 메일까지 {mins:.0f}분 (가격 다시 확인은 매시간 따로 돌고 메일은 하루 한 번)")
+    if state.get("refreshed"):
+        lines.append(f"   오늘 전체 확인 뒤 다시 확인한 가격: {state['refreshed']}건")
     lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]
 
     head = "시험 메일" if collect == "시험 발송" else "정상" if ok and state.get("complete") else ("쿠팡 API 막힘" if until else ("진행 중" if collect == "success" else "확인 필요"))

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CATEGORIES, PAGE_SIZE, categoryKind, sortKeysFor, sortLabel, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
-import { hasAnyPrice, koDate, lastCollected } from "@/lib/prices";
+import { hasAnyPrice, lastCollected, lastCollectedLabel } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductRow } from "./ProductRow";
 import { AllergyFilterList } from "./AllergyFilter";
@@ -65,7 +65,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
       <div className="space-y-2 px-5 py-3">
         <p className="text-xs text-muted">
           <b className="text-ink">{sortLabel(sort, category)}</b> · {note}
-          {collected && ` 가격은 ${koDate(collected)} 쿠팡 기준이며 지금과 다를 수 있어요.`}
+          {collected && ` 가격은 몇 시간마다 쿠팡에서 다시 확인해요 (마지막 확인 ${lastCollectedLabel()}). 쿠팡 가격은 수시로 바뀌어 지금과 다를 수 있어요.`}
         </p>
 
         {items.length && kind === "goods" ? (

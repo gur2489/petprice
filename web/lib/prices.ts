@@ -7,7 +7,7 @@ import { parseTotalGrams, unitPrice, type UnitPrice } from "./units";
 
 const FILE = path.join(process.cwd(), "..", "data", "prices.json");
 
-type Raw = { h: [string, number][]; seen: string; rocket?: boolean };
+type Raw = { h: [string, number][]; seen: string; t?: string; rocket?: boolean };
 type RawDoc = { updatedAt: string | null; products: Record<string, Raw> };
 
 /** 이만큼 기록이 쌓이면 "최근 N일 최저가"를 보여 준다 */
@@ -21,6 +21,8 @@ export type PriceSummary = {
   current: number;
   /** 가격을 마지막으로 확인한 날 (YYYY-MM-DD) */
   asOf: string;
+  /** 그 시각 (HH:MM, 한국). 시각을 기록하기 전 값이면 null */
+  asOfTime: string | null;
   rocket: boolean;
   /** 기록된 날 수 */
   days: number;
@@ -91,6 +93,7 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
   return {
     current,
     asOf: raw.seen,
+    asOfTime: raw.t ?? null,
     rocket: !!raw.rocket,
     days,
     min: s.windowMin,
@@ -107,4 +110,15 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
 export function koDate(iso: string): string {
   const [, m, d] = iso.split("-");
   return `${Number(m)}월 ${Number(d)}일`;
+}
+
+/** "11월 26일 18시" (시각이 없으면 날짜만) */
+export function koDateTime(iso: string, time?: string | null): string {
+  return time ? `${koDate(iso)} ${Number(time.slice(0, 2))}시` : koDate(iso);
+}
+
+/** 가장 최근 가격 기록 시각 ("11월 30일 14시") */
+export function lastCollectedLabel(): string | null {
+  const at = load().updatedAt;
+  return at ? koDateTime(at.slice(0, 10), at.slice(11, 16) || null) : null;
 }

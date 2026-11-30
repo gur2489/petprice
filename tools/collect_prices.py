@@ -35,11 +35,14 @@ ROOT = Path(__file__).resolve().parent.parent
 PRODUCTS = ROOT / "data" / "products.json"
 PRICES = ROOT / "data" / "prices.json"
 KST = dt.timezone(dt.timedelta(hours=9))
+# 오늘 전체 확인이 끝난 뒤에도, 마지막 확인에서 이만큼(시간) 지난 가격은 다시 확인한다 (쿠팡 가격은 하루에도 여러 번 바뀐다).
+# 검색 속도는 그대로(1분 30회, tools/coupang_api.py) 두고 하루 총 횟수만 늘어난다.
+REFRESH_HOURS = float(__import__("os").environ.get("MNBAP_REFRESH_HOURS") or 3)
 AUTO_LINK_MIN_SCORE = 0.75
 
 PRICES_NOTE = (
     "쿠팡 파트너스 API로 매일 기록한 가격 (tools/collect_prices.py가 자동으로 씀). "
-    "products[상품 id] = {h: [[날짜, 가격]] 가격이 바뀐 날만, seen: 마지막 확인 날짜, rocket: 로켓배송}"
+    "products[상품 id] = {h: [[날짜, 가격]] 가격이 바뀐 날만(같은 날 다시 확인하면 그날 값을 바꿈), seen: 마지막 확인 날짜, t: 그 시각(한국), rocket: 로켓배송}"
 )
 
 
@@ -90,6 +93,11 @@ def record(prices: dict, pid: str, date: str, item: Item, how: str | None = None
     if not h or h[-1][1] != item.price:
         h.append([date, item.price])
     e["seen"] = date
+    now = dt.datetime.now(KST)
+    if date == now.date().isoformat():
+        e["t"] = now.strftime("%H:%M")  # 확인한 시각 (사이트에 'O월 O일 O시 확인'으로 보인다)
+    else:
+        e.pop("t", None)
     e["rocket"] = item.rocket
     e["via"] = "api"  # 관리자가 직접 확인한 가격은 pull_manual.py 가 "manual" 로 바꾼다
     e.pop("m", None)
@@ -203,6 +211,13 @@ def collected_today() -> bool:
     return load_state(today_kst()).get("complete", False)
 
 
+def checked_at(e: dict | None) -> dt.datetime | None:
+    """가격을 마지막으로 확인한 시각 (시각 기록이 없던 예전 값은 그날 0시로 본다)"""
+    if not e or not e.get("seen"):
+        return None
+    return dt.datetime.fromisoformat(f"{e['seen']}T{e.get('t') or '00:00'}").replace(tzinfo=KST)
+
+
 # ---------- 실행 ----------
 
 
@@ -243,7 +258,22 @@ def main() -> int:
     # 하루에 다 확인하지 못할 수 있어(검색 한도) 오래 확인하지 않은 상품부터 한다. 그래야 며칠에 걸쳐 모든 상품이 돌아간다
     last_seen = lambda p: (prices["products"].get(p["id"]) or {}).get("seen") or ""  # noqa: E731
     todo = sorted((p for p in doc["products"] if p["id"] not in done), key=last_seen)
-    print(f"오늘 확인할 상품 {len(todo)}개 (이미 확인 {len(done)}개)")
+    refresh = False
+    if todo:
+        print(f"오늘 확인할 상품 {len(todo)}개 (이미 확인 {len(done)}개)")
+    else:
+        # 오늘 전체 확인은 끝남: 판매 중인 상품 중 마지막 확인이 REFRESH_HOURS 넘게 지난 것부터 다시 확인한다
+        refresh = True
+        cutoff = dt.datetime.now(KST) - dt.timedelta(hours=REFRESH_HOURS)
+        oldest = dt.datetime.min.replace(tzinfo=KST)
+        missed = state.setdefault("missAt", {})  # 다시 확인 때 쿠팡 검색에 안 나온 시각 (같은 간격으로만 다시 시도)
+
+        def at(p: dict) -> dt.datetime:
+            m = missed.get(p["id"])
+            return max(checked_at(prices["products"].get(p["id"])) or oldest, dt.datetime.fromisoformat(m) if m else oldest)
+
+        todo = sorted((p for p in doc["products"] if not p.get("inactive") and at(p) < cutoff), key=at)
+        print(f"오늘 전체 확인은 끝났어요. 마지막 확인에서 {REFRESH_HOURS:g}시간 넘게 지난 가격 {len(todo)}개를 다시 확인합니다.")
 
     # 묶어서 검색(브랜드+사료로 한 번 검색해 여러 상품 가격 기록)은 2026-11-30 뺐다:
     # 묶음 검색을 처음 쓴 11-28에 가격이 바뀐 비율이 개별 검색보다 높았고(46% 대 27%), 쿠팡 화면 가격과 다르다는 제보가 있었다.
@@ -290,8 +320,12 @@ def main() -> int:
                         review[-1] += "  ⚠ 비슷한 후보가 더 있음"
 
             done.add(p["id"])
+            if refresh:
+                state["missAt"].pop(p["id"], None)
             if not hit:
                 stats["miss"] += 1
+                if refresh:
+                    state["missAt"][p["id"]] = dt.datetime.now(KST).isoformat(timespec="minutes")
                 print(f"✗ {p['id']} 쿠팡 검색에서 못 찾음: {p['name']} (검색어: {keyword})")
                 continue
 
@@ -309,7 +343,9 @@ def main() -> int:
 
     state["done"] = sorted(done)
     state["complete"] = all(p["id"] in done for p in doc["products"])
-    print(f"오늘 수집 {'끝' if state['complete'] else '진행 중'}: {len(done)}/{len(doc['products'])}개")
+    if refresh:
+        state["refreshed"] = state.get("refreshed", 0) + stats["ok"]
+    print(f"오늘 수집 {'끝' if state['complete'] else '진행 중'}: {len(done)}/{len(doc['products'])}개" + (f" (다시 확인 {stats['ok']}개)" if refresh else ""))
 
     print(f"\n가격 기록 {stats['ok']}개 (연결한 판매 옵션 그대로 {stats.get('vendor', 0)}, 같은 옵션 다른 판매자 {stats.get('item', 0)}, 상품 번호만 {stats.get('product', 0)}), "
           f"새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개 (API 호출 {client.calls}회)")
