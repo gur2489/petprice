@@ -7,7 +7,8 @@ export async function onRequest(ctx: Ctx): Promise<Response> {
   // /api/sizes 는 쿠키가 아니라 관리자 키(Authorization 헤더)로만 쓰기를 허용한다. 확장 프로그램이 다른 출처에서 보낸다.
   const path = new URL(request.url).pathname;
   // /api/manual-prices, /api/adds 도 같다 (확장 프로그램이 관리자 키로 보낸다)
-  const tokenOnly = path === "/api/sizes" || path === "/api/manual-prices" || path === "/api/adds";
+  // /api/cron/* 은 Cloudflare 크론이 비밀 값(Authorization 헤더)으로 부른다
+  const tokenOnly = path === "/api/sizes" || path === "/api/manual-prices" || path === "/api/adds" || path.startsWith("/api/cron/");
   if (request.method !== "GET" && request.method !== "HEAD" && request.method !== "OPTIONS" && !tokenOnly) {
     // 쿠키 로그인을 쓰므로, 다른 사이트에서 몰래 보낸 쓰기 요청을 막는다
     const origin = request.headers.get("origin");

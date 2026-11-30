@@ -19,6 +19,8 @@ export type Env = {
   SESSION_SECRET?: string;
   /** 관리자 [지금 반영]: GitHub apply-admin 작업을 시작하는 토큰 (petprice 저장소, Actions 읽기·쓰기만) */
   GITHUB_TOKEN?: string;
+  /** 매시간 수집 시작 신호(Cloudflare Worker mnbap-cron)와 작업 상태 조회용 비밀 값 (32자 이상) */
+  CRON_SECRET?: string;
   /** 로컬 개발에서만: 카카오 없이 로그인 (.dev.vars 에 DEV_LOGIN=1) */
   DEV_LOGIN?: string;
 };
