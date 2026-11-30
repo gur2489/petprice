@@ -1,956 +1,312 @@
 {
 "catalog": [
 {
-"aboutpetId": "PI000003245",
-"brand": "캐츠랑",
-"name": "캐츠랑 전연령",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%BA%90%EC%B8%A0%EB%9E%91+%EC%A0%84%EC%97%B0%EB%A0%B9"
-},
-{
-"aboutpetId": "GI251060045",
-"brand": "ANF",
-"name": "ANF 캣 6free 플러스 어덜트",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=ANF+%EC%BA%A3+6free+%ED%94%8C%EB%9F%AC%EC%8A%A4+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251060046",
-"brand": "ANF",
-"name": "ANF 캣 6free 플러스 웨이트케어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=ANF+%EC%BA%A3+6free+%ED%94%8C%EB%9F%AC%EC%8A%A4+%EC%9B%A8%EC%9D%B4%ED%8A%B8%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "PI000002358",
-"brand": "ANF",
-"name": "ANF 유기농 6Free 플러스 옐로우 오리고기&연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=ANF+%EC%9C%A0%EA%B8%B0%EB%86%8D+6Free+%ED%94%8C%EB%9F%AC%EC%8A%A4+%EC%98%90%EB%A1%9C%EC%9A%B0+%EC%98%A4%EB%A6%AC%EA%B3%A0%EA%B8%B0%26%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000002352",
-"brand": "ANF",
-"name": "ANF 유기농 6Free 플러스 레드 소고기&연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=ANF+%EC%9C%A0%EA%B8%B0%EB%86%8D+6Free+%ED%94%8C%EB%9F%AC%EC%8A%A4+%EB%A0%88%EB%93%9C+%EC%86%8C%EA%B3%A0%EA%B8%B0%26%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000001252",
-"brand": "건강백서",
-"name": "뉴트리나 건강백서 건강한 6세이상",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%82%98+%EA%B1%B4%EA%B0%95%EB%B0%B1%EC%84%9C+%EA%B1%B4%EA%B0%95%ED%95%9C+6%EC%84%B8%EC%9D%B4%EC%83%81"
-},
-{
-"aboutpetId": "GI251020496",
-"brand": "건강백서",
-"name": "뉴트리나 건강백서 푸들",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%82%98+%EA%B1%B4%EA%B0%95%EB%B0%B1%EC%84%9C+%ED%91%B8%EB%93%A4"
-},
-{
-"aboutpetId": "GI251107000",
-"brand": "건강백서",
-"name": "뉴트리나 건강백서 시니어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%82%98+%EA%B1%B4%EA%B0%95%EB%B0%B1%EC%84%9C+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "PI000005481",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 캣 그레인프리 크런치 어덜트 닭고기",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%81%AC%EB%9F%B0%EC%B9%98+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%8B%AD%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "PI000005462",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 캣 걱정없는 헤어볼",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EC%BA%A3+%EA%B1%B1%EC%A0%95%EC%97%86%EB%8A%94+%ED%97%A4%EC%96%B4%EB%B3%BC"
-},
-{
-"aboutpetId": "PI000005461",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 캣 NO스트레스",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EC%BA%A3+NO%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4"
-},
-{
-"aboutpetId": "PI000005464",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 캣 알맞은 체중",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EC%BA%A3+%EC%95%8C%EB%A7%9E%EC%9D%80+%EC%B2%B4%EC%A4%91"
-},
-{
-"aboutpetId": "PI000005472",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 그레인프리 오븐베이크드 어덜트 소고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%98%A4%EB%B8%90%EB%B2%A0%EC%9D%B4%ED%81%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%86%8C%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "PI000005455",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 독 빛나는 피모",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EB%8F%85+%EB%B9%9B%EB%82%98%EB%8A%94+%ED%94%BC%EB%AA%A8"
-},
-{
-"aboutpetId": "PI000005459",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 독 튼튼한 관절",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EB%8F%85+%ED%8A%BC%ED%8A%BC%ED%95%9C+%EA%B4%80%EC%A0%88"
-},
-{
-"aboutpetId": "PI000005460",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 독 활기찬 노후",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EB%8F%85+%ED%99%9C%EA%B8%B0%EC%B0%AC+%EB%85%B8%ED%9B%84"
-},
-{
-"aboutpetId": "PI000005473",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 그레인프리 오븐베이크드 어덜트 연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%98%A4%EB%B8%90%EB%B2%A0%EC%9D%B4%ED%81%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000005456",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 독 알맞은 체중",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EB%8F%85+%EC%95%8C%EB%A7%9E%EC%9D%80+%EC%B2%B4%EC%A4%91"
-},
-{
-"aboutpetId": "PI000005466",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 캣 활기찬 노후",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EC%BA%A3+%ED%99%9C%EA%B8%B0%EC%B0%AC+%EB%85%B8%ED%9B%84"
-},
-{
-"aboutpetId": "PI000005483",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 캣 그레인프리 크런치 어덜트 연어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%81%AC%EB%9F%B0%EC%B9%98+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000005465",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 캣 탄탄한 성장",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EC%BA%A3+%ED%83%84%ED%83%84%ED%95%9C+%EC%84%B1%EC%9E%A5"
-},
-{
-"aboutpetId": "PI000005482",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 캣 그레인프리 크런치 시니어 닭고기",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%81%AC%EB%9F%B0%EC%B9%98+%EC%8B%9C%EB%8B%88%EC%96%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "PI000005463",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 캣 빛나는 피모",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EC%BA%A3+%EB%B9%9B%EB%82%98%EB%8A%94+%ED%94%BC%EB%AA%A8"
-},
-{
-"aboutpetId": "PI000005486",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 그레인프리 오븐베이크드 어덜트 닭고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%98%A4%EB%B8%90%EB%B2%A0%EC%9D%B4%ED%81%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%8B%AD%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "PI000005453",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 캣 그레인프리 크런치 어덜트 참치",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%81%AC%EB%9F%B0%EC%B9%98+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B0%B8%EC%B9%98"
-},
-{
-"aboutpetId": "PI000005452",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 캣 그레인프리 크런치 시니어 연어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%81%AC%EB%9F%B0%EC%B9%98+%EC%8B%9C%EB%8B%88%EC%96%B4+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000005454",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 독 건강한 장",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EB%8F%85+%EA%B1%B4%EA%B0%95%ED%95%9C+%EC%9E%A5"
-},
-{
-"aboutpetId": "PI000005457",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 밥이보약 독 탄탄한 성장",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD+%EB%8F%85+%ED%83%84%ED%83%84%ED%95%9C+%EC%84%B1%EC%9E%A5"
-},
-{
-"aboutpetId": "GI251130500",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 로우 소고기 어덜트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%A1%9C%EC%9A%B0+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251045255",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 소고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EC%86%8C%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045265",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 그레인프리 오리고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%98%A4%EB%A6%AC%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251130501",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 로우 연어 어덜트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%A1%9C%EC%9A%B0+%EC%97%B0%EC%96%B4+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251045257",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "GI251045289",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 그레인프리 양고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%96%91%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045263",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 그레인프리 연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "GI251045259",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 오리고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EC%98%A4%EB%A6%AC%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045258",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 돼지고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045264",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 그레인프리 돼지고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045262",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 그레인프리 소고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%86%8C%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045261",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 그레인프리 닭고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EB%8B%AD%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045260",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 양고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EC%96%91%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GI251045253",
-"brand": "하림펫푸드",
-"name": "하림펫푸드 더리얼 밀 닭고기",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EB%8D%94%EB%A6%AC%EC%96%BC+%EB%B0%80+%EB%8B%AD%EA%B3%A0%EA%B8%B0"
-},
-{
-"aboutpetId": "GP251050730",
-"brand": "네츄럴코어",
-"name": "네츄럴코어 센시티브케어 밀웜 사료",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EC%BD%94%EC%96%B4+%EC%84%BC%EC%8B%9C%ED%8B%B0%EB%B8%8C%EC%BC%80%EC%96%B4+%EB%B0%80%EC%9B%9C+%EC%82%AC%EB%A3%8C"
-},
-{
-"aboutpetId": "GI251036634",
-"brand": "네츄럴코어",
-"name": "네츄럴코어 센시티브케어 밀웜",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EC%BD%94%EC%96%B4+%EC%84%BC%EC%8B%9C%ED%8B%B0%EB%B8%8C%EC%BC%80%EC%96%B4+%EB%B0%80%EC%9B%9C"
-},
-{
-"aboutpetId": "GI251048394",
-"brand": "네츄럴코어",
-"name": "네츄럴코어 유기농 에코2 오리고기 작은입자",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EC%BD%94%EC%96%B4+%EC%9C%A0%EA%B8%B0%EB%86%8D+%EC%97%90%EC%BD%942+%EC%98%A4%EB%A6%AC%EA%B3%A0%EA%B8%B0+%EC%9E%91%EC%9D%80%EC%9E%85%EC%9E%90"
-},
-{
-"aboutpetId": "GI251048412",
-"brand": "네츄럴코어",
-"name": "네츄럴코어 유기농 에코9a 시니어 오리&고구마",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EC%BD%94%EC%96%B4+%EC%9C%A0%EA%B8%B0%EB%86%8D+%EC%97%90%EC%BD%949a+%EC%8B%9C%EB%8B%88%EC%96%B4+%EC%98%A4%EB%A6%AC%26%EA%B3%A0%EA%B5%AC%EB%A7%88"
-},
-{
-"aboutpetId": "GI251076659",
-"brand": "이즈칸",
-"name": "이즈칸 캣 퍼포먼스 어덜트",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EC%BA%A3+%ED%8D%BC%ED%8F%AC%EB%A8%BC%EC%8A%A4+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251076663",
-"brand": "이즈칸",
-"name": "이즈칸 캣 퍼포먼스 올라이프",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EC%BA%A3+%ED%8D%BC%ED%8F%AC%EB%A8%BC%EC%8A%A4+%EC%98%AC%EB%9D%BC%EC%9D%B4%ED%94%84"
-},
-{
-"aboutpetId": "GI251076661",
-"brand": "이즈칸",
-"name": "이즈칸 캣 퍼포먼스 시니어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EC%BA%A3+%ED%8D%BC%ED%8F%AC%EB%A8%BC%EC%8A%A4+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "GI251076657",
-"brand": "이즈칸",
-"name": "이즈칸 캣 퍼포먼스 키튼",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EC%BA%A3+%ED%8D%BC%ED%8F%AC%EB%A8%BC%EC%8A%A4+%ED%82%A4%ED%8A%BC"
-},
-{
-"aboutpetId": "GI251079651",
-"brand": "이즈칸",
-"name": "이즈칸 독 소프트 살몬",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EB%8F%85+%EC%86%8C%ED%94%84%ED%8A%B8+%EC%82%B4%EB%AA%AC"
-},
-{
-"aboutpetId": "GI251079644",
-"brand": "이즈칸",
-"name": "이즈칸 독 버라이어티 알러지프리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EB%8F%85+%EB%B2%84%EB%9D%BC%EC%9D%B4%EC%96%B4%ED%8B%B0+%EC%95%8C%EB%9F%AC%EC%A7%80%ED%94%84%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251079641",
+"aboutpetId": "GI251079640",
 "brand": "이즈칸",
 "name": "이즈칸 독 퍼포먼스 어덜트",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EB%8F%85+%ED%8D%BC%ED%8F%AC%EB%A8%BC%EC%8A%A4+%EC%96%B4%EB%8D%9C%ED%8A%B8"
 },
 {
-"aboutpetId": "GI251079646",
-"brand": "이즈칸",
-"name": "이즈칸 독 버라이어티 다이어트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EB%8F%85+%EB%B2%84%EB%9D%BC%EC%9D%B4%EC%96%B4%ED%8B%B0+%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8"
-},
-{
-"aboutpetId": "PI000000827",
-"brand": "닥터소프트",
-"name": "닥터소프트 치킨 시니어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EC%86%8C%ED%94%84%ED%8A%B8+%EC%B9%98%ED%82%A8+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "GI251089567",
-"brand": "브릿",
-"name": "브릿 프리미엄 독 스포츠",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84+%EB%8F%85+%EC%8A%A4%ED%8F%AC%EC%B8%A0"
-},
-{
-"aboutpetId": "GI251089568",
-"brand": "브릿",
-"name": "브릿 프리미엄 독 다이어트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84+%EB%8F%85+%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251102565",
-"brand": "브릿",
-"name": "브릿 케어 캣 그레인프리 센서티브 소화 케어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%84%BC%EC%84%9C%ED%8B%B0%EB%B8%8C+%EC%86%8C%ED%99%94+%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251089580",
-"brand": "브릿",
-"name": "브릿 독 프리미엄 어덜트 S 스몰바이트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EB%8F%85+%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+S+%EC%8A%A4%EB%AA%B0%EB%B0%94%EC%9D%B4%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251076125",
-"brand": "브릿",
-"name": "브릿 프리미엄 캣 연어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84+%EC%BA%A3+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "GI251102556",
-"brand": "브릿",
-"name": "브릿 케어 캣 그레인프리 인도어 스트레스 케어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%9D%B8%EB%8F%84%EC%96%B4+%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4+%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251102557",
-"brand": "브릿",
-"name": "브릿 케어 캣 그레인프리 어덜트 에너지 케어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%97%90%EB%84%88%EC%A7%80+%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251102560",
-"brand": "브릿",
-"name": "브릿 케어 캣 그레인프리 스테럴라이즈드 다이어트 케어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8+%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251102567",
+"aboutpetId": "GI251102573",
 "brand": "브릿",
 "name": "브릿 케어 캣 그레인프리 스테럴라이즈드 센서티브 케어 토끼",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%84%BC%EC%84%9C%ED%8B%B0%EB%B8%8C+%EC%BC%80%EC%96%B4+%ED%86%A0%EB%81%BC"
 },
 {
-"aboutpetId": "GI251102558",
+"aboutpetId": "GI251102571",
 "brand": "브릿",
-"name": "브릿 케어 캣 그레인프리 스테럴라이즈드 요로 케어",
+"name": "브릿 케어 캣 그레인프리 센서티브 소화케어",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%9A%94%EB%A1%9C+%EC%BC%80%EC%96%B4"
+"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EC%BC%80%EC%96%B4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%84%BC%EC%84%9C%ED%8B%B0%EB%B8%8C+%EC%86%8C%ED%99%94%EC%BC%80%EC%96%B4"
 },
 {
-"aboutpetId": "GI251038669",
-"brand": "나인케어",
-"name": "스마트하트 나인케어 피부&피모",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%95%98%ED%8A%B8+%EB%82%98%EC%9D%B8%EC%BC%80%EC%96%B4+%ED%94%BC%EB%B6%80%26%ED%94%BC%EB%AA%A8"
-},
-{
-"aboutpetId": "PI000004077",
-"brand": "나인케어",
-"name": "스마트하트 나인케어 인도어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%95%98%ED%8A%B8+%EB%82%98%EC%9D%B8%EC%BC%80%EC%96%B4+%EC%9D%B8%EB%8F%84%EC%96%B4"
-},
-{
-"aboutpetId": "PI000004076",
-"brand": "나인케어",
-"name": "스마트하트 나인케어 체형관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%95%98%ED%8A%B8+%EB%82%98%EC%9D%B8%EC%BC%80%EC%96%B4+%EC%B2%B4%ED%98%95%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251102550",
-"brand": "인디고",
-"name": "인디고 세븐 인도어 프로틴업 포 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EC%84%B8%EB%B8%90+%EC%9D%B8%EB%8F%84%EC%96%B4+%ED%94%84%EB%A1%9C%ED%8B%B4%EC%97%85+%ED%8F%AC+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251096996",
-"brand": "인디고",
-"name": "인디고 면역 앤 관절 포 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EB%A9%B4%EC%97%AD+%EC%95%A4+%EA%B4%80%EC%A0%88+%ED%8F%AC+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251097000",
-"brand": "인디고",
-"name": "인디고 면역 앤 체중 포 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EB%A9%B4%EC%97%AD+%EC%95%A4+%EC%B2%B4%EC%A4%91+%ED%8F%AC+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251096998",
-"brand": "인디고",
-"name": "인디고 면역 앤 스킨 포 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EB%A9%B4%EC%97%AD+%EC%95%A4+%EC%8A%A4%ED%82%A8+%ED%8F%AC+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251102551",
-"brand": "인디고",
-"name": "인디고 세븐 인도어 팻다운 포 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EC%84%B8%EB%B8%90+%EC%9D%B8%EB%8F%84%EC%96%B4+%ED%8C%BB%EB%8B%A4%EC%9A%B4+%ED%8F%AC+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251096578",
-"brand": "인디고",
-"name": "인디고 면역 앤 헤어볼 포 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EB%A9%B4%EC%97%AD+%EC%95%A4+%ED%97%A4%EC%96%B4%EB%B3%BC+%ED%8F%AC+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251096577",
-"brand": "인디고",
-"name": "인디고 면역 앤 유리너리 포 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EB%A9%B4%EC%97%AD+%EC%95%A4+%EC%9C%A0%EB%A6%AC%EB%84%88%EB%A6%AC+%ED%8F%AC+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251025439",
-"brand": "퓨어비타",
-"name": "퓨어비타 캣 그레인프리 치킨&완두콩",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B9%84%ED%83%80+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%EC%99%84%EB%91%90%EC%BD%A9"
-},
-{
-"aboutpetId": "GI251025442",
-"brand": "퓨어비타",
-"name": "퓨어비타 캣 그레인프리 연어&완두콩",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B9%84%ED%83%80+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%97%B0%EC%96%B4%26%EC%99%84%EB%91%90%EC%BD%A9"
-},
-{
-"aboutpetId": "GI251096982",
-"brand": "퓨어비타",
-"name": "퓨어비타 터키 앙트레 캣 푸드",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B9%84%ED%83%80+%ED%84%B0%ED%82%A4+%EC%95%99%ED%8A%B8%EB%A0%88+%EC%BA%A3+%ED%91%B8%EB%93%9C"
-},
-{
-"aboutpetId": "GP251126644",
-"brand": "오리젠",
-"name": "오리젠 캣 피트앤트림",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%ED%94%BC%ED%8A%B8%EC%95%A4%ED%8A%B8%EB%A6%BC"
-},
-{
-"aboutpetId": "GP251126645",
-"brand": "오리젠",
-"name": "오리젠 캣 6피쉬",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+6%ED%94%BC%EC%89%AC"
-},
-{
-"aboutpetId": "GP251120728",
-"brand": "오리젠",
-"name": "오리젠 캣 오리지널 캣앤키튼",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%BA%A3%EC%95%A4%ED%82%A4%ED%8A%BC"
-},
-{
-"aboutpetId": "GP251120733",
+"aboutpetId": "GS251141014",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 인도어 변냄새 감소",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%9D%B8%EB%8F%84%EC%96%B4+%EB%B3%80%EB%83%84%EC%83%88+%EA%B0%90%EC%86%8C"
 },
 {
-"aboutpetId": "GP251120729",
+"aboutpetId": "GP251077028",
 "brand": "오리젠",
-"name": "오리젠 6피쉬 캣 고양이 사료",
+"name": "오리젠 캣 6피쉬",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+6%ED%94%BC%EC%89%AC+%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+6%ED%94%BC%EC%89%AC"
 },
 {
-"aboutpetId": "GP251120732",
+"aboutpetId": "GS251141093",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 키튼 면역기능 강화",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%82%A4%ED%8A%BC+%EB%A9%B4%EC%97%AD%EA%B8%B0%EB%8A%A5+%EA%B0%95%ED%99%94"
 },
 {
-"aboutpetId": "GI251025590",
+"aboutpetId": "GI251025602",
+"brand": "오리젠",
+"name": "오리젠 캣 피트앤트림",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%ED%94%BC%ED%8A%B8%EC%95%A4%ED%8A%B8%EB%A6%BC"
+},
+{
+"aboutpetId": "GI251025589",
 "brand": "아카나",
 "name": "아카나 캣 와일드 프레이리",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EC%BA%A3+%EC%99%80%EC%9D%BC%EB%93%9C+%ED%94%84%EB%A0%88%EC%9D%B4%EB%A6%AC"
 },
 {
-"aboutpetId": "GP251120737",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 라이트 웨이트 케어 체중관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%9D%BC%EC%9D%B4%ED%8A%B8+%EC%9B%A8%EC%9D%B4%ED%8A%B8+%EC%BC%80%EC%96%B4+%EC%B2%B4%EC%A4%91%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251025587",
+"aboutpetId": "GI251025586",
 "brand": "아카나",
 "name": "아카나 캣 그래스랜드",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EC%BA%A3+%EA%B7%B8%EB%9E%98%EC%8A%A4%EB%9E%9C%EB%93%9C"
 },
 {
-"aboutpetId": "GP251105731",
-"brand": "오리젠",
-"name": "오리젠 캣 오리지널",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
-},
-{
-"aboutpetId": "PI000000496",
+"aboutpetId": "GS251141092",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 캣 마더&베이비 면역증진",
+"name": "로얄캐닌 캣 라이트 웨이트 케어 체중관리",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%9D%BC%EC%9D%B4%ED%8A%B8+%EC%9B%A8%EC%9D%B4%ED%8A%B8+%EC%BC%80%EC%96%B4+%EC%B2%B4%EC%A4%91%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GP251120724",
-"brand": "오리젠",
-"name": "오리젠 피트앤트림 독 강아지 사료",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%ED%94%BC%ED%8A%B8%EC%95%A4%ED%8A%B8%EB%A6%BC+%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"aboutpetId": "GP251120709",
-"brand": "오리젠",
-"name": "오리젠 강아지 사료 오리지널",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
-},
-{
-"aboutpetId": "PI000006240",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 포메라니안 어덜트 관절건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%ED%8F%AC%EB%A9%94%EB%9D%BC%EB%8B%88%EC%95%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "GP251123128",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 FIT 피트 어덜트 체중관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+FIT+%ED%94%BC%ED%8A%B8+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B2%B4%EC%A4%91%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251025593",
+"aboutpetId": "GI251025591",
 "brand": "아카나",
 "name": "아카나 캣 패시피카",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EC%BA%A3+%ED%8C%A8%EC%8B%9C%ED%94%BC%EC%B9%B4"
 },
 {
-"aboutpetId": "GP251123087",
+"aboutpetId": "GI251025380",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 캣 헤어볼 케어 헤어볼 배출촉진",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BC%80%EC%96%B4+%ED%97%A4%EC%96%B4%EB%B3%BC+%EB%B0%B0%EC%B6%9C%EC%B4%89%EC%A7%84"
+"name": "로얄캐닌 독 포메라니안 어덜트 관절건강",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%ED%8F%AC%EB%A9%94%EB%9D%BC%EB%8B%88%EC%95%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "PI000006192",
-"brand": "아보덤",
-"name": "아보덤 캣 그레인프리 연어&치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%B3%B4%EB%8D%A4+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%97%B0%EC%96%B4%26%EC%B9%98%ED%82%A8"
+"aboutpetId": "GP251120726",
+"brand": "오리젠",
+"name": "오리젠 피트앤트림 독 강아지 사료",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%ED%94%BC%ED%8A%B8%EC%95%A4%ED%8A%B8%EB%A6%BC+%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"aboutpetId": "GP251123089",
+"aboutpetId": "GP251123084",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 캣 마더&베이비 면역증진",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
+},
+{
+"aboutpetId": "PI000000551",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 캣 FIT 피트 어덜트 체중관리",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+FIT+%ED%94%BC%ED%8A%B8+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B2%B4%EC%A4%91%EA%B4%80%EB%A6%AC"
+},
+{
+"aboutpetId": "GP251123125",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 유리너리 케어 요로계케어",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%9C%A0%EB%A6%AC%EB%84%88%EB%A6%AC+%EC%BC%80%EC%96%B4+%EC%9A%94%EB%A1%9C%EA%B3%84%EC%BC%80%EC%96%B4"
 },
 {
-"aboutpetId": "GP251120763",
+"aboutpetId": "PI000001675",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 인도어 어덜트 소화기 건강",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%9D%B8%EB%8F%84%EC%96%B4+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%86%8C%ED%99%94%EA%B8%B0+%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "PI000000729",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 소고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EB%8F%85"
+"aboutpetId": "GS251141103",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 캣 헤어볼 케어 헤어볼 배출촉진",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BC%80%EC%96%B4+%ED%97%A4%EC%96%B4%EB%B3%BC+%EB%B0%B0%EC%B6%9C%EC%B4%89%EC%A7%84"
 },
 {
-"aboutpetId": "GP251120764",
+"aboutpetId": "GI251076113",
+"brand": "오리젠",
+"name": "오리젠 캣 오리지널",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
+},
+{
+"aboutpetId": "GI251040095",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 인도어 시니어 소화도움",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%9D%B8%EB%8F%84%EC%96%B4+%EC%8B%9C%EB%8B%88%EC%96%B4+%EC%86%8C%ED%99%94%EB%8F%84%EC%9B%80"
 },
 {
-"aboutpetId": "PI000000456",
-"brand": "now",
-"name": "now 그레인프리 스몰브리드 어덜트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251025577",
-"brand": "오리젠",
-"name": "오리젠 독 오리지널",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
-},
-{
-"aboutpetId": "PI000000319",
+"aboutpetId": "GS251141097",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 센서블 소화기건강",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%84%BC%EC%84%9C%EB%B8%94+%EC%86%8C%ED%99%94%EA%B8%B0%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "GP251129423",
-"brand": "오리젠",
-"name": "오리젠 독 퍼피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%ED%8D%BC%ED%94%BC"
-},
-{
-"aboutpetId": "GP251120762",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 인도어 퍼피 면역력",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%9D%B8%EB%8F%84%EC%96%B4+%ED%8D%BC%ED%94%BC+%EB%A9%B4%EC%97%AD%EB%A0%A5"
-},
-{
-"aboutpetId": "GI251025572",
+"aboutpetId": "GI251025571",
 "brand": "오리젠",
 "name": "오리젠 독 스몰브리드",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C"
 },
 {
-"aboutpetId": "GP251120765",
+"aboutpetId": "GI251025578",
+"brand": "오리젠",
+"name": "오리젠 독 오리지널",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
+},
+{
+"aboutpetId": "PI000001065",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 독 푸들 어덜트 피모관리",
+"name": "로얄캐닌 독 미니 인도어 퍼피 면역력",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%ED%91%B8%EB%93%A4+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%9D%B8%EB%8F%84%EC%96%B4+%ED%8D%BC%ED%94%BC+%EB%A9%B4%EC%97%AD%EB%A0%A5"
 },
 {
-"aboutpetId": "PI000000136",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 사슴고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%82%AC%EC%8A%B4%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "PI000000444",
+"aboutpetId": "GI251048727",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 덴탈 케어 치아관리",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%8D%B4%ED%83%88+%EC%BC%80%EC%96%B4+%EC%B9%98%EC%95%84%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251034778",
+"aboutpetId": "PI000003753",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 독 푸들 어덜트 피모관리",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%ED%91%B8%EB%93%A4+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+},
+{
+"aboutpetId": "GS251141156",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 말티즈 어덜트 피모관리",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%A7%90%ED%8B%B0%EC%A6%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GS251141166",
+"aboutpetId": "PI000000396",
+"brand": "now",
+"name": "now 그레인프리 스몰브리드 어덜트",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8"
+},
+{
+"aboutpetId": "PI000000067",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 라이트 웨이트케어 체중조절",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%9D%BC%EC%9D%B4%ED%8A%B8+%EC%9B%A8%EC%9D%B4%ED%8A%B8%EC%BC%80%EC%96%B4+%EC%B2%B4%EC%A4%91%EC%A1%B0%EC%A0%88"
 },
 {
-"aboutpetId": "GI251053473",
-"brand": "아카나",
-"name": "아카나 홈스테드 하비스트 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%ED%99%88%EC%8A%A4%ED%85%8C%EB%93%9C+%ED%95%98%EB%B9%84%EC%8A%A4%ED%8A%B8+%EC%BA%A3"
-},
-{
-"aboutpetId": "GS251141158",
+"aboutpetId": "GI251025399",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 라브라도리트리버 어덜트 관절건강",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%9D%BC%EB%B8%8C%EB%9D%BC%EB%8F%84%EB%A6%AC%ED%8A%B8%EB%A6%AC%EB%B2%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "PI000000872",
-"brand": "now",
-"name": "now 그레인프리 어덜트 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%BA%A3"
-},
-{
-"aboutpetId": "GP251120852",
-"brand": "레오나르도",
-"name": "레오나르도 순수생육 오리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%88%9C%EC%88%98%EC%83%9D%EC%9C%A1+%EC%98%A4%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251025545",
-"brand": "아카나",
-"name": "아카나 독 어덜트 스몰브리드 레시피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "GI251050969",
-"brand": "아카나",
-"name": "아카나 바운티풀 캐치 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%B0%94%EC%9A%B4%ED%8B%B0%ED%92%80+%EC%BA%90%EC%B9%98+%EC%BA%A3"
-},
-{
-"aboutpetId": "PI000000134",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 양고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251025539",
-"brand": "아카나",
-"name": "아카나 독 라이트&피트 레시피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EB%9D%BC%EC%9D%B4%ED%8A%B8%26%ED%94%BC%ED%8A%B8+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "GI251025583",
+"aboutpetId": "GI251025584",
 "brand": "오리젠",
 "name": "오리젠 독 피트앤트림",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%ED%94%BC%ED%8A%B8%EC%95%A4%ED%8A%B8%EB%A6%BC"
 },
 {
-"aboutpetId": "GI251024551",
-"brand": "퍼시캣",
-"name": "퍼시캣 치킨&칠면조 레시피",
+"aboutpetId": "GI251109474",
+"brand": "레오나르도",
+"name": "레오나르도 순수생육 오리",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%B9%98%ED%82%A8%26%EC%B9%A0%EB%A9%B4%EC%A1%B0+%EB%A0%88%EC%8B%9C%ED%94%BC"
+"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%88%9C%EC%88%98%EC%83%9D%EC%9C%A1+%EC%98%A4%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251025574",
-"brand": "오리젠",
-"name": "오리젠 독 시니어",
+"aboutpetId": "GI251050968",
+"brand": "아카나",
+"name": "아카나 바운티풀 캐치 캣",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%B0%94%EC%9A%B4%ED%8B%B0%ED%92%80+%EC%BA%90%EC%B9%98+%EC%BA%A3"
+},
+{
+"aboutpetId": "GI251025538",
+"brand": "아카나",
+"name": "아카나 독 라이트&피트 레시피",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%EC%8B%9C%EB%8B%88%EC%96%B4"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EB%9D%BC%EC%9D%B4%ED%8A%B8%26%ED%94%BC%ED%8A%B8+%EB%A0%88%EC%8B%9C%ED%94%BC"
 },
 {
-"aboutpetId": "GI251024580",
-"brand": "퍼시캣",
-"name": "퍼시캣 연어&치킨 레시피",
+"aboutpetId": "PI000000903",
+"brand": "now",
+"name": "now 그레인프리 어덜트 캣",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%97%B0%EC%96%B4%26%EC%B9%98%ED%82%A8+%EB%A0%88%EC%8B%9C%ED%94%BC"
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251025570",
+"aboutpetId": "GI251025569",
 "brand": "오리젠",
 "name": "오리젠 독 6피쉬",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+6%ED%94%BC%EC%89%AC"
 },
 {
-"aboutpetId": "PI000003601",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 트라이프&양고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "GS251141171",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 엑스스몰 퍼피 면역력",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%97%91%EC%8A%A4%EC%8A%A4%EB%AA%B0+%ED%8D%BC%ED%94%BC+%EB%A9%B4%EC%97%AD%EB%A0%A5"
-},
-{
-"aboutpetId": "GP251123093",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 더마컴포트 피부보호",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8D%94%EB%A7%88%EC%BB%B4%ED%8F%AC%ED%8A%B8+%ED%94%BC%EB%B6%80%EB%B3%B4%ED%98%B8"
-},
-{
-"aboutpetId": "GI251025541",
+"aboutpetId": "GI251103454",
 "brand": "아카나",
-"name": "아카나 독 어덜트 레시피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%A0%88%EC%8B%9C%ED%94%BC"
+"name": "아카나 홈스테드 하비스트 캣",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%ED%99%88%EC%8A%A4%ED%85%8C%EB%93%9C+%ED%95%98%EB%B9%84%EC%8A%A4%ED%8A%B8+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251076115",
+"aboutpetId": "GI251025575",
+"brand": "오리젠",
+"name": "오리젠 독 시니어",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%EC%8B%9C%EB%8B%88%EC%96%B4"
+},
+{
+"aboutpetId": "GI251025580",
+"brand": "오리젠",
+"name": "오리젠 독 퍼피",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%ED%8D%BC%ED%94%BC"
+},
+{
+"aboutpetId": "GI251024550",
+"brand": "퍼시캣",
+"name": "퍼시캣 치킨&칠면조 레시피",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%B9%98%ED%82%A8%26%EC%B9%A0%EB%A9%B4%EC%A1%B0+%EB%A0%88%EC%8B%9C%ED%94%BC"
+},
+{
+"aboutpetId": "GI251076116",
 "brand": "오리젠",
 "name": "오리젠 캣 키튼",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%ED%82%A4%ED%8A%BC"
 },
 {
-"aboutpetId": "GS251141125",
+"aboutpetId": "GI251025544",
+"brand": "아카나",
+"name": "아카나 독 어덜트 스몰브리드 레시피",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EB%A0%88%EC%8B%9C%ED%94%BC"
+},
+{
+"aboutpetId": "PI000000867",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 인도어 롱헤어 변냄새 감소",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%9D%B8%EB%8F%84%EC%96%B4+%EB%A1%B1%ED%97%A4%EC%96%B4+%EB%B3%80%EB%83%84%EC%83%88+%EA%B0%90%EC%86%8C"
 },
 {
-"aboutpetId": "GP251120854",
-"brand": "레오나르도",
-"name": "레오나르도 순수생육 연어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%88%9C%EC%88%98%EC%83%9D%EC%9C%A1+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000000315",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 샴 근건강유지",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%83%B4+%EA%B7%BC%EA%B1%B4%EA%B0%95%EC%9C%A0%EC%A7%80"
-},
-{
-"aboutpetId": "PI000000914",
+"aboutpetId": "PI000000913",
 "brand": "go",
 "name": "go 솔루션 카니보 치킨&칠면조&오리 캣",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%B9%B4%EB%8B%88%EB%B3%B4+%EC%B9%98%ED%82%A8%26%EC%B9%A0%EB%A9%B4%EC%A1%B0%26%EC%98%A4%EB%A6%AC+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251035044",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 헤어&스킨케어 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%97%A4%EC%96%B4%26%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "PI000000447",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 페르시안 어덜트 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%8E%98%EB%A5%B4%EC%8B%9C%EC%95%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251045395",
-"brand": "윌로펫",
-"name": "윌로펫 뉴트리탑 시니어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EC%8B%9C%EB%8B%88%EC%96%B4"
 },
 {
 "aboutpetId": "GS251141161",
@@ -960,53 +316,39 @@
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%97%91%EC%8A%A4%EC%8A%A4%EB%AA%B0+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251025567",
-"brand": "아카나",
-"name": "아카나 독 프리런 덕",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%94%84%EB%A6%AC%EB%9F%B0+%EB%8D%95"
-},
-{
-"aboutpetId": "GS251141136",
+"aboutpetId": "GI251035039",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 키튼 스테럴라이즈 중성화묘용",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%82%A4%ED%8A%BC+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88+%EC%A4%91%EC%84%B1%ED%99%94%EB%AC%98%EC%9A%A9"
 },
 {
-"aboutpetId": "GI251073357",
-"brand": "닥터페트라",
-"name": "닥터페트라 캣즐 헤어볼&연어맛",
+"aboutpetId": "GI251025542",
+"brand": "아카나",
+"name": "아카나 독 어덜트 레시피",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%A0%88%EC%8B%9C%ED%94%BC"
+},
+{
+"aboutpetId": "GI251109475",
+"brand": "레오나르도",
+"name": "레오나르도 순수생육 연어",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%98%ED%8A%B8%EB%9D%BC+%EC%BA%A3%EC%A6%90+%ED%97%A4%EC%96%B4%EB%B3%BC%26%EC%97%B0%EC%96%B4%EB%A7%9B"
+"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%88%9C%EC%88%98%EC%83%9D%EC%9C%A1+%EC%97%B0%EC%96%B4"
 },
 {
-"aboutpetId": "GP251077074",
+"aboutpetId": "GI251024577",
+"brand": "퍼시캣",
+"name": "퍼시캣 연어&치킨 레시피",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%97%B0%EC%96%B4%26%EC%B9%98%ED%82%A8+%EB%A0%88%EC%8B%9C%ED%94%BC"
+},
+{
+"aboutpetId": "PI000000316",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 독 치와와 어덜트 치석관리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%B9%98%EC%99%80%EC%99%80+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%EC%84%9D%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251045380",
-"brand": "윌로펫",
-"name": "윌로펫 뉴트리탑 어덜트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251026217",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 고등어&양고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251018613",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 닭고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EB%8F%85"
+"name": "로얄캐닌 캣 헤어&스킨 케어 피모관리",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%97%A4%EC%96%B4%26%EC%8A%A4%ED%82%A8+%EC%BC%80%EC%96%B4+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
 "aboutpetId": "GS251141124",
@@ -1016,221 +358,123 @@
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%8B%A4%EC%9D%B4%EC%A0%9C%EC%8A%A4%ED%8B%B0%EB%B8%8C+%EC%BC%80%EC%96%B4+%EB%B3%80%EB%83%84%EC%83%88+%EA%B0%90%EC%86%8C"
 },
 {
-"aboutpetId": "GI251073356",
-"brand": "닥터페트라",
-"name": "닥터페트라 캣즐 요로계&닭고기맛",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%98%ED%8A%B8%EB%9D%BC+%EC%BA%A3%EC%A6%90+%EC%9A%94%EB%A1%9C%EA%B3%84%26%EB%8B%AD%EA%B3%A0%EA%B8%B0%EB%A7%9B"
-},
-{
-"aboutpetId": "GI251034686",
-"brand": "게더",
-"name": "게더 캣 프리에이커 치킨 레시피",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EA%B2%8C%EB%8D%94+%EC%BA%A3+%ED%94%84%EB%A6%AC%EC%97%90%EC%9D%B4%EC%BB%A4+%EC%B9%98%ED%82%A8+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "GI251103467",
-"brand": "오리젠",
-"name": "오리젠 스몰브리드 마린 피쉬",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EB%A7%88%EB%A6%B0+%ED%94%BC%EC%89%AC"
-},
-{
-"aboutpetId": "GI251063361",
-"brand": "레오나르도",
-"name": "레오나르도 시니어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "PI000000901",
-"brand": "now",
-"name": "now 그레인프리 키튼",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%82%A4%ED%8A%BC"
-},
-{
-"aboutpetId": "GI251025549",
-"brand": "아카나",
-"name": "아카나 독 요크셔 포크",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%9A%94%ED%81%AC%EC%85%94+%ED%8F%AC%ED%81%AC"
-},
-{
-"aboutpetId": "PI000000430",
+"aboutpetId": "GI251032193",
 "brand": "지위픽",
-"name": "지위픽 에어드라이 사슴고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%82%AC%EC%8A%B4%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
+"name": "지위픽 에어드라이 소고기 독",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "PI000001068",
+"aboutpetId": "GI251025566",
+"brand": "아카나",
+"name": "아카나 독 프리런 덕",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%94%84%EB%A6%AC%EB%9F%B0+%EB%8D%95"
+},
+{
+"aboutpetId": "GS251141167",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 독 치와와 어덜트 치석관리",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%B9%98%EC%99%80%EC%99%80+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%EC%84%9D%EA%B4%80%EB%A6%AC"
+},
+{
+"aboutpetId": "PI000000736",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 사슴고기 독",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%82%AC%EC%8A%B4%EA%B3%A0%EA%B8%B0+%EB%8F%85"
+},
+{
+"aboutpetId": "GS251141164",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미디엄 어덜트 중형견 면역증진",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%94%94%EC%97%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%A4%91%ED%98%95%EA%B2%AC+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
 },
 {
-"aboutpetId": "GI251017381",
-"brand": "now",
-"name": "now 그레인프리 스몰브리드 시니어",
+"aboutpetId": "GI251103468",
+"brand": "오리젠",
+"name": "오리젠 스몰브리드 마린 피쉬",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%8B%9C%EB%8B%88%EC%96%B4"
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EB%A7%88%EB%A6%B0+%ED%94%BC%EC%89%AC"
 },
 {
-"aboutpetId": "GI251034752",
+"aboutpetId": "GI251035160",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 캣 스테럴라이즈드 중성화묘용",
+"name": "로얄캐닌 캣 페르시안 어덜트 피모관리",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%A4%91%EC%84%B1%ED%99%94%EB%AC%98%EC%9A%A9"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%8E%98%EB%A5%B4%EC%8B%9C%EC%95%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GS251141137",
+"aboutpetId": "GI251034790",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 독 미니 더마컴포트 피부보호",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8D%94%EB%A7%88%EC%BB%B4%ED%8F%AC%ED%8A%B8+%ED%94%BC%EB%B6%80%EB%B3%B4%ED%98%B8"
+},
+{
+"aboutpetId": "GI251035168",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 브리티쉬 숏헤어 관절건강",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%B8%8C%EB%A6%AC%ED%8B%B0%EC%89%AC+%EC%88%8F%ED%97%A4%EC%96%B4+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "GS251141149",
+"aboutpetId": "GS251141105",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 캣 페르시안 키튼 피모관리",
+"name": "로얄캐닌 캣 스테럴라이즈드 중성화묘용",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%8E%98%EB%A5%B4%EC%8B%9C%EC%95%88+%ED%82%A4%ED%8A%BC+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%A4%91%EC%84%B1%ED%99%94%EB%AC%98%EC%9A%A9"
 },
 {
-"aboutpetId": "PI000004739",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 고등어&양고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
+"aboutpetId": "GI251058416",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 독 엑스스몰 퍼피 면역력",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%97%91%EC%8A%A4%EC%8A%A4%EB%AA%B0+%ED%8D%BC%ED%94%BC+%EB%A9%B4%EC%97%AD%EB%A0%A5"
 },
 {
-"aboutpetId": "GS251141202",
+"aboutpetId": "PI000001667",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 스타터 마더&베이비 면역증진",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%83%80%ED%84%B0+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
 },
 {
-"aboutpetId": "GI251103453",
+"aboutpetId": "GI251103452",
 "brand": "아카나",
-"name": "아카나 퍼스트 피스트 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%ED%8D%BC%EC%8A%A4%ED%8A%B8+%ED%94%BC%EC%8A%A4%ED%8A%B8+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251024552",
-"brand": "퍼시캣",
-"name": "퍼시캣 연어 레시피",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%97%B0%EC%96%B4+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "PI000001098",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 슈나우져 어덜트 요로건강",
+"name": "아카나 독 요크셔 포크",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%8A%88%EB%82%98%EC%9A%B0%EC%A0%B8+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%9A%94%EB%A1%9C%EA%B1%B4%EA%B0%95"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%9A%94%ED%81%AC%EC%85%94+%ED%8F%AC%ED%81%AC"
 },
 {
-"aboutpetId": "GI251062864",
-"brand": "아투",
-"name": "아투 독 오리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%98%A4%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251028652",
-"brand": "스텔라앤츄이스",
-"name": "스텔라앤츄이스 츄이스 치킨 디너패티",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%EC%B8%84%EC%9D%B4%EC%8A%A4+%EC%B9%98%ED%82%A8+%EB%94%94%EB%84%88%ED%8C%A8%ED%8B%B0"
-},
-{
-"aboutpetId": "PI000004738",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 닭고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251062870",
-"brand": "아투",
-"name": "아투 독 칠면조",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%A0%EB%A9%B4%EC%A1%B0"
-},
-{
-"aboutpetId": "PI000005782",
+"aboutpetId": "GI251103180",
 "brand": "로우즈",
 "name": "로우즈 캣 밀프리 치킨&칠면조",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EC%BA%A3+%EB%B0%80%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%EC%B9%A0%EB%A9%B4%EC%A1%B0"
 },
 {
-"aboutpetId": "GS251141165",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 비숑 프리제 어덜트 요로건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%B9%84%EC%88%91+%ED%94%84%EB%A6%AC%EC%A0%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%9A%94%EB%A1%9C%EA%B1%B4%EA%B0%95"
+"aboutpetId": "GI251034680",
+"brand": "게더",
+"name": "게더 캣 프리에이커 치킨 레시피",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EA%B2%8C%EB%8D%94+%EC%BA%A3+%ED%94%84%EB%A6%AC%EC%97%90%EC%9D%B4%EC%BB%A4+%EC%B9%98%ED%82%A8+%EB%A0%88%EC%8B%9C%ED%94%BC"
 },
 {
-"aboutpetId": "GI251045398",
-"brand": "윌로펫",
-"name": "윌로펫 뉴트리탑 면역",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EB%A9%B4%EC%97%AD"
-},
-{
-"aboutpetId": "GI251070602",
-"brand": "펫생각",
-"name": "펫생각 데일리케얼 리얼 칼슘 2.0 관절 영양제",
-"category": "dog-supplement",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%83%9D%EA%B0%81+%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%BC%80%EC%96%BC+%EB%A6%AC%EC%96%BC+%EC%B9%BC%EC%8A%98+2.0+%EA%B4%80%EC%A0%88+%EC%98%81%EC%96%91%EC%A0%9C"
-},
-{
-"aboutpetId": "GI251103449",
+"aboutpetId": "GI251053471",
 "brand": "아카나",
-"name": "아카나 독 퍼피 스몰브리드",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%8D%BC%ED%94%BC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C"
-},
-{
-"aboutpetId": "PI000005784",
-"brand": "로우즈",
-"name": "로우즈 캣 밀프리 치킨&화이트피쉬",
+"name": "아카나 퍼스트 피스트 캣",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EC%BA%A3+%EB%B0%80%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%ED%99%94%EC%9D%B4%ED%8A%B8%ED%94%BC%EC%89%AC"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%ED%8D%BC%EC%8A%A4%ED%8A%B8+%ED%94%BC%EC%8A%A4%ED%8A%B8+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251062108",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 양고기 캣",
+"aboutpetId": "GI251024553",
+"brand": "퍼시캣",
+"name": "퍼시캣 연어 레시피",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
-},
-{
-"aboutpetId": "PI000003604",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 소고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251017375",
-"brand": "now",
-"name": "now 그레인프리 시니어 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8B%9C%EB%8B%88%EC%96%B4+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251062867",
-"brand": "아투",
-"name": "아투 독 연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%97%B0%EC%96%B4"
+"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%97%B0%EC%96%B4+%EB%A0%88%EC%8B%9C%ED%94%BC"
 },
 {
 "aboutpetId": "PI000001733",
@@ -1240,60 +484,81 @@
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%A7%A5%EC%8B%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%8C%80%ED%98%95%EA%B2%AC+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "GS251141188",
+"aboutpetId": "GI251103179",
+"brand": "로우즈",
+"name": "로우즈 캣 밀프리 치킨&화이트피쉬",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EC%BA%A3+%EB%B0%80%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%ED%99%94%EC%9D%B4%ED%8A%B8%ED%94%BC%EC%89%AC"
+},
+{
+"aboutpetId": "GI251026218",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 고등어&양고기 독",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
+},
+{
+"aboutpetId": "PI000003600",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 트라이프&양고기 독",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
+},
+{
+"aboutpetId": "GS251141178",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미디엄 퍼피 중형견 면역증진",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%94%94%EC%97%84+%ED%8D%BC%ED%94%BC+%EC%A4%91%ED%98%95%EA%B2%AC+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
 },
 {
-"aboutpetId": "GI251017384",
-"brand": "now",
-"name": "now 그레인프리 스몰브리드 퍼피",
+"aboutpetId": "PI000003602",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 양고기 독",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%ED%8D%BC%ED%94%BC"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "GI251081025",
-"brand": "내추럴발란스",
-"name": "내추럴발란스 오리지널 울트라 닭&연어 고양이 사료",
+"aboutpetId": "GI251025553",
+"brand": "아카나",
+"name": "아카나 독 퍼피 스몰브리드",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%8D%BC%ED%94%BC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C"
+},
+{
+"aboutpetId": "GI251045382",
+"brand": "윌로펫",
+"name": "윌로펫 뉴트리탑 시니어",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EC%8B%9C%EB%8B%88%EC%96%B4"
+},
+{
+"aboutpetId": "GI251062111",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 닭고기 캣",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%9A%B8%ED%8A%B8%EB%9D%BC+%EB%8B%AD%26%EC%97%B0%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251035170",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 뱅갈 피모관리",
+"aboutpetId": "GI251062110",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 고등어&양고기 캣",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%B1%85%EA%B0%88+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251025400",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 라브라도리트리버 퍼피 관절건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%9D%BC%EB%B8%8C%EB%9D%BC%EB%8F%84%EB%A6%AC%ED%8A%B8%EB%A6%AC%EB%B2%84+%ED%8D%BC%ED%94%BC+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
+"aboutpetId": "PI000003603",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 양고기 캣",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251028663",
-"brand": "스텔라앤츄이스",
-"name": "스텔라앤츄이스 츄이스 치킨 밀믹서",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%EC%B8%84%EC%9D%B4%EC%8A%A4+%EC%B9%98%ED%82%A8+%EB%B0%80%EB%AF%B9%EC%84%9C"
-},
-{
-"aboutpetId": "PI000000912",
+"aboutpetId": "PI000000876",
 "brand": "go",
 "name": "go 솔루션 스킨앤코트 치킨 캣",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%8A%A4%ED%82%A8%EC%95%A4%EC%BD%94%ED%8A%B8+%EC%B9%98%ED%82%A8+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251062862",
-"brand": "아투",
-"name": "아투 독 치킨",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%98%ED%82%A8"
 },
 {
 "aboutpetId": "GS251141184",
@@ -1303,1537 +568,1907 @@
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%A7%A5%EC%8B%9C+%ED%8D%BC%ED%94%BC+%EB%8C%80%ED%98%95%EA%B2%AC+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
 },
 {
-"aboutpetId": "GI251035052",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 노르웨이 숲 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4+%EC%88%B2+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "PI000001104",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 요크셔테리어 어덜트 피모관리",
+"aboutpetId": "GI251018625",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 닭고기 독",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%9A%94%ED%81%AC%EC%85%94%ED%85%8C%EB%A6%AC%EC%96%B4+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "GI251078640",
-"brand": "버틀러",
-"name": "버틀러 더텐 독 소프트 반건조 소고기&관절",
+"aboutpetId": "PI000001843",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 캣 샴 근건강유지",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%83%B4+%EA%B7%BC%EA%B1%B4%EA%B0%95%EC%9C%A0%EC%A7%80"
+},
+{
+"aboutpetId": "GI251062865",
+"brand": "아투",
+"name": "아투 독 오리",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%ED%8B%80%EB%9F%AC+%EB%8D%94%ED%85%90+%EB%8F%85+%EC%86%8C%ED%94%84%ED%8A%B8+%EB%B0%98%EA%B1%B4%EC%A1%B0+%EC%86%8C%EA%B3%A0%EA%B8%B0%26%EA%B4%80%EC%A0%88"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%98%A4%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251037554",
-"brand": "후새",
-"name": "후새 캣 링크스 시니어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EB%A7%81%ED%81%AC%EC%8A%A4+%EC%8B%9C%EB%8B%88%EC%96%B4"
+"aboutpetId": "GI251062861",
+"brand": "아투",
+"name": "아투 독 치킨",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%98%ED%82%A8"
 },
 {
-"aboutpetId": "PI000003149",
-"brand": "go",
-"name": "go 솔루션 LID 오리 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%98%A4%EB%A6%AC+%EC%BA%A3"
+"aboutpetId": "GI251034779",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 독 비숑 프리제 어덜트 요로건강",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%B9%84%EC%88%91+%ED%94%84%EB%A6%AC%EC%A0%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%9A%94%EB%A1%9C%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "GI251103443",
+"aboutpetId": "GI251103441",
 "brand": "아카나",
 "name": "아카나 독 시니어",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%8B%9C%EB%8B%88%EC%96%B4"
 },
 {
-"aboutpetId": "GI251111592",
-"brand": "디어니스트키친",
-"name": "디어니스트키친 클러스터 그레인프리 터키",
+"aboutpetId": "GI251017382",
+"brand": "now",
+"name": "now 그레인프리 스몰브리드 시니어",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8%ED%82%A4%EC%B9%9C+%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%84%B0%ED%82%A4"
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%8B%9C%EB%8B%88%EC%96%B4"
 },
 {
-"aboutpetId": "GI251028661",
-"brand": "스텔라앤츄이스",
-"name": "스텔라앤츄이스 탄탈라이징 터키 밀믹서",
+"aboutpetId": "GI251045379",
+"brand": "윌로펫",
+"name": "윌로펫 뉴트리탑 어덜트",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%ED%83%84%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95+%ED%84%B0%ED%82%A4+%EB%B0%80%EB%AF%B9%EC%84%9C"
+"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EC%96%B4%EB%8D%9C%ED%8A%B8"
 },
 {
-"aboutpetId": "GI251081015",
-"brand": "내추럴발란스",
-"name": "내추럴발란스 오리지널 울트라 그레인프리 인도어 닭&연어 고양이 사료",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%9A%B8%ED%8A%B8%EB%9D%BC+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%9D%B8%EB%8F%84%EC%96%B4+%EB%8B%AD%26%EC%97%B0%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"aboutpetId": "PI000001100",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 닥스훈트 어덜트 관절건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "GI251101747",
-"brand": "후새",
-"name": "후새 캣 스터럴라이즈드",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%8A%A4%ED%84%B0%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C"
-},
-{
-"aboutpetId": "GS251141200",
+"aboutpetId": "GI251034795",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 다이제스티브 케어 소화도움",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8B%A4%EC%9D%B4%EC%A0%9C%EC%8A%A4%ED%8B%B0%EB%B8%8C+%EC%BC%80%EC%96%B4+%EC%86%8C%ED%99%94%EB%8F%84%EC%9B%80"
 },
 {
-"aboutpetId": "GI251050954",
-"brand": "아카나",
-"name": "아카나 독 프레이리 폴트리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%94%84%EB%A0%88%EC%9D%B4%EB%A6%AC+%ED%8F%B4%ED%8A%B8%EB%A6%AC"
+"aboutpetId": "GI251062109",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 소고기 캣",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251103460",
-"brand": "오리젠",
-"name": "오리젠 독 퍼피 라지브리드",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%ED%8D%BC%ED%94%BC+%EB%9D%BC%EC%A7%80%EB%B8%8C%EB%A6%AC%EB%93%9C"
-},
-{
-"aboutpetId": "PI000001335",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 퍼피 면역증진",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%ED%8D%BC%ED%94%BC+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
-},
-{
-"aboutpetId": "GI251081018",
+"aboutpetId": "GI251081012",
 "brand": "내추럴발란스",
-"name": "내추럴발란스 LID 완두&닭 고양이 사료",
+"name": "내추럴발란스 오리지널 울트라 닭&연어 고양이 사료",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+LID+%EC%99%84%EB%91%90%26%EB%8B%AD+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%9A%B8%ED%8A%B8%EB%9D%BC+%EB%8B%AD%26%EC%97%B0%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"aboutpetId": "PI000004781",
-"brand": "힐스",
-"name": "힐스 캣 어덜트 퍼펙트 웨이트",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9E%90%EC%8A%A4+%EC%BA%A3+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%8D%BC%ED%8E%99%ED%8A%B8+%EC%9B%A8%EC%9D%B4%ED%8A%B8"
-},
-{
-"aboutpetId": "PI000001826",
+"aboutpetId": "GI251019449",
 "brand": "now",
-"name": "now 그레인프리 스몰브리드 어덜트 피쉬",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EC%89%AC"
+"name": "now 그레인프리 키튼",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%82%A4%ED%8A%BC"
 },
 {
-"aboutpetId": "GS251141189",
+"aboutpetId": "GI251101749",
+"brand": "후새",
+"name": "후새 캣 링크스 시니어",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EB%A7%81%ED%81%AC%EC%8A%A4+%EC%8B%9C%EB%8B%88%EC%96%B4"
+},
+{
+"aboutpetId": "GI251062868",
+"brand": "아투",
+"name": "아투 독 연어",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%97%B0%EC%96%B4"
+},
+{
+"aboutpetId": "GI251106719",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 스타터 마더&베이비",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%83%80%ED%84%B0+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84"
 },
 {
-"aboutpetId": "GS251141134",
+"aboutpetId": "GI251035050",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 랙돌 어덜트 피모관리",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%9E%99%EB%8F%8C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251029804",
-"brand": "스텔라앤츄이스",
-"name": "스텔라앤츄이스 탄탈라이징 터키 디너패티",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%ED%83%84%ED%83%88%EB%9D%BC%EC%9D%B4%EC%A7%95+%ED%84%B0%ED%82%A4+%EB%94%94%EB%84%88%ED%8C%A8%ED%8B%B0"
-},
-{
-"aboutpetId": "GI251037547",
-"brand": "후새",
-"name": "후새 캣 오퍼스링크스",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%98%A4%ED%8D%BC%EC%8A%A4%EB%A7%81%ED%81%AC%EC%8A%A4"
-},
-{
-"aboutpetId": "GI251062860",
-"brand": "아투",
-"name": "아투 퍼피 연어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%ED%8D%BC%ED%94%BC+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "GI251037544",
-"brand": "후새",
-"name": "후새 캣 유리너리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%9C%A0%EB%A6%AC%EB%84%88%EB%A6%AC"
-},
-{
-"aboutpetId": "GS251141174",
+"aboutpetId": "PI000001842",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 독 미디엄 라이트웨이트케어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%94%94%EC%97%84+%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4%ED%8A%B8%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251037557",
-"brand": "후새",
-"name": "후새 캣 메리타임 크로케터 렉스",
+"name": "로얄캐닌 캣 페르시안 키튼 피모관리",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EB%A9%94%EB%A6%AC%ED%83%80%EC%9E%84+%ED%81%AC%EB%A1%9C%EC%BC%80%ED%84%B0+%EB%A0%89%EC%8A%A4"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%8E%98%EB%A5%B4%EC%8B%9C%EC%95%88+%ED%82%A4%ED%8A%BC+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251033647",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 푸들 퍼피 피모관리",
+"aboutpetId": "PI000001825",
+"brand": "now",
+"name": "now 그레인프리 스몰브리드 어덜트 피쉬",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%ED%91%B8%EB%93%A4+%ED%8D%BC%ED%94%BC+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EC%89%AC"
 },
 {
-"aboutpetId": "GI251037548",
-"brand": "후새",
-"name": "후새 캣 컴플릿 크로케터치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%BB%B4%ED%94%8C%EB%A6%BF+%ED%81%AC%EB%A1%9C%EC%BC%80%ED%84%B0%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251017702",
+"aboutpetId": "PI000002315",
 "brand": "go",
-"name": "go 솔루션 스킨앤코트 연어 인도어 캣",
+"name": "go 솔루션 LID 오리 캣",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%8A%A4%ED%82%A8%EC%95%A4%EC%BD%94%ED%8A%B8+%EC%97%B0%EC%96%B4+%EC%9D%B8%EB%8F%84%EC%96%B4+%EC%BA%A3"
+"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%98%A4%EB%A6%AC+%EC%BA%A3"
 },
 {
-"aboutpetId": "GS251141180",
+"aboutpetId": "GI251081017",
+"brand": "내추럴발란스",
+"name": "내추럴발란스 LID 완두&닭 고양이 사료",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+LID+%EC%99%84%EB%91%90%26%EB%8B%AD+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"aboutpetId": "GI251062871",
+"brand": "아투",
+"name": "아투 독 칠면조",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%A0%EB%A9%B4%EC%A1%B0"
+},
+{
+"aboutpetId": "GI251034801",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 스테럴라이즈드 중성화견",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%A4%91%EC%84%B1%ED%99%94%EA%B2%AC"
 },
 {
-"aboutpetId": "PI000001099",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 닥스훈트 퍼피 관절건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8+%ED%8D%BC%ED%94%BC+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "GI251109045",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 골든 리트리버 어덜트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EA%B3%A8%EB%93%A0+%EB%A6%AC%ED%8A%B8%EB%A6%AC%EB%B2%84+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251052865",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미디엄 더마컴포트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%94%94%EC%97%84+%EB%8D%94%EB%A7%88%EC%BB%B4%ED%8F%AC%ED%8A%B8"
-},
-{
-"aboutpetId": "PI000001064",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 어덜트 치석예방",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%EC%84%9D%EC%98%88%EB%B0%A9"
-},
-{
-"aboutpetId": "GI251085161",
-"brand": "버틀러",
-"name": "버틀러 더텐 독 소프트 반건조 황태&에너지",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%ED%8B%80%EB%9F%AC+%EB%8D%94%ED%85%90+%EB%8F%85+%EC%86%8C%ED%94%84%ED%8A%B8+%EB%B0%98%EA%B1%B4%EC%A1%B0+%ED%99%A9%ED%83%9C%26%EC%97%90%EB%84%88%EC%A7%80"
-},
-{
-"aboutpetId": "GI251111585",
-"brand": "디어니스트키친",
-"name": "디어니스트키친 탈수건조 그레인프리 치킨 레시피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8%ED%82%A4%EC%B9%9C+%ED%83%88%EC%88%98%EA%B1%B4%EC%A1%B0+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "PI000003146",
-"brand": "go",
-"name": "go! 솔루션 LID 칠면조 레시피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=go%21+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%B9%A0%EB%A9%B4%EC%A1%B0+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "GI251129015",
+"aboutpetId": "GI251101748",
 "brand": "후새",
-"name": "후새 캣 헤어볼 컨트롤",
+"name": "후새 캣 오퍼스링크스",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BB%A8%ED%8A%B8%EB%A1%A4"
+"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%98%A4%ED%8D%BC%EC%8A%A4%EB%A7%81%ED%81%AC%EC%8A%A4"
 },
 {
-"aboutpetId": "GI251129313",
+"aboutpetId": "GI251018928",
+"brand": "now",
+"name": "now 그레인프리 시니어 캣",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8B%9C%EB%8B%88%EC%96%B4+%EC%BA%A3"
+},
+{
+"aboutpetId": "GI251017703",
+"brand": "go",
+"name": "go 솔루션 스킨앤코트 연어 인도어 캣",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%8A%A4%ED%82%A8%EC%95%A4%EC%BD%94%ED%8A%B8+%EC%97%B0%EC%96%B4+%EC%9D%B8%EB%8F%84%EC%96%B4+%EC%BA%A3"
+},
+{
+"aboutpetId": "GI251081014",
+"brand": "내추럴발란스",
+"name": "내추럴발란스 오리지널 울트라 그레인프리 인도어 닭&연어 고양이 사료",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%9A%B8%ED%8A%B8%EB%9D%BC+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%9D%B8%EB%8F%84%EC%96%B4+%EB%8B%AD%26%EC%97%B0%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"aboutpetId": "GI251129312",
 "brand": "윌로펫",
 "name": "윌로펫 헬시포뮬러 하이포알러제닉",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%ED%97%AC%EC%8B%9C%ED%8F%AC%EB%AE%AC%EB%9F%AC+%ED%95%98%EC%9D%B4%ED%8F%AC%EC%95%8C%EB%9F%AC%EC%A0%9C%EB%8B%89"
 },
 {
-"aboutpetId": "GI251024848",
-"brand": "게더",
-"name": "게더 앤드레스 벨리 비건 레시피 어덜트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EA%B2%8C%EB%8D%94+%EC%95%A4%EB%93%9C%EB%A0%88%EC%8A%A4+%EB%B2%A8%EB%A6%AC+%EB%B9%84%EA%B1%B4+%EB%A0%88%EC%8B%9C%ED%94%BC+%EC%96%B4%EB%8D%9C%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251085162",
-"brand": "버틀러",
-"name": "버틀러 더텐 독 소프트 반건조 연어&피부",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%ED%8B%80%EB%9F%AC+%EB%8D%94%ED%85%90+%EB%8F%85+%EC%86%8C%ED%94%84%ED%8A%B8+%EB%B0%98%EA%B1%B4%EC%A1%B0+%EC%97%B0%EC%96%B4%26%ED%94%BC%EB%B6%80"
-},
-{
-"aboutpetId": "GI251029150",
-"brand": "카니러브",
-"name": "카니러브 캣 생육 잉어와 송어",
+"aboutpetId": "GI251037558",
+"brand": "후새",
+"name": "후새 캣 메리타임 크로케터 렉스",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%8B%88%EB%9F%AC%EB%B8%8C+%EC%BA%A3+%EC%83%9D%EC%9C%A1+%EC%9E%89%EC%96%B4%EC%99%80+%EC%86%A1%EC%96%B4"
+"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EB%A9%94%EB%A6%AC%ED%83%80%EC%9E%84+%ED%81%AC%EB%A1%9C%EC%BC%80%ED%84%B0+%EB%A0%89%EC%8A%A4"
 },
 {
-"aboutpetId": "GI251023119",
-"brand": "블랙우드",
-"name": "블랙우드 캣 그레인프리 닭고기&완두콩",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%9E%99%EC%9A%B0%EB%93%9C+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EB%8B%AD%EA%B3%A0%EA%B8%B0%26%EC%99%84%EB%91%90%EC%BD%A9"
-},
-{
-"aboutpetId": "GI251103436",
+"aboutpetId": "GI251103438",
 "brand": "아카나",
 "name": "아카나 독 퍼피",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%8D%BC%ED%94%BC"
 },
 {
-"aboutpetId": "PI000001101",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 시츄 퍼피 단두종 치석관리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%8B%9C%EC%B8%84+%ED%8D%BC%ED%94%BC+%EB%8B%A8%EB%91%90%EC%A2%85+%EC%B9%98%EC%84%9D%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "PI000003145",
-"brand": "go",
-"name": "go! 솔루션 LID 연어 스몰브리드 레시피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=go%21+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%97%B0%EC%96%B4+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "GI251118223",
-"brand": "플래티넘",
-"name": "플래티넘 미트 크리스프 스테럴라이즈드 치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251118219",
-"brand": "플래티넘",
-"name": "플래티넘 미트 크리스프 어덜트 치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251103433",
+"aboutpetId": "GI251103431",
 "brand": "아카나",
-"name": "아카나 독 와일드 코스트",
+"name": "아카나 독 프레이리 폴트리",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%99%80%EC%9D%BC%EB%93%9C+%EC%BD%94%EC%8A%A4%ED%8A%B8"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%94%84%EB%A0%88%EC%9D%B4%EB%A6%AC+%ED%8F%B4%ED%8A%B8%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251111586",
-"brand": "디어니스트키친",
-"name": "디어니스트키친 탈수건조 그레인프리 칠면조 레시피",
+"aboutpetId": "GI251020173",
+"brand": "now",
+"name": "now 그레인프리 스몰브리드 퍼피",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8%ED%82%A4%EC%B9%9C+%ED%83%88%EC%88%98%EA%B1%B4%EC%A1%B0+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%B9%A0%EB%A9%B4%EC%A1%B0+%EB%A0%88%EC%8B%9C%ED%94%BC"
+"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%ED%8D%BC%ED%94%BC"
 },
 {
-"aboutpetId": "PI000003121",
+"aboutpetId": "GI251017380",
 "brand": "go",
 "name": "go! 솔루션 LID 연어 레시피",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=go%21+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%97%B0%EC%96%B4+%EB%A0%88%EC%8B%9C%ED%94%BC"
 },
 {
-"aboutpetId": "GI251028705",
-"brand": "스텔라앤츄이스",
-"name": "스텔라앤츄이스 캣 로우코티드 키블 와일드코트 살몬",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%EC%BA%A3+%EB%A1%9C%EC%9A%B0%EC%BD%94%ED%8B%B0%EB%93%9C+%ED%82%A4%EB%B8%94+%EC%99%80%EC%9D%BC%EB%93%9C%EC%BD%94%ED%8A%B8+%EC%82%B4%EB%AA%AC"
-},
-{
-"aboutpetId": "GI251023117",
+"aboutpetId": "GI251023114",
 "brand": "블랙우드",
-"name": "블랙우드 캣 키튼 닭고기&현미",
+"name": "블랙우드 캣 그레인프리 닭고기&완두콩",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%9E%99%EC%9A%B0%EB%93%9C+%EC%BA%A3+%ED%82%A4%ED%8A%BC+%EB%8B%AD%EA%B3%A0%EA%B8%B0%26%ED%98%84%EB%AF%B8"
+"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%9E%99%EC%9A%B0%EB%93%9C+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EB%8B%AD%EA%B3%A0%EA%B8%B0%26%EC%99%84%EB%91%90%EC%BD%A9"
 },
 {
-"aboutpetId": "GI251104311",
-"brand": "뉴트라이프",
-"name": "뉴트라이프 도그 양고기앤 그린트라이프",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84+%EB%8F%84%EA%B7%B8+%EC%96%91%EA%B3%A0%EA%B8%B0%EC%95%A4+%EA%B7%B8%EB%A6%B0%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84"
+"aboutpetId": "GI251118220",
+"brand": "플래티넘",
+"name": "플래티넘 미트 크리스프 스테럴라이즈드 치킨",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%B9%98%ED%82%A8"
 },
 {
-"aboutpetId": "GI251072166",
-"brand": "알로키친",
-"name": "알로키친 자연식 오메가비프",
-"category": "dog-supplement",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EC%98%A4%EB%A9%94%EA%B0%80%EB%B9%84%ED%94%84"
+"aboutpetId": "GI251118222",
+"brand": "플래티넘",
+"name": "플래티넘 미트 크리스프 어덜트 치킨",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%ED%82%A8"
 },
 {
-"aboutpetId": "GI251072162",
-"brand": "알로키친",
-"name": "알로키친 자연식 아이즈퍼플",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EC%95%84%EC%9D%B4%EC%A6%88%ED%8D%BC%ED%94%8C"
+"aboutpetId": "GI251109277",
+"brand": "후새",
+"name": "후새 캣 유리너리",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%9C%A0%EB%A6%AC%EB%84%88%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251130004",
-"brand": "알로키친",
-"name": "알로키친 자연식 디톡스퍼플",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EB%94%94%ED%86%A1%EC%8A%A4%ED%8D%BC%ED%94%8C"
+"aboutpetId": "GI251101746",
+"brand": "후새",
+"name": "후새 캣 컴플릿 크로케터 치킨",
+"category": "cat-food",
+"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%BB%B4%ED%94%8C%EB%A6%BF+%ED%81%AC%EB%A1%9C%EC%BC%80%ED%84%B0+%EC%B9%98%ED%82%A8"
 },
 {
-"aboutpetId": "GI251130003",
-"brand": "알로키친",
-"name": "알로키친 자연식 디톡스베지",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EB%94%94%ED%86%A1%EC%8A%A4%EB%B2%A0%EC%A7%80"
-},
-{
-"aboutpetId": "GI251129317",
+"aboutpetId": "GI251129316",
 "brand": "요세라",
 "name": "요세라 독 미니 오리감자",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%9A%94%EC%84%B8%EB%9D%BC+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%98%A4%EB%A6%AC%EA%B0%90%EC%9E%90"
 },
 {
-"aboutpetId": "PI000001103",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 요크셔테리어 퍼피 피모관리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%9A%94%ED%81%AC%EC%85%94%ED%85%8C%EB%A6%AC%EC%96%B4+%ED%8D%BC%ED%94%BC+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251072164",
-"brand": "알로키친",
-"name": "알로키친 자연식 슬림캥거루",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EC%8A%AC%EB%A6%BC%EC%BA%A5%EA%B1%B0%EB%A3%A8"
-},
-{
-"aboutpetId": "GI251034674",
-"brand": "알로키친",
-"name": "알로키친 자연식 이뮨레드",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EC%9D%B4%EB%AE%A8%EB%A0%88%EB%93%9C"
-},
-{
-"aboutpetId": "GI251118218",
-"brand": "플래티넘",
-"name": "플래티넘 미트 크리스프 키튼 치킨",
+"aboutpetId": "GI251129000",
+"brand": "후새",
+"name": "후새 캣 헤어볼 컨트롤",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%ED%82%A4%ED%8A%BC+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251109046",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 덴탈 케어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8D%B4%ED%83%88+%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251129315",
-"brand": "윌로펫",
-"name": "윌로펫 헬시포뮬러 헬시웨이트",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%ED%97%AC%EC%8B%9C%ED%8F%AC%EB%AE%AC%EB%9F%AC+%ED%97%AC%EC%8B%9C%EC%9B%A8%EC%9D%B4%ED%8A%B8"
-},
-{
-"aboutpetId": "GI251130000",
-"brand": "알로키친",
-"name": "알로키친 자연식 올인원포크",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%EC%98%AC%EC%9D%B8%EC%9B%90%ED%8F%AC%ED%81%AC"
-},
-{
-"aboutpetId": "GI251129999",
-"brand": "알로키친",
-"name": "알로키친 자연식 후코그린",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%ED%9B%84%EC%BD%94%EA%B7%B8%EB%A6%B0"
-},
-{
-"aboutpetId": "GI251078774",
-"brand": "알로키친",
-"name": "알로키친 자연식 키드니튜나",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EC%9E%90%EC%97%B0%EC%8B%9D+%ED%82%A4%EB%93%9C%EB%8B%88%ED%8A%9C%EB%82%98"
-},
-{
-"aboutpetId": "GI251055376",
-"brand": "go",
-"name": "go 솔루션 카니보 송어,연어 레시피 고양이",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%B9%B4%EB%8B%88%EB%B3%B4+%EC%86%A1%EC%96%B4%2C%EC%97%B0%EC%96%B4+%EB%A0%88%EC%8B%9C%ED%94%BC+%EA%B3%A0%EC%96%91%EC%9D%B4"
+"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BB%A8%ED%8A%B8%EB%A1%A4"
 }
 ],
 "queries": [
 {
-"query": "캐츠랑 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BA%90%EC%B8%A0%EB%9E%91+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "킵펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%82%B5%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "도그랑 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8F%84%EA%B7%B8%EB%9E%91+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "킵펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%82%B5%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "프로베스트 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%9C%EB%B2%A0%EC%8A%A4%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "벨버드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B2%A8%EB%B2%84%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "프로베스트 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%9C%EB%B2%A0%EC%8A%A4%ED%8A%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "벨버드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B2%A8%EB%B2%84%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "잘먹잘싸 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9E%98%EB%A8%B9%EC%9E%98%EC%8B%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "펫쿠르트 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%BF%A0%EB%A5%B4%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "잘먹잘싸 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9E%98%EB%A8%B9%EC%9E%98%EC%8B%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "펫쿠르트 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%BF%A0%EB%A5%B4%ED%8A%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "ANF 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=ANF+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "헬로도기 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%97%AC%EB%A1%9C%EB%8F%84%EA%B8%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "ANF 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=ANF+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "헬로도기 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%97%AC%EB%A1%9C%EB%8F%84%EA%B8%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트리플랜 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%94%8C%EB%9E%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "닥터조이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EC%A1%B0%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트리플랜 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%94%8C%EB%9E%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "닥터조이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EC%A1%B0%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "건강백서 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B1%B4%EA%B0%95%EB%B0%B1%EC%84%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "디오벨러 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%98%A4%EB%B2%A8%EB%9F%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "건강백서 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B1%B4%EA%B0%95%EB%B0%B1%EC%84%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "디오벨러 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%98%A4%EB%B2%A8%EB%9F%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트리나 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%82%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "붐붐포 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B6%90%EB%B6%90%ED%8F%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트리나 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%82%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "붐붐포 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B6%90%EB%B6%90%ED%8F%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "탐사 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%83%90%EC%82%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "펫츠몬 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%B8%A0%EB%AA%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "탐사 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%83%90%EC%82%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "펫츠몬 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%B8%A0%EB%AA%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "코멧 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BD%94%EB%A9%A7+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "GERDU 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=GERDU+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "코멧 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BD%94%EB%A9%A7+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "GERDU 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=GERDU+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "하림펫푸드 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "네추럴발란스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "하림펫푸드 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A6%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "네추럴발란스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "네츄럴코어 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EC%BD%94%EC%96%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "아이누 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B4%EB%88%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "네츄럴코어 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EC%BD%94%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아이누 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B4%EB%88%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "이즈칸 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "메디퍼피 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%ED%8D%BC%ED%94%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "이즈칸 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%A6%88%EC%B9%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "메디퍼피 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%ED%8D%BC%ED%94%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "퓨리나 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EB%A6%AC%EB%82%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "더마독 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EB%A7%88%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "퓨리나 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EB%A6%AC%EB%82%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "라비앙독 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EB%B9%84%EC%95%99%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "캣츠러브 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%EC%B8%A0%EB%9F%AC%EB%B8%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "닥터바이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EB%B0%94%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "나비랑 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%98%EB%B9%84%EB%9E%91+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "닥터바이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EB%B0%94%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "해피랑 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%95%B4%ED%94%BC%EB%9E%91+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페토메디 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%86%A0%EB%A9%94%EB%94%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "톰스패밀리 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%86%B0%EC%8A%A4%ED%8C%A8%EB%B0%80%EB%A6%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페토메디 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%86%A0%EB%A9%94%EB%94%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "톰스패밀리 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%86%B0%EC%8A%A4%ED%8C%A8%EB%B0%80%EB%A6%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페노비스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%85%B8%EB%B9%84%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "파워캐츠 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%EC%9B%8C%EC%BA%90%EC%B8%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페노비스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%85%B8%EB%B9%84%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "펫발란스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "디페토 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%94%94%ED%8E%98%ED%86%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "펫발란스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "디페토 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%94%94%ED%8E%98%ED%86%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터소프트 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EC%86%8C%ED%94%84%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "프롬벳 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%AC%EB%B2%B3+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "케어캣 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BC%80%EC%96%B4%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "프롬벳 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%AC%EB%B2%B3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "케어독 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BC%80%EC%96%B4%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "바이오핏 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B0%94%EC%9D%B4%EC%98%A4%ED%95%8F+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "냠냠캣 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%83%A0%EB%83%A0%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "바이오핏 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B0%94%EC%9D%B4%EC%98%A4%ED%95%8F+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "디어랩스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%9E%A9%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "베트리온 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B2%A0%ED%8A%B8%EB%A6%AC%EC%98%A8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "디어랩스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%9E%A9%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "베트리온 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B2%A0%ED%8A%B8%EB%A6%AC%EC%98%A8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터도비 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EB%8F%84%EB%B9%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "서울사료 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%84%9C%EC%9A%B8%EC%82%AC%EB%A3%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "맛잘알 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%9B%EC%9E%98%EC%95%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "서울사료 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%84%9C%EC%9A%B8%EC%82%AC%EB%A3%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "럭셔리발란스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%9F%AD%EC%85%94%EB%A6%AC%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "PN 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=PN+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "럭셔리발란스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%9F%AD%EC%85%94%EB%A6%AC%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "PN 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=PN+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "브릿 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "뉴트로 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A1%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "브릿 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%BF+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "뉴트로 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A1%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "나인케어 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%98%EC%9D%B8%EC%BC%80%EC%96%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "CP 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=CP+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "나인케어 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%98%EC%9D%B8%EC%BC%80%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "CP 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=CP+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "인디고 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "짐캣 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%90%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "인디고 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EB%94%94%EA%B3%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "라이언펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "퓨어비타 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B9%84%ED%83%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "라이언펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "퓨어비타 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B9%84%ED%83%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "쉨잇 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%89%A8%EC%9E%87+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "웰츠 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EC%B8%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "쉨잇 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%89%A8%EC%9E%87+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "웰츠 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EC%B8%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "트러스티푸드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%9F%AC%EC%8A%A4%ED%8B%B0%ED%91%B8%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 건식사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EA%B1%B4%EC%8B%9D%EC%82%AC%EB%A3%8C"
+"query": "트러스티푸드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%9F%AC%EC%8A%A4%ED%8B%B0%ED%91%B8%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 건식사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EA%B1%B4%EC%8B%9D%EC%82%AC%EB%A3%8C"
+"query": "아이디얼레시피 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B4%EB%94%94%EC%96%BC%EB%A0%88%EC%8B%9C%ED%94%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 사료 그레인프리",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC"
+"query": "아이디얼레시피 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B4%EB%94%94%EC%96%BC%EB%A0%88%EC%8B%9C%ED%94%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 사료 그레인프리",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC"
+"query": "정직한패드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A0%95%EC%A7%81%ED%95%9C%ED%8C%A8%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 사료 대용량",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C+%EB%8C%80%EC%9A%A9%EB%9F%89"
+"query": "정직한패드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A0%95%EC%A7%81%ED%95%9C%ED%8C%A8%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 사료 대용량",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C+%EB%8C%80%EC%9A%A9%EB%9F%89"
+"query": "블루펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%A3%A8%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 소프트사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%86%8C%ED%94%84%ED%8A%B8%EC%82%AC%EB%A3%8C"
+"query": "블루펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%A3%A8%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "퍼피 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%ED%94%BC+%EC%82%AC%EB%A3%8C"
+"query": "누터스가든 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%88%84%ED%84%B0%EC%8A%A4%EA%B0%80%EB%93%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "키튼 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%82%A4%ED%8A%BC+%EC%82%AC%EB%A3%8C"
+"query": "누터스가든 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%88%84%ED%84%B0%EC%8A%A4%EA%B0%80%EB%93%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "노령견 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%85%B8%EB%A0%B9%EA%B2%AC+%EC%82%AC%EB%A3%8C"
+"query": "에버크린 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EB%B2%84%ED%81%AC%EB%A6%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "노령묘 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%85%B8%EB%A0%B9%EB%AC%98+%EC%82%AC%EB%A3%8C"
+"query": "에버크린 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EB%B2%84%ED%81%AC%EB%A6%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 다이어트 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8+%EC%82%AC%EB%A3%8C"
+"query": "양치하개 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%96%91%EC%B9%98%ED%95%98%EA%B0%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 다이어트 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8+%EC%82%AC%EB%A3%8C"
+"query": "양치하개 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%96%91%EC%B9%98%ED%95%98%EA%B0%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 헤어볼 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%82%AC%EB%A3%8C"
+"query": "핏펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%95%8F%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 요로 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%9A%94%EB%A1%9C+%EC%82%AC%EB%A3%8C"
+"query": "핏펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%95%8F%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 관절 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EA%B4%80%EC%A0%88+%EC%82%AC%EB%A3%8C"
+"query": "굿밸런스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B5%BF%EB%B0%B8%EB%9F%B0%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 피부 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%ED%94%BC%EB%B6%80+%EC%82%AC%EB%A3%8C"
+"query": "굿밸런스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B5%BF%EB%B0%B8%EB%9F%B0%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 눈물 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EB%88%88%EB%AC%BC+%EC%82%AC%EB%A3%8C"
+"query": "수제생활 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%88%98%EC%A0%9C%EC%83%9D%ED%99%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 가수분해 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EA%B0%80%EC%88%98%EB%B6%84%ED%95%B4+%EC%82%AC%EB%A3%8C"
+"query": "수제생활 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%88%98%EC%A0%9C%EC%83%9D%ED%99%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "듀먼 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%93%80%EB%A8%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "듀먼 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%93%80%EB%A8%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 유산균",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%9C%A0%EC%82%B0%EA%B7%A0"
+"query": "파이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 유산균",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%9C%A0%EC%82%B0%EA%B7%A0"
+"query": "파이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 관절 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EA%B4%80%EC%A0%88+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "다시 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A4%EC%8B%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 라이신",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EB%9D%BC%EC%9D%B4%EC%8B%A0"
+"query": "다시 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A4%EC%8B%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 오메가3",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%98%A4%EB%A9%94%EA%B0%803"
+"query": "씨엔앨라이프 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%94%A8%EC%97%94%EC%95%A8%EB%9D%BC%EC%9D%B4%ED%94%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 오메가3",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%98%A4%EB%A9%94%EA%B0%803"
+"query": "씨엔앨라이프 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%94%A8%EC%97%94%EC%95%A8%EB%9D%BC%EC%9D%B4%ED%94%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 눈 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EB%88%88+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "칼마 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B9%BC%EB%A7%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 피부 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%ED%94%BC%EB%B6%80+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "칼마 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B9%BC%EB%A7%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 신장 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%8B%A0%EC%9E%A5+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "펫테일 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%ED%85%8C%EC%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 종합 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%A2%85%ED%95%A9+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "펫테일 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%ED%85%8C%EC%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 종합 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%A2%85%ED%95%A9+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "멍식이네 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%8D%EC%8B%9D%EC%9D%B4%EB%84%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 심장 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%8B%AC%EC%9E%A5+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "멍식이네 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%8D%EC%8B%9D%EC%9D%B4%EB%84%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 간 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EA%B0%84+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "리첼 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EC%B2%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "고양이 구내염 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EC%96%91%EC%9D%B4+%EA%B5%AC%EB%82%B4%EC%97%BC+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "리첼 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EC%B2%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "강아지 치아 영양제",
-"url": "https://www.coupang.com/np/search?q=%EA%B0%95%EC%95%84%EC%A7%80+%EC%B9%98%EC%95%84+%EC%98%81%EC%96%91%EC%A0%9C"
+"query": "졸리마켓 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A1%B8%EB%A6%AC%EB%A7%88%EC%BC%93+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "로얄캐닌 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "졸리마켓 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A1%B8%EB%A6%AC%EB%A7%88%EC%BC%93+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "로얄캐닌 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "미스터쿡 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%EC%BF%A1+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "오리젠 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "미스터쿡 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%EC%BF%A1+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "오리젠 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아임캣 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9E%84%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아카나 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "펫리서치 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%A6%AC%EC%84%9C%EC%B9%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아카나 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "펫리서치 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%A6%AC%EC%84%9C%EC%B9%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "어펫 특가 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%96%B4%ED%8E%AB+%ED%8A%B9%EA%B0%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "굿초이스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B5%BF%EC%B4%88%EC%9D%B4%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "어펫 특가 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%96%B4%ED%8E%AB+%ED%8A%B9%EA%B0%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "굿초이스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B5%BF%EC%B4%88%EC%9D%B4%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "지위픽 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페페로니 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%8E%98%EB%A1%9C%EB%8B%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "지위픽 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페페로니 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%8E%98%EB%A1%9C%EB%8B%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "윌로펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "맥시 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%A5%EC%8B%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "윌로펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "맥시 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%A5%EC%8B%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "now 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "엘더리펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%98%EB%8D%94%EB%A6%AC%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "now 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "엘더리펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%98%EB%8D%94%EB%A6%AC%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "후새 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "슈퍼츄 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%8A%88%ED%8D%BC%EC%B8%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "후새 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "슈퍼츄 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%8A%88%ED%8D%BC%EC%B8%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "go 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=go+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "아이핏코리아 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B4%ED%95%8F%EC%BD%94%EB%A6%AC%EC%95%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "go 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=go+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아이핏코리아 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B4%ED%95%8F%EC%BD%94%EB%A6%AC%EC%95%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "우프앤먀오 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%B0%ED%94%84%EC%95%A4%EB%A8%80%EC%98%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "그리니즈 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%AC%EB%8B%88%EC%A6%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "우프앤먀오 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%B0%ED%94%84%EC%95%A4%EB%A8%80%EC%98%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "그리니즈 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%AC%EB%8B%88%EC%A6%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "알로키친 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "덴탈헬스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%B4%ED%83%88%ED%97%AC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "알로키친 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%8C%EB%A1%9C%ED%82%A4%EC%B9%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "덴탈헬스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%B4%ED%83%88%ED%97%AC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "스텔라앤츄이스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "뉴트리오 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EC%98%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "스텔라앤츄이스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%94%EB%9D%BC%EC%95%A4%EC%B8%84%EC%9D%B4%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "뉴트리오 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EC%98%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "레오나르도 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "조이펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A1%B0%EC%9D%B4%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "레오나르도 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "조이펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A1%B0%EC%9D%B4%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "디어니스트키친 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8%ED%82%A4%EC%B9%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "애니펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%A0%EB%8B%88%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "디어니스트키친 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8%ED%82%A4%EC%B9%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "애니펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%A0%EB%8B%88%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "힐스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%9E%90%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "도기맨 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%84%EA%B8%B0%EB%A7%A8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "힐스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%9E%90%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "도기맨 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%84%EA%B8%B0%EB%A7%A8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아투 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "파티믹스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%ED%8B%B0%EB%AF%B9%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아투 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "파티믹스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%ED%8B%B0%EB%AF%B9%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "퍼시캣 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "더캣츠 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EC%BA%A3%EC%B8%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "요세라 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%94%EC%84%B8%EB%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "미미정식 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%AF%B8%EC%A0%95%EC%8B%9D+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "요세라 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%94%EC%84%B8%EB%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "미미정식 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EB%AF%B8%EC%A0%95%EC%8B%9D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "내추럴발란스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "테비토퍼 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%85%8C%EB%B9%84%ED%86%A0%ED%8D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "내추럴발란스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "테비토퍼 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%85%8C%EB%B9%84%ED%86%A0%ED%8D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아보덤 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%B3%B4%EB%8D%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "올가밀 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%AC%EA%B0%80%EB%B0%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아보덤 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%B3%B4%EB%8D%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "올가밀 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%AC%EA%B0%80%EB%B0%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "블랙우드 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%9E%99%EC%9A%B0%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "참좋은간식 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B0%B8%EC%A2%8B%EC%9D%80%EA%B0%84%EC%8B%9D+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "블랙우드 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%9E%99%EC%9A%B0%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "참좋은간식 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B0%B8%EC%A2%8B%EC%9D%80%EA%B0%84%EC%8B%9D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "생식본능 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%83%9D%EC%8B%9D%EB%B3%B8%EB%8A%A5+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "아츄 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B8%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "생식본능 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%83%9D%EC%8B%9D%EB%B3%B8%EB%8A%A5+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아츄 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B8%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "트럼펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%9F%BC%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "캣스티발 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%EC%8A%A4%ED%8B%B0%EB%B0%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "트럼펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%9F%BC%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "마로 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EB%A1%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "플래티넘 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "마로 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EB%A1%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "플래티넘 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "허레이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%97%88%EB%A0%88%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "게더 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B2%8C%EB%8D%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "허레이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%97%88%EB%A0%88%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "게더 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B2%8C%EB%8D%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "댐퍼스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8C%90%ED%8D%BC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "조공 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A1%B0%EA%B3%B5+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "댐퍼스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8C%90%ED%8D%BC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "조공 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A1%B0%EA%B3%B5+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "내꼬냥 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EA%BC%AC%EB%83%A5+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "벳플러스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%B3%ED%94%8C%EB%9F%AC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "샌드백 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%83%8C%EB%93%9C%EB%B0%B1+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "벳플러스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%B3%ED%94%8C%EB%9F%AC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "샌드백 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%83%8C%EB%93%9C%EB%B0%B1+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "인섹트도그 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EC%84%B9%ED%8A%B8%EB%8F%84%EA%B7%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "큐트캣 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%81%90%ED%8A%B8%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "페피테일 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%94%BC%ED%85%8C%EC%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "메디펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "페피테일 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%94%BC%ED%85%8C%EC%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "메디펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "이나바 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EB%82%98%EB%B0%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "미우타임즈 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%9A%B0%ED%83%80%EC%9E%84%EC%A6%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "이나바 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EB%82%98%EB%B0%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "미우타임즈 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%9A%B0%ED%83%80%EC%9E%84%EC%A6%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "로우즈 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "Toruva 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=Toruva+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "로우즈 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "Toruva 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=Toruva+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "더헬씨 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8D%94%ED%97%AC%EC%94%A8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페페츠 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%8E%98%EC%B8%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "더헬씨 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8D%94%ED%97%AC%EC%94%A8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페페츠 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%8E%98%EC%B8%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "빅스비 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B9%85%EC%8A%A4%EB%B9%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "자동 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "빅스비 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B9%85%EC%8A%A4%EB%B9%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "자동 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "위스카스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%84%EC%8A%A4%EC%B9%B4%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "냥멍하우스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%83%A5%EB%A9%8D%ED%95%98%EC%9A%B0%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "위스카스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%84%EC%8A%A4%EC%B9%B4%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "터그놀이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%84%B0%EA%B7%B8%EB%86%80%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "딩동펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%94%A9%EB%8F%99%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "터그놀이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%84%B0%EA%B7%B8%EB%86%80%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "딩동펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%94%A9%EB%8F%99%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "댕냥리안 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8C%95%EB%83%A5%EB%A6%AC%EC%95%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트로내추럴초이스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A1%9C%EB%82%B4%EC%B6%94%EB%9F%B4%EC%B4%88%EC%9D%B4%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "MAAH 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=MAAH+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트로내추럴초이스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A1%9C%EB%82%B4%EC%B6%94%EB%9F%B4%EC%B4%88%EC%9D%B4%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "MAAH 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=MAAH+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "플라그오프 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9D%BC%EA%B7%B8%EC%98%A4%ED%94%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "치어블 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B9%98%EC%96%B4%EB%B8%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "플라그오프 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9D%BC%EA%B7%B8%EC%98%A4%ED%94%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "치어블 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B9%98%EC%96%B4%EB%B8%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "로투스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%ED%88%AC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "Norah 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=Norah+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "로투스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%ED%88%AC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "Norah 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=Norah+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "티키캣 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8B%B0%ED%82%A4%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "레토 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A0%88%ED%86%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "CP클래식 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=CP%ED%81%B4%EB%9E%98%EC%8B%9D+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "레토 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A0%88%ED%86%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "CP클래식 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=CP%ED%81%B4%EB%9E%98%EC%8B%9D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "디아쿠아 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%95%84%EC%BF%A0%EC%95%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트라이프 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "디아쿠아 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%94%94%EC%95%84%EC%BF%A0%EC%95%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트라이프 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "BangPang 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=BangPang+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "인트라젠 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%ED%8A%B8%EB%9D%BC%EC%A0%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "BangPang 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=BangPang+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "인트라젠 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%ED%8A%B8%EB%9D%BC%EC%A0%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "쁘리엘르 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%81%98%EB%A6%AC%EC%97%98%EB%A5%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "데이스포 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8D%B0%EC%9D%B4%EC%8A%A4%ED%8F%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "쁘리엘르 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%81%98%EB%A6%AC%EC%97%98%EB%A5%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "데이스포 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8D%B0%EC%9D%B4%EC%8A%A4%ED%8F%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "펫카 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%B9%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "리스펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EC%8A%A4%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "펫카 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%B9%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "리스펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EC%8A%A4%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "데일리테일 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%B0%EC%9D%BC%EB%A6%AC%ED%85%8C%EC%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터펠리스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%A0%EB%A6%AC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "데일리테일 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%B0%EC%9D%BC%EB%A6%AC%ED%85%8C%EC%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터펠리스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%A0%EB%A6%AC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "마아 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%95%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "니즈펫닥터 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%88%EC%A6%88%ED%8E%AB%EB%8B%A5%ED%84%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "마아 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%95%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "니즈펫닥터 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%88%EC%A6%88%ED%8E%AB%EB%8B%A5%ED%84%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "묘한상점 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AC%98%ED%95%9C%EC%83%81%EC%A0%90+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "비타크래프트 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B9%84%ED%83%80%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "묘한상점 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AC%98%ED%95%9C%EC%83%81%EC%A0%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "비타크래프트 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B9%84%ED%83%80%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "집사랩 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%91%EC%82%AC%EB%9E%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "스내피톰 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%82%B4%ED%94%BC%ED%86%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "집사랩 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%91%EC%82%AC%EB%9E%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "스내피톰 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%82%B4%ED%94%BC%ED%86%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "VARLIS 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=VARLIS+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "버박 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%EB%B0%95+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "VARLIS 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=VARLIS+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "버박 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%EB%B0%95+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "에이바바 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%9D%B4%EB%B0%94%EB%B0%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "짐펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%90%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "에이바바 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%9D%B4%EB%B0%94%EB%B0%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "짐펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%90%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "Veralool 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=Veralool+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "식스스텝 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8B%9D%EC%8A%A4%EC%8A%A4%ED%85%9D+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "Veralool 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=Veralool+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "식스스텝 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8B%9D%EC%8A%A4%EC%8A%A4%ED%85%9D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "에스엘씨펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%8A%A4%EC%97%98%EC%94%A8%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "포켄스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8F%AC%EC%BC%84%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "에스엘씨펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%8A%A4%EC%97%98%EC%94%A8%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "포켄스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8F%AC%EC%BC%84%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "MILA&LOUIS 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=MILA%26LOUIS+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "마인드업 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B8%EB%93%9C%EC%97%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "MILA&LOUIS 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=MILA%26LOUIS+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "마인드업 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B8%EB%93%9C%EC%97%85+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "네오핏 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%98%A4%ED%95%8F+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "내추로 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%A1%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "네오핏 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%98%A4%ED%95%8F+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "내추로 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%A1%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "멍템 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%8D%ED%85%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "버틀러 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%ED%8B%80%EB%9F%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "멍템 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%8D%ED%85%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "버틀러 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%84%ED%8B%80%EB%9F%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "독스랩 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%85%EC%8A%A4%EB%9E%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "M&C 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=M%26C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "독스랩 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%85%EC%8A%A4%EB%9E%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "M&C 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=M%26C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "푸키 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%91%B8%ED%82%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "테라펠리스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%85%8C%EB%9D%BC%ED%8E%A0%EB%A6%AC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "푸키 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%91%B8%ED%82%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "테라펠리스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%85%8C%EB%9D%BC%ED%8E%A0%EB%A6%AC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아미토 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%AF%B8%ED%86%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "웰니스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EB%8B%88%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "아미토 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%AF%B8%ED%86%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "웰니스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EB%8B%88%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페키움 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%82%A4%EC%9B%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터페트라 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%98%ED%8A%B8%EB%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페키움 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%82%A4%EC%9B%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터페트라 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%98%ED%8A%B8%EB%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "도그아이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%84%EA%B7%B8%EC%95%84%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "캣츠힐 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%EC%B8%A0%ED%9E%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아띠지기 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%9D%A0%EC%A7%80%EA%B8%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "푸치앤머트 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%91%B8%EC%B9%98%EC%95%A4%EB%A8%B8%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "아띠지기 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%9D%A0%EC%A7%80%EA%B8%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "푸치앤머트 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%91%B8%EC%B9%98%EC%95%A4%EB%A8%B8%ED%8A%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "닥터블랭크 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EB%B8%94%EB%9E%AD%ED%81%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "젠틀베이크 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A0%A0%ED%8B%80%EB%B2%A0%EC%9D%B4%ED%81%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "닥터블랭크 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EB%B8%94%EB%9E%AD%ED%81%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "젠틀베이크 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%A0%A0%ED%8B%80%EB%B2%A0%EC%9D%B4%ED%81%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "더마벳 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EB%A7%88%EB%B2%B3+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "헬로마이펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%97%AC%EB%A1%9C%EB%A7%88%EC%9D%B4%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "더마벳 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EB%A7%88%EB%B2%B3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "헬로마이펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%97%AC%EB%A1%9C%EB%A7%88%EC%9D%B4%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "글로닉 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%8B%89+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "리브펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EB%B8%8C%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "글로닉 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B8%80%EB%A1%9C%EB%8B%89+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "리브펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A6%AC%EB%B8%8C%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "쿤달 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BF%A4%EB%8B%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "베토퀴놀 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%A0%ED%86%A0%ED%80%B4%EB%86%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "쿤달 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BF%A4%EB%8B%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "베토퀴놀 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B2%A0%ED%86%A0%ED%80%B4%EB%86%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "퓨어버디 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B2%84%EB%94%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "카니러브 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%8B%88%EB%9F%AC%EB%B8%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "퓨어버디 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EB%B2%84%EB%94%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "카니러브 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%8B%88%EB%9F%AC%EB%B8%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "예삐 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%88%EC%82%90+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "맥아담스 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%A5%EC%95%84%EB%8B%B4%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "예삐 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%88%EC%82%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "맥아담스 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%A5%EC%95%84%EB%8B%B4%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "펫어스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%96%B4%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "청담닥터스랩 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%B2%AD%EB%8B%B4%EB%8B%A5%ED%84%B0%EC%8A%A4%EB%9E%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "펫어스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%96%B4%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "청담닥터스랩 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%B2%AD%EB%8B%B4%EB%8B%A5%ED%84%B0%EC%8A%A4%EB%9E%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "브리더 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%AC%EB%8D%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "도그델리 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8F%84%EA%B7%B8%EB%8D%B8%EB%A6%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "브리더 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%A6%AC%EB%8D%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "까까묵자 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B9%8C%EA%B9%8C%EB%AC%B5%EC%9E%90+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페토세라 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%86%A0%EC%84%B8%EB%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "까까묵자 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B9%8C%EA%B9%8C%EB%AC%B5%EC%9E%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페토세라 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%ED%86%A0%EC%84%B8%EB%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "올리브 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "페밀리펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%B0%80%EB%A6%AC%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "올리브 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "페밀리펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%B0%80%EB%A6%AC%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "한끼뚝딱 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%95%9C%EB%81%BC%EB%9A%9D%EB%94%B1+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "에코펫위드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%BD%94%ED%8E%AB%EC%9C%84%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "한끼뚝딱 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%95%9C%EB%81%BC%EB%9A%9D%EB%94%B1+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "에코펫위드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%BD%94%ED%8E%AB%EC%9C%84%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "펫생각 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%83%9D%EA%B0%81+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "퓨어워터 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EC%9B%8C%ED%84%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "펫생각 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%83%9D%EA%B0%81+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "퓨어워터 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%93%A8%EC%96%B4%EC%9B%8C%ED%84%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "38.5 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=38.5+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "캣잇 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%EC%9E%87+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "38.5 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=38.5+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "자연처럼 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%97%B0%EC%B2%98%EB%9F%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "프로젝트21 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B821+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "자연처럼 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%97%B0%EC%B2%98%EB%9F%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "프로젝트21 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B821+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "초코펫하우스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B4%88%EC%BD%94%ED%8E%AB%ED%95%98%EC%9A%B0%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "심플리독 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%8B%AC%ED%94%8C%EB%A6%AC%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "초코펫하우스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%B4%88%EC%BD%94%ED%8E%AB%ED%95%98%EC%9A%B0%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "우리주 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%B0%EB%A6%AC%EC%A3%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "포냥포멍 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8F%AC%EB%83%A5%ED%8F%AC%EB%A9%8D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "우리주 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%B0%EB%A6%AC%EC%A3%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "캄파룩 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%84%ED%8C%8C%EB%A3%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "노르딕내추럴 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%85%B8%EB%A5%B4%EB%94%95%EB%82%B4%EC%B6%94%EB%9F%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "캄파룩 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%84%ED%8C%8C%EB%A3%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "노르딕내추럴 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%85%B8%EB%A5%B4%EB%94%95%EB%82%B4%EC%B6%94%EB%9F%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "플러쉬퍼피 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9F%AC%EC%89%AC%ED%8D%BC%ED%94%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "냥슬아치 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%83%A5%EC%8A%AC%EC%95%84%EC%B9%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "플러쉬퍼피 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9F%AC%EC%89%AC%ED%8D%BC%ED%94%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터페렌들리 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%98%EB%A0%8C%EB%93%A4%EB%A6%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "세라피드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%84%B8%EB%9D%BC%ED%94%BC%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "닥터페렌들리 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8E%98%EB%A0%8C%EB%93%A4%EB%A6%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "세라피드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%84%B8%EB%9D%BC%ED%94%BC%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "라비벳 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EB%B9%84%EB%B2%B3+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "브랜드프리캣푸드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B8%8C%EB%9E%9C%EB%93%9C%ED%94%84%EB%A6%AC%EC%BA%A3%ED%91%B8%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "라비벳 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EB%B9%84%EB%B2%B3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "무마진 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AC%B4%EB%A7%88%EC%A7%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트리벳 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%B2%B3+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "무마진 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AC%B4%EB%A7%88%EC%A7%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "뉴트리벳 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%EB%B2%B3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "아침애 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%A8%EC%95%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "캐나다프레쉬 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BA%90%EB%82%98%EB%8B%A4%ED%94%84%EB%A0%88%EC%89%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "아침애 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%A8%EC%95%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "캐나다프레쉬 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%BA%90%EB%82%98%EB%8B%A4%ED%94%84%EB%A0%88%EC%89%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "네츄럴랩 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EB%9E%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "그라나타펫 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%9D%BC%EB%82%98%ED%83%80%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "네츄럴랩 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%9F%B4%EB%9E%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "그라나타펫 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%9D%BC%EB%82%98%ED%83%80%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "마이펫닥터 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%ED%8E%AB%EB%8B%A5%ED%84%B0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "마이베프 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%EB%B2%A0%ED%94%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "마이펫닥터 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%ED%8E%AB%EB%8B%A5%ED%84%B0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "마이베프 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%EB%B2%A0%ED%94%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "캐비 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%90%EB%B9%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "두카메디 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%91%90%EC%B9%B4%EB%A9%94%EB%94%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "캐비 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%90%EB%B9%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "두카메디 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%91%90%EC%B9%B4%EB%A9%94%EB%94%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "캣퓨어 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%ED%93%A8%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아인솝 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B8%EC%86%9D+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "오가닉스토리 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EA%B0%80%EB%8B%89%EC%8A%A4%ED%86%A0%EB%A6%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "아인솝 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%9D%B8%EC%86%9D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "오가닉스토리 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EA%B0%80%EB%8B%89%EC%8A%A4%ED%86%A0%EB%A6%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "더독 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "엔젤텐포 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%94%EC%A0%A4%ED%85%90%ED%8F%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "부들부들 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B6%80%EB%93%A4%EB%B6%80%EB%93%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "엔젤텐포 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%94%EC%A0%A4%ED%85%90%ED%8F%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "부들부들 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B6%80%EB%93%A4%EB%B6%80%EB%93%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "다먹어줄개 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A4%EB%A8%B9%EC%96%B4%EC%A4%84%EA%B0%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "바잇미 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B0%94%EC%9E%87%EB%AF%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+"query": "다먹어줄개 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A4%EB%A8%B9%EC%96%B4%EC%A4%84%EA%B0%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
 {
-"query": "바잇미 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%B0%94%EC%9E%87%EB%AF%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+"query": "오가앤리프 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EA%B0%80%EC%95%A4%EB%A6%AC%ED%94%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "오가앤리프 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EA%B0%80%EC%95%A4%EB%A6%AC%ED%94%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "히어로독 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%9E%88%EC%96%B4%EB%A1%9C%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫펫펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%ED%8E%AB%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫펫펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%ED%8E%AB%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫츠플라이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%B8%A0%ED%94%8C%EB%9D%BC%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫츠플라이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%B8%A0%ED%94%8C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "웰케어 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EC%BC%80%EC%96%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "웰케어 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EC%BC%80%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "닥터카엘 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EC%B9%B4%EC%97%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "닥터카엘 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EC%B9%B4%EC%97%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "씨스팡 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%94%A8%EC%8A%A4%ED%8C%A1+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "씨스팡 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%94%A8%EC%8A%A4%ED%8C%A1+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "닥터겔 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EA%B2%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "닥터겔 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%EA%B2%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "웰펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "웰펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "프롬 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "프롬 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A1%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "야옹섬 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%BC%EC%98%B9%EC%84%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "야옹섬 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%BC%EC%98%B9%EC%84%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "마싯츄 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%8B%AF%EC%B8%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "마싯츄 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EC%8B%AF%EC%B8%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫또마망 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%98%90%EB%A7%88%EB%A7%9D+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫또마망 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%98%90%EB%A7%88%EB%A7%9D+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫시딘 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%8B%9C%EB%94%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫시딘 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%8B%9C%EB%94%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "데일리케어 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%BC%80%EC%96%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "데일리케어 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%BC%80%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "동화마켓 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%99%ED%99%94%EB%A7%88%EC%BC%93+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "동화마켓 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%99%ED%99%94%EB%A7%88%EC%BC%93+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "Just 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=Just+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "Just 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=Just+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "뉴트리플러스젠 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%A0+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "뉴트리플러스젠 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%A0+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "대한사료 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8C%80%ED%95%9C%EC%82%AC%EB%A3%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "대한사료 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8C%80%ED%95%9C%EC%82%AC%EB%A3%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "캣티즌 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%ED%8B%B0%EC%A6%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "모찌네 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AA%A8%EC%B0%8C%EB%84%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "모찌네 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AA%A8%EC%B0%8C%EB%84%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "와그작 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%99%80%EA%B7%B8%EC%9E%91+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "와그작 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%99%80%EA%B7%B8%EC%9E%91+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "우성사료 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9A%B0%EC%84%B1%EC%82%AC%EB%A3%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "우성사료 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9A%B0%EC%84%B1%EC%82%AC%EB%A3%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "푸르미 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%91%B8%EB%A5%B4%EB%AF%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "푸르미 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%91%B8%EB%A5%B4%EB%AF%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "요요쉬 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9A%94%EC%9A%94%EC%89%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "요요쉬 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9A%94%EC%9A%94%EC%89%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "벤티츄 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B2%A4%ED%8B%B0%EC%B8%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "벤티츄 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B2%A4%ED%8B%B0%EC%B8%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "테비 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%85%8C%EB%B9%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "테비 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%85%8C%EB%B9%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "울애기쌩쌩 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9A%B8%EC%95%A0%EA%B8%B0%EC%8C%A9%EC%8C%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "울애기쌩쌩 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9A%B8%EC%95%A0%EA%B8%B0%EC%8C%A9%EC%8C%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "캣누리 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BA%A3%EB%88%84%EB%A6%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "이코디 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%BD%94%EB%94%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "이코디 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%BD%94%EB%94%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "워터츄 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%8C%ED%84%B0%EC%B8%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "워터츄 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%8C%ED%84%B0%EC%B8%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "피너클사료 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%BC%EB%84%88%ED%81%B4%EC%82%AC%EB%A3%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "피너클사료 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%BC%EB%84%88%ED%81%B4%EC%82%AC%EB%A3%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "인스팅트 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EC%8A%A4%ED%8C%85%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "인스팅트 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%EC%8A%A4%ED%8C%85%ED%8A%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "와이즈테일 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%99%80%EC%9D%B4%EC%A6%88%ED%85%8C%EC%9D%BC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "와이즈테일 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%99%80%EC%9D%B4%EC%A6%88%ED%85%8C%EC%9D%BC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "로얄 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "로얄 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "프레스티지 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A0%88%EC%8A%A4%ED%8B%B0%EC%A7%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "프레스티지 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%94%84%EB%A0%88%EC%8A%A4%ED%8B%B0%EC%A7%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "웰썸 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EC%8D%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "웰썸 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9B%B0%EC%8D%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "인터펫코리아 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%ED%84%B0%ED%8E%AB%EC%BD%94%EB%A6%AC%EC%95%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "인터펫코리아 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%9D%B8%ED%84%B0%ED%8E%AB%EC%BD%94%EB%A6%AC%EC%95%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "EVOLVE 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=EVOLVE+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "EVOLVE 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=EVOLVE+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "LOTUS 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=LOTUS+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "LOTUS 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=LOTUS+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "마마캣 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A7%88%EB%A7%88%EC%BA%A3+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫스윗 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%8A%A4%EC%9C%97+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫스윗 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EC%8A%A4%EC%9C%97+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "페니또 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%8B%88%EB%98%90+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "페니또 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EB%8B%88%EB%98%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "GY 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=GY+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "GY 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=GY+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "컴패니언 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BB%B4%ED%8C%A8%EB%8B%88%EC%96%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "컴패니언 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BB%B4%ED%8C%A8%EB%8B%88%EC%96%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "비고앤세이지 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B9%84%EA%B3%A0%EC%95%A4%EC%84%B8%EC%9D%B4%EC%A7%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "비고앤세이지 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%B9%84%EA%B3%A0%EC%95%A4%EC%84%B8%EC%9D%B4%EC%A7%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "cp 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=cp+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "cp 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=cp+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "로마샌드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EB%A7%88%EC%83%8C%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "로마샌드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EB%A7%88%EC%83%8C%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "동원아르르 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%99%EC%9B%90%EC%95%84%EB%A5%B4%EB%A5%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "동원아르르 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%99%EC%9B%90%EC%95%84%EB%A5%B4%EB%A5%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫둥이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%91%A5%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "펫둥이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8E%AB%EB%91%A5%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "에프씨원 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%ED%94%84%EC%94%A8%EC%9B%90+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "에프씨원 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%ED%94%84%EC%94%A8%EC%9B%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "에이비씨케어 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%9D%B4%EB%B9%84%EC%94%A8%EC%BC%80%EC%96%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "에이비씨케어 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%9D%B4%EB%B9%84%EC%94%A8%EC%BC%80%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "미국특허 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EA%B5%AD%ED%8A%B9%ED%97%88+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "미국특허 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EA%B5%AD%ED%8A%B9%ED%97%88+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "켄코케어 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BC%84%EC%BD%94%EC%BC%80%EC%96%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "켄코케어 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%BC%84%EC%BD%94%EC%BC%80%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "네츄리스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%A6%AC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "네츄리스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%84%A4%EC%B8%84%EB%A6%AC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "더텐소프트 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%ED%85%90%EC%86%8C%ED%94%84%ED%8A%B8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "더텐소프트 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%ED%85%90%EC%86%8C%ED%94%84%ED%8A%B8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "씨디랩 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%94%A8%EB%94%94%EB%9E%A9+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "씨디랩 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%94%A8%EB%94%94%EB%9E%A9+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "더주오 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EC%A3%BC%EC%98%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "더주오 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EC%A3%BC%EC%98%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "헤일로 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%97%A4%EC%9D%BC%EB%A1%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "헤일로 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%97%A4%EC%9D%BC%EB%A1%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "고네이티브 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EB%84%A4%EC%9D%B4%ED%8B%B0%EB%B8%8C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "고네이티브 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B3%A0%EB%84%A4%EC%9D%B4%ED%8B%B0%EB%B8%8C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "럭셔리독 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%9F%AD%EC%85%94%EB%A6%AC%EB%8F%85+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "아르케 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%A5%B4%EC%BC%80+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "아르케 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%A5%B4%EC%BC%80+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "하루조이 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A3%A8%EC%A1%B0%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "하루조이 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%95%98%EB%A3%A8%EC%A1%B0%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "목우촌펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AA%A9%EC%9A%B0%EC%B4%8C%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "목우촌펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AA%A9%EC%9A%B0%EC%B4%8C%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "파우클 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%EC%9A%B0%ED%81%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "파우클 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%8C%8C%EC%9A%B0%ED%81%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "더주스 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EC%A3%BC%EC%8A%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "더주스 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8D%94%EC%A3%BC%EC%8A%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "메디코펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%EC%BD%94%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "메디코펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%EC%BD%94%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "아메리칸솔루션 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B8%EC%86%94%EB%A3%A8%EC%85%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "아메리칸솔루션 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B8%EC%86%94%EB%A3%A8%EC%85%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "NEKOMII 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=NEKOMII+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "NEKOMII 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=NEKOMII+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "누심비 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%88%84%EC%8B%AC%EB%B9%84+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "누심비 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%88%84%EC%8B%AC%EB%B9%84+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "애니멀에센셜 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%A0%EB%8B%88%EB%A9%80%EC%97%90%EC%84%BC%EC%85%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "애니멀에센셜 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%95%A0%EB%8B%88%EB%A9%80%EC%97%90%EC%84%BC%EC%85%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "몽스톤 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AA%BD%EC%8A%A4%ED%86%A4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "몽스톤 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%AA%BD%EC%8A%A4%ED%86%A4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "도그말리온 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%8F%84%EA%B7%B8%EB%A7%90%EB%A6%AC%EC%98%A8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "풀무원 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%92%80%EB%AC%B4%EC%9B%90+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "풀무원 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%ED%92%80%EB%AC%B4%EC%9B%90+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "뽀로로펫 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%BD%80%EB%A1%9C%EB%A1%9C%ED%8E%AB+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "뽀로로펫 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EB%BD%80%EB%A1%9C%EB%A1%9C%ED%8E%AB+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "제일펫푸드 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A0%9C%EC%9D%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "제일펫푸드 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EC%A0%9C%EC%9D%BC%ED%8E%AB%ED%91%B8%EB%93%9C+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 }
 ]
 }
