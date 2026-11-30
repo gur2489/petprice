@@ -26,7 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from coupang_api import Client, RateLimited, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
-from coupang_add import CATALOG, GOODS_TARGET, MAX_PRODUCTS, active_count, is_food_name, NOT_CAT, NOT_DOG, NOT_SINGLE, SKIP_CATEGORY, SUPPLEMENT, _words, guess_brand  # noqa: E402
+from coupang_add import CATALOG, GOODS_TARGET, MAX_PRODUCTS, MAX_TOTAL, active_count, is_food_name, NOT_CAT, NOT_DOG, NOT_SINGLE, SKIP_CATEGORY, SUPPLEMENT, _words, guess_brand  # noqa: E402
 from fill_ingredients import unify  # noqa: E402
 
 DONE = PRODUCTS.parent / "coupang-discover-done.json"
@@ -246,6 +246,9 @@ def main() -> int:
             if sum(counts()) >= MAX_PRODUCTS:
                 print(f"\n상품 수 상한({MAX_PRODUCTS}개, 보이는 상품 기준)에 이르러 멈춥니다.")
                 break
+            if len(doc["products"]) + len(picks) >= MAX_TOTAL:
+                print(f"\n숨긴 상품까지 합친 상한({MAX_TOTAL}개, Cloudflare 파일 수 한도)에 이르러 멈춥니다.")
+                break
             if client.calls >= args.max_calls:
                 print(f"\n호출 {client.calls}회에 이르러 멈춥니다. 남은 검색어는 다음 실행에서 이어서 합니다.")
                 break
@@ -261,7 +264,7 @@ def main() -> int:
                     continue
                 category, brand = c
                 goods_now, other_now = counts()
-                if goods_now + other_now >= MAX_PRODUCTS:
+                if goods_now + other_now >= MAX_PRODUCTS or len(doc["products"]) + len(picks) >= MAX_TOTAL:
                     break
                 # 용품이 아닌 상품은 '상한 − 용품 몫'까지만 (용품이 몫보다 많아지면 그만큼 더 줄어든다)
                 if not category.endswith("-goods") and other_now >= MAX_PRODUCTS - max(GOODS_TARGET, goods_now):

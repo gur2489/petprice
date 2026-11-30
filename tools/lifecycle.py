@@ -187,7 +187,16 @@ def main() -> int:
         return 0
 
     if relinks:
-        links = client.deeplinks([product_page_url(it) for _, it in relinks])
+        # 작업 마감 시각·호출 한도에 걸리면 다시 연결은 다음 실행으로 미루고, 숨김·되살림 결과는 그대로 저장한다
+        # (2026-12-01: 여기서 멈추면 그때까지의 판매 확인 결과가 모두 저장되지 않았음)
+        try:
+            links = client.deeplinks([product_page_url(it) for _, it in relinks])
+        except RateLimited as e:
+            print(f"::notice::링크를 만들지 못해 다시 연결 {len(relinks)}개는 다음 실행에서 합니다 ({e})")
+            links = {}
+            out_of_budget = True
+            for p, _ in relinks:
+                checked.discard(p["id"])
         for p, it in relinks:
             short = links.get(product_page_url(it))
             if not short:
