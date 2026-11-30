@@ -10463,7 +10463,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251120733"
+      "aboutpetId": "GP251120733",
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2jLjuo8k0",
@@ -10491,7 +10492,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251120737"
+      "aboutpetId": "GP251120737",
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2jLjAehWK",
@@ -10771,7 +10773,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000319"
+      "aboutpetId": "PI000000319",
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2jLksiuMC",
@@ -10969,12 +10972,27 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-30"
       },
-      "nutrition": null,
-      "ingredients": null,
-      "age": null,
-      "origin": null,
-      "note": null,
-      "aboutpetId": "GI251025545"
+      "nutrition": {
+        "protein": 31.0,
+        "fat": 17.0,
+        "fiber": 5.0,
+        "ash": 8.0,
+        "calcium": 1.4,
+        "phosphorus": 1.1,
+        "omega3": 1.0,
+        "omega6": 2.6,
+        "moisture": 12.0
+      },
+      "ingredients": "밀크시슬,건조대서양청어,닭지방,마시멜로뿌리,로즈힙,건조닭고기,건조칠면조고기,신선한호박,신선한크랜베리,청어유,신선한바틀릿배,신선한닭연골,치커리뿌리,신선한시금치,신선한레드딜리셔스사과,신선한당근,햇볕에건조한알팔파,신선한블루베리,신선한파스닙,황색완두콩,신선한버터넛스쿼시,신선한녹색케일,신선한닭내장육(간,심장,신장),신선한통계란,신선한순무잎,신선한겨잣잎,신선한가자미,복합토코페롤(비타민E),라벤더꽃,잠두,갈색켈프,냉동건조닭간,냉동건조칠면조간,붉은렌틸콩,녹색완두콩,우엉뿌리,녹색렌틸콩,뼈를발라낸신선한닭고기,완두섬유질,아미노산킬레이트아연,엔테로코커스패슘유산균,강황",
+      "age": "1살 이상의 소형견종 성견용",
+      "origin": "캐나다",
+      "note": "EPA 0.3% 이상, DHA 0.3% 이상, 글루코사민 1400mg/kg 이상, 콘드로이틴 900mg/kg 이상",
+      "aboutpetId": "GI251025545",
+      "ingredientSource": {
+        "site": "aboutpet",
+        "id": "GI251025545",
+        "name": "[10%쿠폰] 아카나 독 어덜트 스몰브리드 레시피 6kg"
+      }
     },
     {
       "id": "i2jLtBvR5E",
@@ -11406,12 +11424,27 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": null,
-      "ingredients": null,
-      "age": null,
-      "origin": null,
-      "note": null,
-      "aboutpetId": "GI251025549"
+      "nutrition": {
+        "protein": 31.0,
+        "fat": 15.0,
+        "fiber": 5.0,
+        "ash": 7.5,
+        "calcium": 1.2,
+        "phosphorus": 0.9,
+        "omega3": 0.9,
+        "omega6": 2.6,
+        "moisture": 12.0
+      },
+      "ingredients": "밀크시슬,비타민E,마시멜로뿌리,로즈힙,건조돼지연골,병아리콩,소금,라벤더,신선한크랜베리,신선한호박,치커리뿌리,신선한블루베리,비타민D3,신선한버터넛스쿼시,황색완두콩,건조갈색켈프,엔테로코커스패슘유산균 NCIMB10415,신선한요크셔돼지고기,해조류(DHA와 EPA의 순수한 공급원),복합토코페롤(비타민E)로 천연보존처리,신선한돼지신장,신선한돼지간,붉은렌틸콩,타우린,녹색완두콩,강황뿌리,우엉뿌리,녹색렌틸콩,렌틸섬유질,건조돼지고기,아미노산킬레이트아연,아미노산킬레이트구리,돼지지방,냉동건조돼지간",
+      "age": "모든연령",
+      "origin": "캐나다",
+      "note": "EPA 0.1% 이상, DHA 0.15% 이상, 글루코사민 600mg/kg 이상, 콘드로이틴 800mg/kg 이상",
+      "aboutpetId": "GI251025549",
+      "ingredientSource": {
+        "site": "aboutpet",
+        "id": "GI251025549",
+        "name": "[10%쿠폰] 아카나 독 요크셔 포크 2kg"
+      }
     },
     {
       "id": "i2j4QkNCuq",
@@ -11439,7 +11472,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001068"
+      "aboutpetId": "PI000001068",
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2j4QoEUeG",
@@ -11748,12 +11782,25 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": null,
-      "ingredients": null,
-      "age": null,
-      "origin": null,
+      "nutrition": {
+        "protein": 31.0,
+        "fat": 12.0,
+        "fiber": 2.7,
+        "ash": 7.6,
+        "calcium": 1.0,
+        "phosphorus": 0.8,
+        "moisture": 11.0
+      },
+      "ingredients": "옥수수분말,차전자피,육분(닭,칠면조,오리),밀글루텐,동물성지방(닭,칠면조,오리),동물성유도단백질(닭,칠면조),소맥분,효모,뮤코다당단백(콘드로이틴의 원료),보리지유,비타민E,아연,항산화제,소르빈산칼륨,옥수수글루텐,철,망간,비타민A,금잔화추출물(루테인의원료),비타민D3,옥수수,제올라이트,구리,요오드,유카추출물,글루코사민,효모추출물(베타글루탄의 원료),셀레늄",
+      "age": "생후 15개월까지",
+      "origin": "프랑스",
       "note": null,
-      "aboutpetId": "GI251025400"
+      "aboutpetId": "GI251025400",
+      "ingredientSource": {
+        "site": "aboutpet",
+        "id": "GI251025400",
+        "name": "로얄캐닌 독 라브라도리트리버 퍼피 3kg 관절건강"
+      }
     },
     {
       "id": "i2j4XzaJVI",
@@ -12840,7 +12887,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2klKDSgQm",
@@ -18187,7 +18235,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2kWZIGWVE",
@@ -23426,7 +23475,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lxA8BvxY",
@@ -23573,7 +23623,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lxBAlmSa",
@@ -23713,7 +23764,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2ly5spV2O",
@@ -24262,7 +24314,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lB4bFEL6",
@@ -24317,7 +24370,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lB4mHgmi",
@@ -24517,7 +24571,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lFVTZlQq",
@@ -24867,7 +24922,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lGzjXDLU",
@@ -25210,7 +25266,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lIuybTfE",
@@ -25324,7 +25381,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lIuNSEPk",
@@ -25642,7 +25700,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lKptPM9A",
@@ -26532,7 +26591,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lQWwmP7s",
@@ -28290,7 +28350,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2l27Ti6qi",
