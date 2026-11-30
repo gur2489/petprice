@@ -48680,7 +48680,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i6oEHfjobJ",
