@@ -3650,10 +3650,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%949b-%EC%8B%9C%EB%8B%88%EC%96%B4-%EC%82%B4%EB%AA%AC/31/",
         "name": "에코9b 시니어 연어"
-      },
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -4058,7 +4054,7 @@
       "category": "dog-food",
       "brand": "더헬씨",
       "name": "더헬씨 밸런스 가수분해 소프트 사료 강아지 반건조사료",
-      "link": "https://link.coupang.com/a/iXN29zt8hg",
+      "link": "https://link.coupang.com/a/i61koFgHZI",
       "image": "https://ads-partners.coupang.com/image1/GzDFK0wHb-Zvis3DG2Di23ixKKC-zjAnzYSSnecsikJA6wwti0GRzRmoSe7PmzG64-XCevvVdi0QXIuoPa-soOgFAXRoExQK-8zsF3hqi3J6nZPUkH_n444tF63bGvCgjVlphvyHETa7uxfYuZsOwtG-qD7LW5hFpG_2CtHSRjEuo88L1NOYApzZDBB3rZgyg9dcL5ie_pFulIJBTtUb3jOhCoAAQmKLvK8f6sRx8jp282aTUo7ci_aUYoWebTqiLUvlxA9T2Kb4O1xsXq4Y-emwqG-Wc5cwLdHCOTT1eWNUH4oJz5CPKgZthz61QIL0gDypr4uxq5OQUP8u4pXEUfc9FBDjG1CBFAo3--mytZ7uuI2pv-EZ_pzkXlhaeyvYzVP7ItKf4AfngHROy4emt_1nA3lkNr9SouzzxbByX6ooYUwO7qLNgcp17KRoEPIzmczBRk7m29HIRbYbX2iLHGRBdm-oxBzPwGkkhPsUAy9nmkInTDAnOMy45mmQsfqctLSLbNZyAMlxp9sDOcqY1Y3WsBla_sfryQrpwBTOMbAw",
       "imageSource": {
         "site": "coupang",
@@ -4075,18 +4071,15 @@
         "linkedAt": "2026-11-25",
         "grams": 1200,
         "gramsSource": "coupang-page",
-        "gramsAt": "2026-11-26"
+        "gramsAt": "2026-11-26",
+        "linkFor": "96380073052"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251135558",
-      "inactive": {
-        "since": "2026-11-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "aboutpetId": "GP251135558"
     },
     {
       "id": "iXN29FOKU8",
@@ -7144,7 +7137,7 @@
       "category": "cat-food",
       "brand": "레오나르도",
       "name": "레오나르도 폴트리 고양이 사료",
-      "link": "https://link.coupang.com/a/iXOEBPPDUa",
+      "link": "https://link.coupang.com/a/i61koOJPxI",
       "image": "https://ads-partners.coupang.com/image1/MKDGVzbw6Z9SWHrCMKx8dbdyul8kBloDLQGKk7xHkbGyq7oy_xiMNe1SwbK6XdhVsicT6k-1C-Oa2eHhvOuJ66zQ1_mPqr04Q_TnQHe1QNjz-QuMTyfGyxj2uTk9lx3JH4b8RgnahrGvbruc0QyljLEv-QKOSMCL784SXIQwiYj1tJaOxLzR96byRjnbh5pZirft6IOIMeJo-K8M8VBkoCHlu4vBaJVj24vqgqPmcngGo_e1vCFzqN-wpyHSSXRtTnAqgbvUfxMQ-16YHNqiCEn5pNa9rxHT02RkQnyJYe32l-YGPc0C6jOgXPm7YgSNbOo3gYbOJjCXi-o-Qz-DL9rTbDNTFRvAiEDt3vkWdqvzw--iBWb4Y3wV3kU_QBzBnbtz6hjuRqIAYus4z7cbfvBSDS-YH_cnuJtF8VZxagVqA6cjdYo37XHq-r3nv7xZ0X8QH1ery0-CR6mhXoKgjfkfeT4nWiqFAVfPoNu38xC24Rum8Grj-DIIXGGmMz9RTo9U8kgtxEBTnJr0Tj5MHXhLHMvkVIWdkbvpA92WK41323AO3hrM6EfD70dlnCxxY8IC88lhA9ePW_knSaxOaHp7zlp_JEBo9tK-",
       "imageSource": {
         "site": "coupang",
@@ -7161,18 +7154,15 @@
         "linkedAt": "2026-11-25",
         "grams": 7500,
         "gramsSource": "coupang-page",
-        "gramsAt": "2026-11-26"
+        "gramsAt": "2026-11-26",
+        "linkFor": "85364567248"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005738",
-      "inactive": {
-        "since": "2026-11-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "aboutpetId": "PI000005738"
     },
     {
       "id": "iXOEBWagx2",
@@ -13734,11 +13724,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYNY2bk",
@@ -14367,11 +14353,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2ksuaVJqm",
@@ -21000,7 +20982,7 @@
       "category": "cat-treat",
       "brand": "뉴트리플랜",
       "name": "동원뉴트리플랜 고양이 모이스트루 습식 간식",
-      "link": "https://link.coupang.com/a/i2lan68pzw",
+      "link": "https://link.coupang.com/a/i61koYGVqe",
       "image": "https://ads-partners.coupang.com/image1/tQCuDkSRUua6oOrItXxfqYDgXIMNXSjg5neYBfYod9c_dJA7gNMsddBDjesQg8p9FGf3AbsxqElp8tWWkA5cz5We8WJdWR5fGJWl_ee0gYXUF1lI9BjuSYQLcMg0iYrGUPKTTM8rveAQL2F_Tyaoo3e8DI9i-1SQRzkoJgXWouY2CjxPaJ17vSCYMvWWU1fW15Kj35b31VpsQdh9B390ImkKYEThMxlKr27SKamFKOSR_nrl0VQyqgi4bx80svanamIdxaNgmiRvr8xnvGruDGVZWIQOU59kMPf2VJDHfcNYJjTbZXkAv4YkVtJuadZHswBCQopvMxWvM-dv0pVlJumFje02bwyyvauSdXIjIs6qzLSsjbdzYSsjcK1t_jdNlNz-0e_Tr7LQXoFk0Ua8GPMQ8MSME7-YrGve8lfl8N1VbGiwSD4DLkCN2_QcU3PNLLbPpvxicc0wCY1KRGKP9yb8UzIf126Ynaa7uujaO90WP4uWjqidhbgU0oSay3_gC9BpTLeH-BD5uSak3IO42KrAL1m-sMLe_lv43uWjac5I181zR4dQ",
       "imageSource": {
         "site": "coupang",
@@ -21014,17 +20996,14 @@
         "name": "동원뉴트리플랜 고양이 모이스트루 습식 간식",
         "keyword": "동원뉴트리플랜 고양이 모이스트루 습식 간식",
         "linkedBy": "discover",
-        "linkedAt": "2026-11-28"
+        "linkedAt": "2026-11-28",
+        "linkFor": "4011243450"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-28",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2laobjy6m",
@@ -39478,11 +39457,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b44XxrdQ",
@@ -41535,7 +41510,7 @@
       "category": "cat-goods",
       "brand": "카르마",
       "name": "카르마 퀸오브샌드 응고형 고양이 모래 두부",
-      "link": "https://link.coupang.com/a/i6cjvohX5M",
+      "link": "https://link.coupang.com/a/i61kfEcqkK",
       "image": "https://ads-partners.coupang.com/image1/7yeaR9XaoU1Dljah70Hd7Y9FdmqQUIowahLQ8hStOLoj0LZQKwTVNL4Nwgu5_kS8inoASGtTEu0MJM-90oxLm0KtcPAUi3j3ai_X8UOCaMQR34pAvGE2VUmYQynUOM1vEn7wTbVv8X3vJiW9PhmlZjDZnvD_p7QZTO4S-eoUF9ZE2L0EDhGkJuT6H7APoSDkjZuGodD2K3smlDGHXGOu5J6QK_EsazkEeCwMQ_T9O2Y4H7qv3odQ_TI_fl-lBCWrYu_qYq1slUf_wTZlLBSH0ndTfkOiDmgqk7-U8UYoxEGDvS_QJILXUxV51EUjnOddQbCaxLukwZ4rCVv_YIHbnLZuqt5xz688yAUZcBsRqGVy4yRiJ2ZvVuSPD53A-k8lLu-ksjSB5Erk56uK2R-XsbDu8r4TY6OztfWpqn5z-Cnnjm_g_t_pFbk_Zeuwb__ET48AoQj-VLCd821Xs6AyrIdWd3af0rbjr6vJlWYiFeENlbu2XbWNfz5sWQbrIwaKWKOyRt3LpyPOmm6gTpZyi_z9K7XtECy2HZuU",
       "imageSource": {
         "site": "coupang",
@@ -41545,12 +41520,12 @@
       "coupang": {
         "productId": "412718",
         "itemId": "27581494682",
-        "vendorItemId": "82127541000",
+        "vendorItemId": "4326866158",
         "name": "카르마 퀸오브샌드 응고형 고양이 모래 두부",
         "keyword": "카르마 퀸오브샌드 응고형 고양이 모래 두부",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "82127541000"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-01",
+        "linkFor": "4326866158"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47735,11 +47710,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyN6Ffm8",
