@@ -177,7 +177,9 @@ def match(product: dict, catalog: list[dict], limit: int = 4) -> list[dict]:
         score = hits / max(len(want), 1)
         # 점수가 같으면 단품(GI)·리뷰 많은 상품을 고른다
         score += (0.01 if c["id"].startswith("GI") else 0) + min(c["reviews"], 10000) / 1e7
-        if score >= 0.6:
+        # 영양제는 이름이 짧고 기능(관절·장·눈)만 달라서, 단어가 모두 맞을 때만 같은 제품으로 본다
+        # (예: '데이스포 H시리즈 영양제'가 '데이스포 관절영양제'와 짝지어지지 않게)
+        if score >= (1.0 if product["category"].endswith("supplement") else 0.6):
             scored.append((score, c))
     scored.sort(key=lambda x: -x[0])
     return [c for _, c in scored[:limit]]
@@ -310,9 +312,17 @@ def main() -> int:
             tried += 1
             candidates = match(p, catalog)
             # coupang_add.py --catalog 로 등록한 상품은 출발한 목록 제품을 먼저 시도한다
-            if p.get("aboutpetId") in by_id:
+            start = by_id.get(p.get("aboutpetId") or "")
+            # 등록 뒤 쿠팡 연결이 바뀐 상품(용량 채우기·다시 연결)은 다른 제품이 됐을 수 있다
+            # (예: 데이스포 종합 영양제 → 에이치시리즈 장건강). 지금 이름이 출발 제품과 60% 이상 맞을 때만 믿는다
+            if start and (p.get("coupang") or {}).get("linkedBy") != "catalog":
+                want = tokens(p["name"])
+                hay = unify(start["name"]).replace(" ", "").lower()
+                if sum(1 for t in want if t.lower() in hay) / max(len(want), 1) < 0.6:
+                    print(f"  (출발 제품과 이름이 달라 쓰지 않음: {start['name']})")
+                    start = None
+            if start:
                 # 출발한 제품, 그리고 이름이 같고 용량만 다른 상품에서만 가져온다 (이름이 비슷한 다른 제품은 쓰지 않는다)
-                start = by_id[p["aboutpetId"]]
                 candidates = [start] + [c for c in candidates if c["id"] != start["id"] and same_product(c["name"], start["name"])]
             if not candidates:
                 print(f"✗ 못 찾음   {p['name']}")
