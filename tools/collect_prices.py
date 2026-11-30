@@ -130,6 +130,22 @@ def keep_option_name(old: str | None, new: str) -> str:
     return new
 
 
+def group_query(p: dict) -> str:
+    """'브랜드 강아지 사료' 같은 넓은 검색어 (상품명 검색에서 못 찾았을 때만 쓴다)"""
+    species = "강아지" if p["category"].startswith("dog") else "고양이"
+    kind = {"supplement": "영양제", "treat": "간식", "goods": "용품"}.get(p["category"].rsplit("-", 1)[-1], "사료")
+    return f"{p.get('brand') or ''} {species} {kind}".strip()
+
+
+AUTO_HIDDEN = "쿠팡 검색에서 찾지 못함"
+
+
+def auto_hidden(p: dict) -> bool:
+    """검색에서 못 찾아 판매 확인이 자동으로 숨긴 상품 (관리자가 숨긴 것은 아님)"""
+    i = p.get("inactive") or {}
+    return bool(i) and not i.get("manual") and i.get("reason") == AUTO_HIDDEN
+
+
 def is_bundle(name: str) -> bool:
     return bool(re.search(r"\+|증정|세트|기획", name))
 
@@ -283,7 +299,8 @@ def main() -> int:
             m = missed.get(p["id"])
             return max(checked_at(prices["products"].get(p["id"])) or oldest, dt.datetime.fromisoformat(m) if m else oldest)
 
-        todo = sorted((p for p in doc["products"] if not p.get("inactive") and at(p) < cutoff), key=at)
+        # 검색에서 못 찾아 자동으로 숨긴 상품도 다시 찾는다 (찾으면 바로 되살림). 관리자가 숨긴 상품은 빼고
+        todo = sorted((p for p in doc["products"] if (not p.get("inactive") or auto_hidden(p)) and at(p) < cutoff), key=at)
         print(f"오늘 전체 확인은 끝났어요. 마지막 확인에서 {REFRESH_HOURS:g}시간 넘게 지난 가격 {len(todo)}개를 다시 확인합니다.")
 
     # 묶어서 검색(브랜드+사료로 한 번 검색해 여러 상품 가격 기록)은 2026-11-30 뺐다:
@@ -313,6 +330,13 @@ def main() -> int:
                     hit2, how2 = find_linked(c, search(c["name"]))
                     if hit2 and (how2 == "vendor" or not hit):
                         hit, how = hit2, how2
+                if how != "vendor" and p.get("brand"):
+                    # 검색 결과는 한 번에 10개뿐이라, 같은 브랜드 상품이 많으면 상품명 검색에서 빠질 수 있다.
+                    # '브랜드 강아지 사료'로 한 번 더 찾는다 (가격은 연결한 판매 옵션 번호가 같을 때만 그대로 쓴다)
+                    # (2026-11-30: 묶음 검색을 뺀 뒤 하림·오리젠·힐스 등 35개가 '검색에서 못 찾음'으로 숨겨짐)
+                    hit3, how3 = find_linked(c, search(group_query(p)))
+                    if hit3 and (how3 == "vendor" or not hit):
+                        hit, how = hit3, how3
                 if hit and (c.get("name") != keep_option_name(c.get("name"), hit.name) or not c.get("keyword")):
                     c["name"] = keep_option_name(c.get("name"), hit.name)
                     c["keyword"] = c.get("keyword") or keyword
@@ -363,6 +387,11 @@ def main() -> int:
                 continue
             if apply_image(p, hit):
                 products_changed = True
+            if auto_hidden(p):
+                p.pop("inactive", None)
+                products_changed = True
+                stats["revived"] = stats.get("revived", 0) + 1
+                print(f"▶ 되살림 {p['id']} 다시 찾음: {p['name']}")
             note = record(prices, p["id"], date, hit, how)
             stats["ok"] += 1
             stats[how or "vendor"] = stats.get(how or "vendor", 0) + 1
@@ -440,10 +469,12 @@ def main() -> int:
     state["complete"] = all(p["id"] in done for p in doc["products"])
     if refresh:
         state["refreshed"] = state.get("refreshed", 0) + stats["ok"]
+    if stats.get("revived"):
+        state["revived"] = state.get("revived", 0) + stats["revived"]
     print(f"오늘 수집 {'끝' if state['complete'] else '진행 중'}: {len(done)}/{len(doc['products'])}개" + (f" (다시 확인 {stats['ok']}개)" if refresh else ""))
 
     print(f"\n가격 기록 {stats['ok']}개 (연결한 판매 옵션 그대로 {stats.get('vendor', 0)}, 링크를 새로 만들어 기록 {stats.get('seller', 0)}/{len(switch)}), "
-          f"새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개 (API 호출 {client.calls}회)")
+          f"새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개, 다시 찾아 되살림 {stats.get('revived', 0)}개 (API 호출 {client.calls}회)")
     if review:
         print("\n자동 연결 (틀렸으면 products.json 의 coupang 항목을 지우고 coupangUrl 을 적어 주세요):")
         for r in review:

@@ -80,7 +80,7 @@ def build() -> tuple[str, str]:
     else:
         lines.append("■ 쿠팡 API: 정상 (차단 기록 없음)")
     lines += [
-        f"■ 오늘 가격 확인: {len(state.get('done', []))} / {len(active)}개 {'(전체 완료)' if state.get('complete') else '(아직 진행 중)'}",
+        f"■ 오늘 가격 확인: 판매 중 {len(active)}개 중 {sum(1 for p in active if p['id'] in set(state.get('done', [])))}개 {'(전체 완료)' if state.get('complete') else '(아직 진행 중)'}",
         f"   API로 확인 {len(api_today)}개 · 가격이 바뀐 상품 {len(changed)}개",
         f"■ 상품 수: 전체 {len(products)}개 (보이는 상품 {len(active)}개, 숨김 {len(products) - len(active)}개)",
         "   " + " · ".join(f"{label} {sum(1 for p in active if p['category'].endswith(k))}개"
@@ -100,6 +100,8 @@ def build() -> tuple[str, str]:
     mk = state.get("missKinds") or {}
     if mk:
         lines.append(f"■ 오늘 쿠팡 검색에서 못 찾은 상품: 같은 상품이 다른 옵션(용량·맛)으로만 나옴 {len(mk.get('otherOption', []))}개 · 검색에 아예 없음 {len(mk.get('notFound', []))}개")
+    if state.get("revived"):
+        lines.append(f"■ 검색에서 못 찾아 숨겼다가 다시 찾아 되살린 상품: {state['revived']}개")
     if state.get("linkChecked"):
         lines.append(f"■ 링크 점검: 가격을 읽는 쿠팡 옵션과 링크가 맞지 않거나 확인 기록이 없던 {state['linkChecked']}개의 링크를 다시 만듦")
     if state.get("refreshed"):
@@ -107,7 +109,7 @@ def build() -> tuple[str, str]:
     lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]
 
     head = "시험 메일" if collect == "시험 발송" else "정상" if ok and state.get("complete") else ("쿠팡 API 막힘" if until else ("진행 중" if collect == "success" else "확인 필요"))
-    subject = f"[멍냥밥] {today} 수집 {head} · 가격 {len(state.get('done', []))}/{len(active)}"
+    subject = f"[멍냥밥] {today} 수집 {head} · 가격 {sum(1 for p in active if p['id'] in set(state.get('done', [])))}/{len(active)}"
     return subject, "\n".join(lines)
 
 
