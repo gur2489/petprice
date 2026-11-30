@@ -14,9 +14,11 @@ export async function onRequestGet({ env, request }: Ctx): Promise<Response> {
   const token = env.GITHUB_TOKEN;
   if (!token) return fail("GITHUB_TOKEN 이 없어요", 503);
   const n = Math.min(Number(new URL(request.url).searchParams.get("n") ?? 15) || 15, 30);
-  const out: Record<string, unknown[]> = {};
+  const out: Record<string, unknown> = {};
   for (const wf of WORKFLOWS) {
     const r = await gh(token, `workflows/${wf}/runs?per_page=${n}`);
+    // 기간이 정해진 GitHub 토큰이면 만료 시각이 응답 머리말에 온다 (만료되면 [지금 반영]·매시간 수집 신호가 멈춘다)
+    if (!("tokenExpires" in out)) out.tokenExpires = r.headers.get("github-authentication-token-expiration") ?? "만료일 없음(또는 알 수 없음)";
     if (!r.ok) {
       out[wf] = [{ error: `GitHub 응답 ${r.status}` }];
       continue;

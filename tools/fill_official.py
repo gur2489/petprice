@@ -773,6 +773,9 @@ def main() -> int:
         manual = bool(p.get("nutrition")) and not p.get("ingredientSource") and not p.get("nutritionSource")
         if manual and not args.overwrite:
             continue
+        # 관리자가 [성분 지우기]했거나 같은 제품인지 확인 중인 상품은 건드리지 않는다
+        if p.get("ingredientBlocked") or p.get("ingredientHold"):
+            continue
         s, c = best_match(p, catalog)
         if not c or s < 0.6:
             continue

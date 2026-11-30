@@ -59,6 +59,8 @@ type RawProduct = {
   adminNote?: string | null;
   /** 관리자가 '이 가격 맞음'으로 확인한 가격 (가격 이상 검사에서 그 가격만 통과) */
   priceOk?: number | null;
+  /** 성분 출처가 같은 제품인지 확실하지 않아 관리자 확인 전까지 성분을 보여 주지 않는 이유 */
+  ingredientHold?: string | null;
   /** 제품 표기 함량 (%) */
   nutrition: Partial<Record<Nutrient, number>> | null;
   /** 원료 구성 문구 (표기 순서 그대로) */
@@ -255,7 +257,7 @@ function loadAll(): Product[] {
     .filter((r) => r.category in CATEGORIES && /^https:\/\/(link\.coupang\.com|coupa\.ng)\//.test(r.link))
     .map((r0) => {
       // 말이 안 되는 성분 수치는 보류한다 (lib/validate.ts). 원재료 목록은 그대로 둔다.
-      const mismatch = ingredientProblem(r0.name, r0.ingredients);
+      const mismatch = r0.ingredientHold ? `같은 제품인지 확인 필요: ${r0.ingredientHold}` : ingredientProblem(r0.name, r0.ingredients);
       const held = mismatch ?? nutritionProblem(r0.name, r0.category, r0.nutrition, r0.kcal);
       if (held) console.warn(`[성분 보류] ${r0.id} ${r0.name}: ${held}`);
       // 주원료가 안 맞으면 원재료까지, 수치만 이상하면 수치만 보류한다

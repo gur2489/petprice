@@ -324,6 +324,13 @@ def main() -> int:
                 state["missAt"].pop(p["id"], None)
             if not hit:
                 stats["miss"] += 1
+                # 못 찾은 이유를 남긴다: 같은 쿠팡 상품이 다른 옵션(용량·맛)으로만 나왔는지, 아예 안 나왔는지
+                # (검색 결과에는 상품마다 대표 옵션 하나만 나와서, 연결한 옵션이 대표가 아니면 가격을 볼 수 없다)
+                seen_items = cache.get(keyword, []) + (cache.get(c["name"], []) if c and c.get("name") else [])
+                kind = "otherOption" if c and any(it.product_id == str(c.get("productId")) for it in seen_items) else "notFound"
+                state.setdefault("missKinds", {}).setdefault(kind, [])
+                if p["id"] not in state["missKinds"][kind]:
+                    state["missKinds"][kind].append(p["id"])
                 if refresh:
                     state["missAt"][p["id"]] = dt.datetime.now(KST).isoformat(timespec="minutes")
                 print(f"✗ {p['id']} 쿠팡 검색에서 못 찾음: {p['name']} (검색어: {keyword})")

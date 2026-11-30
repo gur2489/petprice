@@ -226,6 +226,28 @@ export function ProductsAdmin() {
                     <a href={p.link} target="_blank" rel="noopener noreferrer" className="rounded-full bg-surface px-3 py-1.5 font-bold">
                       쿠팡 링크
                     </a>
+                    {p.heldByCheck && (
+                      <>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            if (window.confirm("성분 출처가 이 상품과 같은 제품이 맞나요? 맞으면 성분을 다시 보여 줘요.")) save(p.id, "ingredientOk");
+                          }}
+                          className="rounded-full bg-mint px-3 py-1.5 font-bold text-white"
+                        >
+                          성분 맞음
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            if (window.confirm("이 상품의 성분을 지우고 자동으로 다시 채우지 않게 할까요?")) save(p.id, "ingredientClear");
+                          }}
+                          className="rounded-full bg-low-bg px-3 py-1.5 font-bold text-low"
+                        >
+                          성분 지우기
+                        </button>
+                      </>
+                    )}
                     {p.priceHeld && (
                       <button
                         type="button"

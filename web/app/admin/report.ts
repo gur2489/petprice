@@ -15,6 +15,8 @@ export type AdminProduct = {
   hasIngredients: boolean;
   comparable: boolean;
   held: string | null;
+  /** 성분 출처 확인 보류 (관리자가 [성분 맞음]·[성분 지우기]로 정한다) */
+  heldByCheck?: boolean;
   inactive: { since: string; reason?: string; manual?: boolean } | null;
   vendorItemId: string | null;
   coupangUrl: string | null;
@@ -51,6 +53,8 @@ export const ACTION_LABEL: Record<string, string> = {
   coupangUrl: "쿠팡 주소 다시 연결",
   note: "메모",
   priceOk: "가격 맞음",
+  ingredientOk: "성분 맞음",
+  ingredientClear: "성분 지우기",
 };
 
 export const loadReport = (): Promise<Report> => fetch("/admin-report.json", { cache: "no-store" }).then((r) => r.json());

@@ -14,6 +14,8 @@ data/admin-applied.json 에 남겨, 관리자 페이지가 '반영됨/반영 대
   coupangUrl  이 쿠팡 상품 주소로 다시 연결 (파트너스 링크도 새로 만든다)
   note        관리자 메모
   priceOk     가격 이상으로 숨긴 가격을 관리자가 쿠팡에서 확인함 (그 가격일 때만 다시 보인다)
+  ingredientOk     성분 출처가 같은 제품이 맞음 → 성분 보류 해제
+  ingredientClear  성분 출처가 다른 제품 → 성분을 지우고 자동으로 다시 채우지 않음
 """
 
 from __future__ import annotations
@@ -92,6 +94,14 @@ def main() -> int:
         elif act == "coupangUrl" and val:
             relink.append((p, val))
             relink_ids.append(int(e["id"]))
+        elif act == "ingredientOk":
+            p.pop("ingredientHold", None)
+        elif act == "ingredientClear":
+            for k in ("nutrition", "ingredients", "age", "origin", "note"):
+                p[k] = None
+            for k in ("ingredientSource", "nutritionSource", "ingredientsEn", "nutritionDm", "kcal", "ingredientHold"):
+                p.pop(k, None)
+            p["ingredientBlocked"] = True
         elif act == "priceOk" and val and str(val).isdigit():
             p["priceOk"] = int(val)
         elif act == "note":

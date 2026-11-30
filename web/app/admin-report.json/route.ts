@@ -37,6 +37,7 @@ function slim(p: Product) {
     hasIngredients: !!p.ing,
     comparable: canCompare(p),
     held: p.held,
+    heldByCheck: p.held?.startsWith("같은 제품인지 확인 필요") ?? false,
     inactive: p.inactive,
     vendorItemId: p.coupangIds?.vendorItemId ?? null,
     // 관리자 확인용 일반 쿠팡 주소 (파트너스 링크가 아니라 본인 클릭이 실적으로 잡히지 않는다)

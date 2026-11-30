@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS admin_edits (
   user_id    INTEGER NOT NULL,
   created_at TEXT    NOT NULL DEFAULT (datetime('now'))
 )`;
-const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note", "priceOk"]);
+const ACTIONS = new Set(["hide", "show", "block", "rename", "grams", "coupangUrl", "note", "priceOk", "ingredientOk", "ingredientClear"]);
 const ready = (env: Env) => env.DB.prepare(SQL).run();
 
 export async function onRequestGet({ env, request, data }: Ctx): Promise<Response> {

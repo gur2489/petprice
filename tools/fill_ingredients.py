@@ -282,7 +282,8 @@ def main() -> int:
 
     # 어바웃펫 목록은 사료·영양제라 간식·용품에는 쓰지 않는다 (엉뚱한 성분표가 붙지 않게)
     foodlike = [p for p in doc["products"] if p["category"].rsplit("-", 1)[-1] in ("food", "supplement") and not p.get("inactive")]
-    todo = [p for p in foodlike if not p.get("nutrition") and not p.get("ingredients") and not tried_recently(p)]
+    # 관리자가 [성분 지우기]한 상품(ingredientBlocked)은 다시 채우지 않는다
+    todo = [p for p in foodlike if not p.get("nutrition") and not p.get("ingredients") and not tried_recently(p) and not p.get("ingredientBlocked")]
     # 어바웃펫 목록에서 출발한 상품(같은 제품이 확실함)과 한 번도 시도하지 않은 상품을 먼저
     todo.sort(key=lambda p: (not p.get("aboutpetId"), bool(p.get("ingredientTriedAt"))))
     need_image = [p for p in foodlike if not p.get("image")]

@@ -97,6 +97,9 @@ def build() -> tuple[str, str]:
         t0 = _dt.datetime.fromtimestamp(int(started), _dt.timezone(_dt.timedelta(hours=9)))
         mins = (_dt.datetime.now(_dt.timezone.utc) - t0).total_seconds() / 60
         lines.append(f"■ 이 실행: {t0:%m-%d %H:%M} 시작 · 메일까지 {mins:.0f}분 (가격 다시 확인은 매시간 따로 돌고 메일은 하루 한 번)")
+    mk = state.get("missKinds") or {}
+    if mk:
+        lines.append(f"■ 오늘 쿠팡 검색에서 못 찾은 상품: 같은 상품이 다른 옵션(용량·맛)으로만 나옴 {len(mk.get('otherOption', []))}개 · 검색에 아예 없음 {len(mk.get('notFound', []))}개")
     if state.get("refreshed"):
         lines.append(f"   오늘 전체 확인 뒤 다시 확인한 가격: {state['refreshed']}건")
     lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]
