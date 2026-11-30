@@ -28,3 +28,20 @@ export async function cronAuthorized(env: Env, request: Request): Promise<boolea
   for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i];
   return diff === 0;
 }
+
+/** 작업(workflow)이 이미 돌고 있거나 기다리는 중이 아니면 workflow_dispatch 로 시작한다 */
+export async function dispatchIfIdle(token: string, workflow: string): Promise<{ started: boolean; reason?: string; error?: string }> {
+  for (const status of ["in_progress", "queued", "pending", "waiting", "requested"]) {
+    const r = await gh(token, `workflows/${workflow}/runs?status=${status}&per_page=1`);
+    if (!r.ok) return { started: false, error: `GitHub 응답 ${r.status} (작업 상태 확인)` };
+    const d = (await r.json()) as { total_count?: number };
+    if ((d.total_count ?? 0) > 0) return { started: false, reason: `${workflow} 이 이미 ${status} 상태` };
+  }
+  const r = await gh(token, `workflows/${workflow}/dispatches`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  if (r.status !== 204) return { started: false, error: `${workflow} 을 시작하지 못했어요 (GitHub 응답 ${r.status})` };
+  return { started: true };
+}

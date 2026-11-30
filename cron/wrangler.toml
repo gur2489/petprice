@@ -7,4 +7,4 @@ workers_dev = false
 account_id = "bf70354a46ab48a285582e71d4fe16da"
 
 [triggers]
-crons = ["5 * * * *"]
+crons = ["5 * * * *", "35 6 * * *"]  # 매시간 5분: 가격 수집 / 매일 15:35(한국): 성분 채우기 (가격 수집과 시작 시각을 엇갈리게)
