@@ -8,7 +8,7 @@ name: collect-prices
 # 실행은 한 번에 하나만 돌고(concurrency), 검색 속도는 위 제한 그대로라 실행 횟수가 늘어도 1분 한도는 넘지 않는다.
 #   1) 관리자 수정·추가 상품·직접 확인한 가격 반영
 #   2) 가격 수집: 오늘 아직 확인하지 않은 상품 (data/collect-state.json, 중간에 멈춰도 이어서).
-#      오늘 전체 확인이 끝났으면, 마지막 확인에서 3시간(MNBAP_REFRESH_HOURS) 넘게 지난 가격부터 다시 확인
+#      오늘 전체 확인이 끝났으면, 마지막 확인에서 4시간(MNBAP_REFRESH_HOURS) 넘게 지난 가격부터 다시 확인
 #   3) 하루 한 번(오늘 전체 확인 뒤 처음): 판매 확인(다시 연결·숨김·삭제) → 용량 채우기 → 새 상품 등록 → 성분 채우기
 #   4) 사이트에 보이는 데이터가 바뀌었으면 배포 (바뀐 것이 없는 실행은 배포하지 않음)
 #   5) 결과 메일은 하루 한 번(3을 마친 실행)과 실패했을 때만
@@ -120,7 +120,8 @@ jobs:
         if: steps.after.outputs.go == 'true'
         run: python tools/fix_sizes.py || true
 
-      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기(간식·용품 먼저, 그다음 사료·영양제) (상품 수 상한 1,000개)
+      # 남은 검색 몫으로 새 상품 등록: 성분표가 있는 어바웃펫 목록 먼저, 그다음 쿠팡 기준 찾기(용품 먼저, 그다음 간식·사료·영양제)
+      # (상품 수 상한: 보이는 상품 1,500개, 그중 용품 몫 300개. tools/coupang_add.py)
       - name: 새 상품 등록
         if: steps.after.outputs.go == 'true'
         run: |
@@ -153,6 +154,26 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"report={'true' if st.get('dailyDone') else 'false'}\n")
           print("오늘 하루 한 번 할 일:", "끝" if st.get("dailyDone") else "판매 확인이 남아 다음 실행에서 이어서")
+          EOF
+
+      # 빈자리 새 상품 등록: 하루 한 번 할 일을 마친 뒤의 매시간 실행에서도, 빈자리가 있으면 조금씩(검색 150회, 약 5분) 등록한다.
+      # (상품이 많아지면 하루 첫 실행이 가격 확인에 시간을 다 써서 등록이 거의 안 될 수 있어서)
+      - name: 빈자리 새 상품 등록
+        if: steps.state.outputs.blocked != 'true' && steps.after.outputs.go != 'true'
+        continue-on-error: true
+        run: |
+          python - <<'EOF'
+          import os, subprocess, sys, json
+          sys.path.insert(0, "tools")
+          import collect_prices as c, coupang_add as a
+          st = c.load_state(c.today_kst())
+          doc = json.loads(c.PRODUCTS.read_text(encoding="utf-8"))
+          room = a.MAX_PRODUCTS - a.active_count(doc)
+          if not st.get("dailyDone") or room <= 0:
+              print("오늘 할 일이 남았거나 빈자리가 없어 건너뜁니다", room)
+              sys.exit(0)
+          print(f"빈자리 {room}개 (용품 {a.active_count(doc, goods=True)}/{a.GOODS_TARGET})")
+          sys.exit(subprocess.call([sys.executable, "tools/coupang_discover.py", "--max-calls", "150"]))
           EOF
 
       # 관리자 상품 추가 목록 새로 만들기 (쿠팡 API 안 씀)

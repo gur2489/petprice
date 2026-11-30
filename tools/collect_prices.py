@@ -37,7 +37,8 @@ PRICES = ROOT / "data" / "prices.json"
 KST = dt.timezone(dt.timedelta(hours=9))
 # 오늘 전체 확인이 끝난 뒤에도, 마지막 확인에서 이만큼(시간) 지난 가격은 다시 확인한다 (쿠팡 가격은 하루에도 여러 번 바뀐다).
 # 검색 속도는 그대로(1분 30회, tools/coupang_api.py) 두고 하루 총 횟수만 늘어난다.
-REFRESH_HOURS = float(__import__("os").environ.get("MNBAP_REFRESH_HOURS") or 3)
+# 2026-11-30: 상품 상한을 1,500개로 늘리면서 3 → 4시간 (하루 검색량을 비슷하게 유지)
+REFRESH_HOURS = float(__import__("os").environ.get("MNBAP_REFRESH_HOURS") or 4)
 # 한 번 실행에 새로 만드는 파트너스 링크 수 (판매자 바꾸기 + 링크 점검, 링크 만들기 1분 30개라 100개면 약 4분)
 LINKS_PER_RUN = 100
 AUTO_LINK_MIN_SCORE = 0.75

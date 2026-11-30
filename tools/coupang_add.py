@@ -137,7 +137,24 @@ def short_query(base: str, brand: str) -> str | None:
 
 
 CATALOG_MIN_SCORE = 0.8
-MAX_PRODUCTS = int(__import__("os").environ.get("MNBAP_MAX_PRODUCTS") or 1000)  # 하루 확인에 검색 약 1.2회씩 → 1,000개면 1분 40회로 약 30분
+# 상품 수 상한: 사이트에 보이는 상품(숨김 제외) 기준 (2026-11-30 1,000 → 1,500, 사용자 결정).
+# 근거: 한 바퀴 가격 확인에 상품당 검색 1~2회 → 1분 30회로 약 1시간, 4시간마다 다시 확인.
+#       Cloudflare 무료 요금제는 사이트당 파일 2만 개까지이고 상품 하나가 파일 약 7개라 2,000개를 넘기면 안 된다.
+MAX_PRODUCTS = int(__import__("os").environ.get("MNBAP_MAX_PRODUCTS") or 1500)
+# 용품 몫: 빈자리 중 이만큼은 용품을 위해 남겨 둔다 (사료·간식이 먼저 다 채우지 않게, 2026-11-30 사용자 요청 '용품 비중 늘리기')
+GOODS_TARGET = int(__import__("os").environ.get("MNBAP_GOODS_TARGET") or 300)
+
+
+def active_count(doc: dict, kind: str | None = None, goods: bool | None = None) -> int:
+    """보이는(숨기지 않은) 상품 수. goods=True 면 용품만, False 면 용품 빼고"""
+    n = 0
+    for p in doc["products"]:
+        if p.get("inactive"):
+            continue
+        is_goods = p["category"].endswith("-goods")
+        if goods is None or goods == is_goods:
+            n += 1
+    return n
 
 
 def guess_brand(name: str, known: list[str]) -> str | None:
@@ -197,7 +214,8 @@ def main() -> int:
     if args.limit:
         jobs = jobs[: args.limit]
     # 상품 하나마다 매일 가격 확인에 검색 1회가 든다. 하루 검색 몫으로 확인할 수 있는 만큼만 둔다
-    room = MAX_PRODUCTS - len(doc["products"])
+    # 어바웃펫 목록은 사료·영양제라, 용품 몫을 남기고 남는 자리만 쓴다
+    room = MAX_PRODUCTS - GOODS_TARGET - active_count(doc, goods=False)
     if args.catalog and len(jobs) > room:
         jobs = jobs[: max(room, 0)]
         print(f"상품 수 상한({MAX_PRODUCTS}개) 때문에 {len(jobs)}개만 찾습니다.")

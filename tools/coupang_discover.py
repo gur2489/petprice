@@ -26,7 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from coupang_api import Client, RateLimited, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
-from coupang_add import CATALOG, MAX_PRODUCTS, is_food_name, NOT_CAT, NOT_DOG, NOT_SINGLE, SKIP_CATEGORY, SUPPLEMENT, _words, guess_brand  # noqa: E402
+from coupang_add import CATALOG, GOODS_TARGET, MAX_PRODUCTS, active_count, is_food_name, NOT_CAT, NOT_DOG, NOT_SINGLE, SKIP_CATEGORY, SUPPLEMENT, _words, guess_brand  # noqa: E402
 from fill_ingredients import unify  # noqa: E402
 
 DONE = PRODUCTS.parent / "coupang-discover-done.json"
@@ -54,6 +54,17 @@ GOODS_QUERIES = [
     "강아지 배변패드", "고양이 모래", "고양이 화장실", "강아지 장난감", "고양이 장난감", "강아지 노즈워크", "강아지 방석", "고양이 숨숨집",
     "고양이 스크래쳐", "캣타워", "강아지 하네스", "강아지 리드줄", "강아지 샴푸", "고양이 샴푸", "강아지 이동장", "고양이 이동장",
     "강아지 급식기", "고양이 급수기", "고양이 정수기", "강아지 물티슈", "강아지 치약", "강아지 하우스", "강아지 브러쉬", "고양이 브러쉬",
+]
+
+# 용품 검색어 2차 (2026-11-30, 용품 비중 늘리기). 1차는 11-28 에 써서 30일 동안 다시 쓰지 않는다
+GOODS_QUERIES_2 = [
+    "강아지 배변판", "강아지 배변봉투", "강아지 기저귀", "강아지 매너벨트", "고양이 모래 두부", "고양이 모래 벤토나이트", "고양이 모래 카사바",
+    "고양이 화장실 후드", "고양이 모래매트", "강아지 공 장난감", "강아지 터그 장난감", "강아지 삑삑이 장난감", "고양이 낚싯대 장난감",
+    "고양이 레이저 장난감", "고양이 터널", "고양이 해먹", "고양이 캣휠", "고양이 창문 해먹", "강아지 쿨매트", "강아지 침대", "고양이 방석",
+    "강아지 계단", "강아지 슬링백", "강아지 카시트", "강아지 유모차", "강아지 울타리", "강아지 목줄", "강아지 인식표", "고양이 목걸이",
+    "강아지 자동줄", "강아지 옷", "강아지 패딩", "강아지 신발", "강아지 넥카라", "고양이 넥카라", "강아지 발톱깎이", "고양이 발톱깎이",
+    "강아지 이발기", "강아지 드라이룸", "강아지 귀세정제", "강아지 눈물 세정제", "강아지 탈취제", "고양이 탈취제", "강아지 양치", "강아지 칫솔",
+    "강아지 밥그릇", "고양이 밥그릇", "강아지 물병", "고양이 자동급식기", "강아지 사료통", "강아지 노즈워크 담요", "고양이 스크래쳐 하우스",
 ]
 
 # 용품으로 보는 말 / 간식으로 보는 말 (extension/popup.js 의 GOODS·TREAT 와 같은 기준)
@@ -176,8 +187,8 @@ def main() -> int:
 
     done: dict[str, str] = json.loads(DONE.read_text(encoding="utf-8")) if DONE.exists() else {}
     cutoff = (dt.date.fromisoformat(today_kst()) - dt.timedelta(days=REUSE_DAYS)).isoformat()
-    # 간식·용품은 새로 연 분류라 먼저 채운다 (2026-11-27)
-    queries = [q for q in ["@best", *TREAT_QUERIES, *GOODS_QUERIES, *GENERIC, *(f"{b} {s} {k}" for b in brands_to_search(doc) for s in ("강아지", "고양이") for k in ("사료",))]
+    # 용품을 먼저 찾는다 (2026-11-30 용품 비중 늘리기), 그다음 간식, 사료·영양제
+    queries = [q for q in ["@best", *GOODS_QUERIES_2, *GOODS_QUERIES, *TREAT_QUERIES, *GENERIC, *(f"{b} {s} {k}" for b in brands_to_search(doc) for s in ("강아지", "고양이") for k in ("사료",))]
                if done.get(q, "") < cutoff]
     # 영양제 브랜드는 '사료' 검색으로 잘 안 나오므로 영양제가 등록된 브랜드는 영양제로도 찾는다
     supp_brands = sorted({p["brand"] for p in doc["products"] if p.get("brand") and p["category"].endswith("supplement")})
@@ -223,10 +234,17 @@ def main() -> int:
         if not args.dry_run:
             DONE.write_text(json.dumps(done, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
+    def counts() -> tuple[int, int]:
+        """(용품 수, 그 외 수): 보이는 상품 + 이번에 고른 상품 (등록된 상품은 flush 때 doc 에 들어가고 picks 는 비워진다)"""
+        g = active_count(doc, goods=True) + sum(1 for x in picks if x[0].endswith("-goods"))
+        o = active_count(doc, goods=False) + sum(1 for x in picks if not x[0].endswith("-goods"))
+        return g, o
+
     try:
         for q in queries:
-            if len(doc["products"]) + len(picks) >= MAX_PRODUCTS:
-                print(f"\n상품 수 상한({MAX_PRODUCTS}개)에 이르러 멈춥니다.")
+            # 상한은 보이는 상품 기준. 용품 몫(GOODS_TARGET)은 용품만 쓸 수 있다 (상품 하나 넣을 때마다 다시 센다)
+            if sum(counts()) >= MAX_PRODUCTS:
+                print(f"\n상품 수 상한({MAX_PRODUCTS}개, 보이는 상품 기준)에 이르러 멈춥니다.")
                 break
             if client.calls >= args.max_calls:
                 print(f"\n호출 {client.calls}회에 이르러 멈춥니다. 남은 검색어는 다음 실행에서 이어서 합니다.")
@@ -242,6 +260,12 @@ def main() -> int:
                 if not c:
                     continue
                 category, brand = c
+                goods_now, other_now = counts()
+                if goods_now + other_now >= MAX_PRODUCTS:
+                    break
+                # 용품이 아닌 상품은 '상한 − 용품 몫'까지만 (용품이 몫보다 많아지면 그만큼 더 줄어든다)
+                if not category.endswith("-goods") and other_now >= MAX_PRODUCTS - max(GOODS_TARGET, goods_now):
+                    continue  # 남은 자리는 용품 몫
                 k = same_key(category, brand, it.name)
                 if k in keys:
                     continue

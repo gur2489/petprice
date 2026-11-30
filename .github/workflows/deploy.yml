@@ -47,6 +47,15 @@ jobs:
           NEXT_PUBLIC_KAKAO_JS_KEY: ${{ vars.KAKAO_JS_KEY }}
         run: npm run build
 
+      # Cloudflare Pages 무료 요금제는 사이트당 파일 2만 개까지다. 넘으면 올리기가 실패하니 미리 알린다
+      - name: 파일 수 확인
+        working-directory: web
+        run: |
+          n=$(find out -type f | wc -l)
+          echo "파일 ${n}개 (Cloudflare 무료 한도 20,000개)"
+          if [ "$n" -gt 19500 ]; then echo "::error::파일이 ${n}개로 Cloudflare 무료 한도(20,000개)에 거의 닿았습니다. 상품 수 상한(MNBAP_MAX_PRODUCTS)을 줄이거나 파일을 줄여야 합니다."; exit 1; fi
+          if [ "$n" -gt 18000 ]; then echo "::warning::파일이 ${n}개입니다. Cloudflare 무료 한도(20,000개)에 가까워지고 있어요."; fi
+
       - name: Deploy to Cloudflare Pages
         working-directory: web
         env:
