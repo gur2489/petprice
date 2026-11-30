@@ -280,6 +280,15 @@ def main() -> int:
                 cache[keyword] = []
         return cache[keyword]
 
+    # 오늘 가격이 확인된 상품인데 자동 숨김(검색에서 못 찾음)으로 남아 있으면 바로 되살린다
+    # (판매 확인이 숨긴 뒤 같은 날 다시 찾은 경우. 2026-11-30 챠오츄르 등)
+    for p in doc["products"]:
+        if auto_hidden(p) and (prices["products"].get(p["id"]) or {}).get("seen") == date:
+            p.pop("inactive", None)
+            products_changed = True
+            stats["revived"] = stats.get("revived", 0) + 1
+            print(f"▶ 되살림 {p['id']} 오늘 이미 가격 확인됨: {p['name']}")
+
     # 검색 한도 때문에 하루 수집을 여러 번(매시간)에 나눠 한다. 오늘 이미 확인한 상품은 건너뛴다.
     state = load_state(date)
     done = set(state["done"])
@@ -331,6 +340,11 @@ def main() -> int:
                     hit2, how2 = find_linked(c, search(c["name"]))
                     if hit2 and (how2 == "vendor" or not hit):
                         hit, how = hit2, how2
+                if how != "vendor" and p["name"] not in (keyword, c.get("name")):
+                    # 사이트 상품명(용량이 붙은 경우가 많다)으로 한 번 더
+                    hit4, how4 = find_linked(c, search(p["name"]))
+                    if hit4 and (how4 == "vendor" or not hit):
+                        hit, how = hit4, how4
                 if how != "vendor" and p.get("brand"):
                     # 검색 결과는 한 번에 10개뿐이라, 같은 브랜드 상품이 많으면 상품명 검색에서 빠질 수 있다.
                     # '브랜드 강아지 사료'로 한 번 더 찾는다 (가격은 연결한 판매 옵션 번호가 같을 때만 그대로 쓴다)
