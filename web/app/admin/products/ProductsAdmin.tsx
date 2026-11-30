@@ -15,6 +15,7 @@ const FILTERS = [
   ["nocmp", "비교 불가(수분 없음)"],
   ["nosize", "용량 미확인"],
   ["priceheld", "가격 이상"],
+  ["sizeconflict", "용량 불일치"],
   ["noprice", "가격 없음"],
   ["note", "메모 있음"],
 ] as const;
@@ -31,6 +32,7 @@ const match: Record<Filter, (p: Row) => boolean> = {
   nocmp: (p) => p.hasIngredients && !p.comparable,
   nosize: (p) => p.price !== null && !p.unit,
   priceheld: (p) => !!p.priceHeld && !p.inactive,
+  sizeconflict: (p) => !!p.sizeConflict && !p.inactive,
   noprice: (p) => p.price === null && !p.priceHeld && !p.inactive,
   note: (p) => !!p.note,
 };
@@ -166,6 +168,11 @@ export function ProductsAdmin() {
                     {p.inactive && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">숨김 {p.inactive.manual ? "(관리자)" : "(쿠팡에서 못 찾음)"}</span>}
                     {p.held && <span className="rounded bg-low-bg px-1.5 py-0.5 text-low">성분 보류</span>}
                     {p.priceHeld && <span className="rounded bg-low-bg px-1.5 py-0.5 text-low">가격 이상 (숨김)</span>}
+                    {p.sizeConflict && (
+                      <span className="rounded bg-low-bg px-1.5 py-0.5 text-low">
+                        용량 불일치: 페이지 {p.sizeConflict.page.toLocaleString()}g / 옵션명 {p.sizeConflict.name.toLocaleString()}g
+                      </span>
+                    )}
                     {!p.hasIngredients && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">성분표 없음</span>}
                     {p.hasIngredients && !p.comparable && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">수분 없음</span>}
                     {p.price !== null && !p.unit && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-muted">용량 미확인</span>}

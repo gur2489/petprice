@@ -11,6 +11,8 @@ export type AdminProduct = {
   priceAsOf: string | null;
   /** 가격 이상으로 화면에서 뺀 가격과 이유 */
   priceHeld: { reason: string; price: number } | null;
+  /** 쿠팡 페이지 총 중량과 옵션명 용량이 다름 (100g당 가격 숨김) */
+  sizeConflict?: { page: number; name: number } | null;
   unit: string | null;
   hasIngredients: boolean;
   comparable: boolean;

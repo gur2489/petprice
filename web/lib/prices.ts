@@ -36,6 +36,8 @@ export type PriceSummary = {
   /** 기록이 충분할 때 평균 대비 % (음수면 평균보다 쌈) */
   vsAvg: number | null;
   unit: UnitPrice | null;
+  /** 쿠팡 페이지에서 확인한 총 중량과 쿠팡 옵션명에 적힌 용량이 다르면 둘 다 (이때는 100g당 가격을 보여 주지 않는다) */
+  sizeConflict: { page: number; name: number } | null;
 };
 
 let doc: RawDoc | null = null;
@@ -92,7 +94,11 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
   const days = points.length;
   const current = s.current.price;
   // 쿠팡 상품 페이지에서 확인한 총 중량이 있으면 그 값을, 없으면 상품명에 적힌 용량을 쓴다
-  const grams = confirmedGrams || names.map((n) => (n ? parseTotalGrams(n) : null)).find((g) => g) || null;
+  const nameGrams = names.map((n) => (n ? parseTotalGrams(n) : null)).find((g) => g) || null;
+  // 쿠팡 페이지에서 확인한 총 중량과 옵션명 용량이 10% 넘게 다르면 어느 쪽이 맞는지 알 수 없어 100g당 가격을 내지 않는다
+  // (2026-11-30: 요세라 라이트 바이탈 페이지 900g / 옵션명 12.5kg → 100g당 13,991원으로 잘못 보임)
+  const sizeConflict = confirmedGrams && nameGrams && Math.abs(confirmedGrams / nameGrams - 1) > 0.1 ? { page: confirmedGrams, name: nameGrams } : null;
+  const grams = sizeConflict ? null : confirmedGrams || nameGrams;
   return {
     current,
     asOf: raw.seen,
@@ -106,6 +112,7 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
     lowestDays: days >= MIN_DAYS_FOR_LOWEST && current <= s.windowMin && s.windowMax > s.windowMin ? Math.min(days, 90) : null,
     vsAvg: days >= MIN_DAYS_FOR_AVG && s.windowAvg > 0 ? ((current - s.windowAvg) / s.windowAvg) * 100 : null,
     unit: unitPrice(current, grams, perGram),
+    sizeConflict,
   };
 }
 

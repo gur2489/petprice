@@ -206,7 +206,7 @@ def main() -> int:
                     "image": it.image,
                     "imageSource": {"site": "coupang", "id": it.product_id, "name": it.name},
                     # 매일 가격 수집은 이 검색어로 다시 찾는다: 쿠팡 상품명 그대로가 가장 잘 찾힌다
-                    "coupang": link_info(it, it.name[:50], "discover"),
+                    "coupang": {**link_info(it, it.name[:50], "discover"), "linkFor": it.vendor_item_id},
                     "nutrition": None,
                     "ingredients": None,
                     "age": None,

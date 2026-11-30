@@ -33,6 +33,7 @@ function slim(p: Product) {
     price: p.price?.current ?? null,
     priceAsOf: p.price?.asOf ?? null,
     priceHeld: p.priceHeld,
+    sizeConflict: p.price?.sizeConflict ?? null,
     unit: p.price?.unit ? `${p.price.unit.label} ${p.price.unit.value.toLocaleString("ko-KR")}원` : null,
     hasIngredients: !!p.ing,
     comparable: canCompare(p),

@@ -140,7 +140,7 @@ def main() -> int:
                 pid, item_id, vid = _ids_from_url(u)
                 p["link"] = short
                 p["coupangUrl"] = u
-                p["coupang"] = {"productId": pid, "itemId": item_id, "vendorItemId": vid, "keyword": (p.get("coupang") or {}).get("keyword"), "linkedBy": "admin", "linkedAt": today_kst()}
+                p["coupang"] = {"productId": pid, "itemId": item_id, "vendorItemId": vid, "keyword": (p.get("coupang") or {}).get("keyword"), "linkedBy": "admin", "linkedAt": today_kst(), "linkFor": vid}
                 prices["products"].pop(p["id"], None)  # 다른 쿠팡 상품이라 가격 기록을 새로 시작한다
         elif not client:
             print("::warning::쿠팡 API 키가 없어 쿠팡 주소 다시 연결은 건너뜁니다.")

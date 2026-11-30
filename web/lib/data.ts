@@ -311,7 +311,13 @@ function loadAll(): Product[] {
         price:
           r.coupang?.linkedBy === "auto"
             ? null
-            : getPriceSummary(r.id, isGoods(r.category) ? [] : [r.coupang?.name, r.name], isGoods(r.category) ? null : r.coupang?.grams, r.category.endsWith("supplement")),
+            : getPriceSummary(
+                r.id,
+                // 관리자가 직접 넣은 총 중량은 그대로 믿는다 (옵션명 용량과 비교하지 않음)
+                isGoods(r.category) || r.coupang?.gramsSource === "admin" ? [] : [r.coupang?.name, r.name],
+                isGoods(r.category) ? null : r.coupang?.grams,
+                r.category.endsWith("supplement"),
+              ),
         priceHeld: null,
         priceOk: r.priceOk ?? null,
         admin: {

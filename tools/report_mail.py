@@ -100,6 +100,8 @@ def build() -> tuple[str, str]:
     mk = state.get("missKinds") or {}
     if mk:
         lines.append(f"■ 오늘 쿠팡 검색에서 못 찾은 상품: 같은 상품이 다른 옵션(용량·맛)으로만 나옴 {len(mk.get('otherOption', []))}개 · 검색에 아예 없음 {len(mk.get('notFound', []))}개")
+    if state.get("linkChecked"):
+        lines.append(f"■ 링크 점검: 가격을 읽는 쿠팡 옵션과 링크가 맞지 않거나 확인 기록이 없던 {state['linkChecked']}개의 링크를 다시 만듦")
     if state.get("refreshed"):
         lines.append(f"   오늘 전체 확인 뒤 다시 확인한 가격: {state['refreshed']}건")
     lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]

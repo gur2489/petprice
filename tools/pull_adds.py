@@ -107,7 +107,7 @@ def main() -> int:
                 "link": short,
                 "image": it.image or None,
                 "imageSource": {"site": "coupang", "id": it.product_id, "name": it.name},
-                "coupang": link_info(it, it.name[:50], "admin-add"),
+                "coupang": {**link_info(it, it.name[:50], "admin-add"), "linkFor": it.vendor_item_id},
                 "nutrition": None,
                 "ingredients": None,
                 "age": None,

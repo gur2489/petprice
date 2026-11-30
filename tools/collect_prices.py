@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coupang_api import ApiError, Client, Item, RateLimited, _ids_from_url, product_page_url  # noqa: E402
+from coupang_api import ApiError, Client, Item, RateLimited, _ids_from_url, blocked_until, product_page_url  # noqa: E402
 from fill_ingredients import tokens, unify  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,6 +38,8 @@ KST = dt.timezone(dt.timedelta(hours=9))
 # 오늘 전체 확인이 끝난 뒤에도, 마지막 확인에서 이만큼(시간) 지난 가격은 다시 확인한다 (쿠팡 가격은 하루에도 여러 번 바뀐다).
 # 검색 속도는 그대로(1분 30회, tools/coupang_api.py) 두고 하루 총 횟수만 늘어난다.
 REFRESH_HOURS = float(__import__("os").environ.get("MNBAP_REFRESH_HOURS") or 3)
+# 한 번 실행에 새로 만드는 파트너스 링크 수 (판매자 바꾸기 + 링크 점검, 링크 만들기 1분 30개라 100개면 약 4분)
+LINKS_PER_RUN = 100
 AUTO_LINK_MIN_SCORE = 0.75
 
 PRICES_NOTE = (
@@ -117,6 +119,15 @@ def save_products(doc: dict) -> None:
 
 def grams(name: str) -> set[float]:
     return {float(n) * (1000 if u.lower() == "kg" else 1) for n, u in re.findall(r"(\d+(?:\.\d+)?)\s*(kg|g)(?![a-z])", name, re.I)}
+
+
+def keep_option_name(old: str | None, new: str) -> str:
+    """같은 쿠팡 옵션의 새 이름. 검색 결과 이름에는 용량('…, 12.5kg, 1개')이 빠진 경우가 있어,
+    용량이 적힌 이름을 용량 없는 이름으로 바꾸지 않는다 (2026-11-30: 판매자 바꾸기에서 요세라 '12.5kg'이 지워짐 →
+    쿠팡 페이지 용량(900g)과 다른지 비교할 수 없게 됨)"""
+    if old and grams(old) and not grams(new):
+        return old
+    return new
 
 
 def is_bundle(name: str) -> bool:
@@ -302,8 +313,8 @@ def main() -> int:
                     hit2, how2 = find_linked(c, search(c["name"]))
                     if hit2 and (how2 == "vendor" or not hit):
                         hit, how = hit2, how2
-                if hit and (c.get("name") != hit.name or not c.get("keyword")):
-                    c["name"] = hit.name
+                if hit and (c.get("name") != keep_option_name(c.get("name"), hit.name) or not c.get("keyword")):
+                    c["name"] = keep_option_name(c.get("name"), hit.name)
                     c["keyword"] = c.get("keyword") or keyword
                     products_changed = True
             else:
@@ -364,7 +375,11 @@ def main() -> int:
 
     # 판매자 바꾸기: 새 파트너스 링크를 만든 상품만 가격을 기록한다 (못 만들면 이번에는 가격을 기록하지 않는다)
     if switch and not args.dry_run:
-        switch = switch[:100]  # 한 번에 100개까지 (링크 만들기 1분 30개라 약 4분)
+        # 한 번에 LINKS_PER_RUN 개까지. 넘는 상품은 오늘 확인 못 한 것으로 두고 다음 실행에서 다시 (가격 없이 '확인함'으로 남으면
+        # 판매 확인이 쿠팡에서 사라진 상품으로 오해해 숨길 수 있다)
+        for p, _, _ in switch[LINKS_PER_RUN:]:
+            done.discard(p["id"])
+        switch = switch[:LINKS_PER_RUN]
         try:
             links = client.deeplinks([product_page_url(it) for _, it, _ in switch])
         except ApiError as e:
@@ -379,12 +394,47 @@ def main() -> int:
             c = p["coupang"]
             p["link"] = short
             # 같은 옵션(용량)이라 용량 정보는 그대로 두고 판매자만 바꾼다
-            c.update({"productId": it.product_id, "itemId": it.item_id, "vendorItemId": it.vendor_item_id, "name": it.name, "linkedBy": why, "linkedAt": date})
+            c.update({"productId": it.product_id, "itemId": it.item_id, "vendorItemId": it.vendor_item_id, "name": keep_option_name(c.get("name"), it.name), "linkedBy": why, "linkedAt": date,
+                      "linkFor": it.vendor_item_id})
             products_changed = True
             note = record(prices, p["id"], date, it, "vendor")
             stats["ok"] += 1
             stats["seller"] = stats.get("seller", 0) + 1
             print(f"✓ {p['id']} {it.price:>9,}원 ({note}, {'판매자 바꿈' if why == 'seller' else '링크 다시 만듦'}) {p['name']}")
+
+    # 링크 점검: 링크가 지금 가격을 읽는 쿠팡 옵션(vendorItem)으로 만든 것인지(linkFor) 확인한다.
+    # 다르거나 기록이 없으면 그 옵션으로 링크를 다시 만든다 (2026-11-30: 링크와 가격 옵션이 따로 놀아 사이트 가격과 쿠팡 화면 가격이 다른 일).
+    # 가격 확인 시각과 관계없이 매 실행 점검하고, 옵션만 연결된(auto) 상품을 먼저 한다.
+    room = LINKS_PER_RUN - len(switch)
+    if room > 0 and not args.dry_run and not blocked_until():
+        fixed_ids = {p["id"] for p, _, _ in switch}
+        need = [p for p in doc["products"]
+                if not p.get("inactive") and p["id"] not in fixed_ids and (p.get("coupang") or {}).get("vendorItemId")
+                and p["coupang"].get("linkFor") != p["coupang"]["vendorItemId"]]
+        need.sort(key=lambda p: p["coupang"].get("linkedBy") != "auto")
+        batch = need[:room]
+        if batch:
+            def page_url(c: dict) -> str:
+                return product_page_url(Item(str(c.get("productId") or ""), c.get("itemId"), str(c["vendorItemId"]), "", 0, "", "", False, False, None, 0))
+            try:
+                links = client.deeplinks([page_url(p["coupang"]) for p in batch])
+            except ApiError as e:
+                print(f"::warning::링크 점검을 다음 실행으로 미룹니다: {e}")
+                links = {}
+            fixed = 0
+            for p in batch:
+                c = p["coupang"]
+                short = links.get(page_url(c))
+                if not short or not re.match(r"https://link\.coupang\.com/a/\w+", short):
+                    continue
+                p["link"] = short
+                c["linkFor"] = c["vendorItemId"]
+                if c.get("linkedBy") == "auto":
+                    c["linkedBy"], c["linkedAt"] = "link", date  # 링크가 맞춰졌으니 사이트에 가격을 다시 보여 준다
+                products_changed = True
+                fixed += 1
+            state["linkChecked"] = state.get("linkChecked", 0) + fixed
+            print(f"링크 점검: {fixed}/{len(batch)}개를 가격을 읽는 옵션으로 다시 만듦 (남은 점검 대상 {len(need) - fixed}개)")
 
     state["done"] = sorted(done)
     state["complete"] = all(p["id"] in done for p in doc["products"])

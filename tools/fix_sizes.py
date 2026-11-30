@@ -187,7 +187,7 @@ def main() -> int:
         if not short:
             continue
         p["link"] = short
-        p["coupang"] = link_info(it, p["coupang"].get("keyword") or p["name"], "size")
+        p["coupang"] = {**link_info(it, p["coupang"].get("keyword") or p["name"], "size"), "linkFor": it.vendor_item_id}
         p["name"] = it.name
         prices["products"].pop(p["id"], None)  # 다른 쿠팡 상품이라 이전 가격 기록과 이어 붙이지 않는다
         record(prices, p["id"], date, it)

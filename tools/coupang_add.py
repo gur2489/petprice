@@ -222,7 +222,7 @@ def main() -> int:
                 "link": short,
                 "image": it.image,
                 "imageSource": {"site": "coupang", "id": it.product_id, "name": it.name},
-                "coupang": link_info(it, kw, "catalog" if src else "api"),
+                "coupang": {**link_info(it, kw, "catalog" if src else "api"), "linkFor": it.vendor_item_id},
                 "nutrition": None,
                 "ingredients": None,
                 "age": None,

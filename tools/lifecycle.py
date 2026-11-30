@@ -193,7 +193,7 @@ def main() -> int:
             if not short:
                 continue
             p["link"] = short
-            p["coupang"] = link_info(it, (p.get("coupang") or {}).get("keyword") or _base_name(p["name"]), "relink")
+            p["coupang"] = {**link_info(it, (p.get("coupang") or {}).get("keyword") or _base_name(p["name"]), "relink"), "linkFor": it.vendor_item_id}
             p["name"] = it.name
             p.pop("inactive", None)
             prices["products"].pop(p["id"], None)  # 다른 쿠팡 상품이라 가격 기록을 새로 시작한다
