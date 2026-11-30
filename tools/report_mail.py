@@ -22,7 +22,7 @@ import collect_prices  # noqa: E402
 import coupang_api  # noqa: E402
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-RESULT_KO = {"success": "성공", "failure": "실패", "cancelled": "취소됨", "skipped": "건너뜀 (바뀐 데이터 없음)", "": "알 수 없음"}
+RESULT_KO = {"success": "성공", "failure": "실패", "cancelled": "취소됨", "skipped": "건너뜀", "": "알 수 없음"}
 
 
 def load(path: Path) -> dict:
