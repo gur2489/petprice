@@ -7,7 +7,7 @@ import { parseTotalGrams, unitPrice, type UnitPrice } from "./units";
 
 const FILE = path.join(process.cwd(), "..", "data", "prices.json");
 
-type Raw = { h: [string, number][]; seen: string; t?: string; rocket?: boolean };
+type Raw = { h: [string, number][]; seen: string; t?: string; rocket?: boolean; m?: string };
 type RawDoc = { updatedAt: string | null; products: Record<string, Raw> };
 
 /** 이만큼 기록이 쌓이면 "최근 N일 최저가"를 보여 준다 */
@@ -83,6 +83,9 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
   const last = lastCollected();
   if (!raw?.h.length || !last) return null;
   if ((toTime(last) - toTime(raw.seen)) / DAY > STALE_DAYS) return null;
+  // 연결한 판매자가 아니라 같은 옵션의 다른 판매자 가격으로 기록된 값은 쿠팡 화면(링크로 열리는 판매자) 가격과 다를 수 있어
+  // 보여 주지 않는다. 다음 수집이 링크를 그 판매자로 바꾸면서 다시 기록한다 (tools/collect_prices.py)
+  if (raw.m === "item" || raw.m === "product") return null;
 
   const points = getPriceHistory(id);
   const s = computeStats(points);

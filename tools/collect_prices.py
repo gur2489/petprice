@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from coupang_api import ApiError, Client, Item, RateLimited, _ids_from_url  # noqa: E402
+from coupang_api import ApiError, Client, Item, RateLimited, _ids_from_url, product_page_url  # noqa: E402
 from fill_ingredients import tokens, unify  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -279,6 +279,7 @@ def main() -> int:
     # 묶음 검색을 처음 쓴 11-28에 가격이 바뀐 비율이 개별 검색보다 높았고(46% 대 27%), 쿠팡 화면 가격과 다르다는 제보가 있었다.
     # 지금 검색 한도(1분 30회)로는 상품마다 개별 검색해도 하루에 충분히 돈다.
 
+    switch: list[tuple[dict, Item]] = []  # 같은 옵션의 다른 판매자로 링크를 바꿀 상품
     try:
         for p in todo:
             c = p.get("coupang")
@@ -336,6 +337,13 @@ def main() -> int:
                 print(f"✗ {p['id']} 쿠팡 검색에서 못 찾음: {p['name']} (검색어: {keyword})")
                 continue
 
+            if how in ("item", "product"):
+                # 검색 결과에 연결한 판매자(vendorItem)가 아니라 같은 옵션의 다른 판매자만 나왔다.
+                # 그 가격을 그대로 쓰면 사이트 가격과 링크로 열리는 쿠팡 화면(연결한 판매자) 가격이 달라진다
+                # (2026-11-30: 로얄캐닌 치와와 사이트 8,900원 / 쿠팡 화면 12,500원). 링크를 그 판매자로 바꾼 뒤에만 기록한다.
+                switch.append((p, hit))
+                print(f"↔ {p['id']} 연결한 판매자가 검색에 없어 같은 옵션의 다른 판매자({hit.vendor_item_id}, {hit.price:,}원)로 링크를 바꿀 예정: {p['name']}")
+                continue
             if apply_image(p, hit):
                 products_changed = True
             note = record(prices, p["id"], date, hit, how)
@@ -348,13 +356,37 @@ def main() -> int:
         print(f"::error::{e}")
         return 1
 
+    # 판매자 바꾸기: 새 파트너스 링크를 만든 상품만 가격을 기록한다 (못 만들면 이번에는 가격을 기록하지 않는다)
+    if switch and not args.dry_run:
+        switch = switch[:100]  # 한 번에 100개까지 (링크 만들기 1분 30개라 약 4분)
+        try:
+            links = client.deeplinks([product_page_url(it) for _, it in switch])
+        except ApiError as e:
+            print(f"::warning::판매자 바꾸기 링크를 만들지 못해 다음 실행에서 다시 합니다: {e}")
+            links = {}
+        for p, it in switch:
+            short = links.get(product_page_url(it))
+            if not short or not re.match(r"https://link\.coupang\.com/a/\w+", short):
+                # 오늘 확인 못 한 것으로 둔다 (판매 확인이 '쿠팡에서 사라짐'으로 오해해 숨기지 않게, 다음 실행에서 다시)
+                done.discard(p["id"])
+                continue
+            c = p["coupang"]
+            p["link"] = short
+            # 같은 옵션(용량)이라 용량 정보는 그대로 두고 판매자만 바꾼다
+            c.update({"productId": it.product_id, "itemId": it.item_id, "vendorItemId": it.vendor_item_id, "name": it.name, "linkedBy": "seller", "linkedAt": date})
+            products_changed = True
+            note = record(prices, p["id"], date, it, "vendor")
+            stats["ok"] += 1
+            stats["seller"] = stats.get("seller", 0) + 1
+            print(f"✓ {p['id']} {it.price:>9,}원 ({note}, 판매자 바꿈) {p['name']}")
+
     state["done"] = sorted(done)
     state["complete"] = all(p["id"] in done for p in doc["products"])
     if refresh:
         state["refreshed"] = state.get("refreshed", 0) + stats["ok"]
     print(f"오늘 수집 {'끝' if state['complete'] else '진행 중'}: {len(done)}/{len(doc['products'])}개" + (f" (다시 확인 {stats['ok']}개)" if refresh else ""))
 
-    print(f"\n가격 기록 {stats['ok']}개 (연결한 판매 옵션 그대로 {stats.get('vendor', 0)}, 같은 옵션 다른 판매자 {stats.get('item', 0)}, 상품 번호만 {stats.get('product', 0)}), "
+    print(f"\n가격 기록 {stats['ok']}개 (연결한 판매 옵션 그대로 {stats.get('vendor', 0)}, 판매자를 바꿔 기록 {stats.get('seller', 0)}/{len(switch)}), "
           f"새로 연결 {stats['linked']}개, 못 찾음 {stats['miss']}개 (API 호출 {client.calls}회)")
     if review:
         print("\n자동 연결 (틀렸으면 products.json 의 coupang 항목을 지우고 coupangUrl 을 적어 주세요):")
