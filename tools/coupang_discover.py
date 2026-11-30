@@ -26,7 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from coupang_api import Client, RateLimited, product_page_url  # noqa: E402
 from collect_prices import PRODUCTS, link_info, load_prices, record, save_prices, save_products, today_kst  # noqa: E402
-from coupang_add import CATALOG, MAX_PRODUCTS, NOT_CAT, NOT_DOG, NOT_SINGLE, SKIP_CATEGORY, SUPPLEMENT, _words, guess_brand  # noqa: E402
+from coupang_add import CATALOG, MAX_PRODUCTS, is_food_name, NOT_CAT, NOT_DOG, NOT_SINGLE, SKIP_CATEGORY, SUPPLEMENT, _words, guess_brand  # noqa: E402
 from fill_ingredients import unify  # noqa: E402
 
 DONE = PRODUCTS.parent / "coupang-discover-done.json"
@@ -86,6 +86,8 @@ def species_of(name: str) -> str | None:
 def kind_of(name: str) -> str | None:
     if MEDICAL.search(name):
         return None
+    if is_food_name(name):
+        return "food"
     if GOODS.search(name):
         return "goods"
     if SUPPLEMENT.search(name):

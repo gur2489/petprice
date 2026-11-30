@@ -86,7 +86,8 @@ export function AdminHome() {
             [
               ["성분표 없음", i.noIngredients, "/admin/products/?f=noing"],
               ["수분 없어 비교 불가", i.notComparable, "/admin/products/?f=nocmp"],
-              ["용량 미확인", i.noSize, "/admin/sizes/"],
+              ["용량 미확인", i.noSize, "/admin/products/?f=nosize"],
+              ["가격 이상(숨김)", i.priceHeld?.length ?? 0, "/admin/products/?f=priceheld"],
               ["가격 없음", i.noPrice.length, "/admin/products/?f=noprice"],
             ] as const
           ).map(([k, v, href]) => (

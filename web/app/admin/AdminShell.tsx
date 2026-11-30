@@ -7,8 +7,6 @@ import { loginHref, useMe } from "@/lib/community";
 const TABS = [
   { href: "/admin/", label: "대시보드" },
   { href: "/admin/products/", label: "상품 관리" },
-  { href: "/admin/adds/", label: "상품 추가" },
-  { href: "/admin/sizes/", label: "용량 확인" },
   { href: "/community/admin/", label: "신고 관리" },
 ];
 

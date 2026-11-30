@@ -46,6 +46,13 @@ TRIED = PRODUCTS.parent / "coupang-catalog-tried.json"  # 쿠팡에서 못 찾�
 # 건식 사료·영양제가 아닌 것(캔·간식 등)과 묶음·기획 상품은 뺀다 (목록 이름과 쿠팡 이름 모두에 적용)
 NOT_SINGLE = re.compile(r"캔|파우치|습식|그레이비|스튜|무스|수프|레토르트|화식|동결|트릿|간식|츄르|져키|육포|껌|모음|BEST|샘플|체험|세트|기획|묶음|증정|사은품|선물|판매자|임박|팬시피스트|시저|웨루바|퓨레|파테|엑설런스|주식|덴탈후레쉬|덴탈바이트|시그니쳐 셀렉트|\+", re.I)
 SUPPLEMENT = re.compile(r"영양제|유산균|오메가|츄어블|캡슐|파우더|타블렛|태블릿|라이신|루테인|프로바이오틱스")
+# 이름에 '사료'가 있으면 기능(유산균·장건강·피부/배변 등)이 적혀 있어도 사료다 (2026-11-30: '후새 유산균 면역력 사료',
+# '울애기쌩쌩 … 사료 (피부/관절/면역/배변)'가 영양제·용품으로 잘못 들어감). 영양제·간식·동결건조·사료 용품은 예외
+NOT_FOOD_FIRST = re.compile(r"영양제|보조제|간식|트릿|동결건조|급식기|보관통|그릇|스쿱|계량|사료\s*(?:통|그릇|보관|매트|급식)")
+
+
+def is_food_name(name: str) -> bool:
+    return "사료" in name and not NOT_FOOD_FIRST.search(name)
 NOISE = re.compile(r"모아보기|리뉴얼|단독|특가|정품|신제품|NEW", re.I)
 NOT_DOG = re.compile(r"고양이|반려묘|캣|\bcat\b|키튼", re.I)
 NOT_CAT = re.compile(r"강아지|반려견|애견|\b독\b|\bdog\b|퍼피", re.I)
@@ -88,7 +95,7 @@ def catalog_jobs(tried: set[str]) -> list[tuple[str, str, str, dict]]:
         if key in seen or c["id"] in tried:
             continue
         seen.add(key)
-        kind = "supplement" if SUPPLEMENT.search(c["name"]) else "food"
+        kind = "supplement" if SUPPLEMENT.search(c["name"]) and not is_food_name(c["name"]) else "food"
         jobs.append((f"{c['species']}-{kind}", base, brand, c))
     return jobs
 
