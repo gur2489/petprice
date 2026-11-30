@@ -37,7 +37,7 @@ export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
             관리자
           </Link>
         )}
-        <Link href="/search/" aria-label="검색" className={`${me?.role === "admin" ? "" : "ml-auto "}flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2">
+        <Link href="/search/" aria-label="검색" className={`${me?.role === "admin" ? "" : "ml-auto "}flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2`}>
           <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.2">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" strokeLinecap="round" />
