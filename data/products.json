@@ -10427,22 +10427,12 @@
         "linkedAt": "2026-11-29",
         "sizeTriedAt": "2026-11-29"
       },
-      "nutrition": {
-        "protein": 27.0,
-        "fat": 13.0,
-        "fiber": 4.0,
-        "ash": 7.3
-      },
-      "ingredients": "밀가루,생선 오일,효모,차전자피와씨(0.5%),식물성 섬유소,쌀,식물성 단백질 분리물,동물성 지방,옥수수,밀,프럭토올리고당,사탕무과육,콩 오일,탈수 가금육,미네랄",
-      "age": "생후 13개월~ 7세",
-      "origin": "대한민국",
-      "note": "NFE 43.2%",
-      "aboutpetId": "GP251120733",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251034751",
-        "name": "로얄캐닌 캣 인도어 1.2kg 변냄새 감소"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null,
+      "aboutpetId": "GP251120733"
     },
     {
       "id": "i2jLjuo8k0",
@@ -10465,26 +10455,12 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 40.0,
-        "fat": 10.0,
-        "fiber": 7.6,
-        "ash": 7.2,
-        "calcium": 1.21,
-        "phosphorus": 0.9,
-        "omega3": 0.52,
-        "omega6": 2.27
-      },
-      "ingredients": "차전자피와 씨(0.5%),생선 오일,비타민(A, D3 등),미네랄(철, 구리 등),사탕무 과육,동물성 지방(닭, 칠면조),가수분해 동물성 단백질,탈수 가금육(닭, 칠면조),식물성 단백질 분리물,쌀,효모와 그 일부분,옥수수,밀,아미노산(글리신, 타우린, 메티오닌, L-카르니틴),콩 오일,옥수수 분말",
-      "age": "1세 이상",
-      "origin": "대한민국",
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
       "note": null,
-      "aboutpetId": "GP251120737",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251035043",
-        "name": "로얄캐닌 캣 라이트 웨이트 케어 400g 체중관리"
-      }
+      "aboutpetId": "GP251120737"
     },
     {
       "id": "i2jLjAehWK",
@@ -10759,22 +10735,12 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 33.0,
-        "fat": 22.0,
-        "fiber": 1.6,
-        "ash": 7.4
-      },
-      "ingredients": "밀가루,밀글루텐,효모,분말셀룰로스,동물성 유도단백질(닭, 칠면조),아연,소르빈산칼륨,항산화제,쌀,철,망간,아미노산제 합제(알라닌, 글루타민산),비타민 A,비타민 D3,동물성지방(닭, 칠면조, 오리),생선오일,옥수수,육분(닭, 칠면조, 오리),제올라이트,구리,프락토올리고당,요오드,대두유,혼합광물질류 합제,비타민 E,사탕무박,셀레늄",
-      "age": "생후 12개월 이후",
-      "origin": "대한민국",
-      "note": "NFE 30.5%",
-      "aboutpetId": "PI000000319",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251034743",
-        "name": "로얄캐닌 캣 센서블 400g 소화기건강"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null,
+      "aboutpetId": "PI000000319"
     },
     {
       "id": "i2jLksiuMC",
@@ -10972,27 +10938,12 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 31.0,
-        "fat": 17.0,
-        "fiber": 5.0,
-        "ash": 8.0,
-        "calcium": 1.4,
-        "phosphorus": 1.1,
-        "omega3": 1.0,
-        "omega6": 2.6,
-        "moisture": 12.0
-      },
-      "ingredients": "밀크시슬,건조대서양청어,닭지방,마시멜로뿌리,로즈힙,건조닭고기,건조칠면조고기,신선한호박,신선한크랜베리,청어유,신선한바틀릿배,신선한닭연골,치커리뿌리,신선한시금치,신선한레드딜리셔스사과,신선한당근,햇볕에건조한알팔파,신선한블루베리,신선한파스닙,황색완두콩,신선한버터넛스쿼시,신선한녹색케일,신선한닭내장육(간,심장,신장),신선한통계란,신선한순무잎,신선한겨잣잎,신선한가자미,복합토코페롤(비타민E),라벤더꽃,잠두,갈색켈프,냉동건조닭간,냉동건조칠면조간,붉은렌틸콩,녹색완두콩,우엉뿌리,녹색렌틸콩,뼈를발라낸신선한닭고기,완두섬유질,아미노산킬레이트아연,엔테로코커스패슘유산균,강황",
-      "age": "1살 이상의 소형견종 성견용",
-      "origin": "캐나다",
-      "note": "EPA 0.3% 이상, DHA 0.3% 이상, 글루코사민 1400mg/kg 이상, 콘드로이틴 900mg/kg 이상",
-      "aboutpetId": "GI251025545",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251025545",
-        "name": "아카나 독 어덜트 스몰브리드 레시피 6kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null,
+      "aboutpetId": "GI251025545"
     },
     {
       "id": "i2jLtBvR5E",
@@ -11424,27 +11375,12 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 31.0,
-        "fat": 15.0,
-        "fiber": 5.0,
-        "ash": 7.5,
-        "calcium": 1.2,
-        "phosphorus": 0.9,
-        "omega3": 0.9,
-        "omega6": 2.6,
-        "moisture": 12.0
-      },
-      "ingredients": "밀크시슬,비타민E,마시멜로뿌리,로즈힙,건조돼지연골,병아리콩,소금,라벤더,신선한크랜베리,신선한호박,치커리뿌리,신선한블루베리,비타민D3,신선한버터넛스쿼시,황색완두콩,건조갈색켈프,엔테로코커스패슘유산균 NCIMB10415,신선한요크셔돼지고기,해조류(DHA와 EPA의 순수한 공급원),복합토코페롤(비타민E)로 천연보존처리,신선한돼지신장,신선한돼지간,붉은렌틸콩,타우린,녹색완두콩,강황뿌리,우엉뿌리,녹색렌틸콩,렌틸섬유질,건조돼지고기,아미노산킬레이트아연,아미노산킬레이트구리,돼지지방,냉동건조돼지간",
-      "age": "모든연령",
-      "origin": "캐나다",
-      "note": "EPA 0.1% 이상, DHA 0.15% 이상, 글루코사민 600mg/kg 이상, 콘드로이틴 800mg/kg 이상",
-      "aboutpetId": "GI251025549",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251025549",
-        "name": "아카나 독 요크셔 포크 2kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null,
+      "aboutpetId": "GI251025549"
     },
     {
       "id": "i2j4QkNCuq",
@@ -11467,25 +11403,12 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 5.7,
-        "fat": 4.5,
-        "fiber": 1.0,
-        "ash": 3.4,
-        "calcium": 0.01,
-        "phosphorus": 0.2,
-        "moisture": 20.0
-      },
+      "nutrition": null,
       "ingredients": null,
       "age": null,
-      "origin": "대한민국",
-      "note": "프로바이오틱스 19종 첨가\nSTAY-C 50 760mg/kg\nSHMP 500mg/kg \n아스코필럼노도섬 1000mg/kg",
-      "aboutpetId": "PI000001068",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251070269",
-        "name": "로얄캐닌 독 미디엄 어덜트 중형견 면역증진 모아보기(4/10kg)"
-      }
+      "origin": null,
+      "note": null,
+      "aboutpetId": "PI000001068"
     },
     {
       "id": "i2j4QoEUeG",
@@ -11794,25 +11717,12 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 31.0,
-        "fat": 12.0,
-        "fiber": 2.7,
-        "ash": 7.6,
-        "calcium": 1.0,
-        "phosphorus": 0.8,
-        "moisture": 11.0
-      },
-      "ingredients": "옥수수분말,차전자피,육분(닭,칠면조,오리),밀글루텐,동물성지방(닭,칠면조,오리),동물성유도단백질(닭,칠면조),소맥분,효모,뮤코다당단백(콘드로이틴의 원료),보리지유,비타민E,아연,항산화제,소르빈산칼륨,옥수수글루텐,철,망간,비타민A,금잔화추출물(루테인의원료),비타민D3,옥수수,제올라이트,구리,요오드,유카추출물,글루코사민,효모추출물(베타글루탄의 원료),셀레늄",
-      "age": "생후 15개월까지",
-      "origin": "프랑스",
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
       "note": null,
-      "aboutpetId": "GI251025400",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251025400",
-        "name": "로얄캐닌 독 라브라도리트리버 퍼피 3kg 관절건강"
-      }
+      "aboutpetId": "GI251025400"
     },
     {
       "id": "i2j4XzaJVI",
@@ -12887,25 +12797,11 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 24.0,
-        "fat": 18.0,
-        "fiber": 1.7,
-        "ash": 5.9,
-        "calcium": 0.82,
-        "phosphorus": 0.7,
-        "omega3": 0.71,
-        "omega6": 3.78
-      },
-      "ingredients": "옥수수,생선 오일,식물성 단백질 분리물(밀),탈수 가금 단백질(닭, 오리, 칠면조),효모,차전자피(1%),가수분해 동물성 단백질(가금, 생선),동물성 지방(가금, 돼지),프락토올리고당,옥수수 글루텐,대두유,쌀,미네랄,치커리 추출물,옥수수 분말",
-      "age": "생후 11개월부터 8세 이하",
-      "origin": "대한민국",
-      "note": "타우린 0.1%, 아르기닌 1.47%, 라이신 1.07%, 메티오닌 0.73%, 메티오닌 + 시스틴 1.17%, 트립토판 0.2%, 비타민A 23500IU/kg, 비타민D3 1000IU/kg, 비타민e 500IU/kg, 비타민C 200mg/kg, B1(티아민) 4.2mg/kg, B2(리보플라빈) 5.8mg/kg, 판토테산칼슘 34.6mg/kg, B6(피리독신) 26.6mg/kg, B12(시아노코발라민) 0.07mg/kg, 나이아신 36mg/kg, 비오틴 2.76mg/kg, 엽산 9mg/kg, 콜린 2500mg/kg, 나트륨 0.4%, 염소 0.76%, 칼륨 0.75%, 마그네슘 0.13%, 황 0.7%, 구리 15mg/kg, 철 122mg/kg, 망간 67mg/kg, 아연 173mg/kg, 셀레늄 0.32mg/kg, 요오드 4.9mg/kg, L-카르니틴 50mg/kg, EPA + DHA 0.25%",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251048729",
-        "name": "로얄캐닌 독 엑스스몰 어덜트 500g 피모관리"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2klKDSgQm",
@@ -23637,26 +23533,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 35.0,
-        "fat": 11.0,
-        "fiber": 8.0,
-        "ash": 8.0,
-        "calcium": 1.6,
-        "phosphorus": 1.1,
-        "omega3": 0.9,
-        "omega6": 2.2,
-        "moisture": 12.0
-      },
-      "ingredients": "밀크시슬,건조대서양청어,닭지방,마시멜로뿌리,로즈힙,건조닭고기,건조칠면조고기,라벤더,신선한크랜베리,청어유,신선한바틀릿배,신선한닭연골,신선한레드딜리셔스사과,치커리뿌리,신선한시금치,신선한호박,햇볕에건조한알팔파,신선한당근,신선한파스닙,신선한블루베리,황색완두콩,신선한버터넛스쿼시,신선한녹색케일,신선한닭내장육(간,심장,신장),신선한통계란,신선한순무잎,신선한겨잣잎,신선한가자미,복합토코페롤(비타민E),잠두,갈색켈프,냉동건조닭간,냉동건조칠면조간,붉은렌틸콩,녹색완두콩,우엉뿌리,녹색렌틸콩,뼈를발라낸신선한닭고기,완두섬유질,아미노산킬레이트아연,엔테로코커스패슘유산균,강황",
-      "age": "1살이상 성견용",
-      "origin": "캐나다",
-      "note": "EPA 0.3% 이상, DHA 0.3% 이상, 글루코사민 1500mg/kg 이상, 콘드로이틴 1000mg/kg 이상",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251025539",
-        "name": "아카나 독 라이트&피트 레시피 6kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lxBAlmSa",
@@ -23792,24 +23673,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 35.0,
-        "fat": 33.0,
-        "fiber": 2.0,
-        "ash": 12.0,
-        "calcium": 1.6,
-        "phosphorus": 1.4,
-        "moisture": 14.0
-      },
-      "ingredients": "양고기,구연산,레시틴,타우린,뉴질랜드 녹색홍합,정제염,양 위,치커리 이눌린,양 심장,양 뼈,양 신장,양 폐,DL-메티오닌,해조분,비타민합제(염화콜린, 비타민 B1, 비타민 B6, 엽산, 비타민 D3),혼합오코페롤,미네랄(제이인산칼륨, 황산마그네슘, 아연아미노산, 구리아미노산, 철아미노산, 망간아미노산, 아셀렌산나트륨)",
-      "age": "전연령",
-      "origin": "뉴질랜드",
-      "note": "Chondroitin Sulfate: min. 1300mg/kg",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251062108",
-        "name": "지위픽 에어드라이 양고기 캣 1kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2ly5spV2O",
@@ -24354,24 +24222,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 35.0,
-        "fat": 15.0,
-        "fiber": 5.0,
-        "ash": 15.0,
-        "calcium": 1.2,
-        "phosphorus": 1.0,
-        "moisture": 12.0
-      },
-      "ingredients": "아마씨,대구,호박,완두콩,렌틸콩,소금,티아민 질산염,블루베리,염화콜린,로즈마리,D-판토텐산칼슘,코코넛 오일,나이아신 보충제,비트,타임,셀렌산 나트륨,요오드산칼슘,건조 바실러스 코아귤런스 발효산물,자연건조 알팔파,구리 단백질 화합물,엽산,건조 비피도박테리움 롱검 발효산물,천연 채소 향,건조 켈프,아연 단백질화합물,브로콜리,망간 단백질 화합물,스쿼시 호박,건조 바다 화이트피쉬,해바라기씨 오일,타우린,고등어,화이트피쉬,크렌베리,탄산칼슘,시금치,페뉴그릭씨,염화칼륨,철 단백질 화합물,토코페롤,대구간유,피리독신 염산염,세이지,비타민 E 보충제,당근,인산 삼 칼슘,호박씨,연어,이눌린,비타민 A 보충제,비타민 B12 보충제,인산 이칼슘,리보플라빈 보충제,연어 오일",
+      "nutrition": null,
+      "ingredients": null,
       "age": null,
-      "origin": "미국",
-      "note": "글루코사민 1,000mg/kg, 콘드로이틴 800mg/kg",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251028691",
-        "name": "스텔라앤츄이스 로우 코티드 키블 와일드 코트 화이트피쉬 100g"
-      }
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lB4bFEL6",
@@ -24422,23 +24277,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 36.0,
-        "fat": 16.0,
-        "fiber": 5.0,
-        "ash": 10.0,
-        "phosphorus": 1.0,
-        "moisture": 12.0
-      },
-      "ingredients": "아마씨,아셀렌산 나트륨,L-카르니틴,완두콩,병아리콩,렌틸콩,소금,티아민 질산염,블루베리,호박,닭 간,로즈마리,D-판토텐산칼슘,크랜베리,코코넛 오일,나이아신 보충제,천연 닭고기 향,인산이칼슘,건조 락토바실러스 애시도필러스 발효산물,비트,타임,건조 바실러스 코아귤런스 발효산물,피리독신염산염,구리 단백질 화합물,아연 단백질 화합물,엽산,건조 비피도박테리움 롱검 발효산물,건조 페디오코커스 애시디락티시 발효산물,건조 켈프,스쿼시 호박,망간 단백질 화합물,자연 건조 알팔파,비타민 D3 qhcndwp,타우린,연어 오일(혼합 토코페롤로 보존),닭 모래 주머니,간 지방(혼합 토코페롤로 보존),탄산칼슘,닭고기,시금치,페뉴그릭씨,염화칼륨,철 단백질 화합물,토코페롤,세이지,비타민 E 보충제,당근,호박씨,이눌린,비타민 A 보충제,비타민 B12 보충제,리보플라빈 보충제",
-      "age": "1~12개월",
-      "origin": "미국",
-      "note": null,
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251028688",
-        "name": "스텔라앤츄이스 퍼피 로우 코티드 키블 케이지 프리 치킨 100g"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lB4mHgmi",
@@ -24980,24 +24823,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 33.0,
-        "fat": 1.0,
-        "fiber": 2.8,
-        "ash": 9.0,
-        "calcium": 2.29,
-        "phosphorus": 1.4,
-        "moisture": 8.0
-      },
-      "ingredients": "어유(연어),마리골드,로즈힙,블루베리,계피,뮤코다당(콘드로이틴),토마토,크랜베리,바실러스 서브틸리스(3x10^6 CFU/kg),캐모마일,스피룰리나,타피오카,오레가노,배,L- 카르니틴,멀베리,빌베리,카우베리,유카,마조람,해조분,파슬리,사향초,스팅잉네틀,미량광물질-[아미노산킬레이트(아연, 철분, 망간, 구리), 요오드산칼슘],사과,오렌지,비타민합제[Vitamin A/D3/E],박하,호로파,고구마,이집트콩,당근,오리고기,아니스,글루코사민,치커리,세이지,알팔파",
-      "age": "생후 3개월 이상",
-      "origin": "스페인",
-      "note": "* 관절 케어: 글루코사민 178mg/kg, MSM(메틸설포닌메탄) 178mg/kg, 콘드로이틴 125mg/kg\n* 장건강 케어: 프로바이오틱스(바실러스서브틸리스)",
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251062864",
-        "name": "아투 독 오리 1.5kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lGzjXDLU",
@@ -25336,25 +25166,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 30.0,
-        "fat": 12.0,
-        "fiber": 3.5,
-        "calcium": 0.9,
-        "phosphorus": 0.75,
-        "omega3": 0.4,
-        "omega6": 2.2,
-        "moisture": 10.0
-      },
-      "ingredients": "리보플라빈,현미,비트펄프,비타민E,구연산,크랜베리,닭고기분말,비타민D3,닭기름,DL-메티오닌,청어분말,D-칼슘판토텐산,수수,비오틴,엽산,식염,불활성효모,질산치아민,타우린,천연착향료,탄산칼슘,L-라이신,청어기름,계란,비타민제합제(비타민B12,비타민D3),혼합광물질류합제(탄산칼슘,셀레늄),염화칼륨,니아신,아스크로빈산,보리,유카추출물,다시마,염산피리독신",
+      "nutrition": null,
+      "ingredients": null,
       "age": null,
-      "origin": "미국",
-      "note": null,
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251023115",
-        "name": "블랙우드 캣 인도어 닭고기&기장 1.82kg"
-      }
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lIuybTfE",
@@ -25464,26 +25280,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 30.0,
-        "fat": 9.0,
-        "fiber": 3.5,
-        "ash": 6.8,
-        "calcium": 1.0,
-        "phosphorus": 0.8,
-        "omega3": 0.4,
-        "omega6": 1.8,
-        "moisture": 10.0
-      },
-      "ingredients": "리보플라빈,아마인,현미,비트펄프,DL-메치오닌,아스코르빈산칼슘,비타민E,식염,레시틴,L-카르니틴,불활성효모,타우린,천연착향료,탄산칼슘,미네랄오일,염화콜린,청어기름,비타민제합제(비타민A,비타민B12,비타민D3)혼합광물질류 합제(탄산칼슘, 구연산, 요오드산칼슘),계란,D-판토텐산 칼슘,닭고기분말,염화칼륨,닭기름,어류,청어분말,유카추출물,비타민B6염산염,비오틴,비타민B1질산염,다시마,니코틴산",
-      "age": "시니어",
-      "origin": "미국",
-      "note": null,
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251023120",
-        "name": "블랙우드 캣 시니어 닭고기&오트밀 1.82kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lIuNSEPk",
@@ -25797,24 +25598,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 21.0,
-        "fat": 10.0,
-        "fiber": 4.0,
-        "ash": 5.5,
-        "calcium": 0.4,
-        "phosphorus": 0.3,
-        "moisture": 10.0
-      },
-      "ingredients": "미량광물질류합제(아연단백질화합물,철단백질화합물,구리단백질화합물,망간단백질화합물,요오드산칼슘,셀레늄이스트),건조로즈마리,비타민합제(비타민A,비타민D2,비타민E,나이아신,L-아스코르빌-2-폴리포스페이트,D-판토텐산칼슘,비타민B1질산염,리보플라빈,염산피리독신,엽산,비오틴,비타민B12),귀리,천연착향료(야채육수),아마씨,건조효모,L-카르니틴,감자,완두콩,타우린,렌틸콩,소금,블루베리,탄산칼슘,염화콜린,L-라이신,크랜베리,염화칼륨,DL-메티오닌,보리,해바라기유,당근,퀴노아,제이인산칼슘",
-      "age": "성견용",
-      "origin": "케나다",
-      "note": null,
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251024844",
-        "name": "게더 앤드레스 벨리 비건 레시피 어덜트 1kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lKptPM9A",
@@ -26692,24 +26480,11 @@
         "linkedAt": "2026-11-28",
         "sizeTriedAt": "2026-11-28"
       },
-      "nutrition": {
-        "protein": 30.0,
-        "fat": 10.0,
-        "fiber": 5.0,
-        "ash": 9.0,
-        "calcium": 0.5,
-        "phosphorus": 0.5,
-        "moisture": 12.0
-      },
-      "ingredients": "밀가루,타우린,소르빈산칼륨,항산화제,팜스테아린,정제소금,대두가공품(전지대두, 대두분),곡류(옥수수, 쌀, 밀),각종 미네랄,각종 비타민,생선(오션피쉬),가금류 및 가금류 부산물,합성착색료,대두유,메타오닌,합성착향료",
-      "age": "1세 이상",
-      "origin": "태국",
-      "note": null,
-      "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251027982",
-        "name": "위스카스 포켓 오션피쉬 3kg"
-      }
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     },
     {
       "id": "i2lQWwmP7s",

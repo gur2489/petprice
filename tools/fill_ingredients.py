@@ -158,11 +158,15 @@ def same_product(a: str, b: str) -> bool:
 def match(product: dict, catalog: list[dict], limit: int = 4) -> list[dict]:
     """쿠팡 상품과 같은 제품으로 보이는 어바웃펫 상품들 (점수순).
 
-    브랜드가 같고 이름 단어가 60% 이상 겹쳐야 한다. 같은 제품의 다른 용량도 성분표가 같으므로 후보로 둔다
-    (어떤 용량에는 성분표가 없을 수 있어서 차례로 시도한다).
+    브랜드가 같고, 우리 상품명의 단어가 어바웃펫 이름에 모두 들어 있어야 한다. 같은 제품의 다른 용량도 성분표가 같으므로
+    후보로 두지만(어떤 용량에는 성분표가 없을 수 있어 차례로 시도), 서로 다른 제품이 함께 맞으면(예: '지위픽 에어드라이 캣'에
+    닭고기·양고기가 모두 맞음) 어느 것인지 알 수 없어 쓰지 않는다.
+    2026-11-30: 단어 60%만 맞아도 짝짓던 기준에서 '아투 퍼피'에 '아투 독 오리', '위스카스 주니어'에 성묘용 성분이 붙어 강화했다.
     """
     species = "dog" if product["category"].startswith("dog") else "cat"
     want = tokens(product["name"])
+    if not want:
+        return []
     brand = (product.get("brand") or "").replace(" ", "")
     scored: list[tuple[float, dict]] = []
     for c in catalog:
@@ -173,16 +177,16 @@ def match(product: dict, catalog: list[dict], limit: int = 4) -> list[dict]:
             continue
         if re.search(r"모음|BEST|샘플|체험", c["name"]):
             continue
-        hits = sum(1 for t in want if t.lower() in hay)
-        score = hits / max(len(want), 1)
-        # 점수가 같으면 단품(GI)·리뷰 많은 상품을 고른다
-        score += (0.01 if c["id"].startswith("GI") else 0) + min(c["reviews"], 10000) / 1e7
-        # 영양제는 이름이 짧고 기능(관절·장·눈)만 달라서, 단어가 모두 맞을 때만 같은 제품으로 본다
-        # (예: '데이스포 H시리즈 영양제'가 '데이스포 관절영양제'와 짝지어지지 않게)
-        if score >= (1.0 if product["category"].endswith("supplement") else 0.6):
-            scored.append((score, c))
+        if any(t.lower() not in hay for t in want):
+            continue
+        # 같은 제품 안에서는 단품(GI)·리뷰 많은 상품을 먼저
+        scored.append(((0.01 if c["id"].startswith("GI") else 0) + min(c["reviews"], 10000) / 1e7, c))
     scored.sort(key=lambda x: -x[0])
-    return [c for _, c in scored[:limit]]
+    found = [c for _, c in scored]
+    if found and any(not same_product(c["name"], found[0]["name"]) for c in found[1:]):
+        print(f"  (후보가 여러 제품이라 쓰지 않음: {' / '.join(dict.fromkeys(c['name'] for c in found))[:120]})")
+        return []
+    return found[:limit]
 
 
 # ---------- 성분표 ----------
