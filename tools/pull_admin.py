@@ -32,6 +32,7 @@ API = __import__("os").environ.get("MNBAP_EDITS_API", "https://mnbap.com/api/adm
 UA = "MnbapBot/0.1 (admin sync; +https://mnbap.com)"
 APPLIED = PRODUCTS.parent / "admin-applied.json"
 BLOCKED = PRODUCTS.parent / "coupang-blocked.json"
+MAX_RELINK = 100  # 한 번 실행에 다시 연결하는 쿠팡 주소 수
 
 
 def main() -> int:
@@ -103,6 +104,12 @@ def main() -> int:
         return 0
 
     # 쿠팡 주소로 다시 연결: 파트너스 링크를 새로 만들고, 다음 가격 수집이 그 옵션으로 연결한다 (coupangUrl)
+    # 한 번에 100개까지만 (링크 만들기 1분 30개라 약 4분). 넘으면 101번째 요청부터는 다음 실행에서 다시 한다
+    # (그 뒤 요청들도 다시 처리되지만 숨김·이름 같은 수정은 같은 결과라 괜찮다)
+    if len(relink) > MAX_RELINK:
+        print(f"쿠팡 주소 다시 연결 {len(relink)}건 중 {MAX_RELINK}건만 이번에 하고 나머지는 다음 실행에서 합니다.")
+        applied_to = min(applied_to, relink_ids[MAX_RELINK] - 1)
+        relink, relink_ids = relink[:MAX_RELINK], relink_ids[:MAX_RELINK]
     if relink:
         from coupang_api import ApiError, Client, _ids_from_url
 

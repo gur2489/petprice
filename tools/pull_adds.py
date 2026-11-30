@@ -29,6 +29,7 @@ import re  # noqa: E402
 API = os.environ.get("MNBAP_ADDS_API") or "https://mnbap.com/api/adds"
 APPLIED = PRODUCTS.parent / "adds-applied.json"
 UA = "MnbapBot/0.1 (admin adds; +https://mnbap.com)"
+MAX_PER_RUN = 100  # 한 번 실행에 등록하는 추가 요청 수 (링크 만들기 약 4분)
 
 
 def main() -> int:
@@ -50,10 +51,15 @@ def main() -> int:
         return 0
 
     last = json.loads(APPLIED.read_text(encoding="utf-8")).get("lastId", 0) if APPLIED.exists() else 0
-    todo = [r for r in rows if int(r["id"]) > last]
+    todo = sorted((r for r in rows if int(r["id"]) > last), key=lambda r: int(r["id"]))
     if not todo:
         print("새 추가 요청이 없어요.")
         return 0
+    # 한 번에 100개까지만 (링크 만들기 1분 30개라 약 4분). 많으면 남은 것은 다음 실행에서 이어 한다.
+    # 한꺼번에 하다 작업 마감에 걸리면 만든 링크를 모두 버리고 매번 처음부터 다시 만들게 되기 때문
+    if len(todo) > MAX_PER_RUN:
+        print(f"추가 요청 {len(todo)}개 중 {MAX_PER_RUN}개만 이번에 등록하고, 나머지는 다음 실행에서 이어 합니다.")
+        todo = todo[:MAX_PER_RUN]
 
     doc = json.loads(PRODUCTS.read_text(encoding="utf-8"))
     have = {str((p.get("coupang") or {}).get("productId")) for p in doc["products"]} - {"None"}
