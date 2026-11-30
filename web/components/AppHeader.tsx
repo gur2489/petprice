@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Logo } from "./Logo";
 import { DragRail } from "./DragRail";
 import { isActive } from "./BottomNav";
-import { COMMUNITY_ON } from "@/lib/community";
+import { COMMUNITY_ON, useMe } from "@/lib/community";
 
 // 위쪽 메뉴는 6개만 (2026-11-27 시안 A). 강아지·고양이 안에서 사료·간식·영양제·용품을 고른다 (SpeciesTiles)
 // match: 이 주소로 시작하면 그 탭에 불이 들어온다 (강아지 → 강아지 사료·영양제 모두)
@@ -21,13 +21,23 @@ const TABS = [
 /** 앱 화면 머리: 로고·검색 + 탭 (높이 97px 고정: 분류 페이지의 정렬 바가 이 아래에 붙는다) */
 export function AppHeader({ hidden = [] }: { hidden?: string[] }) {
   const path = usePathname() ?? "/";
+  // 관리자로 로그인했을 때만 관리자 화면 바로가기를 보여 준다 (다른 사람에게는 보이지 않음)
+  const { me } = useMe();
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-bg">
       <div className="flex h-14 items-center gap-1 px-5">
         <Link href="/" aria-label="멍냥밥 홈">
           <Logo />
         </Link>
-        <Link href="/search/" aria-label="검색" className="ml-auto flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2">
+        {me?.role === "admin" && (
+          <Link
+            href="/admin/"
+            className={`ml-auto mr-1 rounded-full px-3 py-1.5 text-[13px] font-extrabold ${path.startsWith("/admin/") ? "bg-ink text-bg" : "bg-surface-2 text-ink"}`}
+          >
+            관리자
+          </Link>
+        )}
+        <Link href="/search/" aria-label="검색" className={`${me?.role === "admin" ? "" : "ml-auto "}flex h-10 w-10 items-center justify-center rounded-full hover:bg-surface-2">
           <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.2">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" strokeLinecap="round" />
