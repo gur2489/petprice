@@ -33,7 +33,11 @@ export function parseTotalGrams(title: string): number | null {
   if (set) multiplier *= parseInt(set[1], 10);
 
   const afterWeight = cleaned.slice(cleaned.search(WEIGHT_RE));
-  const times = afterWeight.match(/[xX×*]\s*(\d+)/) ?? afterWeight.match(/(\d+)\s*(?:개입|팩|캔|봉|개)(?!\s*세트)/);
+  // 쿠팡 옵션명은 "…, 15g, 120개"처럼 개수가 용량 뒤에 오기도 하고 "…, 120개, 15g"처럼 앞에 오기도 한다 (2026-11-30)
+  const times =
+    afterWeight.match(/[xX×*]\s*(\d+)/) ??
+    afterWeight.match(/(\d+)\s*(?:개입|팩|캔|봉|개)(?!\s*세트)/) ??
+    cleaned.match(/(\d+)\s*(?:개입|팩|캔|봉|개)\s*,\s*\d+(?:\.\d+)?\s*(?:kg|g)(?![a-z])/i);
   if (times) multiplier *= parseInt(times[1], 10);
 
   const total = unit * multiplier;
