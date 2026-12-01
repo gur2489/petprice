@@ -248,7 +248,7 @@ export default function Home() {
             eyebrow="가격 기록"
             title={
               <>
-                지금 <Em>평소보다 싼</Em> 사료
+                지금 <Em>평소보다 싼</Em> 상품
               </>
             }
             sub={`쿠팡 가격 기록 기준 · 마지막 확인 ${lastCollectedLabel()}`}
