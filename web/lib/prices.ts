@@ -80,7 +80,7 @@ export function hasAnyPrice(): boolean {
 }
 
 /** 상품 목록·카드에 쓰는 가격 요약. 기록이 없거나 오래됐으면 null. names 는 용량을 찾을 상품명 (먼저 찾은 것 사용), confirmedGrams 는 쿠팡 페이지에서 확인한 총 중량. */
-export function getPriceSummary(id: string, names: (string | null | undefined)[], confirmedGrams?: number | null, perGram = false): PriceSummary | null {
+export function getPriceSummary(id: string, names: (string | null | undefined)[], confirmedGrams?: number | null, perGram = false, since?: string | null): PriceSummary | null {
   const raw = load().products[id];
   const last = lastCollected();
   if (!raw?.h.length || !last) return null;
@@ -89,7 +89,11 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
   // 보여 주지 않는다. 다음 수집이 링크를 그 판매자로 바꾸면서 다시 기록한다 (tools/collect_prices.py)
   if (raw.m === "item" || raw.m === "product") return null;
 
-  const points = getPriceHistory(id);
+  // 판매자·옵션·상품을 바꿔 연결한 날(since) 전의 가격은 다른 판매 조건의 값이라 평균·최저·저점 판정에 넣지 않는다
+  // (2026-12-01: 판매자를 바꾼 챠오츄르 25,530원 → 11,220원이 '평소보다 56% 싼' 상품으로 보임). 그래프는 전체 기록을 그대로 보여 준다
+  const all = getPriceHistory(id);
+  const cut = since ? all.filter((p) => p.date >= since) : all;
+  const points = cut.length ? cut : all.slice(-1);
   const s = computeStats(points);
   const days = points.length;
   const current = s.current.price;

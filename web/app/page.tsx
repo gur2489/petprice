@@ -94,7 +94,18 @@ export default function Home() {
   const cat = getCategoryProducts("cat-food");
   const top = uniq(sortedCategoryProducts("dog-food", "protein"));
   const lowCarb = uniq(sortedCategoryProducts("dog-food", "low-carb"));
-  const bargains = bargainProducts().slice(0, 10);
+  // 평소보다 싼 상품: 전체 + 분류별 탭 (상품이 있는 분류만, 두 분류 이상일 때만 탭을 보인다)
+  const allBargains = bargainProducts();
+  const bargains = allBargains.slice(0, 10);
+  const bargainGroups: [string, (c: string) => boolean][] = [
+    ["사료", (c) => c.endsWith("-food")],
+    ["간식", (c) => c.endsWith("-treat")],
+    ["영양제", (c) => c.endsWith("-supplement")],
+    ["용품", (c) => c.endsWith("-goods")],
+  ];
+  const bargainTabs = bargainGroups
+    .map(([label, is]) => ({ label, list: allBargains.filter((p) => is(p.category)).slice(0, 10) }))
+    .filter((t) => t.list.length > 0);
   const vs = vsPairs().slice(0, 3);
   const withImg = uniq(dog.filter((p) => p.image && p.ing));
   const pair = [withImg[0], withImg.find((p) => p.brand !== withImg[0]?.brand)].filter(Boolean) as Product[];
@@ -253,7 +264,16 @@ export default function Home() {
             }
             sub={`쿠팡 가격 기록 기준 · 마지막 확인 ${lastCollectedLabel()}`}
           >
-            <ProductRail products={bargains} />
+            {bargainTabs.length >= 2 ? (
+              <TabbedList
+                tabs={[
+                  { label: "전체", content: <div className="pt-4"><ProductRail products={bargains} /></div> },
+                  ...bargainTabs.map((t) => ({ label: t.label, content: <div className="pt-4"><ProductRail products={t.list} /></div> })),
+                ]}
+              />
+            ) : (
+              <ProductRail products={bargains} />
+            )}
           </Section>
         )}
 

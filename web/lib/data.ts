@@ -317,6 +317,7 @@ function loadAll(): Product[] {
                 isGoods(r.category) || r.coupang?.gramsSource === "admin" ? [] : [r.coupang?.name, r.name],
                 isGoods(r.category) ? null : r.coupang?.grams,
                 r.category.endsWith("supplement"),
+                r.coupang?.linkedAt,
               ),
         priceHeld: null,
         priceOk: r.priceOk ?? null,
@@ -421,9 +422,16 @@ export function topBrands(n: number): string[] {
   return [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, n).map(([b]) => b);
 }
 
-/** 지금 가격이 평소보다 싼 상품 (저점 판정이나 최근 최저가) */
+/** '평소보다 싼 상품'에 넣으려면 지금 판매 조건으로 쌓인 가격 기록이 이만큼은 있어야 한다 (일) */
+export const BARGAIN_MIN_DAYS = 7;
+/** 평균보다 이만큼(%) 넘게 싸면 할인이라기보다 구성·판매 조건이 바뀐 경우가 많아 넣지 않는다 */
+export const BARGAIN_MAX_DROP = 40;
+
+/** 지금 가격이 평소보다 싼 상품 (저점 판정이나 최근 최저가).
+ *  2026-12-01: 기록 2~3일짜리·판매자를 바꾼 상품이 '반값'처럼 보여, 기록 7일 이상·하락 40% 이하만 넣는다 */
 export function bargainProducts(): Product[] {
   return getProducts()
+    .filter((p) => p.price && p.price.days >= BARGAIN_MIN_DAYS && (p.price.vsAvg ?? 0) >= -BARGAIN_MAX_DROP)
     .filter((p) => p.price && (p.price.verdict === "low" || p.price.lowestDays))
     .sort((a, b) => (a.price!.vsAvg ?? 0) - (b.price!.vsAvg ?? 0));
 }
