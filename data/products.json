@@ -4075,7 +4075,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GP251135558"
+      "aboutpetId": "GP251135558",
+      "ingredientTriedAt": "2026-12-01"
     },
     {
       "id": "iXN29FOKU8",
@@ -7158,7 +7159,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005738"
+      "aboutpetId": "PI000005738",
+      "ingredientTriedAt": "2026-12-01"
     },
     {
       "id": "iXOEBWagx2",
@@ -9775,7 +9777,8 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "GI251106581"
+      "aboutpetId": "GI251106581",
+      "ingredientTriedAt": "2026-12-01"
     },
     {
       "id": "iXPiIXZ8Am",
@@ -45386,7 +45389,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-01"
     },
     {
       "id": "i6khQDgIY8",
