@@ -42,7 +42,8 @@ const SLUG: Record<string, string> = {
 };
 
 export function brandSlug(brand: string): string {
-  return SLUG[brand] ?? brand.trim().toLowerCase().replace(/\s+/g, "-");
+  // 주소에 쓸 수 없거나 문제를 일으키는 문자(& / ? # ' 등)는 '-'로 (2026-12-01: 'MILA&LOUIS'의 &가 사이트맵 XML을 깨뜨려 구글이 읽지 못함)
+  return SLUG[brand] ?? brand.trim().toLowerCase().replace(/[^0-9a-z가-힣ㄱ-ㅎㅏ-ㅣ._-]+/g, "-").replace(/-{2,}/g, "-").replace(/^-|-$/g, "");
 }
 
 export type BrandInfo = {

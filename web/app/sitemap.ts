@@ -34,5 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (let n = 1; n <= pages; n++) urls.push({ url: `${SITE_URL}/c/${key}/${n === 1 ? "" : `${n}/`}` });
   }
   for (const p of getProducts()) urls.push({ url: `${SITE_URL}/p/${p.id}/` });
-  return urls;
+  // Next 는 주소를 <loc> 에 그대로 넣는다. &·< 등이 섞이면 XML 이 깨져 구글이 사이트맵 전체를 못 읽으므로 여기서 바꿔 둔다
+  const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+  return urls.map((u) => ({ ...u, url: xml(u.url) }));
 }
