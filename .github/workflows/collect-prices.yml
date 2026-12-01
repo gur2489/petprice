@@ -28,7 +28,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # GitHub 예약 실행은 Worker 가 멈췄을 때를 위한 예비다. 최근 2시간 안에 성공했거나 돌고 있는 실행이 있으면 바로 끝낸다
+  # (2026-12-01: Worker 가 잘 돌 때도 6시간마다 30분 넘는 중복 실행이 돌았다). Worker·직접 실행(workflow_dispatch)은 항상 진행.
+  # 확인이 실패하면(GitHub API 오류) 진행한다 (수집을 빠뜨리는 것보다 한 번 더 도는 게 낫다)
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          since=$(date -u -d '2 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/collect-prices.yml/runs?per_page=30" \
+            -q "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .created_at >= \"$since\" and (.conclusion == \"success\" or .status != \"completed\"))] | length" || echo "")
+          if [ -n "$n" ] && [ "$n" -gt 0 ]; then
+            echo "최근 2시간 안에 다른 실행이 ${n}번 있어 예비 실행은 건너뜁니다"; echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "최근 실행이 없어(또는 확인 실패: '${n}') 예비 실행을 진행합니다"; echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   collect:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     outputs:

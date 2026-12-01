@@ -151,6 +151,10 @@ def main() -> int:
             if catalog_score(base, brand, species, it.name) < CATALOG_MIN_SCORE:
                 continue
             g = grams(it.name)
+            # 용량이 다르면(10% 넘게, 또는 새 상품 용량을 모르면) 같은 페이지로 잇지 않고 숨긴다 (2026-12-01).
+            # 이으면 그 페이지의 리뷰·가격 그래프·100g당 가격이 다른 용량 상품 것이 된다 (예: 1.8kg → 10.9kg, 2개 묶음 → 1개)
+            if old_g and (not g or abs(g - old_g) / old_g > 0.1):
+                continue
             if old_unit and g and not (0.5 <= (it.price / g) / old_unit <= 2):
                 continue
             # 용량이 적힌 상품 → 100g당 싼 상품 순

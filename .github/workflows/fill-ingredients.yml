@@ -8,9 +8,7 @@ on:
   schedule:
     - cron: "0 6 * * *" # 매일 15:00 (한국 시간): 가격 수집(04:00·11:00)과 겹치지 않게
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [.github/workflows/fill-ingredients.yml]
+  # (이 파일을 고칠 때마다 40분짜리 실행이 돌던 push 시작은 2026-12-01 뺐다. 바로 돌리려면 Actions 에서 직접 실행)
 
 permissions:
   contents: write
@@ -20,7 +18,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 시작은 Cloudflare Worker 크론(매일 15:35)이 한다. GitHub 예약은 예비라, 최근 20시간 안에 성공했거나 돌고 있는 실행이 있으면 바로 끝낸다
+  # (2026-12-01: GitHub 예약이 12시간 늦게 돌아 하루 두 번 돌 수 있었다). 확인이 실패하면 진행한다
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          since=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/fill-ingredients.yml/runs?per_page=30" \
+            -q "[.workflow_runs[] | select(.id != ${{ github.run_id }} and .created_at >= \"$since\" and (.conclusion == \"success\" or .status != \"completed\"))] | length" || echo "")
+          if [ -n "$n" ] && [ "$n" -gt 0 ]; then
+            echo "최근 20시간 안에 다른 실행이 ${n}번 있어 예비 실행은 건너뜁니다"; echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "최근 실행이 없어(또는 확인 실패: '${n}') 예비 실행을 진행합니다"; echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   fill:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     outputs:
