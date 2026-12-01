@@ -1,54 +1,100 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ALLERGENS, ALLERGEN_LABEL, josa, type AllergenKey } from "@/lib/allergens";
-import type { Stage } from "@/lib/lifestage";
+import { COND, CONDS, facetsOf, type Cond, type Facets } from "@/lib/filter-conds";
+import type { Product } from "@/lib/data";
 import { track } from "@/lib/analytics";
 import { useActivePet } from "./petStore";
+import { ProductRow } from "./ProductRow";
 
-/** 조건 칩에 쓰는 상품 성분 (수분 제외 %) */
-export type Facets = { protein?: number; fat?: number; carbs?: number; grainFree: boolean; stages: Stage[] };
+export type { Facets };
 type Item = { id: string; allergens: AllergenKey[] | null; facets?: Facets; node: React.ReactNode };
+/** 분류 전체 목록 파일 (/list-data/<분류>.json, app/list-data/[file]/route.ts) */
+type ListData = { items: Product[]; order: Record<string, string[]> };
 
-type Cond = "protein" | "carbs" | "fat" | "grainFree" | "young" | "senior";
-/** 조건 기준값: 칩에 그대로 보여 줘서 무엇으로 걸렀는지 알 수 있게 한다 */
-const COND: Record<Cond, { label: (young: string) => string; test: (f: Facets) => boolean }> = {
-  protein: { label: () => "고단백 35%↑", test: (f) => (f.protein ?? 0) >= 35 },
-  carbs: { label: () => "저탄수 30%↓", test: (f) => f.carbs !== undefined && f.carbs <= 30 },
-  fat: { label: () => "저지방 14%↓", test: (f) => f.fat !== undefined && f.fat <= 14 },
-  grainFree: { label: () => "그레인프리", test: (f) => f.grainFree },
-  young: { label: (y) => y, test: (f) => f.stages.includes("puppy") || f.stages.includes("all") },
-  senior: { label: () => "시니어", test: (f) => f.stages.includes("senior") || f.stages.includes("all") },
+const STEP = 40;
+const cache = new Map<string, Promise<ListData>>();
+const loadList = (url: string) => {
+  if (!cache.has(url)) cache.set(url, fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))));
+  return cache.get(url)!;
 };
 
 /**
  * 목록 거르기: 조건 칩(고단백·저탄수…) + 피할 원료.
  * 마이펫에 등록한 알레르기가 있으면 처음부터 적용한다.
+ * dataUrl 이 있으면(분류 화면) 거를 때 이 페이지 40개가 아니라 분류 전체에서 거른다 (2026-12-01: 퍼피 사료가 118개인데 1페이지 8개만 보였다).
+ * available 은 분류 전체 기준으로 맞는 상품이 있는 조건, footer 는 거르지 않을 때만 보이는 페이지 번호.
  */
-export function AllergyFilterList({ items, young = "퍼피·키튼", noun = "사료" }: { items: Item[]; young?: string; noun?: string }) {
+export function AllergyFilterList({
+  items,
+  young = "퍼피·키튼",
+  noun = "사료",
+  dataUrl,
+  sort = "popular",
+  available: availableProp,
+  footer,
+}: {
+  items: Item[];
+  young?: string;
+  noun?: string;
+  dataUrl?: string;
+  sort?: string;
+  available?: Cond[];
+  footer?: React.ReactNode;
+}) {
   const pet = useActivePet();
   // null 이면 마이펫 설정을 따른다. 사용자가 칩을 누르면 그때부터 직접 고른 값을 쓴다.
   const [picked, setPicked] = useState<AllergenKey[] | null>(null);
   const [conds, setConds] = useState<Cond[]>([]);
   const [open, setOpen] = useState(false);
+  const [full, setFull] = useState<Item[] | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [limit, setLimit] = useState(STEP);
   const avoid = picked ?? pet?.avoid ?? [];
   const fromPet = picked === null && !!pet?.avoid.length;
-  // 이 목록에 맞는 상품이 하나도 없는 조건은 칩을 보이지 않는다 (2026-12-01: 영양제·간식은 성분표가 없어 고단백·저탄수 등을 눌러도 아무것도 안 나왔다)
-  const available = (Object.keys(COND) as Cond[]).filter((c) => items.some((x) => x.facets && COND[c].test(x.facets)));
+  // 맞는 상품이 하나도 없는 조건은 칩을 보이지 않는다 (2026-12-01: 영양제·간식은 성분표가 없어 고단백·저탄수 등을 눌러도 아무것도 안 나왔다)
+  const available = availableProp ?? CONDS.filter((c) => items.some((x) => x.facets && COND[c].test(x.facets)));
   const hasFacets = available.length > 0;
+  const filtering = avoid.length > 0 || conds.length > 0;
+
+  // 거르기 시작하면 분류 전체 목록을 한 번 받아 온다 (페이지에는 40개만 들어 있다)
+  useEffect(() => {
+    if (!filtering || !dataUrl || full || failed) return;
+    let live = true;
+    loadList(dataUrl)
+      .then((d) => {
+        if (!live) return;
+        const byId = new Map(d.items.map((p) => [p.id, p]));
+        const ids = d.order[sort] ?? d.order.popular;
+        setFull(
+          ids
+            .map((id) => byId.get(id))
+            .filter((p): p is Product => !!p)
+            .map((p) => ({ id: p.id, allergens: p.allergens, facets: facetsOf(p), node: <ProductRow p={p} /> })),
+        );
+      })
+      .catch(() => live && setFailed(true));
+    return () => {
+      live = false;
+    };
+  }, [filtering, dataUrl, full, failed, sort]);
+  useEffect(() => setLimit(STEP), [conds, picked]);
+
+  const base = filtering && full ? full : items;
+  const loading = filtering && !!dataUrl && !full && !failed;
 
   const toggle = (k: AllergenKey) => setPicked(avoid.includes(k) ? avoid.filter((x) => x !== k) : [...avoid, k]);
   const toggleCond = (c: Cond) => {
     setConds((cur) => (cur.includes(c) ? cur.filter((x) => x !== c) : [...cur, c]));
     track("list_filter", { condition: c });
   };
-  const shown = items.filter(
+  const shown = base.filter(
     (x) =>
       (!avoid.length || (x.allergens && !avoid.some((a) => x.allergens!.includes(a)))) && (!conds.length || (x.facets && conds.every((c) => COND[c].test(x.facets!)))),
   );
-  const unknown = avoid.length ? items.filter((x) => !x.allergens).length : 0;
-  const filtering = avoid.length > 0 || conds.length > 0;
+  const unknown = avoid.length ? base.filter((x) => !x.allergens).length : 0;
   const allergyOpen = open || avoid.length > 0;
 
   return (
@@ -120,18 +166,33 @@ export function AllergyFilterList({ items, young = "퍼피·키튼", noun = "사
         {filtering && (
           <p className="mt-2 text-xs text-muted">
             {avoid.length > 0 && `${josa(avoid.map((a) => ALLERGEN_LABEL[a]).join("·"), "이/가")} 없는 `}
-            {noun} <b className="text-ink">{shown.length}개</b>
-            {unknown > 0 && ` · 원료 정보가 없는 ${unknown}개는 뺐어요`}. {avoid.length > 0 && "원료 이름으로만 판단해요."}
+            {dataUrl && !failed && "전체 "}
+            {noun} <b className="text-ink">{loading ? "찾는 중…" : `${shown.length}개`}</b>
+            {!loading && unknown > 0 && ` · 원료 정보가 없는 ${unknown}개는 뺐어요`}. {avoid.length > 0 && "원료 이름으로만 판단해요."}
+            {failed && " (전체 목록을 받지 못해 이 페이지 안에서만 걸렀어요)"}
           </p>
         )}
       </div>
 
       {shown.length ? (
-        <ul className="divide-y divide-line">
-          {shown.map((x) => (
-            <li key={x.id}>{x.node}</li>
-          ))}
-        </ul>
+        <>
+          <ul className="divide-y divide-line">
+            {(filtering ? shown.slice(0, limit) : shown).map((x) => (
+              <li key={x.id}>{x.node}</li>
+            ))}
+          </ul>
+          {filtering && shown.length > limit && (
+            <button
+              type="button"
+              onClick={() => setLimit(limit + STEP)}
+              className="mt-1 block w-full rounded-2xl border border-line py-3.5 text-center text-[15px] font-bold hover:border-ink"
+            >
+              더 보기 ({(shown.length - limit).toLocaleString()}개 남음)
+            </button>
+          )}
+        </>
+      ) : loading ? (
+        <p className="py-10 text-center text-sm text-muted">분류 전체에서 찾고 있어요…</p>
       ) : (
         <div className="py-10 text-center text-sm text-muted">
           조건에 맞는 {josa(noun, "이/가")} 아직 없어요.
@@ -146,6 +207,8 @@ export function AllergyFilterList({ items, young = "퍼피·키튼", noun = "사
           )}
         </div>
       )}
+      {/* 거르는 동안에는 분류 전체 결과를 한 화면에 보여 주므로 페이지 번호를 숨긴다 */}
+      {!filtering && footer}
     </div>
   );
 }

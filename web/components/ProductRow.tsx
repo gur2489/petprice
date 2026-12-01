@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { isGoods, type Product } from "@/lib/data";
+// 브라우저에서도 그린다(분류 화면 거르기, components/AllergyFilter.tsx). lib/data 는 서버 전용이라 타입만 가져온다
+import type { Product } from "@/lib/data";
 import { Thumb } from "./Thumb";
 import { CompareToggle, SaveToggle } from "./CompareButton";
 import { PriceTag } from "./PriceTag";
@@ -42,7 +43,7 @@ export function ProductRow({ p, rank, highlight }: { p: Product; rank?: number; 
         </Link>
       </div>
       {/* 용품은 성분표가 없어 성분 칸을 두지 않는다 */}
-      {!isGoods(p.category) && (
+      {!p.category.endsWith("-goods") && (
       <div className="mt-3 flex items-stretch gap-1.5">
         {dm?.protein !== undefined ? (
           <dl className="grid flex-1 grid-cols-3 rounded-xl bg-surface-2 py-2 tabular">

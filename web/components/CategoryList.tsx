@@ -4,6 +4,7 @@ import { hasAnyPrice, lastCollected, lastCollectedLabel } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductRow } from "./ProductRow";
 import { AllergyFilterList } from "./AllergyFilter";
+import { availableConds, facetsOf } from "@/lib/filter-conds";
 import { DragRail } from "./DragRail";
 import { SpeciesTiles } from "./SpeciesTiles";
 
@@ -43,6 +44,9 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
   const collected = hasAnyPrice() ? lastCollected() : null;
   const from = Math.max(1, Math.min(page - 2, pages - 4));
   const nums = Array.from({ length: Math.min(5, pages) }, (_, i) => from + i);
+  const nav = pages > 1 ? <Pager category={category} sort={sort} page={page} pages={pages} nums={nums} /> : null;
+  // 조건 칩은 분류 전체에서 맞는 상품이 있는 것만 보인다 (거르기도 분류 전체에서 한다)
+  const conds = kind === "goods" ? [] : availableConds(sortedCategoryProducts(category, "popular"));
 
   return (
     <div className="min-h-full">
@@ -79,10 +83,14 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
           <AllergyFilterList
             young={category.startsWith("dog") ? "퍼피" : "키튼"}
             noun={kind === "treat" ? "간식" : kind === "supplement" ? "영양제" : "사료"}
+            dataUrl={`/list-data/${category}.json`}
+            sort={sort}
+            available={conds}
+            footer={nav}
             items={items.map((p) => ({
               id: p.id,
               allergens: p.allergens,
-              facets: { protein: p.ing?.dryMatter.protein, fat: p.ing?.dryMatter.fat, carbs: p.ing?.dryMatter.carbs, grainFree: p.grainFree, stages: p.stages },
+              facets: facetsOf(p),
               node: <ProductRow p={p} />,
             }))}
           />
@@ -112,7 +120,14 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         )}
       </div>
 
-      {pages > 1 && (
+      {/* 거를 수 있는 목록(사료·간식·영양제)은 페이지 번호를 목록 안에서 보여 주고, 거르는 동안 숨긴다 (AllergyFilterList footer) */}
+      {(kind === "goods" || !items.length) && nav}
+    </div>
+  );
+}
+
+function Pager({ category, sort, page, pages, nums }: { category: CategoryKey; sort: SortKey; page: number; pages: number; nums: number[] }) {
+  return (
         <nav className="flex items-center justify-center gap-1.5 px-4 pb-8 tabular">
           {page > 1 && (
             <Link href={categoryHref(category, sort, page - 1)} className="rounded-lg px-3 py-2 text-sm text-muted">
@@ -134,7 +149,5 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
             </Link>
           )}
         </nav>
-      )}
-    </div>
   );
 }
