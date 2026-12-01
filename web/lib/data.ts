@@ -387,9 +387,10 @@ export const SORT_KEYS: SortKey[] = (Object.keys(SORT_LABEL) as SortKey[]).filte
 /** 분류마다 쓸 수 있는 정렬: 용품은 성분이 없어 가격순만, 간식은 탄수화물·그레인프리 정렬을 빼고 */
 export function sortKeysFor(category: CategoryKey): SortKey[] {
   const kind = categoryKind(category);
-  if (kind === "goods") return SORT_KEYS.filter((k) => k === "popular" || k === "low-price");
-  if (kind === "treat") return SORT_KEYS.filter((k) => k !== "low-carb" && k !== "grain-free");
-  return SORT_KEYS;
+  const keys =
+    kind === "goods" ? SORT_KEYS.filter((k) => k === "popular" || k === "low-price") : kind === "treat" ? SORT_KEYS.filter((k) => k !== "low-carb" && k !== "grain-free") : SORT_KEYS;
+  // 상품이 하나도 없는 정렬은 빼고 보인다 (2026-12-01: 영양제는 성분표가 없어 단백질·지방·탄수화물 정렬이 빈 화면이었다)
+  return keys.filter((k) => k === "popular" || sortedCategoryProducts(category, k).length > 0);
 }
 
 /** 정렬·필터된 분류 상품. 성분 기준 정렬은 성분표가 있는 상품만 (수분 제외 함량으로 비교). */

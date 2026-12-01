@@ -78,6 +78,7 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
         ) : items.length ? (
           <AllergyFilterList
             young={category.startsWith("dog") ? "퍼피" : "키튼"}
+            noun={kind === "treat" ? "간식" : kind === "supplement" ? "영양제" : "사료"}
             items={items.map((p) => ({
               id: p.id,
               allergens: p.allergens,

@@ -26,7 +26,7 @@ const COND: Record<Cond, { label: (young: string) => string; test: (f: Facets) =
  * 목록 거르기: 조건 칩(고단백·저탄수…) + 피할 원료.
  * 마이펫에 등록한 알레르기가 있으면 처음부터 적용한다.
  */
-export function AllergyFilterList({ items, young = "퍼피·키튼" }: { items: Item[]; young?: string }) {
+export function AllergyFilterList({ items, young = "퍼피·키튼", noun = "사료" }: { items: Item[]; young?: string; noun?: string }) {
   const pet = useActivePet();
   // null 이면 마이펫 설정을 따른다. 사용자가 칩을 누르면 그때부터 직접 고른 값을 쓴다.
   const [picked, setPicked] = useState<AllergenKey[] | null>(null);
@@ -34,7 +34,9 @@ export function AllergyFilterList({ items, young = "퍼피·키튼" }: { items: 
   const [open, setOpen] = useState(false);
   const avoid = picked ?? pet?.avoid ?? [];
   const fromPet = picked === null && !!pet?.avoid.length;
-  const hasFacets = items.some((x) => x.facets);
+  // 이 목록에 맞는 상품이 하나도 없는 조건은 칩을 보이지 않는다 (2026-12-01: 영양제·간식은 성분표가 없어 고단백·저탄수 등을 눌러도 아무것도 안 나왔다)
+  const available = (Object.keys(COND) as Cond[]).filter((c) => items.some((x) => x.facets && COND[c].test(x.facets)));
+  const hasFacets = available.length > 0;
 
   const toggle = (k: AllergenKey) => setPicked(avoid.includes(k) ? avoid.filter((x) => x !== k) : [...avoid, k]);
   const toggleCond = (c: Cond) => {
@@ -53,7 +55,7 @@ export function AllergyFilterList({ items, young = "퍼피·키튼" }: { items: 
     <div>
       {hasFacets && (
         <div className="-mx-5 flex gap-1.5 overflow-x-auto px-5 pb-2.5 [scrollbar-width:none]" role="group" aria-label="조건으로 거르기">
-          {(Object.keys(COND) as Cond[]).map((c) => {
+          {available.map((c) => {
             const on = conds.includes(c);
             return (
               <button
@@ -118,7 +120,7 @@ export function AllergyFilterList({ items, young = "퍼피·키튼" }: { items: 
         {filtering && (
           <p className="mt-2 text-xs text-muted">
             {avoid.length > 0 && `${josa(avoid.map((a) => ALLERGEN_LABEL[a]).join("·"), "이/가")} 없는 `}
-            사료 <b className="text-ink">{shown.length}개</b>
+            {noun} <b className="text-ink">{shown.length}개</b>
             {unknown > 0 && ` · 원료 정보가 없는 ${unknown}개는 뺐어요`}. {avoid.length > 0 && "원료 이름으로만 판단해요."}
           </p>
         )}
@@ -132,7 +134,7 @@ export function AllergyFilterList({ items, young = "퍼피·키튼" }: { items: 
         </ul>
       ) : (
         <div className="py-10 text-center text-sm text-muted">
-          조건에 맞는 사료가 아직 없어요.
+          조건에 맞는 {josa(noun, "이/가")} 아직 없어요.
           <br />
           조건을 줄이거나, 쿠팡 상품이 더 연결되면 늘어나요.
           {!pet && (

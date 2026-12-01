@@ -1,32 +1,15 @@
 import Link from "next/link";
 import { getCategoryProducts, type CategoryKey } from "@/lib/data";
+import { BoneTreat, Capsule, KibbleBowl, ToyBall } from "./CuteIcons";
 
 type Tile = { key: string; label: string; href: string | null; icon: React.ReactNode };
 
-const ICON = "h-[30px] w-[30px]";
-const bowl = (
-  <svg viewBox="0 0 24 24" className={ICON} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    <path d="M3 11h18a9 9 0 0 1-18 0z" />
-    <path d="M8 8c0-1.5 1-2.5 2-2.5M12 8c0-2 1.2-3 2.5-3" />
-  </svg>
-);
-const bone = (
-  <svg viewBox="0 0 24 24" className={ICON} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    <path d="M7 9.5a2.5 2.5 0 1 1 2.5-2.5l5 5a2.5 2.5 0 1 1 2.5 2.5 2.5 2.5 0 1 1-2.5 2.5l-5-5A2.5 2.5 0 1 1 7 9.5z" />
-  </svg>
-);
-const pill = (
-  <svg viewBox="0 0 24 24" className={ICON} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-    <rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-35 12 12)" />
-    <path d="M9.7 8.7l4.6 6.6" />
-  </svg>
-);
-const ball = (
-  <svg viewBox="0 0 24 24" className={ICON} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
-    <circle cx="12" cy="12" r="8" />
-    <path d="M4.5 9.5c5 1.5 10 1.5 15 0M4.5 14.5c5-1.5 10-1.5 15 0" />
-  </svg>
-);
+// 메인 화면 메뉴와 같은 아이콘 (2026-12-01 사용자 요청)
+const ICON = "h-9 w-9";
+const bowl = <KibbleBowl className={ICON} />;
+const bone = <BoneTreat className={ICON} />;
+const pill = <Capsule className={ICON} />;
+const ball = <ToyBall className={ICON} />;
 
 /** 상품이 하나라도 있는 분류만 주소를 연결한다 (간식·용품은 상품이 들어오면 자동으로 열린다) */
 const link = (key: string) => (getCategoryProducts(key as CategoryKey).length ? `/c/${key}/` : null);
