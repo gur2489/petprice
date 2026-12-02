@@ -5,7 +5,7 @@
 // 돌아오려면 X·뒤로가기를 눌러야 한다. 같은 창으로 열면 iOS 가 쿠팡 앱만 바로 열 수도 있지만, 아니면 지금 화면이 쿠팡으로 바뀌어 더 나빠질 수 있다.
 // 그래서 모두에게 바꾸기 전에, 주소에 ?linkmode=same 을 붙여 연 기기에서만 같은 창으로 연다 (?linkmode=new 로 되돌림).
 // 쿠팡 파트너스 링크 자체는 바꾸지 않는다 (바꾸면 수수료가 기록되지 않는다).
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 const KEY = "petprice.linkmode";
 
@@ -27,4 +27,38 @@ export function CoupangLinkMode() {
     return () => document.removeEventListener("click", onClick, { capture: true });
   }, []);
   return null;
+}
+
+/** 관리자 화면: 이 기기의 쿠팡 링크 여는 방식 바꾸기 (홈 화면 앱은 주소창이 없어 ?linkmode= 를 쓸 수 없다) */
+export function CoupangLinkModeToggle() {
+  const [same, setSame] = useState<boolean | null>(null);
+  useEffect(() => {
+    try {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- 브라우저 저장값
+      setSame(localStorage.getItem(KEY) === "same");
+    } catch {
+      setSame(false);
+    }
+  }, []);
+  if (same === null) return null;
+  return (
+    <div className="rounded-2xl bg-surface-2 p-4 text-sm">
+      <p className="font-extrabold">쿠팡 링크 여는 방식 시험 (이 기기만)</p>
+      <p className="mt-1 text-[13px] text-muted">지금: {same ? "같은 창으로 열기" : "새 창으로 열기 (기본)"}. 바꾼 뒤 상품 페이지에서 쿠팡 버튼을 눌러 보세요.</p>
+      <button
+        onClick={() => {
+          try {
+            if (same) localStorage.removeItem(KEY);
+            else localStorage.setItem(KEY, "same");
+          } catch {
+            /* 저장이 막힌 브라우저 */
+          }
+          location.reload();
+        }}
+        className="mt-2 rounded-xl bg-ink px-4 py-2 text-[13px] font-bold text-bg"
+      >
+        {same ? "새 창으로 되돌리기" : "같은 창으로 열기로 바꾸기"}
+      </button>
+    </div>
+  );
 }
