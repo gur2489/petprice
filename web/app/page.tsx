@@ -3,6 +3,7 @@ import Link from "next/link";
 import { bargainProducts, CATEGORIES, getCategoryProducts, sortedCategoryProducts, type CategoryKey, type Product, type SortKey } from "@/lib/data";
 import { hasAnyPrice, lastCollectedLabel } from "@/lib/prices";
 import { GUIDES } from "@/lib/guides";
+import { getBrands } from "@/lib/brands";
 import { ProductList } from "@/components/ProductRow";
 import { ProductGrid, ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
@@ -107,6 +108,10 @@ export default function Home() {
     .map(([label, is]) => ({ label, list: allBargains.filter((p) => is(p.category)).slice(0, 10) }))
     .filter((t) => t.list.length > 0);
   const vs = vsPairs().slice(0, 3);
+  const topFoodBrands = getBrands()
+    .filter((b) => b.formulas > 0)
+    .sort((a, b) => b.products.length - a.products.length)
+    .slice(0, 10);
   const withImg = uniq(dog.filter((p) => p.image && p.ing));
   const pair = [withImg[0], withImg.find((p) => p.brand !== withImg[0]?.brand)].filter(Boolean) as Product[];
 
@@ -250,6 +255,25 @@ export default function Home() {
           </Link>
         ))}
       </div>
+
+      {/* 브랜드로 보기 (2026-12-02: 브랜드 페이지로 가는 길이 바닥글에만 있어 몰랐다는 지적) — 사료가 있는 브랜드 중 상품이 많은 순 */}
+      {topFoodBrands.length > 0 && (
+        <div className="px-5 pb-6">
+          <div className="flex items-end justify-between">
+            <h2 className="text-[17px] font-extrabold tracking-tight">브랜드로 보기</h2>
+            <Link href="/brand/" className="text-[13px] font-bold text-muted hover:text-ink">
+              전체 브랜드 ›
+            </Link>
+          </div>
+          <div className="mt-2.5 flex flex-wrap gap-2">
+            {topFoodBrands.map((b) => (
+              <Link key={b.slug} href={`/brand/${b.slug}/`} className="rounded-full bg-surface-2 px-3.5 py-2 text-[14px] font-bold hover:bg-brand-soft">
+                {b.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
 
       <Band />
 

@@ -4,7 +4,11 @@ import { notFound } from "next/navigation";
 import { CATEGORIES } from "@/lib/data";
 import { brandSlug, getBrand, getBrands } from "@/lib/brands";
 import { shortName, vsPairs, vsSlug } from "@/lib/similar";
-import { ProductList } from "@/components/ProductRow";
+import { ProductList, ProductRow } from "@/components/ProductRow";
+import { MoreItems } from "@/components/MoreItems";
+
+/** 분류마다 처음 보여 줄 상품 수 (나머지는 "더 보기") */
+const FIRST = 5;
 
 export const dynamicParams = false;
 
@@ -71,11 +75,14 @@ export default async function BrandPage({ params }: Props) {
       {b.categories.map((k) => {
         const list = b.products.filter((p) => p.category === k);
         return (
-          <section key={k} className="px-5 pt-7">
+          <section key={k} className="scroll-mt-28 px-5 pt-7">
             <h2 className="text-[19px] font-extrabold">
               {b.name} {CATEGORIES[k].name} <span className="text-sm font-semibold text-muted">{list.length}개</span>
             </h2>
-            <ProductList products={list} />
+            <ProductList products={list.slice(0, FIRST)} />
+            {list.length > FIRST && (
+              <MoreItems items={list.slice(FIRST).map((p) => ({ key: p.id, node: <ProductRow p={p} /> }))} />
+            )}
           </section>
         );
       })}

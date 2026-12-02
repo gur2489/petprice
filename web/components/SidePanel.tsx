@@ -2,13 +2,8 @@ import Link from "next/link";
 import { topBrands } from "@/lib/data";
 import { Logo } from "./Logo";
 import { brandSlug } from "@/lib/brands";
+import { QuickConditions } from "./QuickConditions";
 
-const QUICK = [
-  { href: "/best/dog-high-protein/", label: "고단백" },
-  { href: "/best/dog-low-fat/", label: "저지방" },
-  { href: "/best/dog-low-carb/", label: "저탄수" },
-  { href: "/best/dog-grain-free/", label: "그레인프리" },
-];
 
 /** PC(1024px 이상)에서 앱 화면 왼쪽에 보이는 브랜드 패널 */
 export function SidePanel() {
@@ -39,12 +34,12 @@ export function SidePanel() {
         </button>
       </form>
 
-      <div className="mt-6 flex flex-wrap gap-2">
-        {QUICK.map((q) => (
-          <Link key={q.href} href={q.href} className="rounded-full bg-brand-soft px-4 py-2 text-[15px] font-semibold text-brand hover:bg-brand hover:text-white">
-            {q.label}
-          </Link>
-        ))}
+      <div className="mt-6">
+        <QuickConditions />
+      </div>
+
+      {/* 브랜드별로 보기 (2026-12-02: 브랜드 페이지로 가는 길이 잘 안 보였다) */}
+      <div className="mt-3 flex flex-wrap gap-2">
         {brands.map((b) => (
           <Link
             key={b}
@@ -54,6 +49,9 @@ export function SidePanel() {
             {b}
           </Link>
         ))}
+        <Link href="/brand/" className="rounded-full px-3 py-2 text-[15px] font-bold text-muted hover:text-ink">
+          전체 브랜드 ›
+        </Link>
       </div>
 
       <div className="mt-14 grid grid-cols-3 gap-2">

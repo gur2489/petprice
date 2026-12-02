@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useSpecies } from "@/lib/species-pref";
 
 /** 배너 슬라이드: 손가락으로 넘기고, PC는 화살표, 5초마다 자동으로 넘어간다 */
 export function Carousel({ slides }: { slides: React.ReactNode[] }) {
@@ -64,8 +65,11 @@ export function Carousel({ slides }: { slides: React.ReactNode[] }) {
 export type MenuItem = { href: string | null; label: string; sub?: string; icon: React.ReactNode; tone: string };
 
 /** 강아지/고양이 탭 + 둥근 아이콘 메뉴. 상품이 없는 동물은 안내 카드를 보여 준다. */
+/** 홈 강아지/고양이 메뉴. tabs[0] 강아지, tabs[1] 고양이. 고른 동물은 기억해 두어 뒤로 오거나 다시 와도 그대로다 */
 export function SpeciesMenu({ tabs }: { tabs: { label: string; face?: React.ReactNode; items: MenuItem[]; empty?: React.ReactNode }[] }) {
-  const [k, setK] = useState(0);
+  const [species, setSpecies] = useSpecies();
+  const k = species === "cat" && tabs.length > 1 ? 1 : 0;
+  const setK = (j: number) => setSpecies(j === 1 ? "cat" : "dog");
   const tab = tabs[k];
   return (
     <div>
