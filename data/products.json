@@ -42407,11 +42407,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6fYxPp3h6",
@@ -51331,7 +51327,7 @@
       "category": "cat-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 페르시안 어덜트 고양이 사료",
-      "link": "https://link.coupang.com/a/i8la7AjQhU",
+      "link": "https://link.coupang.com/a/i9qJkVmFVs",
       "image": "https://ads-partners.coupang.com/image1/BumoJfrZWYud2OqpBpf2eh8OKcR8Pb_VwwJcWIDpfPpSU3upxrPO1DXsjeecEblQuQaAINg5O_t-0vJpzJxZUHXZf5z2tbrr2tf8kiHtk56AVwBfpvL8QlDlqO2krc6uPPcGOnKMDLZXRLkHfQ9F5XQzBg8sSJwq8GsiUcEzZBT3KqxGTUSVxeJ16kRDEkgqNrxu4wqg6Zx16raXbie46c6JW0A8BGH-9rUiBnCot3tWeRBiVL5QfecnCo5KQFrUQq0dbPkSkKEEl5_FhvEszJPC_89KNqAb7yHYLsk_k5I3L6Tp5gVJPPlNRK3JoKrRdDAEJQojSdk2_Nrk-avV4LcN09r2LKqLBu98lo65wkoPPwDWj_PAaMsVV8B7_4Jb2ogzfQNzEVc8bsUfGthCbiLTd9jY0C0wt8OaOkfiLlT2fGTQzDTAbL0Z31gOyMDdgb03qteKN5GX3WTCGCFYjFJVP_uNTbfTgGAy-DOtac8-WF9_gJK0GnStoQ06dMHo4l7oM6XtpQCXGPMmhe_y9EtJ7PmKJttVTSkOxr00MNzNASod-U0n_MgnKCrRG22TVjaSzMw3iv71-3d3ZT9AGjFwNjuSv8KlP-7EeaxAagA=",
       "imageSource": {
         "site": "coupang",
@@ -51341,12 +51337,12 @@
       "coupang": {
         "productId": "9590469575",
         "itemId": "21427563638",
-        "vendorItemId": "95136075366",
+        "vendorItemId": "76177132318",
         "name": "로얄캐닌 페르시안 어덜트 고양이 사료",
         "keyword": "로얄캐닌 페르시안 어덜트",
-        "linkedBy": "catalog",
+        "linkedBy": "seller",
         "linkedAt": "2026-12-02",
-        "linkFor": "95136075366"
+        "linkFor": "76177132318"
       },
       "nutrition": {
         "protein": 30.0,
@@ -51510,7 +51506,7 @@
         "productId": "1459642193",
         "itemId": "2511595839",
         "vendorItemId": "70504635983",
-        "name": "요기쏘 고양이 극세사 이글루 하우스, 그레이, 1개",
+        "name": "요기쏘 고양이 극세사 이글루 하우스",
         "keyword": "요기쏘 고양이 극세사 이글루 하우스, 그레이, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
@@ -51907,7 +51903,7 @@
         "productId": "10208363",
         "itemId": "44842398",
         "vendorItemId": "87791561176",
-        "name": "몽이 고양이모래",
+        "name": "몽이 고양이모래, 5L, 4개",
         "keyword": "몽이 고양이모래, 5L, 4개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
