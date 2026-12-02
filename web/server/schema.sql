@@ -84,3 +84,35 @@ CREATE TABLE IF NOT EXISTS subscriptions (
   UNIQUE (email, product_id, kind)
 );
 CREATE INDEX IF NOT EXISTS idx_sub_product ON subscriptions (product_id, verified);
+
+-- 찜·가격 알림(웹 푸시) — 2026-12-01. 실제로는 처음 쓸 때 server/alerts.ts 가 만든다 (같은 정의)
+CREATE TABLE IF NOT EXISTS saved_items (
+  user_id    INTEGER NOT NULL,
+  product_id TEXT    NOT NULL,
+  created_at TEXT    NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (user_id, product_id)
+);
+CREATE TABLE IF NOT EXISTS push_subs (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id     INTEGER NOT NULL,
+  endpoint    TEXT    NOT NULL UNIQUE,
+  p256dh      TEXT    NOT NULL,
+  auth        TEXT    NOT NULL,
+  consent_at  TEXT    NOT NULL DEFAULT (datetime('now')),   -- 광고성 정보 수신 동의 시각 (2년마다 다시 확인)
+  last_ok_at  TEXT,
+  fail_count  INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS idx_push_subs_user ON push_subs (user_id);
+CREATE TABLE IF NOT EXISTS price_alerts (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  product_id      TEXT    NOT NULL,
+  product_name    TEXT,
+  low             INTEGER NOT NULL DEFAULT 1,
+  target_price    INTEGER,
+  created_at      TEXT    NOT NULL DEFAULT (datetime('now')),
+  last_sent_at    TEXT,
+  last_sent_price INTEGER,
+  UNIQUE (user_id, product_id)
+);
+CREATE INDEX IF NOT EXISTS idx_price_alerts_user ON price_alerts (user_id);

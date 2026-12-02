@@ -3,8 +3,9 @@
 // 사이트 서버가 GitHub 작업을 workflow_dispatch 로 시작한다 (이미 돌고 있으면 건너뜀). 쿠팡 API는 여기서 부르지 않는다.
 // - "5 * * * *"   매시간 5분: 가격 수집 (/api/cron/collect)
 // - "35 6 * * *"  매일 15:35(한국): 성분 채우기 (/api/cron/fill)
+// - "10 3,10 * * *" 매일 12:10·19:10(한국): 가격 알림 발송 (/api/cron/alerts → price-alerts.yml)
 // 비밀 값 CRON_SECRET 은 Pages(petprice)와 이 Worker 에 같은 값으로 넣는다.
-const PATHS = { "5 * * * *": "/api/cron/collect", "35 6 * * *": "/api/cron/fill" };
+const PATHS = { "5 * * * *": "/api/cron/collect", "35 6 * * *": "/api/cron/fill", "10 3,10 * * *": "/api/cron/alerts" };
 
 export default {
   async scheduled(event, env, ctx) {

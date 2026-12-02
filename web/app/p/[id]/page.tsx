@@ -7,6 +7,7 @@ import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
 import { PetDaily } from "@/components/PetDaily";
 import { CompareToggle, RecordView, SaveToggle } from "@/components/CompareButton";
+import { PriceAlertButton } from "@/components/PriceAlert";
 import { canCompare, kcalBasis } from "@/lib/compare-basis";
 import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
@@ -502,6 +503,7 @@ export default async function ProductPage({ params }: Props) {
 
       {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}
       <div className="sticky bottom-[60px] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface px-5">
+        <PriceAlertButton productId={p.id} name={p.name} price={p.price?.current ?? null} />
         {canCompare(p) && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
         <a
           href={p.link}

@@ -4,10 +4,13 @@ import { EmptyState } from "@/components/ui";
 import { DogSamoyed } from "@/components/CuteIcons";
 import { useSaved } from "@/components/CompareButton";
 import { MiniList } from "@/components/MiniList";
+import { BulkAlertPanel } from "@/components/AlertPanels";
 
 export function SavedClient() {
   const ids = useSaved();
   return (
+    <div className="space-y-4">
+    <BulkAlertPanel ids={ids} />
     <MiniList
       ids={ids}
       empty={
@@ -23,5 +26,6 @@ export function SavedClient() {
         </EmptyState>
       }
     />
+    </div>
   );
 }

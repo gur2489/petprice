@@ -437,6 +437,15 @@ export function bargainProducts(): Product[] {
     .sort((a, b) => (a.price!.vsAvg ?? 0) - (b.price!.vsAvg ?? 0));
 }
 
+/** 가격 알림 '평소보다 싸지면' 기준: '평소보다 싼 상품'과 같은 조건 + 평균보다 3% 넘게 쌀 때 (tools/send_alerts.py 가 /price-index.json 으로 읽는다) */
+export const ALERT_MIN_DROP = 3;
+export function isAlertLow(p: Product): boolean {
+  const s = p.price;
+  if (!s || s.days < BARGAIN_MIN_DAYS || s.vsAvg === null) return false;
+  if (s.vsAvg < -BARGAIN_MAX_DROP || s.vsAvg > -ALERT_MIN_DROP) return false;
+  return s.verdict === "low" || !!s.lowestDays;
+}
+
 /** 성분 정보가 있는 상품 수 */
 export function ingredientCoverage(): { with: number; total: number } {
   const all = getProducts();

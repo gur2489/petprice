@@ -14,7 +14,7 @@ export default function SavedPage() {
             최근 본 상품 ›
           </Link>
         </div>
-        <p className="text-sm text-muted">이 브라우저에 저장돼요. 쿠팡 가격 알림이 생기면 찜한 상품부터 알려 드릴게요.</p>
+        <p className="text-sm text-muted">이 브라우저에 저장되고, 로그인하면 계정에도 저장돼요.</p>
       </div>
       <SavedClient />
     </div>
