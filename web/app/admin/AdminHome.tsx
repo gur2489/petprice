@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { loadReport, type Report } from "./report";
-import { CoupangLinkModeToggle } from "@/components/CoupangLinkMode";
 
 /** 관리자 대시보드: 오늘 확인이 필요한 특이사항 */
 export function AdminHome() {
@@ -43,10 +42,6 @@ export function AdminHome() {
       <p className="mt-1 text-sm text-muted">
         판매 중 {i.total}개 · 마지막 가격 수집 {i.lastCollected ?? "-"} · 이 보고서는 {i.builtAt} 배포 기준이에요.
       </p>
-
-      <div className="mt-4">
-        <CoupangLinkModeToggle />
-      </div>
 
       <section className="mt-5 space-y-2.5">
         <h2 className="text-[17px] font-extrabold">특이사항</h2>
