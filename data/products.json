@@ -5300,11 +5300,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251118001",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXOhT4Shpc",
