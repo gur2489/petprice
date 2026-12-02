@@ -13731,11 +13731,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2klDUEF7Q",
@@ -15783,11 +15779,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2ky1imjbE",
@@ -51506,7 +51498,7 @@
         "productId": "1459642193",
         "itemId": "2511595839",
         "vendorItemId": "70504635983",
-        "name": "요기쏘 고양이 극세사 이글루 하우스",
+        "name": "요기쏘 고양이 극세사 이글루 하우스, 그레이, 1개",
         "keyword": "요기쏘 고양이 극세사 이글루 하우스, 그레이, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
@@ -51676,7 +51668,7 @@
         "productId": "9487186330",
         "itemId": "28251971272",
         "vendorItemId": "95172783059",
-        "name": "네코이찌 대형 장난감 공놀이 고양이 원형 스크래쳐, 내추럴, 1개",
+        "name": "네코이찌 대형 장난감 공놀이 고양이 원형 스크래쳐",
         "keyword": "네코이찌 대형 장난감 공놀이 고양이 원형 스크래쳐, 내추럴, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
