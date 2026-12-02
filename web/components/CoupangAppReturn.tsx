@@ -48,6 +48,54 @@ export function CoupangAppReturn() {
       win = window.open(a.href, "_blank");
       log(win ? "새 창 열림 (닫기 손잡이 받음)" : "새 창 손잡이 없음 → 닫기 불가");
       save(lines);
+      startWatch();
+    };
+    const tryClose = (why: string) => {
+      const w = win;
+      if (!w) return;
+      win = null;
+      try {
+        if (w.closed) {
+          log(`${why}: 쿠팡 창이 이미 닫혀 있음 (직접 닫은 것)`);
+          return;
+        }
+        w.close();
+        log(`${why}: 쿠팡 창 닫기 시도`);
+      } catch (err) {
+        log(`닫기 오류: ${String(err).slice(0, 80)}`);
+        return;
+      }
+      setTimeout(() => {
+        try {
+          log(w.closed ? "쿠팡 창 닫힘 ✅" : "쿠팡 창이 아직 열려 있음 ❌");
+        } catch {
+          log("닫혔는지 확인 불가");
+        }
+      }, 500);
+    };
+    // 2차 시험: 홈 화면 앱에서는 쿠팡 창이 멍냥밥을 덮어 '다시 보임'이 X를 누른 뒤에야 온다(1차 기록).
+    // 그래서 가려진 동안에도 0.5초마다 시계를 돌려, 앱으로 넘어가 멈췄던 시계가 다시 돌기 시작하면(3초 넘게 건너뜀) 그때 닫아 본다.
+    let watch: ReturnType<typeof setInterval> | undefined;
+    let ticks = 0;
+    const startWatch = () => {
+      clearInterval(watch);
+      ticks = 0;
+      let last = performance.now();
+      watch = setInterval(() => {
+        const now = performance.now();
+        const gap = now - last;
+        last = now;
+        ticks++;
+        if (ticks === 4) log(`가려진 동안 시계 도는 중 (${document.visibilityState})`);
+        if (gap > 3000) {
+          log(`시계가 ${(gap / 1000).toFixed(1)}초 멈췄다 다시 돎 (앱 다녀옴)`);
+          if (away) tryClose("앱에서 돌아옴");
+        }
+        if (!win || now - t0 > 10 * 60 * 1000) {
+          clearInterval(watch);
+          log("시계 멈춤");
+        }
+      }, 500);
     };
     const onVis = () => {
       if (!t0) return;
@@ -58,22 +106,8 @@ export function CoupangAppReturn() {
         return;
       }
       log("멍냥밥 다시 보임");
-      if (!away || !win) return;
+      if (away) tryClose("다시 보임");
       away = false;
-      try {
-        win.close();
-        log("쿠팡 창 닫기 시도");
-      } catch (err) {
-        log(`닫기 오류: ${String(err).slice(0, 80)}`);
-      }
-      const w = win;
-      setTimeout(() => {
-        try {
-          log(w.closed ? "쿠팡 창 닫힘 ✅" : "쿠팡 창이 아직 열려 있음 ❌");
-        } catch {
-          log("닫혔는지 확인 불가");
-        }
-      }, 500);
     };
     const onBlur = () => log("포커스 잃음");
     const onFocus = () => log("포커스 돌아옴");
@@ -85,6 +119,7 @@ export function CoupangAppReturn() {
     window.addEventListener("focus", onFocus);
     window.addEventListener("pageshow", onShow);
     return () => {
+      clearInterval(watch);
       document.removeEventListener("click", onClick, { capture: true });
       document.removeEventListener("visibilitychange", onVis);
       window.removeEventListener("blur", onBlur);
