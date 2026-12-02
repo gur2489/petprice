@@ -14890,11 +14890,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuAaGbD2",
@@ -17767,11 +17763,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kOMn6vf2",
@@ -23904,11 +23896,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2luCsM3jg",
@@ -24441,11 +24429,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lxA8BvxY",
@@ -29216,7 +29200,7 @@
       "category": "cat-treat",
       "brand": "비타크래프트",
       "name": "비타크래프트 캣 스틱 간식 3p",
-      "link": "https://link.coupang.com/a/i6ssdp7lgO",
+      "link": "https://link.coupang.com/a/i89xM7PWnY",
       "image": "https://ads-partners.coupang.com/image1/YmyAu0rtVskXN5ZzYtNZI2GAuVlJHMARC3gPeJ0Y01lW3c6VfO4VqiuWA2BIqgLYG1QLnCUuU7nu_OAxnrnA-DbVUi-dldHctrX3JEh7qXc9kNxqPma1--Ffc2sT2xOBGrg_qtvI5-kFF2VPqbMSNG3v2zRlyPmAH8-Vtibeu7aj2cJJGbiAYxlaSJ1P-KhDVGET2h-74r1GWF3uIMgldd8bfIvyek8m3C0FMLfQXkRgj_Q4BPGSXxVb2fg5Z0oWqmTj6tHItYPdfrm9YOqF9FAxzmHaFn9If1SQuDurmcR3ImSZIcr0um9ADImaY_ukONcaDCCkmMWfgDu3K7uP6sAjMCrvExQKDqcz4dnTxqe2TuIEorRkKgt6BUjIMMNtLxl0i9dr8n03fAFsbPjZyqw5utW72hbRUl-wZxp7mxnVYCXHXsEj3wgnnKhjB61GHyhTNHqLOzhZ5vYdqTy35CvYB3-SKrVM1PVmlvsOviOow-fu89dZXcNw9PoEWRHDahclwYYFigeHpDd6tgUTTP33aH1C073L8nGVJizTQFHFHsOvxkYNFMVcNT1pqqp1NEloc1VeJ672uFPN6VtDcseXyQWLYr4k2eoSYGVzGOg=",
       "imageSource": {
         "site": "coupang",
@@ -29226,12 +29210,12 @@
       "coupang": {
         "productId": "1297261186",
         "itemId": "2310186917",
-        "vendorItemId": "95861332251",
+        "vendorItemId": "93636388926",
         "name": "비타크래프트 캣 스틱 간식 3p",
         "keyword": "비타크래프트 캣 스틱 간식 3p",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "linkFor": "95861332251"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-02",
+        "linkFor": "93636388926"
       },
       "nutrition": null,
       "ingredients": null,
@@ -32990,11 +32974,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57EJfosvI",
@@ -33162,11 +33142,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57HTCQen6",
@@ -37148,11 +37124,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i58bq8WGqG",
@@ -37561,11 +37533,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i58bASgZ4u",
