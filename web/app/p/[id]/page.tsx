@@ -502,7 +502,7 @@ export default async function ProductPage({ params }: Props) {
       </p>
 
       {/* 높이 72px 고정: 휴대폰 비교함 바(CompareDock)가 이 위에 붙는다 */}
-      <div className="sticky bottom-[60px] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface px-5">
+      <div className="sticky bottom-[calc(60px+env(safe-area-inset-bottom))] z-10 mt-6 flex h-[72px] items-center gap-2 border-t border-line bg-surface px-5">
         <PriceAlertButton productId={p.id} name={p.name} price={p.price?.current ?? null} />
         {canCompare(p) && <CompareToggle id={p.id} size="lg" className="shrink-0" />}
         <a

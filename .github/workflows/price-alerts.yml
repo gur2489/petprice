@@ -10,6 +10,10 @@ on:
         description: "보낼 내용만 보기 (보내지 않음)"
         type: boolean
         default: false
+      test_user:
+        description: "이 회원 번호의 기기에만 '알림 시험' 보내기 (비우면 보통 발송)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -36,4 +40,6 @@ jobs:
           MNBAP_ADMIN_TOKEN: ${{ secrets.MNBAP_ADMIN_TOKEN }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PYTHONIOENCODING: utf-8
-        run: python tools/send_alerts.py ${{ inputs.dry_run && '--dry-run' || '' }}
+          TEST_USER: ${{ inputs.test_user }}
+        run: |
+          if [ -n "$TEST_USER" ]; then python tools/send_alerts.py --test-user "$TEST_USER"; else python tools/send_alerts.py ${{ inputs.dry_run && '--dry-run' || '' }}; fi

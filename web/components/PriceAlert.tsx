@@ -12,6 +12,7 @@ import { consentNotice, removeAlert, saveAlert, useMyAlerts } from "@/lib/alerts
 import { enablePush, pushSupport, type PushSupport } from "@/lib/push";
 import { won } from "@/lib/format";
 import { IosInstallSteps } from "./IosInstallSteps";
+import { IosInstallButton } from "./IosInstallGuide";
 
 const Bell = ({ on }: { on?: boolean }) => (
   <svg viewBox="0 0 24 24" className="h-5 w-5" fill={on ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -134,6 +135,7 @@ function AlertSheet({ productId, name, price, loggedIn, meLoaded, onClose }: { p
         ) : support === "ios-install" ? (
           <div className="mt-4 space-y-2 rounded-2xl bg-surface-2 p-4 text-sm leading-relaxed">
             <p className="font-extrabold">아이폰은 홈 화면 앱에서 알림을 켤 수 있어요</p>
+            <IosInstallButton className="mt-1" />
             <IosInstallSteps forPush />
           </div>
         ) : support === "unsupported" ? (

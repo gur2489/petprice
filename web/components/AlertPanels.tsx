@@ -10,6 +10,7 @@ import { loadCompareIndex, type CompareRow } from "./CompareBoard";
 import { ProductImg } from "./ProductImg";
 import { won } from "@/lib/format";
 import { IosInstallSteps } from "./IosInstallSteps";
+import { IosInstallButton } from "./IosInstallGuide";
 
 const CONSENT = "(필수) 가격 알림(광고성 정보) 수신에 동의해요. 이 기기로 웹 푸시를 보내며, 밤 9시~아침 8시에는 보내지 않아요.";
 
@@ -25,6 +26,7 @@ function SupportNote({ support }: { support: PushSupport | null }) {
     return (
       <div className="space-y-1.5 rounded-2xl bg-surface-2 p-3.5 text-[13px] leading-relaxed">
         <p className="font-extrabold">아이폰은 홈 화면에 추가한 앱에서 알림을 켤 수 있어요</p>
+        <IosInstallButton className="mt-1" />
         <IosInstallSteps forPush />
       </div>
     );

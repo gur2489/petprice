@@ -17,6 +17,8 @@
 
 환경 변수: MNBAP_ADMIN_TOKEN(관리자 키), VAPID_PRIVATE_KEY(웹 푸시 비공개 키)
   python tools/send_alerts.py --dry-run   보낼 내용만 보여 주고 보내지도 기록하지도 않는다
+  python tools/send_alerts.py --test-user 1   그 사람 기기에만 "알림 시험"을 보낸다 (조건·7일 제한 무시, 보낸 기록은 남기지 않음.
+                                              광고가 아니라 도착 확인용이라 "(광고)"를 붙이지 않는다)
 """
 from __future__ import annotations
 
@@ -101,10 +103,46 @@ def pick(alert: dict, p: dict, now: dt.datetime) -> tuple[str, float] | None:
     return text, score
 
 
+def push(sub: dict, payload: str) -> str:
+    """한 기기로 보내기 → "ok" | "dead"(404·410: 사용자가 알림을 끔) | "failed" """
+    from pywebpush import WebPushException, webpush  # GitHub 작업에서만 설치한다
+
+    try:
+        webpush(
+            subscription_info={"endpoint": sub["endpoint"], "keys": {"p256dh": sub["p256dh"], "auth": sub["auth"]}},
+            data=payload,
+            vapid_private_key=os.environ["VAPID_PRIVATE_KEY"],
+            vapid_claims={"sub": SITE},
+            ttl=6 * 3600,  # 6시간 안에 기기에 닿지 않으면 버린다 (밤에 늦게 뜨지 않게)
+            timeout=15,
+        )
+        return "ok"
+    except WebPushException as e:
+        code = getattr(e.response, "status_code", None)
+        print(f"  기기 발송 실패 {code}: {str(e)[:120]}")
+        return "dead" if code in (404, 410) else "failed"
+    except Exception as e:  # 네트워크 오류 등
+        print(f"  기기 발송 실패: {str(e)[:120]}")
+        return "failed"
+
+
+def send_test(users: list, user_id: int, token: str) -> int:
+    u = next((x for x in users if x["userId"] == user_id), None)
+    if not u:
+        print(f"사람 {user_id}: 알림을 신청했고 기기가 등록된 기록이 없습니다 (가격 알림을 하나 이상 신청해야 목록에 나옵니다).")
+        return 1
+    payload = json.dumps({"title": "멍냥밥 알림 시험", "body": "가격 알림이 이 기기에 잘 도착했어요. 실제 알림은 신청한 조건이 맞을 때 보내 드려요.", "url": "/alerts/", "tag": "alert-test"}, ensure_ascii=False)
+    res = {s["endpoint"]: push(s, payload) for s in u["subs"]}
+    r = post_json(f"{SITE}/api/alerts/sent", {"sent": [], "ok": [e for e, v in res.items() if v == "ok"], "failed": [e for e, v in res.items() if v == "failed"], "dead": [e for e, v in res.items() if v == "dead"]}, token)
+    print(f"알림 시험: 기기 {len(res)}대 → {list(res.values())} (기록 {r})")
+    return 0 if "ok" in res.values() else 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force-time", action="store_true", help="시험용: 보내는 시간대 검사를 건너뛴다 (실제 발송에는 쓰지 않는다)")
+    ap.add_argument("--test-user", type=int, help="이 사람 기기에만 알림 시험을 보낸다")
     args = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -121,6 +159,9 @@ def main() -> int:
     index = get_json(f"{SITE}/price-index.json")
     users = get_json(f"{SITE}/api/alerts/queue", token)["users"]
     print(f"가격 요약 {len(index)}개, 알림 받을 사람 {len(users)}명 (알림 {sum(len(u['alerts']) for u in users)}개, 기기 {sum(len(u['subs']) for u in users)}대)")
+
+    if args.test_user:
+        return send_test(users, args.test_user, token)
 
     plan = []  # (user, alert, product, text)
     skipped = {"없는 상품": 0, "오래된 가격": 0}
@@ -150,10 +191,7 @@ def main() -> int:
     if not plan:
         return 0
 
-    from pywebpush import WebPushException, webpush  # GitHub 작업에서만 설치한다
-
-    key = os.environ.get("VAPID_PRIVATE_KEY")
-    if not key:
+    if not os.environ.get("VAPID_PRIVATE_KEY"):
         print("::error::VAPID_PRIVATE_KEY 가 없습니다.")
         return 1
     ok, failed, dead, sent = set(), set(), set(), []
@@ -169,24 +207,9 @@ def main() -> int:
         for s in u["subs"]:
             if s["endpoint"] in dead:
                 continue
-            try:
-                webpush(
-                    subscription_info={"endpoint": s["endpoint"], "keys": {"p256dh": s["p256dh"], "auth": s["auth"]}},
-                    data=payload,
-                    vapid_private_key=key,
-                    vapid_claims={"sub": SITE},
-                    ttl=6 * 3600,  # 6시간 안에 기기에 닿지 않으면 버린다 (밤에 늦게 뜨지 않게)
-                    timeout=15,
-                )
-                ok.add(s["endpoint"])
-                delivered = True
-            except WebPushException as e:
-                code = getattr(e.response, "status_code", None)
-                (dead if code in (404, 410) else failed).add(s["endpoint"])
-                print(f"  기기 발송 실패 {code}: {str(e)[:120]}")
-            except Exception as e:  # 네트워크 오류 등
-                failed.add(s["endpoint"])
-                print(f"  기기 발송 실패: {str(e)[:120]}")
+            res = push(s, payload)
+            {"ok": ok, "dead": dead, "failed": failed}[res].add(s["endpoint"])
+            delivered = delivered or res == "ok"
         if delivered:
             sent.append({"userId": u["userId"], "productId": a["productId"], "price": int(p["current"])})
     ok -= dead
