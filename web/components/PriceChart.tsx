@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-type Point = { date: string; price: number };
+type Point = { date: string; price: number; blip?: boolean; before?: boolean };
 
 const RANGES = [
   { key: "1m", label: "1개월", days: 30 },
@@ -47,21 +47,29 @@ export function PriceChart({ points }: { points: Point[] }) {
   const shown = points.filter((p) => p.date >= since);
   const H = W < 480 ? 190 : 230;
 
+  // 세로 범위는 보이는 점 전부로 잡고, 최고·최저 선은 판매 조건을 바꾼 뒤의 '하루만 튄 값이 아닌' 가격으로 긋는다
+  // (튄 값·바꾸기 전 값으로 최고·최저를 그으면 지금 가격이 저점·고점처럼 보인다. 2026-12-02)
   const prices = shown.map((p) => p.price);
-  const min = Math.min(...prices);
-  const max = Math.max(...prices);
-  const span = max - min || max * 0.1 || 1;
+  const lo = Math.min(...prices);
+  const hi = Math.max(...prices);
+  const basis = shown.filter((p) => !p.blip && !p.before).map((p) => p.price);
+  const ref = basis.length ? basis : prices;
+  const min = Math.min(...ref);
+  const max = Math.max(...ref);
+  const span = hi - lo || hi * 0.1 || 1;
   // 기록이 기간보다 짧으면 첫 기록부터 그려서 그래프가 한쪽에 몰리지 않게 한다
   const t0 = new Date((shown[0]?.date ?? since) + "T00:00:00Z").getTime();
   const t1 = new Date(last.date + "T00:00:00Z").getTime();
   const x = (d: string) => PAD.l + ((new Date(d + "T00:00:00Z").getTime() - t0) / Math.max(t1 - t0, 1)) * (W - PAD.l - PAD.r);
-  const y = (v: number) => PAD.t + (1 - (v - (min - span * 0.15)) / (span * 1.3)) * (H - PAD.t - PAD.b);
+  const y = (v: number) => PAD.t + (1 - (v - (lo - span * 0.15)) / (span * 1.3)) * (H - PAD.t - PAD.b);
 
-  // 계단형: 가격은 다음 기록 전까지 유지된 것으로 본다
-  let path = "";
-  shown.forEach((p, i) => {
-    path += i === 0 ? `M${x(p.date)},${y(p.price)}` : `H${x(p.date)}V${y(p.price)}`;
-  });
+  // 계단형: 가격은 다음 기록 전까지 유지된 것으로 본다. 판매 조건을 바꾸기 전 부분은 흐린 선으로 따로 그린다
+  const firstAfter = shown.findIndex((p) => !p.before);
+  const changeAt = firstAfter > 0 ? shown[firstAfter].date : null;
+  const stepPath = (pts: Point[]) => pts.map((p, i) => (i === 0 ? `M${x(p.date)},${y(p.price)}` : `H${x(p.date)}V${y(p.price)}`)).join("");
+  const beforePath = changeAt ? stepPath(shown.slice(0, firstAfter + 1)) : "";
+  const path = stepPath(firstAfter < 0 ? shown : shown.slice(Math.max(firstAfter, 0)));
+  const blips = shown.filter((p) => p.blip);
 
   // 누르거나 손가락으로 훑으면 그날 가격을 보여 준다 (그래프 전체가 누르는 영역)
   const pick = (clientX: number) => {
@@ -75,7 +83,9 @@ export function PriceChart({ points }: { points: Point[] }) {
     setActive(best);
   };
   const cur = active !== null && shown[active] ? shown[active] : null;
-  const tipLeft = cur ? Math.min(Math.max(x(cur.date), 70), W - 70) : 0;
+  // 말풍선이 그래프 밖으로 나가지 않게 (설명이 붙으면 더 넓다)
+  const half = cur?.blip || cur?.before ? 125 : 70;
+  const tipLeft = cur ? Math.min(Math.max(x(cur.date), half), W - half) : 0;
 
   return (
     <div>
@@ -123,7 +133,26 @@ export function PriceChart({ points }: { points: Point[] }) {
                 <tspan fill="var(--muted)">최저 </tspan>
                 <tspan fontWeight={700}>{won(min)}</tspan>
               </text>
+              {changeAt && (
+                <>
+                  <line x1={x(changeAt)} x2={x(changeAt)} y1={PAD.t - 6} y2={H - PAD.b} stroke="var(--muted)" strokeDasharray="2 3" strokeWidth={1} />
+                  <text
+                    x={x(changeAt) + (x(changeAt) > W / 2 ? -4 : 4)}
+                    y={H - PAD.b - 5}
+                    textAnchor={x(changeAt) > W / 2 ? "end" : "start"}
+                    fontSize={11}
+                    fill="var(--muted)"
+                  >
+                    판매 조건 변경
+                  </text>
+                  <path d={beforePath} fill="none" stroke="var(--muted)" strokeOpacity={0.6} strokeWidth={2} strokeLinejoin="round" />
+                </>
+              )}
               <path d={path} fill="none" stroke="var(--brand)" strokeWidth={2} strokeLinejoin="round" />
+              {/* 하루만 튄 가격: 빈 점 */}
+              {blips.map((p) => (
+                <circle key={p.date} cx={x(p.date)} cy={y(p.price)} r={4} fill="var(--surface)" stroke="var(--brand)" strokeWidth={2} />
+              ))}
               {cur ? (
                 <>
                   <line x1={x(cur.date)} x2={x(cur.date)} y1={PAD.t - 6} y2={H - PAD.b} stroke="var(--muted)" strokeWidth={1} />
@@ -145,9 +174,14 @@ export function PriceChart({ points }: { points: Point[] }) {
                 style={{ left: tipLeft }}
               >
                 {koDay(cur.date)} · <b className="tabular">{won(cur.price)}</b>
+                {cur.blip ? " · 하루만 있었던 가격" : cur.before ? " · 판매 조건 바꾸기 전" : ""}
               </div>
             )}
-            <p className="mt-1 text-[12px] text-muted">그래프를 누르면 그날 가격이 보여요.</p>
+            <p className="mt-1 text-[12px] leading-snug text-muted">
+              그래프를 누르면 그날 가격이 보여요.
+              {blips.length > 0 && " 빈 점은 하루만 있었던 가격이에요."}
+              {changeAt && " 흐린 선은 판매자·옵션을 바꾸기 전 가격이라 최저·최고에서 뺐어요."}
+            </p>
           </>
         )}
       </div>

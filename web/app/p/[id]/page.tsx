@@ -13,7 +13,8 @@ import { ProductGrid } from "@/components/ProductCard";
 import { PriceChart } from "@/components/PriceChart";
 import { VerdictCard } from "@/components/Verdict";
 import { PriceTag, RocketBadge, priceBadge } from "@/components/PriceTag";
-import { getPriceHistory, koDateTime, type PriceSummary } from "@/lib/prices";
+import { getChartPoints, koDate, koDateTime, type PriceSummary } from "@/lib/prices";
+import { MIN_DAYS_FOR_VERDICT } from "@/lib/stats";
 import { won, wonUnit } from "@/lib/format";
 import { PanelSection } from "@/components/ui";
 import { PetFit } from "@/components/PetFit";
@@ -99,8 +100,8 @@ function verdictNote(pr: PriceSummary): string {
 }
 
 /** 쿠팡 가격 카드: 현재가, 판정, 최저·평균·최고, 그래프 */
-function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
-  const history = getPriceHistory(id).map(({ date, price }) => ({ date, price }));
+function PriceSection({ id, pr, since }: { id: string; pr: PriceSummary; since: string | null }) {
+  const history = getChartPoints(id, since);
   // 직전 기록과 비교 (어제 또는 마지막으로 가격이 바뀐 날)
   const prev = history.length >= 2 ? history[history.length - 2] : null;
   // (기록은 하루 단위로 펼쳐져 있어 바로 앞 기록이 어제 가격이다)
@@ -127,7 +128,11 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
         <p className="mt-4 rounded-2xl bg-surface-2 p-3.5 text-sm leading-relaxed text-muted">
           {pr.days <= 1 ? (
             <>
-              가격 기록 <b className="text-ink">1일째</b>예요. 매일 아침 쿠팡 가격을 기록해서, 내일부터 어제와 비교한 가격 변화를 보여 드려요.
+              가격 기록 <b className="text-ink">1일째</b>예요. 매일 쿠팡 가격을 기록해서, 내일부터 어제와 비교한 가격 변화를 보여 드려요.
+            </>
+          ) : pr.days < MIN_DAYS_FOR_VERDICT ? (
+            <>
+              가격 기록 <b className="text-ink">{pr.days}일째</b>예요. {MIN_DAYS_FOR_VERDICT}일 넘게 쌓이면 지금 가격이 싼 편인지 비싼 편인지 알려 드려요.
             </>
           ) : (
             <>
@@ -158,6 +163,11 @@ function PriceSection({ id, pr }: { id: string; pr: PriceSummary }) {
             </div>
           ))}
         </dl>
+      )}
+      {pr.days >= 2 && pr.skipped.length > 0 && (
+        <p className="mt-1.5 text-[12px] leading-snug text-muted">
+          하루만 있었던 가격({pr.skipped.map((x) => `${koDate(x.date)} ${won(x.price)}`).join(", ")})은 일시적인 값일 수 있어 최저·평균·최고에서 뺐어요.
+        </p>
       )}
       <div className="mt-4">
         <PriceChart points={history} />
@@ -280,7 +290,7 @@ export default async function ProductPage({ params }: Props) {
       </div>
 
       <div className="mt-7">
-        {p.price && <PriceSection id={p.id} pr={p.price} />}
+        {p.price && <PriceSection id={p.id} pr={p.price} since={p.admin.linkedAt} />}
 
         {p.variants.length > 0 && (
           <PanelSection title="다른 용량·판매처" sub="같은 제품을 다른 용량이나 판매처에서도 팔아요. 성분은 같아요.">

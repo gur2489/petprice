@@ -16,8 +16,26 @@ export type PriceStats = {
   position: number | null;
 };
 
-/** 판정에 필요한 최소 기록 일수: 비교할 날이 하나라도 있으면 바로 보여 준다 (문구에 실제 기록 일수를 함께 쓴다) */
-export const MIN_DAYS_FOR_VERDICT = 2;
+/** 저점·고점 판정에 필요한 최소 기록 일수 (2026-12-02 사용자 결정: 7일. 전에는 2일이라 하루 몇십 원 오르내림에도 저점·고점이 붙었다) */
+export const MIN_DAYS_FOR_VERDICT = 7;
+/** 기간 중 최저~최고 폭이 평균의 이 비율보다 작으면 거의 안 움직인 것으로 보고 저점·고점을 붙이지 않는다 */
+export const MIN_RANGE_RATIO = 0.05;
+
+/**
+ * 하루만 튄 가격 찾기: 앞날과 다음 날은 10% 안으로 비슷한데 그날만 20% 넘게 다른 값.
+ * 쿠팡 타임딜일 수도, 일시적인 오류일 수도 있어(어느 쪽인지 확인할 수 없음) 그래프에서는 지우지 않고 표시만 하고,
+ * 평균·최저·최고·저점 판정과 가격 알림 계산에서는 뺀다. 마지막 날(지금 가격)은 다음 날이 없어 대상이 아니다.
+ */
+export function markBlips(prices: number[]): boolean[] {
+  const raw = prices.map((b, i) => {
+    if (i === 0 || i === prices.length - 1) return false;
+    const a = prices[i - 1];
+    const c = prices[i + 1];
+    return Math.abs(c / a - 1) < 0.1 && Math.abs(b / a - 1) > 0.2;
+  });
+  // 이웃한 날이 같이 걸리면 두 가격을 번갈아 오가는 것이라(예: 29,760 → 51,190 → 29,760 → 51,190) 튄 값이 아니다
+  return raw.map((v, i) => v && !raw[i - 1] && !raw[i + 1]);
+}
 const WINDOW_DAYS = 90;
 
 function daysBefore(date: string, days: number): string {
@@ -42,6 +60,7 @@ export function computeStats(points: PricePoint[]): PriceStats {
 
   let verdict: Verdict = "normal";
   if (basis.length < MIN_DAYS_FOR_VERDICT || range === 0) verdict = "collecting";
+  else if (range / windowAvg < MIN_RANGE_RATIO) verdict = "normal";
   else if (current.price <= lowLine) verdict = "low";
   else if (current.price >= highLine) verdict = "high";
 

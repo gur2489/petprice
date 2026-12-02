@@ -2,7 +2,7 @@
 // 파일이 없거나 비어 있으면(키 등록 전) 가격 기능은 모두 숨겨지고 지금 화면 그대로 보인다.
 import fs from "node:fs";
 import path from "node:path";
-import { computeStats, MIN_DAYS_FOR_VERDICT, type PricePoint, type Verdict } from "./stats";
+import { computeStats, markBlips, MIN_DAYS_FOR_VERDICT, type PricePoint, type Verdict } from "./stats";
 import { parseTotalGrams, unitPrice, type UnitPrice } from "./units";
 
 const FILE = path.join(process.cwd(), "..", "data", "prices.json");
@@ -10,10 +10,10 @@ const FILE = path.join(process.cwd(), "..", "data", "prices.json");
 type Raw = { h: [string, number][]; seen: string; t?: string; rocket?: boolean; m?: string };
 type RawDoc = { updatedAt: string | null; products: Record<string, Raw> };
 
-/** 이만큼 기록이 쌓이면 "최근 N일 최저가"를 보여 준다 */
-export const MIN_DAYS_FOR_LOWEST = 2;
+/** 이만큼 기록이 쌓이면 "최근 N일 최저가"를 보여 준다 (저점 판정과 같은 7일) */
+export const MIN_DAYS_FOR_LOWEST = MIN_DAYS_FOR_VERDICT;
 /** 이만큼 쌓이면 "평균보다 n% 싸요"를 보여 준다 */
-export const MIN_DAYS_FOR_AVG = 2;
+export const MIN_DAYS_FOR_AVG = MIN_DAYS_FOR_VERDICT;
 /** 마지막 수집 날보다 이만큼 오래 확인되지 않은 가격은 판매 중지 등으로 보고 숨긴다 */
 const STALE_DAYS = 3;
 
@@ -38,6 +38,8 @@ export type PriceSummary = {
   unit: UnitPrice | null;
   /** 쿠팡 페이지에서 확인한 총 중량과 쿠팡 옵션명에 적힌 용량이 다르면 둘 다 (이때는 100g당 가격을 보여 주지 않는다) */
   sizeConflict: { page: number; name: number } | null;
+  /** 최저·평균·최고·판정 계산에서 뺀 '하루만 튄 가격' */
+  skipped: { date: string; price: number }[];
 };
 
 let doc: RawDoc | null = null;
@@ -94,7 +96,9 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
   const all = getPriceHistory(id);
   const cut = since ? all.filter((p) => p.date >= since) : all;
   const points = cut.length ? cut : all.slice(-1);
-  const s = computeStats(points);
+  // 하루만 튄 가격은 계산에서 뺀다 (그래프에는 표시). 기록 일수는 그대로 센다
+  const blips = markBlips(points.map((p) => p.price));
+  const s = computeStats(points.filter((_, i) => !blips[i]));
   const days = points.length;
   const current = s.current.price;
   // 쿠팡 상품 페이지에서 확인한 총 중량이 있으면 그 값을, 없으면 상품명에 적힌 용량을 쓴다
@@ -117,7 +121,24 @@ export function getPriceSummary(id: string, names: (string | null | undefined)[]
     vsAvg: days >= MIN_DAYS_FOR_AVG && s.windowAvg > 0 ? ((current - s.windowAvg) / s.windowAvg) * 100 : null,
     unit: unitPrice(current, grams, perGram),
     sizeConflict,
+    skipped: points.filter((_, i) => blips[i]).map(({ date, price }) => ({ date, price })),
   };
+}
+
+export type ChartPoint = { date: string; price: number; blip?: boolean; before?: boolean };
+
+/** 상품 페이지 그래프용 기록: 판매 조건을 바꾸기 전(before)과 하루만 튄 값(blip)을 표시해 둔다 */
+export function getChartPoints(id: string, since?: string | null): ChartPoint[] {
+  const all = getPriceHistory(id);
+  const after = since ? all.filter((p) => p.date >= since) : all;
+  const blips = markBlips(after.map((p) => p.price));
+  const blipDates = new Set(after.filter((_, i) => blips[i]).map((p) => p.date));
+  return all.map(({ date, price }) => ({
+    date,
+    price,
+    ...(since && date < since && after.length ? { before: true } : {}),
+    ...(blipDates.has(date) ? { blip: true } : {}),
+  }));
 }
 
 /** "11월 26일" */
