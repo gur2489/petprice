@@ -5707,11 +5707,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "PI000002332",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-11-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXOpcnx4gu",
@@ -8646,7 +8642,7 @@
       "category": "cat-food",
       "brand": "플래티넘",
       "name": "플래티넘 미트크리스프 스테럴라이즈드 캣 치킨",
-      "link": "https://link.coupang.com/a/i5Yz6kKlIy",
+      "link": "https://link.coupang.com/a/i81F7TVWTI",
       "image": "https://ads-partners.coupang.com/image1/qXgOHv8ijMD0OJrLqWD-3YEOyeF0z_oRh4ZtNt8H6J59kqzLamVlnvrfQsLfkv_Z7HF-j-DDysXR3RXBCizY75pkpWbZk7Rac6pnN5Rplc8SqcEmq2o80AcfXfTaJxLTZgXk0jFjCTaTzvv4h2AY1gPxPsP4fD9CYUiey2Nml2NqhPR8xlynQJIR5PlyZ1AVXmx05IzD-vPsssX_Q38gh8zKsRwQZ-bLD_-QEf3DTXzBqISa1yGpRnoB2GGxi9oqSmTevZ5EWWHRS6IfsEHx46qpgvzCD7Te0m19DColhEEICEmUEIWkb5ZOWR9OKMZY7EYbkjYU4ngEk50euH3YtDofNQ2-FU-4_KJSz2mXFm_01oqIXB1dEsqJoi71T1ItKCZZvfaeOl6NJgKNDXyxH-yzW6bPK-ytnP1zoN74rkUgf3zEIoX6zNQnQXZdwSQUafBWmes2zlbEyH2BVK8aPPui3ye7s2MDPyjY6Yffk8bMcsCCGySY27GEZrcIQWrCG2RX9QtRoJvlVCVdAA5D8-H-M3eck6JntGdoH-eMwRs=",
       "imageSource": {
         "site": "coupang",
@@ -8656,13 +8652,13 @@
       "coupang": {
         "productId": "8270712206",
         "itemId": "26255510619",
-        "vendorItemId": "93233942893",
+        "vendorItemId": "95387348912",
         "name": "플래티넘 미트크리스프 스테럴라이즈드 캣 치킨",
         "keyword": "플래티넘 미트 크리스프 스테럴라이즈드 치킨",
-        "linkedBy": "relink",
-        "linkedAt": "2026-11-28",
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-02",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "93233942893"
+        "linkFor": "95387348912"
       },
       "nutrition": null,
       "ingredients": null,
@@ -10502,11 +10498,7 @@
         "id": "GI251020496",
         "name": "뉴트리나 건강백서 푸들 6kg"
       },
-      "ingredientHold": "상품명이 '건강백서 기능성 사료'뿐이라 성분 출처 '건강백서 푸들'과 같은 제품인지 알 수 없음",
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientHold": "상품명이 '건강백서 기능성 사료'뿐이라 성분 출처 '건강백서 푸들'과 같은 제품인지 알 수 없음"
     },
     {
       "id": "i2jAsBszWC",
@@ -13787,11 +13779,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYQRLYi",
@@ -14564,11 +14552,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2ksuQnapM",
@@ -31865,11 +31849,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i3S5P089Js",
