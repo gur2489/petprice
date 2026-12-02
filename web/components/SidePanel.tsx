@@ -2,7 +2,6 @@ import Link from "next/link";
 import { topBrands } from "@/lib/data";
 import { Logo } from "./Logo";
 import { brandSlug } from "@/lib/brands";
-import { QuickConditions } from "./QuickConditions";
 
 
 /** PC(1024px 이상)에서 앱 화면 왼쪽에 보이는 브랜드 패널 */
@@ -34,12 +33,8 @@ export function SidePanel() {
         </button>
       </form>
 
-      <div className="mt-6">
-        <QuickConditions />
-      </div>
-
-      {/* 브랜드별로 보기 (2026-12-02: 브랜드 페이지로 가는 길이 잘 안 보였다) */}
-      <div className="mt-3 flex flex-wrap gap-2">
+      {/* 브랜드별로 보기 (2026-12-02: 브랜드 페이지로 가는 길이 잘 안 보였다). 고단백·저지방 등 빠른 조건은 사용자 요청으로 뺐다 */}
+      <div className="mt-6 flex flex-wrap gap-2">
         {brands.map((b) => (
           <Link
             key={b}
