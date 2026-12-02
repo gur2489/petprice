@@ -11,6 +11,8 @@
   - 네츄럴코어 (www.naturalcore.co.kr): 상품 상세의 보증성분 표(수분 포함). 원재료는 글로 없음
   - 하림펫푸드 (www.harimpetfood.com): 상품 설명의 영양 정보(수분 포함)·원재료 (본 상품 페이지만)
   - 로얄캐닌 (www.royalcanin.com/kr): 한글 원재료, 보증 성분(수분은 대부분 적혀 있지 않음, 추정하지 않음), 칼로리
+    (한글 보증 성분이 없는 페이지는 같은 페이지의 영문 'Analytical constituants' 값을 쓰고 출처에 영문 표기라고 남긴다. 2026-12-02)
+  - 우리와 (wooriwa.com): 이즈칸·웰츠·프로베스트·ANF 상품 페이지의 등록성분량(수분 포함)·원재료명·대사에너지 (2026-12-02)
     (영어 원재료는 화면에 보여 주지 않고 알레르기 원료 감지에만 쓴다)
 
 규칙
@@ -55,8 +57,18 @@ def allowed(url: str) -> bool:
     host = re.match(r"https?://[^/]+", url).group(0)
     if host not in _robots:
         rp = urllib.robotparser.RobotFileParser(host + "/robots.txt")
+        # 우리 UA 로 읽는다 (기본 Python UA 를 403 으로 막는 사이트가 있어 robots.txt 를 못 읽고 전부 막힌 것으로 판단했다. 2026-12-02 wooriwa.com)
+        # 401·403 이면 전부 막힘, 404 면 제한 없음(표준), 그 밖의 오류는 보수적으로 막는다
         try:
-            rp.read()
+            with urllib.request.urlopen(urllib.request.Request(host + "/robots.txt", headers={"User-Agent": UA}), timeout=30) as r:
+                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                rp.disallow_all = True
+            elif 400 <= e.code < 500:
+                rp.allow_all = True
+            else:
+                rp = None
         except Exception:
             rp = None  # robots.txt 를 못 읽으면 보수적으로 막는다
         _robots[host] = rp
@@ -231,6 +243,7 @@ def champion_catalog() -> list[dict]:
 
 RC = "https://www.royalcanin.com"
 RC_GA = [(r"단백", "protein"), (r"지방", "fat"), (r"섬유", "fiber"), (r"회분", "ash"), (r"수분", "moisture"), (r"칼슘", "calcium"), (r"인$", "phosphorus")]
+RC_GA_EN = [(r"protein", "protein"), (r"fat", "fat"), (r"fib", "fiber"), (r"ash", "ash"), (r"moisture", "moisture"), (r"calcium", "calcium"), (r"phosphorus", "phosphorus")]
 # 로얄캐닌 코리아 페이지는 대부분 수분을 적지 않는다. 수분은 추정하지 않는다 (없으면 수분 제외 계산을 하지 않는다).
 
 
@@ -268,6 +281,16 @@ def parse_royalcanin(page: str, url: str) -> dict | None:
         key = next((k for pat, k in RC_GA if re.search(pat, label.strip())), None)
         if key and key not in nutrition:
             nutrition[key] = float(num)
+    lang = "ko"
+    if not nutrition:
+        # 한글 보증 성분이 없으면 같은 페이지의 영문 값 ("Analytical constituants: Protein: 30.0% - Fat content: 20.0% - ...")
+        # 2026-12-02: 로얄캐닌 코리아 페이지 200개 중 112개가 이 형태라 수치를 못 읽고 있었다. 포장지 표기와 기준이 다를 수 있어 출처에 영문 표기라고 남긴다
+        en = next((c["analytical_constituants"] for c in prod.get("composition") or [] if c.get("analytical_constituants")), None)
+        for label, num in re.findall(r"([A-Za-z][A-Za-z -]*?)\s*:\s*(\d+(?:\.\d+)?)\s*%", en or ""):
+            key = next((k for pat, k in RC_GA_EN if re.search(pat, label.strip(), re.I)), None)
+            if key and key not in nutrition:
+                nutrition[key] = float(num)
+        lang = "en" if nutrition else "ko"
     wet = (prod.get("technology") or {}).get("code") != "dry"
     energy = prod.get("reference_energy_value_per_weight") or {}
     return {
@@ -278,6 +301,7 @@ def parse_royalcanin(page: str, url: str) -> dict | None:
         "nutrition": nutrition or None,
         "ingredients": comp.strip() if comp and comp.count(",") >= 3 else None,
         "kcal": int(energy["amount"]) if energy.get("unit") == "kcal/kg" and energy.get("amount") else None,
+        **({"lang": "en"} if lang == "en" else {}),
     }
 
 
@@ -394,7 +418,8 @@ def naturalcore_catalog() -> list[dict]:
     urls = []
     for u in re.findall(r"<loc>([^<]*/product/[^<]+)</loc>", sitemap):
         slug = urllib.parse.unquote(u.rstrip("/").split("/")[-2])
-        if re.match(r"(에코|센시티브케어|고양이)", slug) and not NC_SKIP.search(slug + "/"):
+        # 베네: 2026-12-02 추가 (글자 보증성분 있음 확인. 에코플러스는 성분표가 이미지라 읽히지 않는다)
+        if re.match(r"(에코|센시티브케어|고양이|베네)", slug) and not NC_SKIP.search(slug + "/"):
             urls.append(urllib.parse.quote(re.sub(r"https://(www\.)?naturalcore\.co\.kr", NC, u), safe=":/%"))
     print(f"  네츄럴코어 상품 페이지 {len(urls)}개를 읽습니다 (약 {len(urls) * DELAY / 60:.0f}분)", file=sys.stderr)
     rows = []
@@ -404,6 +429,78 @@ def naturalcore_catalog() -> list[dict]:
         except urllib.error.HTTPError:
             continue
         if r and r["nutrition"]:
+            rows.append(r)
+    return rows
+
+
+# ---------- 우리와 (이즈칸·웰츠·프로베스트·ANF) ----------
+# wooriwa.com 은 워드프레스 글 하나가 상품 하나다. 상품 주소 앞부분(iskhan-·wealtz-·probest-·anf-)으로 브랜드를 안다.
+# 페이지에 '등록성분량'(조단백질 35.0% 이상 … 수분 10.0% 이하), '대사에너지 (열량) : 4,150kcal/kg', '원재료명'이 글자로 있다 (2026-12-02 확인)
+
+WRW = "https://wooriwa.com"
+WRW_BRANDS = {"iskhan": "이즈칸", "wealtz": "웰츠", "probest": "프로베스트", "anf": "ANF"}
+WRW_GA = [(r"단백", "protein"), (r"지방", "fat"), (r"섬유", "fiber"), (r"회분", "ash"), (r"수분", "moisture"), (r"칼슘", "calcium"), (r"^인$", "phosphorus"),
+          (r"오메가\s*-?\s*3", "omega3"), (r"오메가\s*-?\s*6", "omega6")]
+
+
+def parse_wooriwa(page: str, url: str) -> dict | None:
+    slug = url.rstrip("/").rsplit("/", 1)[-1].lower()
+    brand = WRW_BRANDS.get(slug.split("-", 1)[0])
+    title = re.search(r"<title>(.*?)</title>", page, re.S)
+    if not brand or not title:
+        return None
+    name = re.sub(r"\s*[-–]\s*우리와 주식회사\s*$", "", htmllib.unescape(title.group(1)).strip())
+    nutrition: dict[str, float] = {}
+    for item in re.findall(r'<li class="ing-item">(.*?)</li>', page, re.S):
+        label = re.search(r'class="name">(.*?)</h5>', item, re.S)
+        value = re.search(r'class="weight">(.*?)</p>', item, re.S)
+        num = re.search(r"(\d+(?:\.\d+)?)\s*%", text_of(value.group(1))) if value else None
+        if not label or not num:
+            continue
+        lab = text_of(label.group(1))
+        lab = lab[1:] if lab.startswith("조") else lab
+        key = next((k for pat, k in WRW_GA if re.search(pat, lab)), None)
+        if key and key not in nutrition:
+            nutrition[key] = float(num.group(1))
+    kcal = re.search(r"([\d,]+)\s*kcal\s*/\s*kg", page, re.I)
+    ingredients = None
+    m = re.search(r">\s*원재료명\s*</h2>(.*?)>\s*등록성분량\s*</h2>", page, re.S)
+    if m:
+        t = text_of(m.group(1))
+        ingredients = t if t.count(",") >= 3 else None
+    if not nutrition and not ingredients:
+        return None
+    t = f"{slug} {name}"
+    species = "cat" if re.search(r"(^|-)cat(-|$)|캣|고양이|키튼", t) else "dog" if re.search(r"(^|-)(dog|puppy)(-|$)|독|강아지|퍼피", t) else None
+    if not species:
+        return None
+    return {
+        "url": url,
+        "brand": brand,
+        "species": species,
+        "name": name,
+        "nutrition": nutrition or None,
+        "ingredients": ingredients,
+        "kcal": int(kcal.group(1).replace(",", "")) if kcal else None,
+    }
+
+
+def wooriwa_catalog() -> list[dict]:
+    index = fetch(f"{WRW}/sitemap_index.xml")
+    urls: list[str] = []
+    for sm in re.findall(r"<loc>([^<]*post-sitemap\d*\.xml)</loc>", index):
+        for u in re.findall(r"<loc>([^<]+)</loc>", fetch(sm)):
+            slug = u.rstrip("/").rsplit("/", 1)[-1].lower()
+            if slug.split("-", 1)[0] in WRW_BRANDS and u not in urls:
+                urls.append(u)
+    print(f"  우리와 상품 페이지 {len(urls)}개를 읽습니다 (약 {len(urls) * DELAY / 60:.0f}분)", file=sys.stderr)
+    rows = []
+    for u in urls:
+        try:
+            r = parse_wooriwa(fetch(u), u)
+        except urllib.error.HTTPError:
+            continue
+        if r:
             rows.append(r)
     return rows
 
@@ -667,7 +764,7 @@ def best_match(product: dict, catalog: list[dict]) -> tuple[float, dict | None]:
         if stages(c["name"] + " " + c["url"]) != want_stage or is_wet(c["name"] + " " + c["url"]) != want_wet:
             continue
         cp = {**c, "name": prep(c["name"])}
-        s = score_brit(product, cp) if c["brand"] == "브릿" else score_en(product, cp) if c["brand"] in ("오리젠", "아카나", "now") else score_both(product, cp) if c["brand"] in ("로얄캐닌", "하림펫푸드", "네츄럴코어") else score_ko(product, cp)
+        s = score_brit(product, cp) if c["brand"] == "브릿" else score_en(product, cp) if c["brand"] in ("오리젠", "아카나", "now") else score_both(product, cp) if c["brand"] in ("로얄캐닌", "하림펫푸드", "네츄럴코어", *WRW_BRANDS.values()) else score_ko(product, cp)
         if s > 0:
             scored.append((s, c))
     if not scored:
@@ -675,9 +772,28 @@ def best_match(product: dict, catalog: list[dict]) -> tuple[float, dict | None]:
     top = max(s for s, _ in scored)
     tied = [c for s, c in scored if s == top]
     facts = {json.dumps([c.get("nutrition"), c.get("dm"), c.get("ingredients") or c.get("ingredientsEn")], sort_keys=True, ensure_ascii=False) for c in tied}
+    if len(facts) > 1 and brand in ("오리젠", "아카나", "now"):
+        # 영어 이름 후보가 같은 점수로 여럿이면, 우리 이름에 없는 말이 가장 적은 후보 하나만 쓴다
+        # (2026-12-02: '아카나 독 퍼피 레시피'가 Puppy Recipe / Puppy Large Breed / Puppy Small Breed 사이에서 못 정해졌다)
+        # 가장 적은 후보가 둘 이상이면 여전히 정하지 않는다.
+        extra = [(len(extra_en_words(product, c)), c) for c in tied]
+        least = min(n for n, _ in extra)
+        best = [c for n, c in extra if n == least]
+        if len(best) == 1:
+            return (top, best[0])
     if len(facts) > 1:
         return (0.0, None)
     return (top, tied[0])
+
+
+EN_COMMON = {"dry", "dog", "dogs", "cat", "cats", "food", "recipe", "formula", "and", "for", "the", "with", "ap", "ori", "aca", "ns", "en", "html"}
+
+
+def extra_en_words(product: dict, cand: dict) -> set[str]:
+    """후보 영어 이름에서 우리 상품 이름(우리말→영어 낱말 포함)에 없는 낱말"""
+    mine = norm_en(product["name"]) + "".join(v for k, v in KO_EN.items() if k in re.sub(r"\s+", "", unify(product["name"])))
+    words = set(re.findall(r"[a-z0-9]+", (cand["name"] + " " + cand["url"].rsplit("/", 1)[-1]).lower())) - EN_COMMON
+    return {w for w in words if w not in mine and not w.isdigit()}
 
 
 def differs(a: dict | None, b: dict | None) -> list[str]:
@@ -701,8 +817,17 @@ def apply(p: dict, c: dict, prefer_official: bool = True) -> tuple[list[str], li
     # 건식 사료에 습식 수치(단백질 15% 미만 또는 수분 20% 초과)가 들어 있으면 잘못 짝지어진 값이라 공식 값으로 바꾼다
     if has_korean and looks_wet(p):
         prefer_official = True
+    if c.get("lang") == "en":
+        src["lang"] = "en"
     # 단백질·지방·수분 중 하나라도 빠진 공식 값은 쓰지 않는다 (일부만 읽힌 값이 온전한 국내 값을 덮어쓰지 않게)
-    if c.get("nutrition") and all(c["nutrition"].get(k) is not None for k in ("protein", "fat", "moisture")):
+    # 단, 성분 수치가 아예 없는 상품에는 단백질·지방만 있어도 쓴다 (2026-12-02: 로얄캐닌 코리아는 수분을 거의 적지 않아
+    # 수치를 하나도 못 채우고 있었다. 수분이 없으면 수분 제외 계산은 하지 않고, 화면은 열량 기준(1,000kcal당)으로 보여 준다)
+    if c.get("nutrition") and not p.get("nutrition") and all(c["nutrition"].get(k) is not None for k in ("protein", "fat")) and c["nutrition"].get("moisture") is None:
+        p["nutrition"] = c["nutrition"]
+        p.pop("nutritionDm", None)
+        p["nutritionSource"] = src
+        changed.append("보증 성분(수분 표기 없음)")
+    elif c.get("nutrition") and all(c["nutrition"].get(k) is not None for k in ("protein", "fat", "moisture")):
         diff = differs(p.get("nutrition"), c["nutrition"])
         conflicts = [f"{k} 국내 {p['nutrition'][k]} / 공식 {c['nutrition'][k]}" for k in diff]
         if diff and not prefer_official:
@@ -751,11 +876,14 @@ def main() -> int:
         if brands & {"오리젠", "아카나"}:
             catalog += cached("champion", champion_catalog, args.refresh)
         if "로얄캐닌" in brands:
-            catalog += cached("royalcanin", royalcanin_catalog, args.refresh)
+            # 2026-12-02 영문 보증 성분을 읽도록 바꿔 이름을 바꿨다 (예전 목록을 한 번 새로 받는다)
+            catalog += cached("royalcanin2", royalcanin_catalog, args.refresh)
         if "하림펫푸드" in brands:
             catalog += cached("harim", harim_catalog, args.refresh)
         if "네츄럴코어" in brands:
-            catalog += cached("naturalcore", naturalcore_catalog, args.refresh)
+            catalog += cached("naturalcore2", naturalcore_catalog, args.refresh)  # 2026-12-02 베네 추가로 새로 받는다
+        if brands & set(WRW_BRANDS.values()):
+            catalog += cached("wooriwa", wooriwa_catalog, args.refresh)
         if "now" in brands:
             catalog += cached("now", now_catalog, args.refresh)
         if "브릿" in brands:

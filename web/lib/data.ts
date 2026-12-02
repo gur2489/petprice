@@ -82,7 +82,7 @@ type RawProduct = {
   /** 수분 제외 기준 성분 (공식 사이트가 평균값을 수분 제외로만 공개할 때, 예: 힐스) */
   nutritionDm?: Partial<Record<Nutrient, number>> | null;
   /** 성분 수치를 가져온 공식 사이트 */
-  nutritionSource?: { site: string; url: string; name: string } | null;
+  nutritionSource?: { site: string; url: string; name: string; lang?: string } | null;
   /** 영어 원재료 (화면에는 보이지 않고 알레르기 원료 감지에만 쓴다) */
   ingredientsEn?: string | null;
 };
@@ -97,6 +97,7 @@ const OFFICIAL: Record<string, string> = {
   "www.naturalcore.co.kr": "네츄럴코어 공식몰",
   "nowfresh.com": "나우 공식 홈페이지(해외)",
   "brit.pet": "브릿 공식 홈페이지(체코 본사)",
+  "wooriwa.com": "우리와(제조사) 공식 홈페이지",
 };
 /** 해외 공식 홈페이지: 국내에서 파는 제품과 성분이 다를 수 있다 (2026-11-26 결정: 쓰되 알린다) */
 const FOREIGN = new Set(["apac.orijenpetfoods.com", "apac.acana.com", "nowfresh.com", "brit.pet"]);
@@ -106,6 +107,8 @@ function sourceNote(r: RawProduct): string | null {
   const ns = r.nutritionSource;
   const is = r.ingredientSource;
   if (ns) parts.push(`성분 수치는 ${OFFICIAL[ns.site] ?? ns.site}에서 가져왔어요${r.nutritionDm ? " (수분을 뺀 평균값)" : ""}.`);
+  // 로얄캐닌 코리아 페이지 중 한글 보증 성분이 없고 영문 값만 있는 경우 (2026-12-02)
+  if (ns?.lang === "en") parts.push("공식 홈페이지에 영문으로 적힌 값이라 국내 포장지 표기와 다를 수 있어요.");
   if (is && is.site !== ns?.site) parts.push(is.site === "aboutpet" ? "원재료는 같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : `원재료는 ${OFFICIAL[is.site] ?? is.site}에서 가져왔어요.`);
   else if (is && !ns) parts.push("같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요.");
   if ((ns && FOREIGN.has(ns.site)) || (is && FOREIGN.has(is.site))) parts.push("해외 공식 홈페이지 값이라 국내에서 파는 제품과 다를 수 있어요.");
