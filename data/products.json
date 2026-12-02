@@ -8666,11 +8666,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128185",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXO0KVlelU",
@@ -51278,7 +51274,7 @@
         "productId": "10208363",
         "itemId": "44842398",
         "vendorItemId": "87791561176",
-        "name": "몽이 고양이모래, 5L, 4개",
+        "name": "몽이 고양이모래",
         "keyword": "몽이 고양이모래, 5L, 4개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
