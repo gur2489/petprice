@@ -3158,8 +3158,8 @@
       "aboutpetId": "GP251079981",
       "nutritionSource": {
         "site": "www.naturalcore.co.kr",
-        "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8-%EC%A4%91%EA%B0%84%EC%9E%85%EC%9E%90-25kg/945/",
-        "name": "에코1 양고기 중간입자"
+        "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8/15/",
+        "name": "에코1 양고기"
       },
       "inactive": {
         "since": "2026-11-29",
@@ -4364,8 +4364,8 @@
       "aboutpetId": "PI000000121",
       "nutritionSource": {
         "site": "www.naturalcore.co.kr",
-        "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8-%EC%A4%91%EA%B0%84%EC%9E%85%EC%9E%90-25kg/945/",
-        "name": "에코1 양고기 중간입자"
+        "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8/15/",
+        "name": "에코1 양고기"
       }
     },
     {
@@ -5057,13 +5057,33 @@
         "sizeTriedAt": "2026-11-29",
         "linkFor": "96067866021"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 37.0,
+        "fat": 14.0,
+        "fiber": 8.0,
+        "ash": 9.0,
+        "calcium": 1.4,
+        "phosphorus": 1.1,
+        "moisture": 10.0
+      },
+      "ingredients": "뼈바른 생닭고기(37%), 닭고기분(35%), 정제 닭기름, 타피오카, 정어리분(5 %), 가수분해닭고기분(3 %), 완두콩, 셀룰로오스(정제섬유소), 병아리콩, 고구마, 렌틸콩, 잠두, 아마종실, 가수분해연어, 정제어유, L-라이신, DL-메치오닌, 타우린, 염화콜린, 글루코사민, 콘드로이틴(뮤코다당 단백), 베타카로틴, 유기태미네랄(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄), 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(치커리이눌린, 프락토올리고당), 보스웰리아추출물, 식이유황(MSM), 커큐민, 뷰티르산, 비타민제합제 (비타민A, D₃, E, B₁, B₂, B₆, B₁₂, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철분, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 프로테아제(단백질분해효소), 맥주효모, 페뉴그릭추출물, 유카추출물, 천연항산화제(로즈마리, 비타민E, 구연산, 플라보노이드), 베리믹스(마키베리, 아사이베리, 아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "PI000001218",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-cat-adult/",
+        "name": "웰츠 캣 어덜트"
+      },
+      "kcal": 4050,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-cat-adult/",
+        "name": "웰츠 캣 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "iXN9IjkzhQ",
@@ -5139,13 +5159,33 @@
         "gramsAt": "2026-11-26",
         "linkFor": "92583263623"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 33.0,
+        "fat": 16.0,
+        "fiber": 7.0,
+        "ash": 9.0,
+        "calcium": 1.2,
+        "phosphorus": 0.8,
+        "moisture": 12.0
+      },
+      "ingredients": "생연어, 생닭고기, 닭고기분, 병아리콩, 닭기름, 렌틸콩, 완두, 비트펄프, 어분, 고구마, 바나나분말, 셀룰로오스(정제섬유소), 아마종실, 가수분해연어, 가수분해닭고기분(천연향미제), 베타카로틴, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이틴(뮤코다당), 맥주효모, 대두유, 염화콜린, DL-메치오닌, 비타민프리믹스(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민C, 비타민D3, 비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 타우린, 천연항산화제(로즈마리,비타민E,플라보노이드), 페뉴그릭추출물, 베리믹스(마키베리,아사이베리,아로니아), 유카추출물, 프로테아제(단백질분해효소) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251127738",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-adult/",
+        "name": "이즈칸 캣 퍼포먼스 어덜트"
+      },
+      "kcal": 3950,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-adult/",
+        "name": "이즈칸 캣 퍼포먼스 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "iXN9IupkVU",
@@ -5734,13 +5774,33 @@
         "gramsAt": "2026-11-26",
         "linkFor": "96406077277"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 16.0,
+        "fiber": 4.5,
+        "ash": 8.0,
+        "calcium": 0.95,
+        "phosphorus": 0.8,
+        "moisture": 10.0
+      },
+      "ingredients": "생닭고기, 생연어, 닭고기분, 병아리콩, 렌틸콩, 완두, 어분, 닭기름, 셀룰로오스(정제섬유소), 비트펄프, 고구마, 바나나분말, 가수분해연어분, 가수분해닭고기분(천연향미제), 베타카로틴, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Sacchromyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 아마종실, 맥주효모, 대두유, 가수분해젤라틴, 염화콜린, DL-메치오닌, 비타민프리믹스(비타민A,비타민B1,비타민B2,비타민B3,비타민B5,비타민B6,비타민B12,비타민C,비타민D3,비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 천연항산화제(로즈마리,비타민E,플라보노이드), 타우린, 페뉴그릭추출물, 유카추출물, 베리믹스(마키베리,아사이베리,아로니아), 프로테아제, 글루코사민, 콘드로이틴(뮤코다당) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251127739",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-senior/",
+        "name": "이즈칸 캣 퍼포먼스 시니어"
+      },
+      "kcal": 3800,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-senior/",
+        "name": "이즈칸 캣 퍼포먼스 시니어",
+        "ordered": true
+      }
     },
     {
       "id": "iXOpcsmPT2",
@@ -5851,13 +5911,33 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95004166693"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 38.0,
+        "fat": 20.0,
+        "fiber": 5.0,
+        "ash": 9.0,
+        "calcium": 1.1,
+        "phosphorus": 1.0,
+        "moisture": 10.0
+      },
+      "ingredients": "닭고기분(30%), 뼈바른 생연어(25%), 뼈바른 생닭고기(20%), 타피오카, 정제닭기름, 정어리분(5 %), 셀룰로오스(정제섬유소), 가수분해닭고기분(3%), 완두콩, 바나나분말, 병아리콩, 렌틸콩, 아마종실, 고구마, 정제어유, 가수분해 연어, 글루코사민, 콘드로이틴(뮤코다당단백), DL-메치오닌, 타우린, L-라이신, 비타민제합제 (비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철분, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 베타카로틴, 유기태미네랄(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄), 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(치커리이눌린, 프락토올리고당), 커큐민, 뷰티르산, 프로테아제(단백질분해효소), 맥주효모, 페뉴그릭추출물, 유카추출물, 천연항산화제(로즈마리, 비타민E, 구연산, 플라보노이드), 베리믹스(마키베리, 아사이베리, 아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "PI000001540",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-cat-salmon/",
+        "name": "웰츠 캣 연어"
+      },
+      "kcal": 4100,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-cat-salmon/",
+        "name": "웰츠 캣 연어",
+        "ordered": true
+      }
     },
     {
       "id": "iXOpcSlqp2",
@@ -7422,13 +7502,33 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "92775460248"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 21.0,
+        "fat": 9.0,
+        "fiber": 3.0,
+        "ash": 9.0,
+        "calcium": 1.0,
+        "phosphorus": 0.6,
+        "moisture": 25.0
+      },
+      "ingredients": "동물성단백질(생연어, 생닭고기, 닭고기분, 가수분해연어), 곡류, 보습제(글리세린, 트레할로스), 박류, 닭기름, 가수분해닭고기분(천연향미제), 젤라틴, 코코넛분말(MCT), 토마토, 비트, 브로콜리, 바나나, 사과, 오렌지, 망고, 당근, 비트펄프, 아마종실, 계란분말, 맥주효모, DL-메치오닌, 비타민제합제(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민D3, 비타민E, 엽산, 비오틴), 미량광물질류합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 유기태미네랄합제(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄), L-트립토판, 프로바이오틱스(Bacillus subtilis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린, 프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이친(뮤코다당), 탄산칼슘, 염화칼륨, 염화콜린, 키토산, L-카르니틴, 한약제제추출물(당귀, 천궁, 백작약, 숙지황), 베타카로틴, 페뉴그릭추출물, 베리믹스(마키베리, 아사이베리, 아로니아), 유카추출물, 산미제, 천연항산화제(로즈마리추출물, 비타민E, 구연산, 플라보노이드) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251127735",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-soft-salmon/",
+        "name": "이즈칸 독 소프트 살몬"
+      },
+      "kcal": 3150,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-soft-salmon/",
+        "name": "이즈칸 독 소프트 살몬",
+        "ordered": true
+      }
     },
     {
       "id": "iXOECD95H2",
@@ -7843,7 +7943,12 @@
         "linkedAt": "2026-12-01",
         "linkFor": "92089608534"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 20.0,
+        "ash": 7.2,
+        "fiber": 2.0
+      },
       "ingredients": "Composition: dehydrated poultry protein, rice, animal fats, maize, vegetable protein isolate*, beet pulp, hydrolysed animal proteins, soya oil, fish oil, vegetable fibres, minerals, fructo-oligo-saccharides, hydrolysed yeast (source of manno-oligo-saccharides), yeasts extracts (source of betaglucans), marigold extract (source of lutein).",
       "age": null,
       "origin": null,
@@ -7854,7 +7959,14 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/chihuahua-puppy-2438",
         "name": "치와와 퍼피",
+        "lang": "en",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/chihuahua-puppy-2438",
+        "name": "치와와 퍼피",
+        "lang": "en"
       }
     },
     {
@@ -7954,17 +8066,32 @@
         "linkedBy": "size",
         "linkedAt": "2026-11-26"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 33.0,
+        "fat": 20.0,
+        "fiber": 5.0,
+        "ash": 7.0,
+        "moisture": 12.0,
+        "calcium": 1.5,
+        "phosphorus": 1.1,
+        "omega3": 1.0,
+        "omega6": 2.7
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
+      "note": "DHA 0.3%, EPA 0.3%",
       "aboutpetId": "GP251119144",
       "kcal": 3660,
       "ingredientsEn": "Fresh chicken (18%), chicken meal (18%), whole red lentils, whole green peas, fresh chicken giblets (liver, heart) (7%), chicken fat (7%), turkey meal (4%), fresh eggs (4%), raw hake (4%), herring meal (4%), fish oil (3%), whole green lentils, whole chickpeas, whole yellow peas, lentil fiber, pea starch, raw turkey livers (1%), salt, dried kelp, fresh whole pumpkin, fresh whole butternut squash, fresh whole carrots, fresh whole apples, fresh whole pears, fresh whole zucchini, dried chicory root, fresh kale, fresh spinach, fresh turnip greens, fresh beet greens, fresh whole cranberries, fresh whole blueberries, fresh whole saskatoon berries, turmeric, milk thistle, burdock root, lavender, marshmallow root, rosehips",
       "inactive": {
         "since": "2026-11-27",
         "reason": "쿠팡 검색에서 찾지 못함"
+      },
+      "nutritionSource": {
+        "site": "apac.acana.com",
+        "url": "https://apac.acana.com/en/dogs/dog-food/ap-ns-aca-puppy-junior.html",
+        "name": "Puppy Recipe Dry Dog Food"
       }
     },
     {
@@ -8575,13 +8702,33 @@
         "gramsAt": "2026-11-26",
         "linkFor": "88820977616"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 26.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "ash": 9.0,
+        "calcium": 1.3,
+        "phosphorus": 0.9,
+        "moisture": 12.0
+      },
+      "ingredients": "생닭고기, 닭고기분, 병아리콩, 렌틸콩, 완두, 고구마바나나분말, 닭기름, 가수분해 닭고기분(천연향미제), 계란분말, 가수분해연어, 아마종실, 비트펄프, 맥주효모, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이틴(뮤코다당), 키토산, L-카르니틴, 한약제제추출물(당귀,천궁,백작약,숙지황), 베타카로틴, 탄산칼슘, 인산칼슘, DL-메치오닌, 염화칼륨, 비타민프리믹스(비타민A,비타민B1,비타민B2,비타민B3,비타민B5,비타민B6,비타민B12,비타민C,비타민D3,비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 페뉴그릭추출물, 유카추출물, 천연항산화제(로즈마리,비타민E,플라보노이드), L-트립토판, 프로테아제(단백질분해효소), 베리믹스(마키베리,아사이베리,아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251127733",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-performance-adult/",
+        "name": "이즈칸 독 퍼포먼스 어덜트"
+      },
+      "kcal": 4170,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-performance-adult/",
+        "name": "이즈칸 독 퍼포먼스 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "iXOUs7KYZo",
@@ -10245,13 +10392,33 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95155869766"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 35.0,
+        "fat": 18.0,
+        "fiber": 4.0,
+        "ash": 9.0,
+        "calcium": 1.1,
+        "phosphorus": 0.95,
+        "moisture": 10.0
+      },
+      "ingredients": "생닭고기, 생연어, 닭고기분, 병아리콩, 렌틸콩, 완두, 어분, 닭기름, 비트펄프, 셀룰로오스(정제섬유소), 바나나분말, 가수분해연어, 가수분해닭고기분(천연향미제), 아마종실, 어류기름(어유), 베타카로틴, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이틴(뮤코다당) ,맥주효모, 대두유, 염화콜린, DL-메치오닌, 타우린, 비타민프리믹스(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민C, 비타민D3, 비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 정제소금, 페뉴그릭추출물, 천연항산화제(로즈마리,비타민E,플라보노이드), 베리믹스(마키베리,아사이베리,아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251076663",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-all-life/",
+        "name": "이즈칸 캣 퍼포먼스 올라이프"
+      },
+      "kcal": 4150,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-all-life/",
+        "name": "이즈칸 캣 퍼포먼스 올라이프",
+        "ordered": true
+      }
     },
     {
       "id": "i2jAkTzaYC",
@@ -10382,13 +10549,33 @@
         "linkedAt": "2026-11-28",
         "linkFor": "93167687849"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 36.0,
+        "fat": 20.0,
+        "fiber": 5.0,
+        "ash": 10.0,
+        "calcium": 1.1,
+        "phosphorus": 0.7,
+        "moisture": 12.0
+      },
+      "ingredients": "생연어, 생닭고기, 닭고기분, 병아리콩, 렌틸콩, 완두, 비트펄프, 가수분해닭고기분(천연향미제), 닭기름, 고구마, 셀룰로오스(정제섬유소), 베타카로틴, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 가수분해연어, 글루코사민, 콘드로이틴(뮤코다당), 아마종실, 맥주효모, 대두유, 염화콜린, DL-메치오닌, 비타민프리믹스(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민C, 비타민D3, 비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 천연항산화제(로즈마리,비타민E,플라보노이드), 페뉴그릭추출물, 베리믹스(마키베리,아사이베리,아로니아), 프로테아제(단백질분해효소), 유카추출물 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251076657",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-kitten/",
+        "name": "이즈칸 캣 퍼포먼스 키튼"
+      },
+      "kcal": 4100,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-kitten/",
+        "name": "이즈칸 캣 퍼포먼스 키튼",
+        "ordered": true
+      }
     },
     {
       "id": "i2jAsl8eU8",
@@ -10444,13 +10631,33 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "91510080150"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 21.0,
+        "fat": 9.0,
+        "fiber": 3.0,
+        "ash": 9.0,
+        "calcium": 1.0,
+        "phosphorus": 0.6,
+        "moisture": 25.0
+      },
+      "ingredients": "동물성단백질(생연어, 생닭고기, 닭고기분, 가수분해연어), 곡류, 보습제(글리세린, 트레할로스), 박류, 닭기름, 가수분해닭고기분(천연향미제), 젤라틴, 코코넛분말(MCT), 토마토, 비트, 브로콜리, 바나나, 사과, 오렌지, 망고, 당근, 비트펄프, 아마종실, 계란분말, 맥주효모, DL-메치오닌, 비타민제합제(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민D3, 비타민E, 엽산, 비오틴), 미량광물질류합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 유기태미네랄합제(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄), L-트립토판, 프로바이오틱스(Bacillus subtilis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린, 프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이친(뮤코다당), 탄산칼슘, 염화칼륨, 염화콜린, 키토산, L-카르니틴, 한약제제추출물(당귀, 천궁, 백작약, 숙지황), 베타카로틴, 페뉴그릭추출물, 베리믹스(마키베리, 아사이베리, 아로니아), 유카추출물, 산미제, 천연항산화제(로즈마리추출물, 비타민E, 구연산, 플라보노이드) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251079651",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-soft-salmon/",
+        "name": "이즈칸 독 소프트 살몬"
+      },
+      "kcal": 3150,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-soft-salmon/",
+        "name": "이즈칸 독 소프트 살몬",
+        "ordered": true
+      }
     },
     {
       "id": "i2jAswKuOa",
@@ -10520,12 +10727,19 @@
         "linkFor": "96048978397"
       },
       "nutrition": null,
-      "ingredients": null,
+      "ingredients": "가수분해대두단백, 가수분해닭고기분, 현미, 닭기름, 아마종실, 탄산칼슘, 인산칼슘,가수분해닭고기분(천연향미제), 대두유, 어류기름(어유), 셀룰로오스(정제섬유소), DL-메치오닌, 염화콜린, 페뉴그릭추출물, 비타민프리믹스(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민C, 비타민D3, 비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,칼슘,코발트,셀레늄), 천연항산화제(로즈마리,비타민E,구연산,플라보노이드), 베리믹스(마키베리,아사이베리,아로니아), 프로테아제(단백질분해효소), 유카추출물 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251079644",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3900,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-allergy-free/",
+        "name": "이즈칸 독 알러지프리",
+        "ordered": true
+      }
     },
     {
       "id": "i2jAsG6tB6",
@@ -10598,13 +10812,33 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "96268797020"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 26.0,
+        "fat": 16.0,
+        "fiber": 3.0,
+        "ash": 9.0,
+        "calcium": 1.3,
+        "phosphorus": 0.9,
+        "moisture": 12.0
+      },
+      "ingredients": "생닭고기, 닭고기분, 병아리콩, 렌틸콩, 완두, 고구마바나나분말, 닭기름, 가수분해 닭고기분(천연향미제), 계란분말, 가수분해연어, 아마종실, 비트펄프, 맥주효모, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이틴(뮤코다당), 키토산, L-카르니틴, 한약제제추출물(당귀,천궁,백작약,숙지황), 베타카로틴, 탄산칼슘, 인산칼슘, DL-메치오닌, 염화칼륨, 비타민프리믹스(비타민A,비타민B1,비타민B2,비타민B3,비타민B5,비타민B6,비타민B12,비타민C,비타민D3,비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 페뉴그릭추출물, 유카추출물, 천연항산화제(로즈마리,비타민E,플라보노이드), L-트립토판, 프로테아제(단백질분해효소), 베리믹스(마키베리,아사이베리,아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251079641",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-performance-adult/",
+        "name": "이즈칸 독 퍼포먼스 어덜트"
+      },
+      "kcal": 4170,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-performance-adult/",
+        "name": "이즈칸 독 퍼포먼스 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "i2jAsQPFsq",
@@ -10738,7 +10972,12 @@
         "sizeTriedAt": "2026-11-29",
         "linkFor": "85766847823"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 27.0,
+        "fat": 13.0,
+        "fiber": 4.0,
+        "ash": 7.3
+      },
       "ingredients": "밀, 쌀, 육분(닭, 오리), 밀 글루텐, 옥수수, 동물성 지방(닭, 오리), 동물성 유도단백질(닭, 칠면조, 어류), 밀가루, 분말셀룰로오스, 혼합광물질류 합제, 사탕무박, 대두유, 효모, 어유, 프락토올리고당, 차전자피식이섬유, L-카르니틴, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 항산화제.",
       "age": null,
       "origin": null,
@@ -10751,6 +10990,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-27-2529",
         "name": "인도어",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-27-2529",
+        "name": "인도어"
       }
     },
     {
@@ -10775,7 +11019,12 @@
         "linkedAt": "2026-11-28",
         "linkFor": "93689943321"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 40.0,
+        "fat": 10.0,
+        "fiber": 7.6,
+        "ash": 7.2
+      },
       "ingredients": "육분(닭, 오리), 분말셀룰로오스, 옥수수, 밀 글루텐, 옥수수 글루텐, 밀가루, 동물성 유도단백질(닭, 칠면조), 밀, 쌀, 동물성 지방(닭, 오리), 혼합광물질류 합제, 사탕무박, 효모, 어유, 차전자피식이섬유(0.5%), 대두유, L-카르니틴, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": null,
       "origin": null,
@@ -10788,6 +11037,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
         "name": "라이트 웨이트케어",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
+        "name": "라이트 웨이트케어"
       }
     },
     {
@@ -11119,7 +11373,12 @@
         "linkedAt": "2026-12-01",
         "linkFor": "82914353950"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 33.0,
+        "fat": 22.0,
+        "fiber": 1.6,
+        "ash": 7.4
+      },
       "ingredients": "육분(닭, 칠면조, 오리), 쌀, 동물성지방(닭, 칠면조, 오리), 밀글루텐, 밀가루, 옥수수, 동물성 유도단백질(닭, 칠면조),   효모, 옥수수 글루텐, 사탕무박, 혼합광물질류 합제, 생선오일, 대두유, 분말셀룰로스, 프락토올리고당, 아미노산제 합제, 비타민 A,   비타민 D3, 비타민 E, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -11132,6 +11391,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/sensible-33-2521",
         "name": "센서블",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/sensible-33-2521",
+        "name": "센서블"
       }
     },
     {
@@ -11159,7 +11423,12 @@
         "gramsAt": "2026-11-26",
         "linkFor": "90272858973"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 19.0,
+        "fiber": 2.0,
+        "ash": 5.3
+      },
       "ingredients": "옥수수, 육분(닭, 칠면조, 오리), 밀글루텐, 동물성 지방(닭, 칠면조, 오리), 쌀, 옥수수글루텐, 동물성 유도단백질(닭, 칠면조), 사탕무박, 혼합광물질류 합제, 대두유, 어유, 효모, 분말셀룰로스, 프락토올리고당, 보리지유, 밀, 글루코사민, 금잔화추출물, L-카르니틴, 뮤코다당단백 (콘드로이틴의 원료). 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 차 카테킨, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -11172,6 +11441,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-adult-3057",
         "name": "푸들 어덜트",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-adult-3057",
+        "name": "푸들 어덜트"
       }
     },
     {
@@ -11228,7 +11502,12 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "83636756949"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 24.0,
+        "fat": 18.0,
+        "fiber": 1.4,
+        "ash": 5.5
+      },
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리), 밀가루, 밀 글루텐, 동물성 유도단백질(닭, 칠면조), 치커리 펄프, 대두유, 혼합광물질류 합제, 효모, 어유, 프락토올리고당, 해조유(DHA의 원료), 보리지유(0.1%), 금잔화 분말, 글루코사민, 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -11241,6 +11520,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/maltese-adult-3995",
         "name": "말티즈 어덜트",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/maltese-adult-3995",
+        "name": "말티즈 어덜트"
       }
     },
     {
@@ -11860,7 +12144,12 @@
         "linkedAt": "2026-11-28",
         "linkFor": "96336056971"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 25.0,
+        "fat": 14.0,
+        "fiber": 1.3,
+        "ash": 6.1
+      },
       "ingredients": "옥수수, 육분(닭, 칠면조, 오리), 밀, 동물성 지방(닭, 칠면조), 유도단백질(닭, 칠면조), 사탕무박, 혼합광물질류 합제, 어유, 효모, 대두유, 가수분해효모(만난올리고당의 원료), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -11873,6 +12162,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/medium-adult-3004",
         "name": "미디엄 어덜트",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/medium-adult-3004",
+        "name": "미디엄 어덜트"
       }
     },
     {
@@ -11898,7 +12192,12 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "96164392076"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 22.0,
+        "fiber": 2.7,
+        "ash": 7.9
+      },
       "ingredients": "육분(닭, 칠면조, 오리), 쌀, 동물성 지방(닭, 칠면조, 오리), 옥수수, 밀글루텐, 동물성 유도단백질(닭, 칠면조),   분말셀룰로스, 사탕무박, 혼합광물질류 합제, 어유, 대두유, 프락토올리고당, 차전자피, 가수분해효모(만난올리고당의 원료),   효모추출물(베타글루칸의 원료), 보리지유, 금잔화추출물, 밀, L-카르니틴, 프로비타민A(베타카로틴), 아미노산제 합제, 비타민A, 비타민   D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 항산화제",
       "age": null,
       "origin": null,
@@ -11911,6 +12210,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/persian-kitten-2554",
         "name": "페르시안 키튼",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/persian-kitten-2554",
+        "name": "페르시안 키튼"
       }
     },
     {
@@ -12674,7 +12978,12 @@
         "linkedAt": "2026-12-01",
         "linkFor": "82241021952"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 33.0,
+        "fat": 19.0,
+        "fiber": 1.4,
+        "ash": 7.1
+      },
       "ingredients": "육분(닭, 오리), 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 옥수수, 쌀, 밀, 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 옥수수가루, 사탕무박, 혼합광물질류 합제(폴리인산나트륨 포함(0.35%), 어유, 대두유, 효모, 프락토올리고당(0.5%), 차전자피식이섬유, 효모(만난올리고당 및 베타글루칸의 원료), 보리지유(0.1%), 금잔화 분말, 프로비타민A(베타-카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카 추출물, 소르빈산칼륨, 항산화제.",
       "age": null,
       "origin": null,
@@ -12687,6 +12996,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-puppy-3080",
         "name": "푸들 퍼피",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-puppy-3080",
+        "name": "푸들 퍼피"
       }
     },
     {
@@ -12754,7 +13068,12 @@
         "linkedAt": "2026-11-30",
         "linkFor": "94547920625"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 13.0,
+        "fiber": 6.4,
+        "ash": 5.3
+      },
       "ingredients": "옥수수가루, 육분(닭), 밀가루, 동물성 유도단백질(닭, 칠면조, 돼지), 옥수수 글루텐, 분말셀룰로오스, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 사탕무박, 효모, 어유, 대두유, 차전자피식이섬유, 프럭토올리고당, 혼합광물질류 합제, 보리지유, 금잔화 분말, 아미노산제 합제(L-카르니틴 포함: 200mg) 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -12767,6 +13086,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-sterilised-3185",
         "name": "미니 스테럴라이즈드",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-sterilised-3185",
+        "name": "미니 스테럴라이즈드"
       }
     },
     {
@@ -12791,7 +13115,12 @@
         "linkedAt": "2026-12-02",
         "linkFor": "94482792321"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 16.0,
+        "fiber": 1.5,
+        "ash": 6.9
+      },
       "ingredients": "육분(닭, 오리), 쌀, 옥수수, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 동물성 유도단백질(닭, 칠면조, 돼지), 사탕무박, 대두유, 어유, 혼합광물질류 합제(폴리인산나트륨 포함(0.35%), 프락토올리고당(0.5%), 효모(만난올리고당 및 베타글루칸의 원료), 금잔화 분말, 글루코사민, 프로비타민A(베타-카로틴), 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카추출물, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -12804,6 +13133,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/dachshund-puppy-2437",
         "name": "닥스훈트 퍼피",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/dachshund-puppy-2437",
+        "name": "닥스훈트 퍼피"
       }
     },
     {
@@ -12985,13 +13319,30 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95431526784"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 33.0,
+        "fat": 20.0,
+        "fiber": 5.0,
+        "ash": 7.0,
+        "moisture": 12.0,
+        "calcium": 1.5,
+        "phosphorus": 1.1,
+        "omega3": 1.0,
+        "omega6": 2.7
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
+      "note": "DHA 0.3%, EPA 0.3%",
       "aboutpetId": "GI251103436",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "apac.acana.com",
+        "url": "https://apac.acana.com/en/dogs/dog-food/ap-ns-aca-puppy-junior.html",
+        "name": "Puppy Recipe Dry Dog Food"
+      },
+      "kcal": 3660,
+      "ingredientsEn": "Fresh chicken (18%), chicken meal (18%), whole red lentils, whole green peas, fresh chicken giblets (liver, heart) (7%), chicken fat (7%), turkey meal (4%), fresh eggs (4%), raw hake (4%), herring meal (4%), fish oil (3%), whole green lentils, whole chickpeas, whole yellow peas, lentil fiber, pea starch, raw turkey livers (1%), salt, dried kelp, fresh whole pumpkin, fresh whole butternut squash, fresh whole carrots, fresh whole apples, fresh whole pears, fresh whole zucchini, dried chicory root, fresh kale, fresh spinach, fresh turnip greens, fresh beet greens, fresh whole cranberries, fresh whole blueberries, fresh whole saskatoon berries, turmeric, milk thistle, burdock root, lavender, marshmallow root, rosehips"
     },
     {
       "id": "i2khkk7rEW",
@@ -13015,7 +13366,12 @@
         "linkedAt": "2026-11-28",
         "linkFor": "71589561995"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 28.0,
+        "fat": 18.0,
+        "fiber": 1.5,
+        "ash": 6.8
+      },
       "ingredients": "쌀, 육분(닭, 오리), 옥수수, 동물성 지방(닭, 오리, 돼지), 밀 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 사탕무박, 어유, 혼합광물질류 합제, 대두유, 프락토올리고당(0.5%), 효모(만난올리고당 및 베타글루칸의 원료), 보리지유(0.1%), 금잔화 분말, 프로비타민A(베타-카로틴), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카추출물, 소르빈산칼륨, 항산화제.",
       "age": null,
       "origin": null,
@@ -13028,6 +13384,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/shih-tzu-puppy-2439",
         "name": "시츄 퍼피",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/shih-tzu-puppy-2439",
+        "name": "시츄 퍼피"
       }
     },
     {
@@ -19028,12 +19389,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95188688436"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 28.5,
+        "fat": 14.0,
+        "fiber": 5.0,
+        "ash": 9.5,
+        "calcium": 1.15,
+        "phosphorus": 1.1,
+        "moisture": 10.0
+      },
+      "ingredients": "닭고기분, 신선한 닭고기, 완두, 타피오카, 닭기름, 비트펄프, 바나나분말, 셀룰로오스(정제섬유소), 오리고기분, 가수분해닭고기분(천연향미제), 어분, 신선한 연어, 염화콜린, 코엔자임 Q10, 차전자피, 구연산, 항산화제(비타민E, 로즈마리추출물), 비타민제 합제(비타민E, 나이아신, 판토텐산, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산), 아마종실, 타우린, 미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 맥주효모, DL-메치오닌 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-senior-balance/",
+        "name": "이즈칸 캣 시니어 밸런스"
+      },
+      "kcal": 3940,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-senior-balance/",
+        "name": "이즈칸 캣 시니어 밸런스",
+        "ordered": true
+      }
     },
     {
       "id": "i2kW0ImJzN",
@@ -19298,12 +19679,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95173378398"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 11.5,
+        "fiber": 5.8,
+        "ash": 11.0,
+        "calcium": 1.55,
+        "phosphorus": 1.2,
+        "moisture": 10.0
+      },
+      "ingredients": "닭고기분, 신선한 닭고기, 완두, 비트펄프, 타피오카, 오리고기분, 닭기름, 셀룰로오스(정제섬유소), 바나나분말, 가수분해닭고기분(천연향미제), 어분, 신선한 연어, 아마종실, 맥주효모, 차전자피, L-카르니틴, 염화콜린, 구연산, 타우린, 비타민제 합제(비타민E, 나이아신, 판토텐산, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산), 미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 정제소금, 베리믹스(마키베리, 아사이베리, 아로니아), DL-메치오닌, 프로테아제(단백질분해효소), 항산화제(비타민E, 로즈마리추출물) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-weight-control-solution/",
+        "name": "이즈칸 캣 웨이트 컨트롤 솔루션"
+      },
+      "kcal": 3650,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-weight-control-solution/",
+        "name": "이즈칸 캣 웨이트 컨트롤 솔루션",
+        "ordered": true
+      }
     },
     {
       "id": "i2kZPo0x88",
@@ -21117,12 +21518,32 @@
         "linkedAt": "2026-11-28",
         "linkFor": "95157724333"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 10.0,
+        "fiber": 5.0,
+        "ash": 11.0,
+        "calcium": 1.2,
+        "phosphorus": 1.0,
+        "moisture": 12.0
+      },
+      "ingredients": "곡류, 동물성단백질(소, 돼지), 소맥피, 동물성지방(소), 박류, 가수분해닭고기분(천연향미제), 비트펄프, 탄산칼슘, 정제소금, 맥주효모, 비타민제합제(비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철, 구리, 망간, 아연, 코발트, 요오드, 셀레늄), 프로테아제(단백질분해효소), 유카추출물, 염화콜린, 항산화제, 산미제 ※ 유전자 변형 옥수수, 대두 포함사료 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-dog-rookie/",
+        "name": "프로베스트 독 루키"
+      },
+      "kcal": 4000,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-dog-rookie/",
+        "name": "프로베스트 독 루키",
+        "ordered": true
+      }
     },
     {
       "id": "i2laopm5tY",
@@ -21146,12 +21567,32 @@
         "linkedAt": "2026-11-28",
         "linkFor": "95206328120"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 28.0,
+        "fat": 15.0,
+        "calcium": 1.2,
+        "phosphorus": 0.9,
+        "fiber": 4.0,
+        "ash": 12.0,
+        "moisture": 12.0
+      },
+      "ingredients": "곡류, 닭고기분, 박류, 닭기름, 비트펄프, 동물성혼합유지, 가수분해닭고기분(천연향미제), 바나나분말, DL-메치오닌, 맥주효모, 염화콜린, 비타민 프리믹스(A, B1, B2, B3, B5, B6, B12, C, D3, E, 엽산, 바이오틴), 미네랄프리믹스(철분, 아연, 망간, 구리, 칼슘, 코발트, 셀레늄), 페뉴그릭 추출물, 프로테아제(단백질분해효소), 천연항산화제(로즈마리, 비타민E, 구연산, 플라보노이드), 베리믹스(마키베리, 아사이베리, 아로니아) ※ 유전자변형 옥수수, 대두 포함 사료 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-dog-performance/",
+        "name": "프로베스트 독 퍼포먼스"
+      },
+      "kcal": 3850,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-dog-performance/",
+        "name": "프로베스트 독 퍼포먼스",
+        "ordered": true
+      }
     },
     {
       "id": "i2laxhtHy0",
@@ -21205,12 +21646,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "96244097542"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 20.0,
+        "fat": 9.0,
+        "fiber": 4.0,
+        "ash": 10.0,
+        "calcium": 0.9,
+        "phosphorus": 0.6,
+        "moisture": 12.0
+      },
+      "ingredients": "곡류, 소맥피, 동물성단백질(소, 돼지), 박류, 동물성 지방(소), 탄산칼슘, 가수분해닭고기분(천연향미제), 정제소금, 비타민제합제(비타민 A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철, 구리, 망간, 아연, 코발트, 요오드, 셀레늄), 염화콜린, L-트립토판, 항산화제, 산미제 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-dog-jindo/",
+        "name": "프로베스트 독 진도"
+      },
+      "kcal": 3250,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-dog-jindo/",
+        "name": "프로베스트 독 진도",
+        "ordered": true
+      }
     },
     {
       "id": "i2lddpOtzw",
@@ -21294,12 +21755,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "83173337907"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 10.0,
+        "fiber": 5.0,
+        "ash": 11.0,
+        "calcium": 1.2,
+        "phosphorus": 1.0,
+        "moisture": 12.0
+      },
+      "ingredients": "곡류, 동물성단백질(소, 돼지, 오리), 박류, 동물성지방(소), 소맥피, 탄산칼슘, 가수분해닭고기분(천연향미제), DL-메치오닌, 타우린, 비타민제 합제(비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류 합제(철, 구리, 망간, 아연, 코발트, 요오드, 셀레늄), 염화콜린, 비타민E, 산미제, 항산화제 ※ 유전자 변형 옥수수, 대두 포함사료 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-cat-white/",
+        "name": "프로베스트 캣 화이트"
+      },
+      "kcal": 3500,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/probest-cat-white/",
+        "name": "프로베스트 캣 화이트",
+        "ordered": true
+      }
     },
     {
       "id": "i2lddFqpI4",
@@ -21383,12 +21864,32 @@
         "linkedAt": "2026-11-28",
         "linkFor": "90420494255"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 26.0,
+        "fat": 10.0,
+        "fiber": 8.0,
+        "ash": 11.0,
+        "calcium": 1.2,
+        "phosphorus": 1.0,
+        "moisture": 12.0
+      },
+      "ingredients": "동물성단백질(건조 분쇄된 연어, 흰살생선, 크릴, 닭), 쌀, 정제닭기름, 가수분해닭고기분(천연향미제), 소맥피, 비트펄프, 완두, 병아리콩, 고구마, 렌틸콩, 정제어유, 프로테아제(단백질분해효소), 과일&야채믹스(토마토, 비트, 브로콜리, 바나나, 사과, 오렌지, 망고, 당근), 셀룰로오스(정제섬유소), DL-메치오닌, 비타민 C, 맥주효모, 페뉴그릭추출물, 유카추출물, 인산칼슘, 탄산칼슘, 염화칼륨, 비타민제합제(비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 천연항산화제(로즈마리추출물, 비타민 E, 구연산, 플라보노이드) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/anf-6free-indoor-dog-salmon/",
+        "name": "ANF 식스프리 인도어 독 연어"
+      },
+      "kcal": 3600,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/anf-6free-indoor-dog-salmon/",
+        "name": "ANF 식스프리 인도어 독 연어",
+        "ordered": true
+      }
     },
     {
       "id": "i2lddXg3Zl",
@@ -22594,12 +23095,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95188908357"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 20.0,
+        "fat": 7.0,
+        "fiber": 2.9,
+        "ash": 9.0,
+        "calcium": 0.8,
+        "phosphorus": 0.8,
+        "moisture": 11.0
+      },
+      "ingredients": "가수분해대두단백, 쌀, 완두, 닭기름, 가수분해닭고기분(천연향미제), 탄산칼슘, 인산칼슘, 햄프씨드오일, 어유, 프로테아제(단백질분해효소), 비타민E, 항산화제(비타민E, 로즈마리추출물), 가수분해크릴분, 정제소금, 대두유, DL-메치오닌, 염화콜린, 비타민제 합제(비타민E, 나이아신, 판토텐산, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산), 미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 아마종실, 셀룰로오스(정제섬유소)* 유전자변형 대두 포함 가능성 있음 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-hypoallergenic-solution/",
+        "name": "이즈칸 독 하이포알러제닉 솔루션"
+      },
+      "kcal": 3710,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-hypoallergenic-solution/",
+        "name": "이즈칸 독 하이포알러제닉 솔루션",
+        "ordered": true
+      }
     },
     {
       "id": "i2lkM1uk1s",
@@ -22624,12 +23145,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95175145413"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 14.0,
+        "fiber": 3.2,
+        "ash": 11.0,
+        "calcium": 1.65,
+        "phosphorus": 1.05,
+        "moisture": 11.0
+      },
+      "ingredients": "닭고기분, 신선한 닭고기, 완두, 타피오카, 바나나분말, 닭기름, 오리고기분, 비트펄프, 가수분해닭고기분(천연향미제), 아마종실, 맥주효모, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis), 프리바이오틱스(치커리 이눌린, 프락토올리고당), 가수분해연어분, 글루코사민, 콘드로이친, 탄산칼슘, 비타민제 합제(비타민E, 나이아신, 판토텐산, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산), 구연산, 미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 비타민E, DL-메치오닌, 염화칼륨, 항산화제(비타민E, 로즈마리추출물), 프로테아제(단백질분해효소), 베리믹스(마키베리, 아사이베리, 아로니아)※ 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis)는 첨가 기준으로 유통 중 소실 가능성 있음 <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-adult-balance/",
+        "name": "이즈칸 독 어덜트 밸런스"
+      },
+      "kcal": 4040,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-adult-balance/",
+        "name": "이즈칸 독 어덜트 밸런스",
+        "ordered": true
+      }
     },
     {
       "id": "i2lkM7JvSS",
@@ -22654,12 +23195,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "95189018282"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 12.0,
+        "fiber": 5.7,
+        "ash": 9.5,
+        "calcium": 1.4,
+        "phosphorus": 0.85,
+        "moisture": 10.0
+      },
+      "ingredients": "닭고기분, 신선한 닭고기, 완두, 타피오카, 바나나분말, 비트펄프, 닭기름, 오리고기분, 가수분해닭고기분(천연향미제), 렌틸콩, 고구마, 셀룰로오스(정제섬유소), 코엔자임 Q10, 항산화제(비타민E, 로즈마리추출물), 코코넛분말(MCT), 비타민E, 탄산칼슘, 맥주효모, 아마종실, 비타민제 합제(비타민E, 나이아신, 판토텐산, 비타민A, 비타민D3, 비타민B1, 비타민B2, 비타민B6, 비타민B12, 비오틴, 엽산), 미량광물질류 합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 구연산, 정제소금, 어유, 공액리놀레산(CLA), 염화콜린, 프리바이오틱스(치커리 이눌린, 프락토올리고당), 글루코사민, 프로테아제(단백질분해효소) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-senior-balance/",
+        "name": "이즈칸 독 시니어 밸런스"
+      },
+      "kcal": 3750,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-dog-senior-balance/",
+        "name": "이즈칸 독 시니어 밸런스",
+        "ordered": true
+      }
     },
     {
       "id": "i2lkNdLrcy",
@@ -24364,12 +24925,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "96273893151"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 14.0,
+        "fiber": 5.0,
+        "ash": 10.0,
+        "calcium": 1.2,
+        "phosphorus": 0.9,
+        "moisture": 10.0
+      },
+      "ingredients": "뼈바른 생닭고기(40%), 닭고기분(40%), 타피오카, 정제 닭기름, 완두콩, 바나나분말, 고구마, 가수분해닭고기분, 병아리콩, 잠두, 셀룰로오스(정제섬유소), 렌틸콩, 아마종실, 비트 펄프, 정제어유, 가수분해 연어, 보스웰리아 추출물, 식이유황(MSM), 비타민제합제(비타민A, D₃, E, B₁, B₂, B₆, B₁₂, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철분, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 한약제제추출물(당귀, 천궁, 백작약, 숙지황), 베타카로틴, 유기태미네랄(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄), 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(치커리이눌린, 프락토올리고당), 커큐민, 뷰티르산, 계란분말, 글루코사민, 콘드로이틴 (뮤코다당단백), 키토산, L-카르니틴, 프로테아제(단백질분해효소), 맥주효모, 페뉴그릭추출물, 유카추출물, 천연항산화제 (로즈마리, 비타민E, 구연산, 플라보노이드), 베리믹스(마키베리, 아사이베리, 아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-dog-adult/",
+        "name": "웰츠 독 어덜트"
+      },
+      "kcal": 3900,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-dog-adult/",
+        "name": "웰츠 독 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "i2lxAYaHjU",
@@ -24484,12 +25065,32 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "3050679913"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 38.0,
+        "fat": 19.0,
+        "fiber": 5.0,
+        "ash": 9.0,
+        "calcium": 1.0,
+        "phosphorus": 0.95,
+        "moisture": 10.0
+      },
+      "ingredients": "닭고기분(37%), 뼈바른 생닭고기(35%), 정제닭기름, 타피오카, 정어리분(5%), 완두콩, 셀룰로오스(정제섬유소), 가수분해닭고기분(3%), 병아리콩, 바나나분말, 잠두, 고구마, 아마종실, 렌틸콩, 가수분해 연어, 정제어유, DL-메치오닌, L-라이신, 타우린, 글루코사민, 콘드로이틴(뮤코다당단백), 맥주효모, 베타카로틴, 유기태미네랄(망간, 철, 아연, 구리, 코발트, 요오드, 셀레늄), 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactoba- cillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(치커리이눌린, 프락토올리고당), 커큐민, 뷰티르산, 비타민제합제(비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철분, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 프로테아제(단백질분해효소), 가수분해 젤라틴, 페뉴그릭추출물, 유카추출물, 천연항산화제 (로즈마리, 비타민E, 구연산, 플라보노이드), 베리믹스(마키베리, 아사이베리, 아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-cat-all-life/",
+        "name": "웰츠 캣 올라이프"
+      },
+      "kcal": 4100,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/wealtz-cat-all-life/",
+        "name": "웰츠 캣 올라이프",
+        "ordered": true
+      }
     },
     {
       "id": "i2lxBjsB4K",
@@ -31846,13 +32447,33 @@
         "sizeTriedAt": "2026-11-29",
         "linkFor": "94731191214"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 35.0,
+        "fat": 18.0,
+        "fiber": 4.0,
+        "ash": 9.0,
+        "calcium": 1.1,
+        "phosphorus": 0.95,
+        "moisture": 10.0
+      },
+      "ingredients": "생닭고기, 생연어, 닭고기분, 병아리콩, 렌틸콩, 완두, 어분, 닭기름, 비트펄프, 셀룰로오스(정제섬유소), 바나나분말, 가수분해연어, 가수분해닭고기분(천연향미제), 아마종실, 어류기름(어유), 베타카로틴, 프로바이오틱스(Bacillus subtilis, Bacillus licheniformis, Aspergilus oryzae, Lactobacillus Acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(이눌린,프락토올리고당), 커큐민, 뷰티르산, 글루코사민, 콘드로이틴(뮤코다당) ,맥주효모, 대두유, 염화콜린, DL-메치오닌, 타우린, 비타민프리믹스(비타민A, 비타민B1, 비타민B2, 비타민B3, 비타민B5, 비타민B6, 비타민B12, 비타민C, 비타민D3, 비타민E,엽산,바이오틴), 미네랄프리믹스(철분,아연,망간,구리,요오드,코발트,셀레늄), 유기태미네랄(망간,철,아연,구리,코발트,요오드,셀레늄), 정제소금, 페뉴그릭추출물, 천연항산화제(로즈마리,비타민E,플라보노이드), 베리믹스(마키베리,아사이베리,아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251076664",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-all-life/",
+        "name": "이즈칸 캣 퍼포먼스 올라이프"
+      },
+      "kcal": 4150,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/iskhan-cat-performance-all-life/",
+        "name": "이즈칸 캣 퍼포먼스 올라이프",
+        "ordered": true
+      }
     },
     {
       "id": "i3S5P6qq72",
@@ -31876,7 +32497,12 @@
         "linkedAt": "2026-12-02",
         "linkFor": "92807151972"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 40.0,
+        "fat": 10.0,
+        "fiber": 7.6,
+        "ash": 7.2
+      },
       "ingredients": "육분(닭, 오리), 분말셀룰로오스, 옥수수, 밀 글루텐, 옥수수 글루텐, 밀가루, 동물성 유도단백질(닭, 칠면조), 밀, 쌀, 동물성 지방(닭, 오리), 혼합광물질류 합제, 사탕무박, 효모, 어유, 차전자피식이섬유(0.5%), 대두유, L-카르니틴, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": null,
       "origin": null,
@@ -31889,6 +32515,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
         "name": "라이트 웨이트케어",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
+        "name": "라이트 웨이트케어"
       }
     },
     {
@@ -49534,7 +50165,12 @@
         "linkFor": "95476480693",
         "sizeTriedAt": "2026-12-02"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 40.0,
+        "fat": 10.0,
+        "fiber": 7.6,
+        "ash": 7.2
+      },
       "ingredients": "육분(닭, 오리), 분말셀룰로오스, 옥수수, 밀 글루텐, 옥수수 글루텐, 밀가루, 동물성 유도단백질(닭, 칠면조), 밀, 쌀, 동물성 지방(닭, 오리), 혼합광물질류 합제, 사탕무박, 효모, 어유, 차전자피식이섬유(0.5%), 대두유, L-카르니틴, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": null,
       "origin": null,
@@ -49547,6 +50183,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
         "name": "라이트 웨이트케어",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
+        "name": "라이트 웨이트케어"
       }
     },
     {
@@ -50583,7 +51224,12 @@
         "linkedAt": "2026-12-02",
         "linkFor": "73036381378"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 40.0,
+        "fat": 10.0,
+        "fiber": 7.6,
+        "ash": 7.2
+      },
       "ingredients": "육분(닭, 오리), 분말셀룰로오스, 옥수수, 밀 글루텐, 옥수수 글루텐, 밀가루, 동물성 유도단백질(닭, 칠면조), 밀, 쌀, 동물성 지방(닭, 오리), 혼합광물질류 합제, 사탕무박, 효모, 어유, 차전자피식이섬유(0.5%), 대두유, L-카르니틴, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": null,
       "origin": null,
@@ -50596,6 +51242,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
         "name": "라이트 웨이트케어",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
+        "name": "라이트 웨이트케어"
       }
     },
     {
@@ -50620,7 +51271,12 @@
         "linkedAt": "2026-12-02",
         "linkFor": "93486829143"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 15.0,
+        "fiber": 4.1,
+        "ash": 8.1
+      },
       "ingredients": "육분(닭, 칠면조, 오리), 옥수수, 쌀, 밀글루텐, 밀, 동물성 지방(가금류), 동물성 유도단백질(닭, 칠면조), 소맥분, 분말셀룰로스, 대두유, 사탕무박, 혼합광물질류 합제, 효모, 어유, 프락토올리고당, 차전자피, 보리지유,  비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 제올라이트, 소르빈산칼륨, 항산화제.",
       "age": null,
       "origin": null,
@@ -50633,6 +51289,11 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-long-hair-2549",
         "name": "인도어 롱헤어",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-long-hair-2549",
+        "name": "인도어 롱헤어"
       }
     },
     {
@@ -50732,7 +51393,12 @@
         "linkedAt": "2026-12-02",
         "linkFor": "96404361286"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 25.0,
+        "fat": 14.0,
+        "fiber": 1.3,
+        "ash": 6.1
+      },
       "ingredients": "옥수수, 육분(닭, 칠면조, 오리), 밀, 동물성 지방(닭, 칠면조), 유도단백질(닭, 칠면조), 사탕무박, 혼합광물질류 합제, 어유, 효모, 대두유, 가수분해효모(만난올리고당의 원료), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -50745,6 +51411,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/medium-adult-3004",
         "name": "미디엄 어덜트",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/medium-adult-3004",
+        "name": "미디엄 어덜트"
       }
     },
     {
@@ -50769,7 +51440,12 @@
         "linkedAt": "2026-12-02",
         "linkFor": "96273297648"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 24.0,
+        "fat": 18.0,
+        "fiber": 1.4,
+        "ash": 5.5
+      },
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리), 밀가루, 밀 글루텐, 동물성 유도단백질(닭, 칠면조), 치커리 펄프, 대두유, 혼합광물질류 합제, 효모, 어유, 프락토올리고당, 해조유(DHA의 원료), 보리지유(0.1%), 금잔화 분말, 글루코사민, 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -50782,6 +51458,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/maltese-adult-3995",
         "name": "말티즈 어덜트",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/maltese-adult-3995",
+        "name": "말티즈 어덜트"
       }
     },
     {
