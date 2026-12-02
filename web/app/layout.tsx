@@ -11,6 +11,7 @@ import { SidePanel } from "@/components/SidePanel";
 import { PageDecor } from "@/components/PageDecor";
 import { AnalyticsEvents } from "@/components/AnalyticsEvents";
 import { SavedSync } from "@/components/SavedSync";
+import { CoupangLinkMode } from "@/components/CoupangLinkMode";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { GA_ID } from "@/lib/analytics";
 import "./globals.css";
@@ -92,6 +93,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AnalyticsEvents />
         {/* 로그인하면 찜 목록을 계정에도 저장 (가격 알림의 바탕) */}
         <SavedSync />
+        {/* 쿠팡 링크 여는 방식 시험 (?linkmode=same 으로 연 기기만) */}
+        <CoupangLinkMode />
       </body>
       {/* 구글 애널리틱스: 저장소 변수 GA_ID 가 있을 때만 */}
       {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
