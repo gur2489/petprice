@@ -9,6 +9,7 @@ import { currentSubscription, disablePush, enablePush, pushSupport, type PushSup
 import { loadCompareIndex, type CompareRow } from "./CompareBoard";
 import { ProductImg } from "./ProductImg";
 import { won } from "@/lib/format";
+import { IosInstallSteps } from "./IosInstallSteps";
 
 const CONSENT = "(필수) 가격 알림(광고성 정보) 수신에 동의해요. 이 기기로 웹 푸시를 보내며, 밤 9시~아침 8시에는 보내지 않아요.";
 
@@ -22,9 +23,10 @@ function useSupport() {
 function SupportNote({ support }: { support: PushSupport | null }) {
   if (support === "ios-install")
     return (
-      <p className="rounded-2xl bg-surface-2 p-3.5 text-[13px] leading-relaxed">
-        아이폰은 사파리 <b>공유 버튼 → 홈 화면에 추가</b> 후, 홈 화면의 멍냥밥 앱에서 알림을 켤 수 있어요. (iOS 16.4 이상)
-      </p>
+      <div className="space-y-1.5 rounded-2xl bg-surface-2 p-3.5 text-[13px] leading-relaxed">
+        <p className="font-extrabold">아이폰은 홈 화면에 추가한 앱에서 알림을 켤 수 있어요</p>
+        <IosInstallSteps forPush />
+      </div>
     );
   if (support === "unsupported")
     return <p className="rounded-2xl bg-surface-2 p-3.5 text-[13px] leading-relaxed">이 브라우저에서는 알림을 받을 수 없어요. 크롬(안드로이드)이나 사파리(아이폰 홈 화면 앱)로 열어 주세요.</p>;

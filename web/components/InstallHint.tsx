@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { LogoMark } from "./Logo";
 import { track } from "@/lib/analytics";
+import { IosInstallSteps } from "./IosInstallSteps";
 
 const KEY = "petprice.installHint";
 type PromptEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
@@ -59,11 +60,9 @@ export function InstallHint() {
       <div className="min-w-0 flex-1 pr-5">
         <p className="text-[15px] font-extrabold">앱처럼 홈 화면에 두기</p>
         {mode === "ios" ? (
-          <p className="mt-0.5 text-[13px] leading-snug text-muted">
-            아래 <b className="text-ink">공유 버튼</b>
-            <ShareIcon />
-            을 누르고 <b className="text-ink">홈 화면에 추가</b>를 고르세요.
-          </p>
+          <div className="mt-1 text-muted">
+            <IosInstallSteps />
+          </div>
         ) : (
           <p className="mt-0.5 text-[13px] leading-snug text-muted">설치하면 주소창 없이 바로 열려요.</p>
         )}
@@ -89,10 +88,3 @@ export function InstallHint() {
   );
 }
 
-function ShareIcon() {
-  return (
-    <svg viewBox="0 0 20 20" className="mx-0.5 inline h-4 w-4 -translate-y-px text-sky" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-label="공유">
-      <path d="M10 12.5V3M6.5 6.2 10 2.8l3.5 3.4M6 9H5a1.5 1.5 0 0 0-1.5 1.5v5A1.5 1.5 0 0 0 5 17h10a1.5 1.5 0 0 0 1.5-1.5v-5A1.5 1.5 0 0 0 15 9h-1" />
-    </svg>
-  );
-}

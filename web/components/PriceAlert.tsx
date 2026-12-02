@@ -11,6 +11,7 @@ import { COMMUNITY_ON, loginHref, useMe } from "@/lib/community";
 import { consentNotice, removeAlert, saveAlert, useMyAlerts } from "@/lib/alerts-client";
 import { enablePush, pushSupport, type PushSupport } from "@/lib/push";
 import { won } from "@/lib/format";
+import { IosInstallSteps } from "./IosInstallSteps";
 
 const Bell = ({ on }: { on?: boolean }) => (
   <svg viewBox="0 0 24 24" className="h-5 w-5" fill={on ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -133,9 +134,7 @@ function AlertSheet({ productId, name, price, loggedIn, meLoaded, onClose }: { p
         ) : support === "ios-install" ? (
           <div className="mt-4 space-y-2 rounded-2xl bg-surface-2 p-4 text-sm leading-relaxed">
             <p className="font-extrabold">아이폰은 홈 화면 앱에서 알림을 켤 수 있어요</p>
-            <p>
-              사파리 아래쪽 <b>공유 버튼</b> → <b>홈 화면에 추가</b>를 누른 뒤, 홈 화면의 멍냥밥 아이콘으로 열어서 다시 🔔을 눌러 주세요. (iOS 16.4 이상)
-            </p>
+            <IosInstallSteps forPush />
           </div>
         ) : support === "unsupported" ? (
           <p className="mt-4 rounded-2xl bg-surface-2 p-4 text-sm leading-relaxed">
