@@ -393,9 +393,30 @@ export function sortKeysFor(category: CategoryKey): SortKey[] {
   return keys.filter((k) => k === "popular" || sortedCategoryProducts(category, k).length > 0);
 }
 
+/** 성분 수치(단백질 등)가 하나라도 있는 상품 */
+export const hasNutrients = (p: Product) => p.ing?.asFed.protein !== undefined || p.ing?.dryMatter.protein !== undefined;
+
+/**
+ * 사료 목록에 보이는 상품: 성분 수치가 있는 상품만 (2026-12-02 사용자 결정).
+ * 성분 수치를 아직 못 구한 사료는 목록 아래 "성분 정보 없는 사료" 페이지로 따로 모은다 (unlistedFoods).
+ * 상품 페이지·검색·브랜드 페이지·가격 알림에는 그대로 있다. 간식·영양제·용품은 그대로.
+ */
+function listedProducts(category: CategoryKey): Product[] {
+  const list = getCategoryProducts(category);
+  return categoryKind(category) === "food" ? list.filter(hasNutrients) : list;
+}
+
+/** 사료 목록에서 뺀 '성분 정보 없는 사료' (가격이 있는 상품 먼저) */
+export function unlistedFoods(category: CategoryKey): Product[] {
+  if (categoryKind(category) !== "food") return [];
+  return getCategoryProducts(category)
+    .filter((p) => !hasNutrients(p))
+    .sort((a, b) => Number(!!b.price) - Number(!!a.price));
+}
+
 /** 정렬·필터된 분류 상품. 성분 기준 정렬은 성분표가 있는 상품만 (수분 제외 함량으로 비교). */
 export function sortedCategoryProducts(category: CategoryKey, sort: SortKey): Product[] {
-  const list = getCategoryProducts(category);
+  const list = listedProducts(category);
   const dm = (p: Product, k: "protein" | "fat" | "carbs") => p.ing?.dryMatter[k];
   const has = (k: "protein" | "fat" | "carbs") => list.filter((p) => dm(p, k) !== undefined);
   switch (sort) {

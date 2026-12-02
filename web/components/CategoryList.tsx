@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CATEGORIES, PAGE_SIZE, categoryKind, sortKeysFor, sortLabel, sortedCategoryProducts, type CategoryKey, type SortKey } from "@/lib/data";
+import { CATEGORIES, PAGE_SIZE, categoryKind, sortKeysFor, sortLabel, sortedCategoryProducts, unlistedFoods, type CategoryKey, type SortKey } from "@/lib/data";
 import { hasAnyPrice, lastCollected, lastCollectedLabel } from "@/lib/prices";
 import { coupangCategoryLink } from "@/lib/coupang";
 import { ProductRow } from "./ProductRow";
@@ -15,6 +15,15 @@ export function categoryHref(category: CategoryKey, sort: SortKey, page = 1): st
 
 export function pageCount(category: CategoryKey, sort: SortKey): number {
   return Math.max(1, Math.ceil(sortedCategoryProducts(category, sort).length / PAGE_SIZE));
+}
+
+/** 성분 정보를 아직 못 구한 사료 목록 주소 */
+export function unlistedHref(category: CategoryKey, page = 1): string {
+  return page === 1 ? `/c/${category}/unlisted/` : `/c/${category}/unlisted/${page}/`;
+}
+
+export function unlistedPageCount(category: CategoryKey): number {
+  return Math.ceil(unlistedFoods(category).length / PAGE_SIZE);
 }
 
 const SORT_NOTE: Record<SortKey, string> = {
@@ -44,7 +53,8 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
   const collected = hasAnyPrice() ? lastCollected() : null;
   const from = Math.max(1, Math.min(page - 2, pages - 4));
   const nums = Array.from({ length: Math.min(5, pages) }, (_, i) => from + i);
-  const nav = pages > 1 ? <Pager category={category} sort={sort} page={page} pages={pages} nums={nums} /> : null;
+  const nav = pages > 1 ? <Pager href={(n) => categoryHref(category, sort, n)} page={page} pages={pages} nums={nums} /> : null;
+  const unlisted = unlistedFoods(category).length;
   // 조건 칩은 분류 전체에서 맞는 상품이 있는 것만 보인다 (거르기도 분류 전체에서 한다)
   const conds = kind === "goods" ? [] : availableConds(sortedCategoryProducts(category, "popular"));
 
@@ -107,6 +117,19 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
           </div>
         )}
 
+        {/* 성분 수치를 아직 못 구한 사료는 목록에서 빼고 여기로 모은다 (2026-12-02) */}
+        {unlisted > 0 && (
+          <Link href={unlistedHref(category)} className="flex items-center gap-3 rounded-2xl bg-surface-2 px-4 py-3">
+            <span className="min-w-0 flex-1">
+              <b className="block text-[14px]">성분 정보를 아직 못 구한 {CATEGORIES[category].name} {unlisted}개</b>
+              <span className="block text-[12px] text-muted">성분 비교가 안 돼서 목록에서 따로 모았어요. 가격은 볼 수 있어요.</span>
+            </span>
+            <span className="text-muted" aria-hidden>
+              ›
+            </span>
+          </Link>
+        )}
+
         {coupang && (
           <a
             href={coupang}
@@ -126,28 +149,60 @@ export function CategoryList({ category, sort, page }: { category: CategoryKey; 
   );
 }
 
-function Pager({ category, sort, page, pages, nums }: { category: CategoryKey; sort: SortKey; page: number; pages: number; nums: number[] }) {
+function Pager({ href, page, pages, nums }: { href: (n: number) => string; page: number; pages: number; nums: number[] }) {
   return (
         <nav className="flex items-center justify-center gap-1.5 px-4 pb-8 tabular">
           {page > 1 && (
-            <Link href={categoryHref(category, sort, page - 1)} className="rounded-lg px-3 py-2 text-sm text-muted">
+            <Link href={href(page - 1)} className="rounded-lg px-3 py-2 text-sm text-muted">
               ‹ 이전
             </Link>
           )}
           {nums.map((n) => (
             <Link
               key={n}
-              href={categoryHref(category, sort, n)}
+              href={href(n)}
               className={`min-w-9 rounded-lg px-2 py-2 text-center text-sm ${n === page ? "bg-ink font-bold text-bg" : "text-muted"}`}
             >
               {n}
             </Link>
           ))}
           {page < pages && (
-            <Link href={categoryHref(category, sort, page + 1)} className="rounded-lg px-3 py-2 text-sm text-muted">
+            <Link href={href(page + 1)} className="rounded-lg px-3 py-2 text-sm text-muted">
               다음 ›
             </Link>
           )}
         </nav>
+  );
+}
+
+/** 성분 정보를 아직 못 구한 사료 (사료 목록에서 뺀 상품) */
+export function UnlistedList({ category, page }: { category: CategoryKey; page: number }) {
+  const all = unlistedFoods(category);
+  const pages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
+  const items = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const from = Math.max(1, Math.min(page - 2, pages - 4));
+  const nums = Array.from({ length: Math.min(5, pages) }, (_, i) => from + i);
+  const name = CATEGORIES[category].name;
+  return (
+    <div className="min-h-full">
+      <SpeciesTiles category={category} count={all.length} />
+      <div className="space-y-2 px-5 py-3">
+        <Link href={`/c/${category}/`} className="-mx-1 inline-block px-1 py-1 text-[13px] font-semibold text-muted">
+          ‹ {name} 목록으로
+        </Link>
+        <h2 className="text-[19px] font-extrabold tracking-tight">
+          성분 정보를 아직 못 구한 {name} <span className="text-sm font-semibold text-muted">{all.length}개</span>
+        </h2>
+        <p className="text-[13px] leading-relaxed text-muted">
+          브랜드 공식 홈페이지나 판매처에서 성분표를 글자로 찾지 못한 상품이에요. 성분 비교는 할 수 없지만 가격은 볼 수 있어요. 성분을 찾으면 자동으로 {name} 목록에 들어가요.
+        </p>
+        <div className="divide-y divide-line">
+          {items.map((p) => (
+            <ProductRow key={p.id} p={p} />
+          ))}
+        </div>
+      </div>
+      {pages > 1 && <Pager href={(n) => unlistedHref(category, n)} page={page} pages={pages} nums={nums} />}
+    </div>
   );
 }

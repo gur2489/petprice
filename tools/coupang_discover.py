@@ -159,7 +159,30 @@ def brands_to_search(doc: dict) -> list[str]:
     f = PRODUCTS.parent / "brand-priority.json"
     every = json.loads(f.read_text(encoding="utf-8")).get("everyday", []) if f.exists() else []
     rest = [b for b, _ in sorted(seen.items(), key=lambda x: -x[1]) if b not in every]
-    return [*every, *rest]
+    order = [*every, *rest]
+    # 성분을 구할 수 있는 브랜드를 먼저 찾는다 (2026-12-02 사용자 결정: 사료 목록은 성분이 있는 상품만 보이므로,
+    # 성분을 못 구하는 브랜드의 사료를 늘려도 목록에 안 나온다). 검색 횟수는 그대로이고 순서만 바뀐다.
+    #   성분을 구할 수 있는 브랜드 = 공식 홈페이지 수집기가 있거나, 이미 등록된 그 브랜드 사료의 절반 이상에 성분 수치가 있는 브랜드
+    ok = ingredient_brands(doc)
+    return [b for b in order if unify(b).replace(" ", "") in ok] + [b for b in order if unify(b).replace(" ", "") not in ok]
+
+
+# 공식 홈페이지 수집기가 있는 브랜드 (tools/fill_official.py)
+OFFICIAL_BRANDS = {"힐스", "오리젠", "아카나", "네츄럴코어", "하림펫푸드", "로얄캐닌", "now", "브릿"}
+
+
+def ingredient_brands(doc: dict) -> set[str]:
+    total: dict[str, int] = {}
+    has: dict[str, int] = {}
+    for p in doc["products"]:
+        if not str(p.get("category", "")).endswith("-food") or not p.get("brand"):
+            continue
+        b = unify(p["brand"]).replace(" ", "")
+        total[b] = total.get(b, 0) + 1
+        if (p.get("nutrition") or {}).get("protein") is not None:
+            has[b] = has.get(b, 0) + 1
+    good = {b for b, n in total.items() if has.get(b, 0) * 2 >= n}
+    return good | {unify(b).replace(" ", "") for b in OFFICIAL_BRANDS}
 
 
 def main() -> int:
