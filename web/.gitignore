@@ -43,3 +43,6 @@ next-env.d.ts
 # 로컬 서버 비밀값
 .dev.vars
 .wrangler/
+
+# Workers 배포용으로 묶은 functions (배포 때 만든다)
+/dist-worker/

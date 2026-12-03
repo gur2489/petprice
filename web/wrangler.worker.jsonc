@@ -1,0 +1,26 @@
+// Cloudflare Workers 설정 (2026-12-03: Pages → Workers 이전)
+// 왜: Pages 무료는 파일 2만 개까지라 배포가 막혔다. Workers 유료(월 5달러)는 정적 파일 10만 개까지 올릴 수 있다.
+// - 사이트(out/)는 정적 파일로, /api/* 는 functions/ 를 그대로 묶은 Worker 가 처리한다
+//   (배포 때 `wrangler pages functions build` 로 functions/ 를 dist-worker/index.js 하나로 만든다. 코드는 Pages 때와 같다)
+// - 비밀 값(KAKAO_REST_KEY, KAKAO_CLIENT_SECRET, SESSION_SECRET, GITHUB_TOKEN, CRON_SECRET)은 `wrangler secret put` 으로 넣는다 (이 파일에 쓰지 않는다)
+// 배포: npx wrangler@4 deploy -c wrangler.worker.jsonc
+{
+  "name": "mnbap",
+  "account_id": "bf70354a46ab48a285582e71d4fe16da",
+  "main": "./dist-worker/index.js",
+  // Pages 프로젝트와 같은 날짜 (wrangler.toml)
+  "compatibility_date": "2025-06-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./out/",
+    // 묶은 functions 가 처리하지 않는 요청을 정적 파일로 넘길 때 env.ASSETS 를 쓴다
+    "binding": "ASSETS",
+    // /api 만 Worker 가 먼저 받고, 나머지는 정적 파일을 바로 내보낸다 (요청 대부분이 Worker 요금에 잡히지 않게)
+    "run_worker_first": ["/api", "/api/*"],
+    // 없는 주소는 out/404.html
+    "not_found_handling": "404-page"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "petprice", "database_id": "b30bde46-f242-4e47-87d1-8c9e0d56ea23" }
+  ]
+}

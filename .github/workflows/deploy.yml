@@ -1,9 +1,9 @@
 name: deploy
 
-# 사이트를 빌드해 Cloudflare Pages(mnbap.com, petprice.pages.dev)에 올린다.
+# 사이트를 빌드해 Cloudflare Workers(mnbap.com, Worker 이름 mnbap)에 올린다. (2026-12-03 Pages → Workers 이전, web/wrangler.worker.jsonc)
 # - web/ 코드나 data/(쿠팡 상품 목록·링크)를 바꿔 main에 올리면 실행된다.
 # - 매일 가격 수집 뒤에는 collect-prices 가 이 작업을 직접 부른다 (봇 커밋은 push 실행을 깨우지 않음).
-# - /api/* 는 web/functions (Cloudflare Pages Functions)와 D1(web/wrangler.toml)이 함께 배포된다.
+# - /api/* 는 web/functions 를 `wrangler pages functions build` 로 Worker 하나로 묶어 D1 과 함께 배포한다 (코드는 Pages Functions 그대로).
 on:
   workflow_call:
   workflow_dispatch:
@@ -47,18 +47,22 @@ jobs:
           NEXT_PUBLIC_KAKAO_JS_KEY: ${{ vars.KAKAO_JS_KEY }}
         run: npm run build
 
-      # Cloudflare Pages 무료 요금제는 사이트당 파일 2만 개까지다. 넘으면 올리기가 실패하니 미리 알린다
+      # Workers 유료 요금제는 정적 파일 10만 개까지다 (무료는 2만 개). 넘으면 올리기가 실패하니 미리 알린다
       - name: 파일 수 확인
         working-directory: web
         run: |
           n=$(find out -type f | wc -l)
-          echo "파일 ${n}개 (Cloudflare 무료 한도 20,000개)"
-          if [ "$n" -gt 19500 ]; then echo "::error::파일이 ${n}개로 Cloudflare 무료 한도(20,000개)에 거의 닿았습니다. 상품 수 상한(MNBAP_MAX_PRODUCTS)을 줄이거나 파일을 줄여야 합니다."; exit 1; fi
-          if [ "$n" -gt 18000 ]; then echo "::warning::파일이 ${n}개입니다. Cloudflare 무료 한도(20,000개)에 가까워지고 있어요."; fi
+          echo "파일 ${n}개 (Cloudflare Workers 유료 한도 100,000개)"
+          if [ "$n" -gt 98000 ]; then echo "::error::파일이 ${n}개로 Cloudflare 한도(100,000개)에 거의 닿았습니다. 상품 수 상한(MNBAP_MAX_PRODUCTS)을 줄이거나 파일을 줄여야 합니다."; exit 1; fi
+          if [ "$n" -gt 80000 ]; then echo "::warning::파일이 ${n}개입니다. Cloudflare 한도(100,000개)에 가까워지고 있어요."; fi
 
-      - name: Deploy to Cloudflare Pages
+      - name: 서버 기능(functions) 묶기
+        working-directory: web
+        run: npx --yes wrangler@4 pages functions build --outdir=./dist-worker --compatibility-date=2025-06-01
+
+      - name: Deploy to Cloudflare Workers
         working-directory: web
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx --yes wrangler@4 pages deploy out --project-name petprice --branch main --commit-dirty=true
+        run: npx --yes wrangler@4 deploy -c wrangler.worker.jsonc
