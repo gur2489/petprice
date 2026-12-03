@@ -5939,7 +5939,15 @@
         "gramsAt": "2026-11-26",
         "linkFor": "96025588152"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 27,
+        "fat": 13,
+        "fiber": 2.6,
+        "ash": 7.3,
+        "calcium": 0.56,
+        "phosphorus": 0.48,
+        "moisture": 10.5
+      },
       "ingredients": "육분(닭, 오리), 쌀, 옥수수, 밀, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조), 대두유, 혼합광물질류 합제, 치커리 펄프, 어유, 효모, 프락토올리고당, 차전자피식이섬유, 보리지유, 글루코사민, 금잔화 분말, 뮤코다당단백(콘드로이틴의 원료), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
@@ -5951,6 +5959,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/bichon-frise-adult-4134",
         "name": "비숑프리제 어덜트",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251100076",
+        "name": "로얄캐닌 비숑 프리제 어덜트 (건식)"
       }
     },
     {
@@ -6953,13 +6966,32 @@
         "linkedAt": "2026-11-26",
         "linkFor": "73643053943"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 22,
+        "fat": 8,
+        "fiber": 5,
+        "ash": 10,
+        "calcium": 0.9,
+        "phosphorus": 0.6,
+        "moisture": 12
+      },
+      "ingredients": "옥수수, 쌀, 밀, 옥수수단백추출물, 계육분, 정제 계유, 비트 펄프, 연어, 천연기호성 증진제, 비타민 합제(비타민A, B12, 비오틴, 판토텐산, 엽산, 나이아신), 미네랄 합제(철, 구리, 아연, 망간, 코발트, 요오드, 셀레늄), 염, L-카르니틴, 글루코사민, 토마토, 블루베리, 파슬리, 브로콜리",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251020213",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251020213",
+        "name": "뉴트리나 건강백서 - 건강한 체중"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251020213",
+        "name": "뉴트리나 건강백서 - 건강한 체중",
+        "ordered": true
+      }
     },
     {
       "id": "iXOxKkMAO4",
@@ -7030,13 +7062,34 @@
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30,
+        "fat": 12,
+        "fiber": 4.5,
+        "calcium": 0.8,
+        "phosphorus": 0.7,
+        "moisture": 10,
+        "omega3": 0.5,
+        "omega6": 2.8
+      },
+      "ingredients": "닭고기, 닭고기분말, 완두, 이집트콩, 렌즈콩, 닭고기지방(d-토코페롤(혼합형)보존), 완두단백, 완두전분, 천연향료, 아마씨, 청어유(d-토코페롤(혼합형)보존), 제이인산칼슘, 염화콜린, 소금, DL-메티오닌, 비타민(비타민E, 비타민C, 나이아신, 비타민A, 비타민B1질산염, 판토텐산칼슘, 비타민B2, 비타민B6염산염, 비타민B12, 엽산, 비타민D3, 비오틴), 미네랄(아연, 황산아연, 황산철, 철, 황산동, 구리, 아셀렌산나트륨, 황산망간, 망간, 요오드산칼슘), 타우린, 구연산(보존), d-토코페롤(혼합형)(보존), 로즈마리 추출물",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128949",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3500,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251081018",
+        "name": "내추럴발란스 L.I.D 그레인프리 닭 & 완두 레시피 (캣)"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251081018",
+        "name": "내추럴발란스 L.I.D 그레인프리 닭 & 완두 레시피 (캣)",
+        "ordered": true
+      }
     },
     {
       "id": "iXOxKwg3tA",
@@ -7136,13 +7189,32 @@
         "linkedAt": "2026-12-02",
         "linkFor": "96390458607"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 28,
+        "fat": 20,
+        "fiber": 2.8,
+        "ash": 6.7,
+        "calcium": 0.65,
+        "phosphorus": 0.57,
+        "moisture": 9
+      },
+      "ingredients": "육분(닭), 쌀가루, 동물성 지방(닭, 오리, 돼지), 밀가루, 동물성 유도단백질(닭, 칠면조, 돼지), 밀 글루텐, 옥수수 글루텐, 보리, 사탕무박, 효모, 어유, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 프락토올리고당, 금잔화 분말, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251077078",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251034793",
+        "name": "로얄캐닌 미니 다이제스티브 케어 (건식)"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251034793",
+        "name": "로얄캐닌 미니 다이제스티브 케어 (건식)",
+        "ordered": true
+      }
     },
     {
       "id": "iXOxKRtV1x",
@@ -8091,13 +8163,33 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "96357658311"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 26,
+        "fat": 14.5,
+        "fiber": 5,
+        "ash": 8,
+        "calcium": 1.57,
+        "phosphorus": 1.07,
+        "moisture": 12
+      },
+      "ingredients": "자연 방목하여 기른 닭, 감자, 완두, 닭간, 렌틸콩, 당근, 아마씨, 계란, 브로콜리, 호박, 사과, 코코넛 오일, 천연 닭고기 향, 연어 오일, 케일, 치아씨드, 건조 다시마, 강황, 비타민·미네랄 보충제",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251111589",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3836,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251111589",
+        "name": "디어니스트키친 클러스터(골메이) 그레인프리 치킨&수퍼푸드"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251111589",
+        "name": "디어니스트키친 클러스터(골메이) 그레인프리 치킨&수퍼푸드",
+        "ordered": true
+      }
     },
     {
       "id": "iXOMmabQfQ",
@@ -8232,13 +8324,33 @@
         "gramsAt": "2026-11-26",
         "linkFor": "95004577939"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 26,
+        "fat": 20,
+        "fiber": 1,
+        "ash": 6.5,
+        "calcium": 0.6,
+        "phosphorus": 0.55,
+        "omega3": 0.3,
+        "omega6": 2.2
+      },
+      "ingredients": "디하이드레이티드 치킨, 쌀, 통밀, 휴먼그레이드 동물성 지방(닭, 돼지), 옥수수 원료, 통옥수수, 가수분해 동물성단백질(닭고기), 소금, 신선한 연어, 연어오일, 미네랄, 맥주효모, 비트펄프, 건조전란, 염화칼륨, 프락토올리고당, 메티오닌, 크랜베리, 유카(125mg/kg), 비타민제 합제, 엽산, 염화콜린, 비오틴, 철분, 망간, 아연, 셀레늄, 타우린(2,000mg/kg), 오메가-3(0.3%), 오메가-6(2.2%)",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251077204",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251109277",
+        "name": "후새 유리너리"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251109277",
+        "name": "후새 유리너리",
+        "ordered": true
+      }
     },
     {
       "id": "iXOMmA03vo",
@@ -8262,14 +8374,34 @@
         "linkedAt": "2026-11-25",
         "linkFor": "96065944075"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 20,
+        "fat": 8,
+        "fiber": 5,
+        "ash": 7,
+        "calcium": 1,
+        "phosphorus": 0.6,
+        "moisture": 12
+      },
+      "ingredients": "곡류, 박류, 계육분, 닭기름, 수지박, 사탕무박(비트펄프), 석회석분말, 천연향미제합제, 염화콜린, 정제소금, 염화칼륨, 비타민제합제(비타민A, 비타민B1 등), 혼합광물질류합제(구리, 아연 등), 유카추출물",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251079849",
       "ingredientTriedAt": "2026-11-30",
-      "priceOk": 21500
+      "priceOk": 21500,
+      "kcal": 3680,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251079849",
+        "name": "케어독 올라이프 10kg"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251079849",
+        "name": "케어독 올라이프 10kg",
+        "ordered": true
+      }
     },
     {
       "id": "iXOMmFpIyW",
@@ -8293,13 +8425,32 @@
         "linkedAt": "2026-12-03",
         "linkFor": "90920710997"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 25,
+        "fat": 9,
+        "fiber": 12.8,
+        "ash": 5.3,
+        "calcium": 0.63,
+        "phosphorus": 0.48,
+        "moisture": 10.5
+      },
+      "ingredients": "육분(닭), 분말셀룰로오스, 옥수수가루, 밀가루, 보리, 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 동물성 지방(닭, 오리, 돼지), 쌀가루, 사탕무박, 밀 글루텐, 효모, 어유, 혼합광물질류 합제, 대두유, 프락토올리고당, 차전자피식이섬유, 효모(만난올리고당의 원료), 글루코사민, 금잔화 분말, 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, L-카르니틴, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251052866",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251052866",
+        "name": "로얄캐닌 미디엄 라이트웨이트 케어 (건식)"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251052866",
+        "name": "로얄캐닌 미디엄 라이트웨이트 케어 (건식)",
+        "ordered": true
+      }
     },
     {
       "id": "iXOMmJ6dFs",
@@ -8417,13 +8568,33 @@
         "linkedAt": "2026-11-25",
         "linkFor": "95426226637"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 27,
+        "fat": 13,
+        "fiber": 3,
+        "ash": 7.2,
+        "calcium": 1.3,
+        "phosphorus": 0.9,
+        "moisture": 7.5
+      },
+      "ingredients": "뼈를 제거한 오리고기, 완두, 렌즈콩, 달걀, 오리유, 천연향(오리향), 제이인산칼슘, 코코넛, 탄산칼슘, 소금, 염화칼륨, 호박, 연어오일, 염화콜린, 민들레잎, 라즈베리, 타우린, L-카르니틴, 미네랄화합물(아연, 철, 구리, 망간, 아셀렌산나트륨, 요오드산칼슘), 비타민류(비타민E, 나이아신, 판토텐산칼슘, 리보플라빈, 비타민A, 치아민(비타민B1), 피리독신염산염(비타민B6), 비타민B12, 엽산, 비타민D3), 혼합토코페롤, 로즈마리추출물",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251117898",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3781,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251117898",
+        "name": "빅스비 러블 건사료 프리미엄 오리"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251117898",
+        "name": "빅스비 러블 건사료 프리미엄 오리",
+        "ordered": true
+      }
     },
     {
       "id": "iXOMnccvxQ",
@@ -8911,13 +9082,33 @@
         "gramsAt": "2026-11-26",
         "linkFor": "4533383578"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 25,
+        "fat": 13,
+        "fiber": 2.3,
+        "ash": 6.5,
+        "calcium": 1.4,
+        "phosphorus": 0.9,
+        "moisture": 9
+      },
+      "ingredients": "통옥수수, 동물성단백질(건조된 신선한 닭고기, 칠면조, 오리), 쌀, 동물성지방(칠면조, 닭고기, 오리), 비트섬유, 가수분해동물성단백질(닭고기, 칠면조), 미네랄(염화나트륨, 염화칼륨), 첨가제프리믹스(비타민A, D3, E, B1, B2, B6, B12, 판토텐산, 나이아신, 엽산, 비오틴, 타우린, 철분, 아연, 구리, 요오드, 셀레늄, 천연토코페롤)",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251110812",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3763,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251110812",
+        "name": "요세라 독 폴트리메뉴"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251110812",
+        "name": "요세라 독 폴트리메뉴",
+        "ordered": true
+      }
     },
     {
       "id": "iXOUstaloa",
