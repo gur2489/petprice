@@ -20,6 +20,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import collect_prices  # noqa: E402
 import coupang_api  # noqa: E402
+import image_nutrition  # noqa: E402
+
+# 성분이 이미지로만 있는 새 사료가 이만큼 쌓이면 메일 제목에 알린다 (2026-12-03: 자동 API 읽기는 비용 때문에 끄고,
+# 사용자가 Claude Code 세션에 "이미지 성분 읽어줘"라고 요청하면 세션에서 직접 읽기로 함)
+IMAGE_ASK_AT = 10
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 RESULT_KO = {"success": "성공", "failure": "실패", "cancelled": "취소됨", "skipped": "건너뜀", "": "알 수 없음"}
@@ -106,6 +111,14 @@ def build() -> tuple[str, str]:
         lines.append(f"■ 링크 점검: 가격을 읽는 쿠팡 옵션과 링크가 맞지 않거나 확인 기록이 없던 {state['linkChecked']}개의 링크를 다시 만듦")
     if state.get("refreshed"):
         lines.append(f"   오늘 전체 확인 뒤 다시 확인한 가격: {state['refreshed']}건")
+    img_wait = None
+    try:
+        img_wait = len(image_nutrition.targets(*image_nutrition.products_doc()[:1], image_nutrition.load_record()))
+    except Exception as e:  # 메일은 이것 때문에 실패하지 않게
+        lines.append(f"■ 이미지 성분 대기 수를 세지 못함: {e}")
+    if img_wait is not None:
+        tip = " → Claude Code 에 \"이미지 성분 읽어줘\"라고 요청할 때예요" if img_wait >= IMAGE_ASK_AT else f" ({IMAGE_ASK_AT}개 쌓이면 제목에 알려 드려요)"
+        lines.append(f"■ 성분이 상세 이미지에만 있는 새 사료: {img_wait}개{tip}")
     lines += ["", f"작업 기록: {os.environ.get('RUN_URL', '')}", "사이트: https://mnbap.com"]
 
     head = "시험 메일" if collect == "시험 발송" else "정상" if ok and state.get("complete") else ("쿠팡 API 막힘" if until else ("진행 중" if collect == "success" else "확인 필요"))
