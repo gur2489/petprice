@@ -11,6 +11,11 @@
   // Pages 프로젝트와 같은 날짜 (wrangler.toml)
   "compatibility_date": "2025-06-01",
   "workers_dev": true,
+  // 사이트 주소 (Pages 프로젝트 petprice 에서 옮겨 옴. 되돌릴 때는 이 두 줄을 지우고 Pages 에 도메인을 다시 붙인다)
+  "routes": [
+    { "pattern": "mnbap.com", "custom_domain": true },
+    { "pattern": "www.mnbap.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out/",
     // 묶은 functions 가 처리하지 않는 요청을 정적 파일로 넘길 때 env.ASSETS 를 쓴다
