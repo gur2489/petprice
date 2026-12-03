@@ -106,7 +106,10 @@ function sourceNote(r: RawProduct): string | null {
   const parts: string[] = [];
   const ns = r.nutritionSource;
   const is = r.ingredientSource;
-  if (ns) parts.push(`성분 수치는 ${OFFICIAL[ns.site] ?? ns.site}에서 가져왔어요${r.nutritionDm ? " (수분을 뺀 평균값)" : ""}.`);
+  // 어바웃펫 상품 설명 이미지의 등록성분량 표를 옮겨 적은 값 (2026-12-03, tools/image_nutrition.py)
+  if (ns?.site === "aboutpet-image")
+    parts.push(`성분 수치${is?.site === ns.site ? "와 원재료" : ""}는 어바웃펫 상품 설명 이미지에 있는 표시사항을 옮겨 적었어요.`);
+  else if (ns) parts.push(`성분 수치는 ${OFFICIAL[ns.site] ?? ns.site}에서 가져왔어요${r.nutritionDm ? " (수분을 뺀 평균값)" : ""}.`);
   // 로얄캐닌 코리아 페이지 중 한글 보증 성분이 없고 영문 값만 있는 경우 (2026-12-02)
   if (ns?.lang === "en") parts.push("공식 홈페이지에 영문으로 적힌 값이라 국내 포장지 표기와 다를 수 있어요.");
   if (is && is.site !== ns?.site) parts.push(is.site === "aboutpet" ? "원재료는 같은 제품의 브랜드 등록 성분표를 자동으로 가져왔어요." : `원재료는 ${OFFICIAL[is.site] ?? is.site}에서 가져왔어요.`);

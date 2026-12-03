@@ -1740,7 +1740,15 @@
         "linkedAt": "2026-11-30",
         "linkFor": "95414137420"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 25,
+        "fat": 16,
+        "fiber": 2.5,
+        "ash": 8.7,
+        "calcium": 1.048,
+        "phosphorus": 0.8,
+        "moisture": 10.5
+      },
       "ingredients": "단백질 27%, 조지방 18%, 조섬유 1.5%, 조회분 7.9%, NFE 36%",
       "age": null,
       "origin": null,
@@ -1752,6 +1760,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/puppy-indoor---mini-2433",
         "name": "미니 인도어 퍼피",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251025394",
+        "name": "로얄캐닌 미니 인도어 퍼피 (건식)"
       }
     },
     {
@@ -2013,13 +2026,35 @@
         "sizeTriedAt": "2026-11-28",
         "linkFor": "96250044389"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 40,
+        "fat": 15,
+        "fiber": 4,
+        "ash": 10,
+        "calcium": 1.5,
+        "phosphorus": 1.1,
+        "moisture": 12,
+        "omega3": 2,
+        "omega6": 2
+      },
+      "ingredients": "생 연어(17%), 생 통 청어(16%), 생 가자미(7%), 생 통 메롤루사(6%), 생 통 볼락(6%), 생 통 솔피쉬(6%), 청어(건어)(5%), 정어리(건어)(5%), 명태(건어)(5%), 고등어(건어)(5%), 청대구(건어)(5%), 통 붉은 렌틸콩, 통 완두콩, 통 병아리콩, 통 녹색 렌틸콩, 렌틸 섬유질, 통 강낭콩, 해바라기유, 청어유(2%), 통 흰 강낭콩, 생 뉴질랜드 초록 홍합, 건조된 켈프, 신선한 통 버터넛 스쿼시, 신선한 통 호박, 건조된 치커리 뿌리, 신선한 통 사과, 신선한 통 당근, 신선한 통 배, 신선한 통 주키니, 유카시데게라, 신선한 비트그린, 신선한 케일, 신선한 시금치, 신선한 순무 잎, 통 크랜베리, 통 블루베리, 통 사스카툰 베리, 강황, 밀크씨슬, 우엉뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251105003",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3710,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103467",
+        "name": "오리젠 스몰브리드 마린피쉬"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103467",
+        "name": "오리젠 스몰브리드 마린피쉬",
+        "ordered": true
+      }
     },
     {
       "id": "iXNF0cwV6i",
@@ -2373,13 +2408,33 @@
         "linkedAt": "2026-11-25",
         "linkFor": "96221303575"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30,
+        "fat": 10,
+        "fiber": 7,
+        "ash": 10,
+        "calcium": 1.3,
+        "phosphorus": 1.1,
+        "moisture": 12
+      },
+      "ingredients": "동물성단백질혼합분(닭, 어분), 곡류(옥수수, 쌀), 박류(대두박), 비트펄프, 닭기름, 옥수수글루텐, 혼합섬유질, 유도단백질(천연향미제), 제일인산칼슘, 레시틴, 크릴밀(새우분), 염화콜린, DL-메치오닌수산화유도체, 정제소금, 염화칼륨, 비타민E, 비타민제합제(비타민A, 비타민B1 등), 미량광물질류합제(구리, 아연 등), 타우린, 글루코사민, 트립토판, 소르빈산칼륨, 유카추출물, 야채믹스",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251094382",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3500,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251094382",
+        "name": "케어캣 올라이프 20kg"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251094382",
+        "name": "케어캣 올라이프 20kg",
+        "ordered": true
+      }
     },
     {
       "id": "iXNF0WvXaK",
@@ -2406,13 +2461,33 @@
         "gramsAt": "2026-11-26",
         "linkFor": "95050214179"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 27,
+        "fat": 13,
+        "fiber": 4.5,
+        "ash": 7.5,
+        "calcium": 1.2,
+        "phosphorus": 0.7,
+        "moisture": 10
+      },
+      "ingredients": "뼈를 발라낸 칠면조, 통건조란, 완두콩, 감자, 감자분, 완두분, 천연향미제, 아마씨, 카놀라유, 뼈를 발라낸 연어, 뼈를 발라낸 오리, 탄산칼슘, 야자유, 사과, 완두섬유, 제일인산칼슘, 토마토, 알팔파, 당근, 호박, 고구마, 스쿼시, 바나나, 블루베리, 크랜베리, 블랙베리, 석류, 파파야, 렌틸콩, 브로콜리, 폴리인산나트륨, 염화나트륨, 건조 치커리뿌리, 염화콜린, 비타민합제(비타민E, L-아스코빌-2-폴리포스페이트, 나이아신, d-판토텐산칼슘, 비타민A, 비타민B1질산염, 리보플라빈, 베타카로틴, 비타민B12, 비오틴, 염산피리독신, 비타민D3, 엽산), 미량광물질류합제(황산제일철, 아연단백질화합물, 철단백질화합물, 셀레늄효모, 산화아연, 황산동, 망간단백질화합물, 구리단백질화합물, 산화망간, 요오드산칼슘), 타우린, 건조 락토바실러스 애시도필러스 발효산물, 건조 엔테로코커스 페슘 발효산물, DL-메티오닌, L-라이신, 염화칼륨, 파슬리, 페퍼민트, 녹차추출물, 유카추출물, L-카르니틴, 건조 로즈마리",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251125054",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3711,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251135129",
+        "name": "나우 프레쉬 그레인프리 스몰브리드 어덜트"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251135129",
+        "name": "나우 프레쉬 그레인프리 스몰브리드 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "iXNF008Y2e",
@@ -2538,13 +2613,32 @@
         "linkedAt": "2026-11-30",
         "linkFor": "96284615225"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 32,
+        "fat": 15,
+        "fiber": 6.5,
+        "ash": 9,
+        "calcium": 0.5,
+        "phosphorus": 0.5,
+        "moisture": 14
+      },
+      "ingredients": "닭고기, 닭고기분, 완두콩, 완두콩 가루, 닭지방, 계란분말, 천연향, 효모제(맥주 효모), 식염류, 아미노산제(DL-메치오닌), 근괴류(당근), 해바라기유, 미량 광물질류 합제(철, 아연, 구리, 망간, 코발트, 셀레늄), 핵과류(체리, 살구), 장과류(크랜베리, 블루베리), 근채류(치커리), 비타민 합제(A, D3, E, 니아신, 판토텐산 칼슘, 티아민, 리보플라빈, 엽산, 비오틴, B12, C, 콜린, 이노시톨), 생균제(락토 바실러스 애시도필러스, 바실러스 서브틸리스), 유익곰팡이균(아스퍼질러스 오리제)",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251077057",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251025436",
+        "name": "퓨어비타 치킨앤 피스 앙트레 그레인 프리 캣"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251025436",
+        "name": "퓨어비타 치킨앤 피스 앙트레 그레인 프리 캣",
+        "ordered": true
+      }
     },
     {
       "id": "iXNF1uWRG0",
@@ -3405,7 +3499,15 @@
         "linkedAt": "2026-11-26",
         "linkFor": "90395214709"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 29,
+        "fat": 18,
+        "fiber": 2.5,
+        "ash": 8.9,
+        "calcium": 1.096,
+        "phosphorus": 0.84,
+        "moisture": 10.5
+      },
       "ingredients": "육분 (닭, 오리), 쌀, 옥수수, 밀 글루텐, 동물성 지방 (닭, 오리), 동물성 유도단백질(닭, 칠면조), 사탕무박, 혼합광물질류 합제, 옥수수 글루텐, 대두유, 차전자피, 어유, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료) (0.20%), 효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카추출물, 소르빈산칼륨, 항산화제\n\n※ 본 페이지의   정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은   로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
       "age": null,
       "origin": null,
@@ -3417,6 +3519,11 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/puppy---x-small-1002",
         "name": "엑스스몰 퍼피",
         "ordered": true
+      },
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251058416",
+        "name": "로얄캐닌 엑스스몰 퍼피 (건식)"
       }
     },
     {
@@ -3945,13 +4052,31 @@
         "linkedAt": "2026-11-25",
         "linkFor": "96296734637"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 31,
+        "fat": 18,
+        "fiber": 7,
+        "ash": 11,
+        "phosphorus": 0.5,
+        "moisture": 14
+      },
+      "ingredients": "연어, 연어분, 완두콩 전분, 해바라기유, 완두콩, 천연 연어향, 효모제(맥주 효모), 식염류, 근괴류(당근), 아미노산제(DL-메치오닌), 미량 광물질류 합제(철, 아연, 구리, 망간, 코발트, 셀레늄), 핵과류(체리, 살구), 장과류(크랜베리, 블루베리), 근채류(치커리), 비타민 합제(A, D3, E, 니아신, 판토텐산 칼슘, 티아민, 리보플라빈, 엽산, 비오틴, B12, C, 콜린, 이노시톨), 생균제(락토 바실러스 애시도필러스, 바실러스서브틸리스), 유익곰팡이균(아스퍼질러스 오리제)",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251077056",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251025440",
+        "name": "퓨어비타 새먼앤 피스 앙트레 그레인 프리 캣"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251025440",
+        "name": "퓨어비타 새먼앤 피스 앙트레 그레인 프리 캣",
+        "ordered": true
+      }
     },
     {
       "id": "iXNURZfHCm",
@@ -4296,13 +4421,35 @@
         "linkedAt": "2026-11-30",
         "linkFor": "95382076686"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 38,
+        "fat": 19,
+        "fiber": 3,
+        "ash": 9,
+        "calcium": 1.7,
+        "phosphorus": 1.4,
+        "moisture": 10,
+        "omega3": 1.3,
+        "omega6": 2.6
+      },
+      "ingredients": "신선한 닭고기(11%), 생 칠면조고기(8%), 생 연어(8%), 닭고기 분말(8%), 연어 분말(8%), 청어 분말(7%), 통 붉은 렌틸콩, 통 강낭콩, 닭 지방(6%), 칠면조고기 분말(5%), 통 녹색 렌틸콩, 통 병아리콩, 생 통 청어(4%), 신선한 닭 내장(간, 심장)(3%), 신선한 계란(3%), 생선 기름(3%), 완두콩 전분, 병아리콩 섬유질, 생 칠면조 간(1%), 건조 켈프, 신선한 통 호박, 신선한 통 버터넛 스쿼시, 신선한 통 당근, 신선한 통 사과, 신선한 통 배, 신선한 통 주키니, 건조 치커리 뿌리, 신선한 케일, 신선한 시금치, 신선한 순무잎, 신선한 비트 그린, 통 크랜베리, 통 블루베리, 통 사스카툰 베리, 강황 뿌리, 밀크 시슬, 우엉 뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251103466",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3975,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103466",
+        "name": "아카나 하이프로틴 키튼"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103466",
+        "name": "아카나 하이프로틴 키튼",
+        "ordered": true
+      }
     },
     {
       "id": "iXN3aIfHrM",
@@ -4896,13 +5043,33 @@
         "linkedAt": "2026-11-28",
         "linkFor": "95640492776"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 38,
+        "fat": 10,
+        "fiber": 8,
+        "ash": 9,
+        "calcium": 0.6,
+        "phosphorus": 0.5,
+        "moisture": 10
+      },
+      "ingredients": "닭고기, 옥수수 글루텐 밀, 쌀, 가금 부산물, 분말 셀룰로오스, 치킨오일, 대두 단백질 농축액, 감자 단백질, 미네랄(K, Cl, Zn, Fe, Mn, Cu, Se, I), 비타민(콜린, A, D3, E, K, B1, B2, B6, B12, 판토텐산, 나이신, 엽산, 비오틴), 양조 건조 효모, 어유, 레시틴, 프룩토올리고당, DL-메티오닌, 카놀라유, 대두유, 타우린, 포스트바이오틱, 천연 항산화제(혼합 토코페롤, 로즈마리 추출물), L-카르니틴, 녹차 추출물 분말, 흰 강낭콩 추출물 분말, 유카 추출물 분말",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251077163",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3300,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251038670",
+        "name": "스마트하트 나인케어 캣 체형관리"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251038670",
+        "name": "스마트하트 나인케어 캣 체형관리",
+        "ordered": true
+      }
     },
     {
       "id": "iXN9HIqIns",
@@ -5282,13 +5449,26 @@
         "gramsAt": "2026-11-26",
         "linkFor": "72731278921"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 24,
+        "fat": 10,
+        "fiber": 5,
+        "ash": 10,
+        "calcium": 1,
+        "phosphorus": 0.6,
+        "moisture": 12
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "PI000000625",
-      "ingredientTriedAt": "2026-12-03"
+      "ingredientTriedAt": "2026-12-03",
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=PI000000625",
+        "name": "뉴트리나 어덜트 연어"
+      }
     },
     {
       "id": "iXOhTIrX76",
@@ -5357,13 +5537,35 @@
         "linkedAt": "2026-12-03",
         "linkFor": "95454790095"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 33,
+        "fat": 14,
+        "fiber": 6,
+        "ash": 7,
+        "calcium": 1.1,
+        "phosphorus": 1.1,
+        "moisture": 12,
+        "omega3": 0.8,
+        "omega6": 2.2
+      },
+      "ingredients": "신선한 닭고기(19%), 닭고기 분말(18%), 통 붉은 렌틸콩, 통 녹색 완두콩, 칠면조 분말(6%), 통 병아리콩, 신선한 닭 내장(간, 심장)(5%), 렌틸콩 섬유질, 신선한 계란(4%), 생 메를루사(4%), 생선 기름(4%), 청어 분말(3%), 통 녹색 렌틸콩, 통 노란 완두콩, 완두콩 전분, 닭 지방(1%), 생 칠면조 간(1%), 건조 켈프, 신선한 통 호박, 신선한 통 버터넛 스쿼시, 신선한 통 당근, 신선한 통 사과, 신선한 통 배, 신선한 통 주키니, 건조된 치커리 뿌리, 신선한 케일, 신선한 시금치, 신선한 순무잎, 신선한 비트 그린, 통 크랜베리, 통 블루베리, 통 사스카툰 베리, 강황, 밀크 시슬, 우엉 뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GP251118001",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "kcal": 3325,
+      "nutritionSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103441",
+        "name": "아카나 시니어 독"
+      },
+      "ingredientSource": {
+        "site": "aboutpet-image",
+        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103441",
+        "name": "아카나 시니어 독",
+        "ordered": true
+      }
     },
     {
       "id": "iXOhT4Shpc",
