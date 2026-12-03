@@ -3,7 +3,7 @@
 왜: 어바웃펫에서 같은 상품을 찾았는데 성분표가 글자가 아니라 상세 이미지로만 올라온 사료가 많다.
 
 처음 채우기는 사람이(Claude Code 세션) 이미지를 직접 보고 읽어 data/image-nutrition.json 에 적는다.
-나중에 새로 들어오는 상품만 API 로 읽게 붙일 예정이다 (아직 없음).
+새로 들어오는 상품은 tools/image_nutrition_api.py 가 Claude API 로 읽는다 (매일 성분 채우기 작업).
 
   python tools/image_nutrition.py fetch [개수]      대상 상품의 상세 이미지를 .cache/imgnut/<상품id>/ 에 받는다
   python tools/image_nutrition.py sheet <상품id>    이미지 전체를 한눈에 보는 그림 (세로 위치 눈금 포함)

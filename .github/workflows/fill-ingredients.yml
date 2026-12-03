@@ -8,6 +8,13 @@ on:
   schedule:
     - cron: "0 6 * * *" # 매일 15:00 (한국 시간): 가격 수집(04:00·11:00)과 겹치지 않게
   workflow_dispatch:
+    inputs:
+      img_mode:
+        description: "이미지 읽기: auto(새 상품만 읽어 넣기) / verify(사람이 읽은 상품과 비교만, 기록 안 바꿈) / off"
+        default: auto
+      img_limit:
+        description: "이미지 읽기 최대 개수"
+        default: "10"
   # (이 파일을 고칠 때마다 40분짜리 실행이 돌던 push 시작은 2026-12-01 뺐다. 바로 돌리려면 Actions 에서 직접 실행)
 
 permissions:
@@ -78,11 +85,25 @@ jobs:
         timeout-minutes: 30
         run: python tools/fill_official.py
 
+      # 새로 들어온 사료만 Claude API 로 어바웃펫 상세 이미지의 표시사항을 읽는다 (2026-12-03 사용자 허락, 키: ANTHROPIC_API_KEY)
+      # 한 번에 최대 10개, 상품 하나에 API 3번(찾기 1·읽기 2). 키가 없으면 아무것도 하지 않는다
+      - name: 상세 이미지에서 성분 읽기 (새 상품만)
+        continue-on-error: true
+        timeout-minutes: 20
+        if: (github.event.inputs.img_mode || 'auto') != 'off'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MNBAP_IMG_LIMIT: ${{ github.event.inputs.img_limit || '10' }}
+        run: |
+          pip install --quiet anthropic pillow
+          python tools/image_nutrition_api.py ${{ github.event.inputs.img_mode || 'auto' }}
+          python tools/image_nutrition.py apply
+
       - name: 기록 커밋
         id: commit
         if: always()
         run: |
-          if [ -z "$(git status --porcelain -- data/products.json)" ]; then
+          if [ -z "$(git status --porcelain -- data/products.json data/image-nutrition.json)" ]; then
             echo "deploy=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -90,7 +111,7 @@ jobs:
           if ! python tools/check_data.py; then echo "deploy=false" >> "$GITHUB_OUTPUT"; exit 1; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/products.json
+          git add data/products.json data/image-nutrition.json
           git commit -m "성분표 채우기 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H시'))"
           for i in 1 2 3; do
             if { git pull --rebase origin main || python tools/json_merge.py; } && python tools/check_data.py && git push origin HEAD:main; then
