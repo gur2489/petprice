@@ -15,6 +15,9 @@ on:
       img_limit:
         description: "이미지 읽기 최대 개수"
         default: "10"
+      img_ids:
+        description: "verify 때 이 상품들만 (쉼표로 구분, 비우면 고르게 뽑음)"
+        default: ""
   # (이 파일을 고칠 때마다 40분짜리 실행이 돌던 push 시작은 2026-12-01 뺐다. 바로 돌리려면 Actions 에서 직접 실행)
 
 permissions:
@@ -94,6 +97,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MNBAP_IMG_LIMIT: ${{ github.event.inputs.img_limit || '10' }}
+          MNBAP_IMG_IDS: ${{ github.event.inputs.img_ids || '' }}
         run: |
           pip install --quiet anthropic pillow
           python tools/image_nutrition_api.py ${{ github.event.inputs.img_mode || 'auto' }}

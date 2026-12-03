@@ -61,8 +61,9 @@ READ_SCHEMA = {
 }
 LOCATE_SCHEMA = {
     "type": "object",
-    "properties": {"slices": {"type": "array", "items": {"type": "integer"}}},
-    "required": ["slices"],
+    "properties": {"analysis": {"type": "array", "items": {"type": "integer"}},
+                   "other": {"type": "array", "items": {"type": "integer"}}},
+    "required": ["analysis", "other"],
     "additionalProperties": False,
 }
 
@@ -78,15 +79,19 @@ Rules:
 - kcal: metabolizable energy per kg (kcal/kg) only if printed. If printed per 100g, multiply by 10. Otherwise null.
 - If the page shows tables for several products/flavors/sizes, use only the one that is the same product as ours.
   If you cannot tell which one, set match "unsure".
-- match: "yes" only if the label's product name is clearly the same product as ours (same line, life stage, flavor).
-  "no" if it is clearly a different product (other flavor, other line, wet vs dry, a treat/supplement). Otherwise "unsure".
+- match: "yes" if the table clearly belongs to the same product as ours (same line, life stage, flavor).
+  Many labels print no product name: then judge from the page itself (headings, package photos, product name near the table)
+  and the seller page name. If the page is about a single product and that product is ours, answer "yes".
+  "no" if it is clearly a different product (other flavor, other line, wet vs dry, a treat/supplement).
+  "unsure" only if the page covers several products/flavors and you cannot tell which table is ours.
 - ingredients: the ingredient list (원료/원재료/사용한 원료의 명칭) copied verbatim in Korean, or null if not shown or not fully legible.
 - found: false if there is no guaranteed-analysis table at all in these slices."""
 
 LOCATE_PROMPT = """These {n} images are consecutive slices (numbered 0 to {last}, top to bottom) of a Korean pet food product detail page.
-Return the slice numbers that contain the product's guaranteed analysis / registered ingredient table
-(등록성분량, 보증성분, 조단백질 … %) or its ingredient list (원료, 원재료, 사용한 원료의 명칭).
-Return an empty list if no slice contains them."""
+analysis: slice numbers that show the product's guaranteed analysis / registered nutrient values
+  (등록성분량, 보증성분, 조단백질 … % 이상, 조지방, 수분 …), most likely first.
+other: slice numbers that show only its ingredient list (원료, 원재료, 사용한 원료의 명칭) or calories (kcal/kg).
+Use empty lists if nothing is found."""
 
 
 def b64png(im) -> dict:
@@ -166,7 +171,9 @@ def read_product(client, meter: Meter, p: dict) -> dict:
     loc, c = ask(client, meter, LOCATE_MODEL,
                  [*map(b64png, sl), {"type": "text", "text": LOCATE_PROMPT.format(n=len(sl), last=len(sl) - 1)}], LOCATE_SCHEMA, "low")
     cost += c
-    pick = sorted({i for i in loc["slices"] if 0 <= i < len(sl)})[:MAX_READ_SLICES]
+    ana = [i for i in dict.fromkeys(loc["analysis"]) if 0 <= i < len(sl)][:3]
+    oth = [i for i in dict.fromkeys(loc["other"]) if 0 <= i < len(sl) and i not in ana]
+    pick = sorted(ana + oth[: MAX_READ_SLICES - len(ana)]) if ana else []
     if not pick:
         return {**base, "status": "none", "reason": "이미지에서 등록성분량 표를 찾지 못함 (API)", "apiCostUsd": round(cost, 4)}
     content = [*[b64png(sl[i]) for i in pick],
@@ -199,6 +206,7 @@ def read_product(client, meter: Meter, p: dict) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("mode", choices=["auto", "verify"])
+    ap.add_argument("--ids", default=os.environ.get("MNBAP_IMG_IDS") or "", help="verify: 이 상품들만 (쉼표로 구분)")
     ap.add_argument("--limit", type=int, default=int(os.environ.get("MNBAP_IMG_LIMIT") or 10))
     args = ap.parse_args()
     if not os.environ.get("ANTHROPIC_API_KEY"):
@@ -217,6 +225,8 @@ def main() -> int:
         done = [by_id[k] for k, v in rec.items() if v.get("status") == "ok" and v.get("readBy") == "manual" and k in by_id]
         step = max(1, len(done) // max(1, args.limit))  # 여러 브랜드가 섞이게 고르게 뽑는다
         todo = done[::step]
+        if args.ids:
+            todo = [by_id[i] for i in args.ids.split(",") if i in by_id]
     todo = todo[: args.limit]
     print(f"{args.mode}: {len(todo)}개 읽기")
     today = datetime.date.today().isoformat()
@@ -225,7 +235,7 @@ def main() -> int:
         for p in todo:
             e = read_product(client, meter, p)
             e.update({"readBy": "api", "readAt": today})
-            print(f"  {p['id']} {e['status']} ${e.get('apiCostUsd', 0):.3f} {p['name'][:40]}  {e.get('reason', '')}")
+            print(f"  {p['id']} {e['status']} ${e.get('apiCostUsd', 0):.3f} 조각 {e.get('slices')} {p['name'][:40]}  {e.get('reason', '')}")
             if args.mode == "auto":
                 rec[p["id"]] = e
                 imn.save_record(rec)
