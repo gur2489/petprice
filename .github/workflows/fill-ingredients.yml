@@ -10,8 +10,8 @@ on:
   workflow_dispatch:
     inputs:
       img_mode:
-        description: "이미지 읽기: auto(새 상품만 읽어 넣기) / verify(사람이 읽은 상품과 비교만, 기록 안 바꿈) / off"
-        default: auto
+        description: "이미지 읽기(Claude API, 유료): off(기본) / auto(새 상품만 읽어 넣기) / verify(사람이 읽은 상품과 비교만)"
+        default: "off"
       img_limit:
         description: "이미지 읽기 최대 개수"
         default: "10"
@@ -88,19 +88,20 @@ jobs:
         timeout-minutes: 30
         run: python tools/fill_official.py
 
-      # 새로 들어온 사료만 Claude API 로 어바웃펫 상세 이미지의 표시사항을 읽는다 (2026-12-03 사용자 허락, 키: ANTHROPIC_API_KEY)
-      # 한 번에 최대 10개, 상품 하나에 API 3번(찾기 1·읽기 2). 키가 없으면 아무것도 하지 않는다
+      # Claude API 로 어바웃펫 상세 이미지의 표시사항을 읽는다 (키: ANTHROPIC_API_KEY). 상품 하나에 0.1~0.25달러
+      # 2026-12-03 사용자 결정: 비용 때문에 자동 실행은 하지 않는다 (예약·크론 실행은 off). 새 상품 이미지는 사용자가 요청하면
+      # Claude Code 세션에서 직접 읽는다 (tools/image_nutrition.py fetch/sheet/crop/record/apply). 수동 실행에서 auto 를 고를 때만 돈다
       - name: 상세 이미지에서 성분 읽기 (새 상품만)
         continue-on-error: true
         timeout-minutes: 20
-        if: (github.event.inputs.img_mode || 'auto') != 'off'
+        if: (github.event.inputs.img_mode || 'off') != 'off'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MNBAP_IMG_LIMIT: ${{ github.event.inputs.img_limit || '10' }}
           MNBAP_IMG_IDS: ${{ github.event.inputs.img_ids || '' }}
         run: |
           pip install --quiet anthropic pillow
-          python tools/image_nutrition_api.py ${{ github.event.inputs.img_mode || 'auto' }}
+          python tools/image_nutrition_api.py ${{ github.event.inputs.img_mode || 'off' }}
           python tools/image_nutrition.py apply
 
       - name: 기록 커밋
