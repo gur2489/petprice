@@ -612,34 +612,6 @@
 ],
 "queries": [
 {
-"query": "소형견 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%86%8C%ED%98%95%EA%B2%AC+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "소형견 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%86%8C%ED%98%95%EA%B2%AC+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "요크셔 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%94%ED%81%AC%EC%85%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "요크셔 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%94%ED%81%AC%EC%85%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "페츠베리머치 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EC%B8%A0%EB%B2%A0%EB%A6%AC%EB%A8%B8%EC%B9%98+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "페츠베리머치 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%8E%98%EC%B8%A0%EB%B2%A0%EB%A6%AC%EB%A8%B8%EC%B9%98+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "닥터폴 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8F%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
 "query": "닥터폴 고양이 사료",
 "url": "https://www.coupang.com/np/search?q=%EB%8B%A5%ED%84%B0%ED%8F%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
 },
