@@ -233,7 +233,7 @@ def fetch_ingredients(goods_id: str) -> tuple[str, dict] | None:
         if not m:
             return None
         source = m.group(1)
-    elif not goods_id.startswith("GI"):
+    elif not goods_id.startswith(("GI", "PI")):  # PI(입점 판매자 상품)도 같은 성분표가 있다 (2026-12-03 확인. 그전엔 건너뛰었다)
         return None
     q = urllib.parse.urlencode({"goodsCstrtTpCd": "ITEM", "igdtInfoLnkYn": "Y", "isTwcCategory": "true", "goodsId": source,
                                 "compGoodsId": "", "saleAmt": "0", "attrShowTpCd": "20", "dispTpNm": "일반"})

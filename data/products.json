@@ -2719,8 +2719,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000101",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000101"
     },
     {
       "id": "iXNMEupCkC",
@@ -3196,8 +3195,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000415",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000415"
     },
     {
       "id": "iXNMFHggTc",
@@ -3437,8 +3435,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000102",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000102"
     },
     {
       "id": "iXNUQAorOC",
@@ -4495,8 +4492,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000002224",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000002224"
     },
     {
       "id": "iXN3bboV3Y",
@@ -4525,8 +4521,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001762",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001762"
     },
     {
       "id": "iXN3bi88MC",
@@ -4689,8 +4684,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000166",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000166"
     },
     {
       "id": "iXN9HlrcQe",
@@ -4722,8 +4716,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000013066",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000013066"
     },
     {
       "id": "iXN9HqKx6y",
@@ -5224,8 +5217,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000625",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000625"
     },
     {
       "id": "iXOhTIrX76",
@@ -5408,8 +5400,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001389",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001389"
     },
     {
       "id": "iXOhUnfaEu",
@@ -5553,8 +5544,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000013023",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000013023"
     },
     {
       "id": "iXOhUWnXxs",
@@ -5757,8 +5747,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000002332",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000002332"
     },
     {
       "id": "iXOpcnx4gu",
@@ -5978,7 +5967,6 @@
       "origin": null,
       "note": null,
       "aboutpetId": "PI000001245",
-      "ingredientTriedAt": "2026-11-30",
       "inactive": {
         "since": "2026-12-02",
         "reason": "쿠팡 검색에서 찾지 못함"
@@ -6057,8 +6045,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000826",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000826"
     },
     {
       "id": "iXOpc9egxM",
@@ -6138,8 +6125,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000012481",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000012481"
     },
     {
       "id": "iXOpdAoIO4",
@@ -6225,8 +6211,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001247",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001247"
     },
     {
       "id": "iXOpdW29Zc",
@@ -6325,8 +6310,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001244",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001244"
     },
     {
       "id": "iXOxJuGUk8",
@@ -6752,8 +6736,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001181",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001181"
     },
     {
       "id": "iXOxKLSZC8",
@@ -7028,7 +7011,6 @@
       "origin": null,
       "note": null,
       "aboutpetId": "PI000004074",
-      "ingredientTriedAt": "2026-11-30",
       "inactive": {
         "since": "2026-12-01",
         "reason": "쿠팡 검색에서 찾지 못함"
@@ -7268,7 +7250,6 @@
       "origin": null,
       "note": null,
       "aboutpetId": "PI000005738",
-      "ingredientTriedAt": "2026-12-01",
       "inactive": {
         "since": "2026-12-01",
         "reason": "쿠팡 검색에서 찾지 못함"
@@ -7442,8 +7423,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001984",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001984"
     },
     {
       "id": "iXOECmhmvY",
@@ -9176,8 +9156,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000011627",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000011627"
     },
     {
       "id": "iXO0LPsmke",
@@ -9255,8 +9234,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000004410",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000004410"
     },
     {
       "id": "iXO0LZojSu",
@@ -9765,8 +9743,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000011582",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000011582"
     },
     {
       "id": "iXPiIwLp24",
@@ -10163,8 +10140,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000011583",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000011583"
     },
     {
       "id": "iXPiJztXHM",
@@ -10258,8 +10234,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000003245",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000003245"
     },
     {
       "id": "i2jAkyyRlQ",
@@ -10289,8 +10264,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005455",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000005455"
     },
     {
       "id": "i2jAkBhKzQ",
@@ -10320,8 +10294,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005459",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000005459"
     },
     {
       "id": "i2jAkFNfI4",
@@ -10351,8 +10324,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005460",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000005460"
     },
     {
       "id": "i2jAkKEvRY",
@@ -10381,8 +10353,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000004077",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000004077"
     },
     {
       "id": "i2jAkPeQrk",
@@ -10463,8 +10434,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005456",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000005456"
     },
     {
       "id": "i2jAkYyRe8",
@@ -10624,8 +10594,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000005454",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000005454"
     },
     {
       "id": "i2jAsrhLKC",
@@ -11367,8 +11336,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000000456",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000000456"
     },
     {
       "id": "i2jLkl5oQ0",
@@ -11495,7 +11463,6 @@
       "origin": null,
       "note": null,
       "aboutpetId": "PI000000136",
-      "ingredientTriedAt": "2026-11-30",
       "priceOk": 423300
     },
     {
@@ -12826,8 +12793,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001826",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001826"
     },
     {
       "id": "i2kg9alHd6",
@@ -13525,8 +13491,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000001103",
-      "ingredientTriedAt": "2026-11-30"
+      "aboutpetId": "PI000001103"
     },
     {
       "id": "i2kjxy0moS",
@@ -52244,8 +52209,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "aboutpetId": "PI000003041",
-      "ingredientTriedAt": "2026-12-02"
+      "aboutpetId": "PI000003041"
     },
     {
       "id": "i90bl35gn6",
