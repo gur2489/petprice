@@ -168,24 +168,42 @@ def read_product(client, meter: Meter, p: dict) -> dict:
         full.load()
     sl = slices(full)
     cost = 0.0
-    loc, c = ask(client, meter, LOCATE_MODEL,
-                 [*map(b64png, sl), {"type": "text", "text": LOCATE_PROMPT.format(n=len(sl), last=len(sl) - 1)}], LOCATE_SCHEMA, "low")
-    cost += c
-    ana = [i for i in dict.fromkeys(loc["analysis"]) if 0 <= i < len(sl)][:3]
-    oth = [i for i in dict.fromkeys(loc["other"]) if 0 <= i < len(sl) and i not in ana]
-    pick = sorted(ana + oth[: MAX_READ_SLICES - len(ana)]) if ana else []
-    if not pick:
-        return {**base, "status": "none", "reason": "이미지에서 등록성분량 표를 찾지 못함 (API)", "apiCostUsd": round(cost, 4)}
-    content = [*[b64png(sl[i]) for i in pick],
-               {"type": "text", "text": READ_PROMPT.format(name=p["name"], seller=seller)}]
-    reads = []
-    for _ in range(2):
-        r, c = ask(client, meter, READ_MODEL, content, READ_SCHEMA, "medium")
+
+    def locate(model: str, imgs: list) -> list[int]:
+        nonlocal cost
+        loc, c = ask(client, meter, model, [*map(b64png, imgs), {"type": "text", "text": LOCATE_PROMPT.format(n=len(imgs), last=len(imgs) - 1)}],
+                     LOCATE_SCHEMA, "low")
         cost += c
-        reads.append(r)
+        ana = [i for i in dict.fromkeys(loc["analysis"]) if 0 <= i < len(sl)][:2]
+        # 표가 조각 경계에 걸칠 수 있어 바로 아래 조각도 함께 읽는다
+        pick = list(dict.fromkeys(j for i in ana for j in (i, i + 1) if j < len(sl)))[:MAX_READ_SLICES]
+        pick += [i for i in dict.fromkeys(loc["other"]) if 0 <= i < len(sl) and i not in pick][: MAX_READ_SLICES - len(pick)]
+        return sorted(pick) if ana else []
+
+    def read(pick: list[int]) -> list[dict]:
+        nonlocal cost
+        content = [*[b64png(sl[i]) for i in pick],
+                   {"type": "text", "text": READ_PROMPT.format(name=p["name"], seller=seller)}]
+        out = []
+        for _ in range(2):
+            r, c = ask(client, meter, READ_MODEL, content, READ_SCHEMA, "medium")
+            cost += c
+            out.append(r)
+        return out
+
+    pick = locate(LOCATE_MODEL, sl)
+    reads = read(pick) if pick else []
+    if not reads or not any(r["found"] and r.get("protein") is not None for r in reads):
+        # 싼 모델이 위치를 못 맞혔을 수 있다: Opus 가 절반 크기 조각으로 한 번 더 찾는다
+        half = [im.resize((im.width // 2, im.height // 2)) for im in sl]
+        pick2 = locate(READ_MODEL, half)
+        if pick2 and pick2 != pick:
+            pick, reads = pick2, read(pick2)
+    if not reads:
+        return {**base, "status": "none", "reason": "이미지에서 등록성분량 표를 찾지 못함 (API)", "apiCostUsd": round(cost, 4)}
     a, b = reads
     nut = lambda r: {k: r[k] for k in imn.NUTRIENTS if r.get(k) is not None}  # noqa: E731
-    out = {**base, "slices": pick, "apiCostUsd": round(cost, 4)}
+    out = {**base, "slices": pick, "apiCostUsd": round(cost, 4)}  # 비용은 여기까지 합계
     if not a["found"] and not b["found"]:
         return {**out, "status": "none", "reason": "표가 있다고 고른 조각에서 등록성분량을 읽지 못함 (API)"}
     if nut(a) != nut(b) or a.get("kcal") != b.get("kcal") or a["found"] != b["found"]:
