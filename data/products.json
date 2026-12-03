@@ -2875,10 +2875,6 @@
         "url": "https://www.harimpetfood.com/product/%EB%8D%94%EB%A6%AC%EC%96%BC-%EC%BA%A3-%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC-%ED%81%AC%EB%9F%B0%EC%B9%98-%EB%8B%AD%EA%B3%A0%EA%B8%B0-%EC%96%B4%EB%8D%9C%ED%8A%B8/1274/",
         "name": "더리얼 캣 그레인프리 크런치 닭고기 어덜트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -16636,11 +16632,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kwWiYArk",
@@ -32815,11 +32807,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mcd95KjA",
