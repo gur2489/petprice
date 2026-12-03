@@ -478,3 +478,25 @@ export function ingredientCoverage(): { with: number; total: number } {
   const all = getProducts();
   return { with: all.filter((p) => p.ing).length, total: all.length };
 }
+
+/**
+ * 성분이 어바웃펫 상세 이미지에만 있어 아직 읽지 않은 사료 수 (관리자 알림용, 2026-12-03)
+ * tools/image_nutrition.py 의 targets() 와 같은 기준: 판매 중인 사료, 단백질 값 없음, 어바웃펫 상품을 찾음, 이미지 기록에 없음
+ */
+export function imageBacklogCount(): number {
+  const file = path.join(DATA_DIR, "products.json");
+  const recFile = path.join(DATA_DIR, "image-nutrition.json");
+  if (!fs.existsSync(file)) return 0;
+  type Row = { id: string; category: string; inactive?: boolean; admin?: { inactive?: boolean }; nutrition?: { protein?: number } | null; aboutpetId?: string };
+  const rows: Row[] = JSON.parse(fs.readFileSync(file, "utf-8")).products;
+  const rec: Record<string, unknown> = fs.existsSync(recFile) ? JSON.parse(fs.readFileSync(recFile, "utf-8")) : {};
+  return rows.filter(
+    (p) =>
+      (p.category === "dog-food" || p.category === "cat-food") &&
+      !p.inactive &&
+      !p.admin?.inactive &&
+      !p.nutrition?.protein &&
+      !!p.aboutpetId &&
+      !(p.id in rec),
+  ).length;
+}

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/format";
 import { COUPANG_DISCLOSURE } from "@/lib/coupang";
-import { CATEGORIES, getCategoryProducts, type CategoryKey } from "@/lib/data";
+import { CATEGORIES, getCategoryProducts, imageBacklogCount, type CategoryKey } from "@/lib/data";
 import { CoupangBanner } from "@/components/CoupangBanner";
 import { AppHeader } from "@/components/AppHeader";
 import { BottomNav } from "@/components/BottomNav";
@@ -12,6 +12,7 @@ import { PageDecor } from "@/components/PageDecor";
 import { AnalyticsEvents } from "@/components/AnalyticsEvents";
 import { SavedSync } from "@/components/SavedSync";
 import { CoupangAppReturn } from "@/components/CoupangAppReturn";
+import { AdminImageNotice } from "@/components/AdminImageNotice";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { GA_ID } from "@/lib/analytics";
 import "./globals.css";
@@ -95,6 +96,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SavedSync />
         {/* 아이폰: 쿠팡 앱에 다녀오면 남은 쿠팡 창을 닫는다 */}
         <CoupangAppReturn />
+        {/* 관리자에게만: 이미지 성분 읽을 새 사료가 10개 이상 쌓이면 오른쪽 아래 알림 */}
+        <AdminImageNotice count={imageBacklogCount()} />
       </body>
       {/* 구글 애널리틱스: 저장소 변수 GA_ID 가 있을 때만 */}
       {GA_ID && <GoogleAnalytics gaId={GA_ID} />}
