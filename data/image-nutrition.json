@@ -1,4 +1,168 @@
 {
+ "i2j4P0mu7M": {
+  "status": "skip",
+  "reason": "사료가 아니라 구강 영양제 츄어블(간식)이라 사료 분류가 맞지 않음. 성분 넣지 않음",
+  "goodsId": "GI251073356",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/e0f861cf-0211-41bb-bbab-0bc442d3e22f.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/f9bde59f-415a-442b-85a3-11600ebe4515.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/0eb0e83b-611c-4053-a09e-956de1aa0f21.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/0840f6d3-0b85-4877-b80c-733fdb9fa288.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/7061cc49-e475-4fb9-8bf3-c645a23fb590.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/286985f9-4956-4aa0-9fd1-7feeeb22ecd8.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/2bda3997-e78d-4014-8f0b-84a6024667af.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/15fe6180-5aa4-4631-a88e-a5794530582e.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/a1632941-dcc0-4eae-89a6-00770c0b4bb1.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/cd0b13e1-fb8c-4128-9e56-2a64d580ac40.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/f245fd35-1646-4fca-87dd-0b9cbaafbe53.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/ab14608e-f220-45c5-8e97-1dd0612c79be.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/7275da01-b972-467a-8642-2ebd10cdca20.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/b4a6deaa-0634-43af-b4b2-252b36da0a20.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/1935f89d-1541-4fb1-80d8-8d9b6a5cee5a.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/f25e0bbc-abd7-4b25-b44e-a5c107d53d13.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/bbe31b0f-0093-475b-959a-40411f5fb1df.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/4411a8dc-93b5-41a5-9978-665d5ed959c5.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/7aaf997c-391b-4e7b-9f1d-4779c73b8351.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2j4P9WvXE": {
+  "status": "ok",
+  "name": "오리젠 스몰브리드 마린피쉬",
+  "nutrition": {
+   "protein": 40,
+   "fat": 15,
+   "ash": 10,
+   "fiber": 4,
+   "moisture": 12,
+   "calcium": 1.5,
+   "phosphorus": 1.1,
+   "omega3": 2,
+   "omega6": 2
+  },
+  "kcal": 3710,
+  "ingredients": "생 연어(17%), 생 통 청어(16%), 생 가자미(7%), 생 통 메롤루사(6%), 생 통 볼락(6%), 생 통 솔피쉬(6%), 청어(건어)(5%), 정어리(건어)(5%), 명태(건어)(5%), 고등어(건어)(5%), 청대구(건어)(5%), 통 붉은 렌틸콩, 통 완두콩, 통 병아리콩, 통 녹색 렌틸콩, 렌틸 섬유질, 통 강낭콩, 해바라기유, 청어유(2%), 통 흰 강낭콩, 생 뉴질랜드 초록 홍합, 건조된 켈프, 신선한 통 버터넛 스쿼시, 신선한 통 호박, 건조된 치커리 뿌리, 신선한 통 사과, 신선한 통 당근, 신선한 통 배, 신선한 통 주키니, 유카시데게라, 신선한 비트그린, 신선한 케일, 신선한 시금치, 신선한 순무 잎, 통 크랜베리, 통 블루베리, 통 사스카툰 베리, 강황, 밀크씨슬, 우엉뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
+  "note": "iXNFZXQPxQ와 같은 상세 이미지",
+  "goodsId": "GI251103467",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/cd398a6a-9ff1-407c-a237-d195d1512e7a.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/da732709-8fdf-498f-a863-8a3b65c253bc.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/19fd7b14-c56e-4fa6-ab82-96361da56e0c.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/555b36b6-9c93-42a0-ab1b-eebb9d95e532.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/b5d93305-eed0-4351-ad3e-83c9eb0b63a2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/19681327-f9ca-4915-87c7-5187a3c2b0d2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/559b165e-d3cb-45d0-bf8b-ced838256005.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/461b9609-6d59-4ac5-b83e-4a759bc705cf.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/f5c553d2-de82-4212-99d8-b9c68513896e.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/20f99b26-39cd-4953-80c7-68d096a79971.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/02c5b7ab-03e1-4e79-9439-c93bcb1a4621.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/d428bcac-ef5e-4ec7-872a-aea279efb1a2.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2j4PLjLem": {
+  "status": "ok",
+  "name": "레오나르도 순수생육 연어 (캣)",
+  "nutrition": {
+   "protein": 35,
+   "fat": 22,
+   "ash": 7.5,
+   "fiber": 2.5,
+   "moisture": 10,
+   "calcium": 0.6,
+   "phosphorus": 0.6
+  },
+  "kcal": 4050,
+  "ingredients": "연어생육(43%), 가금류(닭, 칠면조) 생육(42%), 완두콩, 아마란스, 건조 크릴새우, 계란, 가수분해해수어, 가수분해닭간, 치아시드, 맥주효모, 캐롭껍질, 사과박, 당근, 파스닙, 비트뿌리, 리크, 클로렐라, 인산이칼슘, 염화칼륨, 로완, 로즈힙, 블루베리, 엘더베리, 커런트, 크랜베리, 허브(쐐기풀, 용담초뿌리, 카모마일, 펜넬, 캐러웨이, 겨우살이, 서양톱풀, 블랙베리잎), 올리브추출물, 비타민(A, D3, E, C), 타우린, 미네랄(구리, 철, 망간, 아연, 요오드, 셀레늄), 레시틴, 천연토코페롤",
+  "goodsId": "GI251109475",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202505/4f216c96-12be-4ae9-8608-14007d8ccc87.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2j4PUCaWa": {
+  "status": "skip",
+  "reason": "사료가 아니라 구강 영양제 츄어블(간식)이라 사료 분류가 맞지 않음. 성분 넣지 않음",
+  "goodsId": "GI251073357",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/e0f861cf-0211-41bb-bbab-0bc442d3e22f.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/f9bde59f-415a-442b-85a3-11600ebe4515.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/0eb0e83b-611c-4053-a09e-956de1aa0f21.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/0840f6d3-0b85-4877-b80c-733fdb9fa288.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/7061cc49-e475-4fb9-8bf3-c645a23fb590.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/286985f9-4956-4aa0-9fd1-7feeeb22ecd8.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/2bda3997-e78d-4014-8f0b-84a6024667af.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/15fe6180-5aa4-4631-a88e-a5794530582e.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/a1632941-dcc0-4eae-89a6-00770c0b4bb1.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/cd0b13e1-fb8c-4128-9e56-2a64d580ac40.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/f245fd35-1646-4fca-87dd-0b9cbaafbe53.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/ab14608e-f220-45c5-8e97-1dd0612c79be.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/7275da01-b972-467a-8642-2ebd10cdca20.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/b4a6deaa-0634-43af-b4b2-252b36da0a20.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/1935f89d-1541-4fb1-80d8-8d9b6a5cee5a.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/f25e0bbc-abd7-4b25-b44e-a5c107d53d13.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/bbe31b0f-0093-475b-959a-40411f5fb1df.gif",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/4411a8dc-93b5-41a5-9978-665d5ed959c5.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202410/7aaf997c-391b-4e7b-9f1d-4779c73b8351.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2j4W8S8Um": {
+  "status": "ok",
+  "name": "로얄캐닌 비숑 프리제 어덜트 (건식)",
+  "nutrition": {
+   "protein": 27,
+   "fat": 13,
+   "calcium": 0.56,
+   "phosphorus": 0.48,
+   "fiber": 2.6,
+   "ash": 7.3,
+   "moisture": 10.5
+  },
+  "kcal": 3854,
+  "ingredients": "육분(닭, 오리), 쌀, 옥수수, 밀, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조), 대두유, 혼합광물질류 합제, 치커리 펄프, 어유, 효모, 프락토올리고당, 차전자피식이섬유, 보리지유, 글루코사민, 금잔화 분말, 뮤코다당단백(콘드로이틴의 원료), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
+  "note": "iXOhU7BeDs와 같은 상세 이미지",
+  "goodsId": "GS251141165",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/27626fc0-7654-49d8-931e-da307d50b531.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/d26bcf5d-0121-411e-97f5-88174bc6d312.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/6dd6999c-362d-4a3a-b6f9-fd796aaeb725.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/8f664889-7ec9-41cb-84f4-d47d02b843b2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/3ee994e0-aa60-401e-b233-3e98cb3811f2.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2j4XzaJVI": {
+  "status": "ok",
+  "name": "로얄캐닌 맥시 퍼피 (건식)",
+  "nutrition": {
+   "protein": 28,
+   "fat": 14,
+   "calcium": 1.104,
+   "phosphorus": 0.84,
+   "fiber": 3.5,
+   "ash": 8.7,
+   "moisture": 10.5
+  },
+  "ingredients": "옥수수, 육분(닭, 오리), 밀 글루텐, 쌀, 동물성 지방(닭, 오리), 혼합광물질류 합제, 밀, 동물성 유도단백질(닭, 칠면조), 옥수수 글루텐, 사탕무박, 분말셀룰로스, 대두유, 어유, 차전자피, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료)(0.20%), 효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 글루코사민, 프로비타민A(베타카로틴), 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카 추출물, 소르빈산칼륨, 항산화제",
+  "goodsId": "PI000001732",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/a5d74764-1702-42f9-9e35-4b375567bd18.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/93e5112e-a347-4022-b0f5-943349a2e9df.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/6fd7673e-3658-40ff-976d-4178dd9b3192.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/72d44e7a-eab7-41bd-9a4e-6b83d86f1173.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/d3be180a-af79-46e9-b5fa-0038922a167d.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/578986d2-4996-458f-bc73-46b0a32492d0.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/d0f28d9e-cbad-43d1-af80-6cc293ff1b1c.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
  "i2jAk3qMWy": {
   "status": "ok",
   "name": "브릿 프리미엄 독 다이어트",
@@ -89,6 +253,300 @@
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
+ "i2kg9alHd6": {
+  "status": "ok",
+  "name": "로얄캐닌 미니 스타터 마더 앤 베이비독 (건식)",
+  "nutrition": {
+   "protein": 28,
+   "fat": 20,
+   "calcium": 1.16,
+   "phosphorus": 0.88,
+   "fiber": 2.3,
+   "ash": 9.4,
+   "moisture": 9
+  },
+  "ingredients": "쌀, 육분(닭, 오리), 동물성 지방(닭, 오리), 밀 글루텐, 옥수수, 사탕무박, 혼합광물질류 합제, 동물성 유도단백질(닭, 칠면조), 대두유, 어유, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료)(0.20%), 낙산나트륨, 효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
+  "goodsId": "GS251141189",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/1cd4b0bf-37f0-46ac-8e12-60b83a1c0f60.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/8eb66fef-4e64-4fb2-a5fc-04969b4f91e6.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/49b0ab86-a50e-4c75-89eb-0851a15bb402.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/04360d2b-357b-490f-ac06-fe1824fc3974.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/311ea623-1d5e-4a3f-a8c1-6412e03fbce6.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/37b7e6f3-111d-40f6-ad80-7a508b225431.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202601/9ed91ef5-527f-4ac5-8f86-ef0c3eb81b30.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2kg9oPeRo": {
+  "status": "ok",
+  "name": "로얄캐닌 미디엄 라이트웨이트 케어 (건식)",
+  "nutrition": {
+   "protein": 25,
+   "fat": 9,
+   "calcium": 0.63,
+   "phosphorus": 0.48,
+   "fiber": 12.8,
+   "ash": 5.3,
+   "moisture": 10.5
+  },
+  "ingredients": "육분(닭), 분말셀룰로오스, 옥수수가루, 밀가루, 보리, 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 동물성 지방(닭, 오리, 돼지), 쌀가루, 사탕무박, 밀 글루텐, 효모, 어유, 혼합광물질류 합제, 대두유, 프락토올리고당, 차전자피식이섬유, 효모(만난올리고당의 원료), 글루코사민, 금잔화 분말, 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, L-카르니틴, 소르빈산칼륨, 항산화제",
+  "note": "iXOMmFpIyW와 같은 상세 이미지",
+  "goodsId": "GS251141174",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/68424437-0fc9-45d6-8d20-5309308a96a3.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/c139aa6c-5b30-45ce-8a7a-dabc2c573ddf.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/8e962738-459e-49ca-a6f2-873e17bdfea2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/3b187c77-7473-45b6-b66c-a41dad51d693.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/1063ee13-68c1-4017-b5ae-74c14097805d.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/e086e3e0-3999-4e2e-b596-6537876fc402.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2khj1w7Gu": {
+  "status": "ok",
+  "name": "로얄캐닌 골든 리트리버 어덜트 (건식)",
+  "nutrition": {
+   "protein": 23,
+   "fat": 11,
+   "calcium": 0.75,
+   "phosphorus": 0.58,
+   "fiber": 5.1,
+   "ash": 7.1,
+   "moisture": 10.5
+  },
+  "ingredients": "쌀, 육분(닭, 오리), 옥수수, 밀, 동물성유지(닭, 오리), 밀 글루텐, 유도단백질(닭, 칠면조, 어류), 분말 셀룰로오스, 사탕무박, 어유, 대두유, 제올라이트, 토마토 분말(리코펜의 원료), 비타민제 합제, 차전자피식이섬유, 탄산칼슘, 혼합광물질류 합제, 프락토올리고당, 정제소금, 폴리인산나트륨, 소르빈산칼륨, 염화칼륨, 염화콜린, L-카르니틴, 타우린, 비타민 E, 글루코사민, 보리지유, DL-메티오닌, 비타민 C, 금잔화 분말, 식물성 유지, 콘드로이친 황산염, 로즈마리 추출물",
+  "goodsId": "GI251109045",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/df157400-7aae-47e3-ac2c-99718342fcc2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/2263f792-3513-4ee8-8fb2-8990bfc4ab54.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/fde2f50c-1d85-480f-8d60-219b73905554.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/fe222bef-dd2a-4663-b951-727bc1e3558d.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202611/04a0d2e0-a316-4642-b704-f8acc7ecd03e.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2khj6o3nU": {
+  "status": "ok",
+  "name": "윌로펫 헬시포뮬러 하이포알러제닉",
+  "note": "열량은 글자가 작아 확실히 읽을 수 없어 넣지 않음",
+  "nutrition": {
+   "protein": 20,
+   "fat": 10,
+   "fiber": 4,
+   "ash": 9,
+   "calcium": 1,
+   "phosphorus": 0.8,
+   "moisture": 24
+  },
+  "ingredients": "연어분쇄육, 쌀, 가수분해연어, 가수분해대두박, 현미, 귀리분말, 건조맥주효모, 글리세린(팜유유래), 셀룰로스, 치킨오일, 레시틴분말, 코코넛분말, L-라이신염산염, 제1인산칼슘, 탄산칼슘, 산성피로인산나트륨, 피쉬오일, 염화칼륨, L-트레오닌, 비타민미네랄제합제(비타민A, 비타민D3, 비타민E, 비타민C, 티아민(B1), 리보플라빈(B2), 나이아신(B3), 판토텐산(B5), 피리독신(B6), 엽산, 코발라민(B12), 철, 구리, 망간, 아연, 요오드, 셀레늄), 치커리추출물, 소르빈산칼륨, 염화콜린, 타우린, 홍국적색소, DL-메티오닌, 유카추출분말, 로즈마리추출분말, 클로렐라분말, 프락토올리고당, 피쉬콜라겐, 혼합유산균21종(락토바실러스 플란타럼, 락토바실러스 람노서스 등), 히알루론산",
+  "goodsId": "GI251129313",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202504/a8beac41-0073-4993-8a9a-16d63c035719.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2khkzqueO": {
+  "status": "ok",
+  "name": "로얄캐닌 요크셔테리어 퍼피 (건식)",
+  "nutrition": {
+   "protein": 27,
+   "fat": 18,
+   "calcium": 1.01,
+   "phosphorus": 0.8,
+   "fiber": 2.3,
+   "ash": 8.5,
+   "moisture": 10.5
+  },
+  "ingredients": "육분(닭, 오리), 쌀, 옥수수가루, 동물성 지방(닭, 오리, 돼지), 밀 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 사탕무박, 혼합광물질류 합제(폴리인산나트륨 포함(0.35%)), 대두유, 어유, 효모, 프락토올리고당(0.5%), 효모(만난올리고당 및 베타글루칸의 원료), 보리지유(0.1%), 금잔화 분말, 프로비타민A(베타-카로틴), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카 추출물, 소르빈산칼륨, 항산화제",
+  "goodsId": "PI000001103",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/08b4003b-de73-4cf8-a38a-46f39cffa223.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/f5d8851b-715d-427c-b79c-884636ad700a.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/1c3bb5a3-74fd-465e-9b01-2d5427e9f926.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/babbb0bd-20cf-468b-b46e-415637662ef7.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/0ad315ad-c895-4196-95d6-978fcccaeec2.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i2kjxy0moS": {
+  "status": "ok",
+  "name": "윌로펫 헬시포뮬러 헬시웨이트",
+  "nutrition": {
+   "protein": 22,
+   "fat": 6,
+   "fiber": 10,
+   "ash": 9,
+   "calcium": 0.8,
+   "phosphorus": 0.6,
+   "moisture": 24
+  },
+  "ingredients": "뼈를발라낸오리고기, 오리분말, 대두박, 현미, 셀룰로스, 쌀, 글리세린(팜유유래), 치킨오일, 산성피로인산나트륨, 피쉬오일, 레시틴분말, 비타민미네랄제합제(비타민A, 비타민D3, 비타민E, 비타민C, 티아민(B1), 리보플라빈(B2), 나이아신(B3), 판토텐산(B5), 피리독신(B6), 엽산, 코발라민(B12), 철, 구리, 망간, 아연, 요오드, 셀레늄), 소르빈산칼륨, 차전자피분말, 염화콜린, 홍국적색소, 유카추출분말, 로즈마리추출분말, MSM(식이유황), 클로렐라분말, 타우린, 가르시니아캄보지아추출물, 녹차추출분말, 프락토올리고당, L-카르니틴, 혼합유산균21종(락토바실러스 플란타럼, 락토바실러스 람노서스 등), DL-메티오닌",
+  "goodsId": "GI251129315",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202504/c84f5112-68cc-43f4-afae-af42dfce89c6.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i6HxwNX7N6": {
+  "status": "ok",
+  "name": "레오나르도 순수생육 연어 (캣)",
+  "nutrition": {
+   "protein": 35,
+   "fat": 22,
+   "ash": 7.5,
+   "fiber": 2.5,
+   "moisture": 10,
+   "calcium": 0.6,
+   "phosphorus": 0.6
+  },
+  "kcal": 4050,
+  "ingredients": "연어생육(43%), 가금류(닭, 칠면조) 생육(42%), 완두콩, 아마란스, 건조 크릴새우, 계란, 가수분해해수어, 가수분해닭간, 치아시드, 맥주효모, 캐롭껍질, 사과박, 당근, 파스닙, 비트뿌리, 리크, 클로렐라, 인산이칼슘, 염화칼륨, 로완, 로즈힙, 블루베리, 엘더베리, 커런트, 크랜베리, 허브(쐐기풀, 용담초뿌리, 카모마일, 펜넬, 캐러웨이, 겨우살이, 서양톱풀, 블랙베리잎), 올리브추출물, 비타민(A, D3, E, C), 타우린, 미네랄(구리, 철, 망간, 아연, 요오드, 셀레늄), 레시틴, 천연토코페롤",
+  "note": "i2j4PLjLem와 같은 상세 이미지",
+  "goodsId": "GI251109475",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202505/4f216c96-12be-4ae9-8608-14007d8ccc87.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i6HxwYQEMe": {
+  "status": "ok",
+  "name": "오리젠 스몰브리드 마린피쉬",
+  "nutrition": {
+   "protein": 40,
+   "fat": 15,
+   "ash": 10,
+   "fiber": 4,
+   "moisture": 12,
+   "calcium": 1.5,
+   "phosphorus": 1.1,
+   "omega3": 2,
+   "omega6": 2
+  },
+  "kcal": 3710,
+  "ingredients": "생 연어(17%), 생 통 청어(16%), 생 가자미(7%), 생 통 메롤루사(6%), 생 통 볼락(6%), 생 통 솔피쉬(6%), 청어(건어)(5%), 정어리(건어)(5%), 명태(건어)(5%), 고등어(건어)(5%), 청대구(건어)(5%), 통 붉은 렌틸콩, 통 완두콩, 통 병아리콩, 통 녹색 렌틸콩, 렌틸 섬유질, 통 강낭콩, 해바라기유, 청어유(2%), 통 흰 강낭콩, 생 뉴질랜드 초록 홍합, 건조된 켈프, 신선한 통 버터넛 스쿼시, 신선한 통 호박, 건조된 치커리 뿌리, 신선한 통 사과, 신선한 통 당근, 신선한 통 배, 신선한 통 주키니, 유카시데게라, 신선한 비트그린, 신선한 케일, 신선한 시금치, 신선한 순무 잎, 통 크랜베리, 통 블루베리, 통 사스카툰 베리, 강황, 밀크씨슬, 우엉뿌리, 라벤더, 마시멜로우 뿌리, 로즈힙",
+  "note": "i2j4P9WvXE와 같은 상세 이미지",
+  "goodsId": "GI251103468",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/cd398a6a-9ff1-407c-a237-d195d1512e7a.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/da732709-8fdf-498f-a863-8a3b65c253bc.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/19fd7b14-c56e-4fa6-ab82-96361da56e0c.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/555b36b6-9c93-42a0-ab1b-eebb9d95e532.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/b5d93305-eed0-4351-ad3e-83c9eb0b63a2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/19681327-f9ca-4915-87c7-5187a3c2b0d2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/559b165e-d3cb-45d0-bf8b-ced838256005.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/461b9609-6d59-4ac5-b83e-4a759bc705cf.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/f5c553d2-de82-4212-99d8-b9c68513896e.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/20f99b26-39cd-4953-80c7-68d096a79971.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/02c5b7ab-03e1-4e79-9439-c93bcb1a4621.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202401/d428bcac-ef5e-4ec7-872a-aea279efb1a2.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i6HxwoOJAi": {
+  "status": "ok",
+  "name": "로얄캐닌 헤어볼 케어 (건식)",
+  "nutrition": {
+   "protein": 32,
+   "fat": 13,
+   "calcium": 0.96,
+   "phosphorus": 0.8,
+   "fiber": 7.9,
+   "ash": 7.7,
+   "moisture": 6.5
+  },
+  "ingredients": "육분(닭, 오리), 옥수수, 분말셀룰로오스, 쌀, 밀 글루텐, 동물성 지방(닭, 오리), 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조), 밀, 밀가루, 사탕무박, 혼합광물질류 합제, 효모, 대두유, 어유, 차전자피 식이섬유(0.5%), 프락토올리고당, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
+  "goodsId": "GS251141103",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202604/f7c4f9ce-e524-4582-be3d-8061e1b2d44d.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202604/9480be89-75d6-47d9-bdc3-c1779f83a310.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i6HxwsXObk": {
+  "status": "ok",
+  "name": "아카나 바운티풀 캐치 캣",
+  "nutrition": {
+   "protein": 34,
+   "fat": 16,
+   "ash": 9,
+   "fiber": 4,
+   "moisture": 10,
+   "calcium": 1.6,
+   "phosphorus": 1.2,
+   "omega6": 1.4,
+   "omega3": 1.4
+  },
+  "kcal": 3800,
+  "ingredients": "신선한 연어(18%), 연어 분말(15%), 청어 분말(15%), 귀리 가루, 통 완두콩, 생선 기름(6%), 통 녹색 렌틸콩, 생 대구(4%), 생 청어(4%), 통 병아리콩, 통 붉은 렌틸콩, 해바라기 오일, 생 송어(3%), 렌틸콩 섬유질, 탄산칼슘, 건조 켈프, 신선한 통 버터넛 스쿼시, 신선한 통 호박, 통 크랜베리, 통 블루베리",
+  "goodsId": "GI251050968",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202610/c47c87aa-6d86-43ec-a432-dd116cb641e0.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/1fb0585a-77b2-4a4e-bb5b-ac7a9a55f6a7.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/85d0dae7-7a46-47e4-9cec-417ec1e5990e.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/69c756da-ec91-42e0-993d-6a718fb9e715.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/300a2f6f-52d4-4a0e-835a-69b3fcd59a9a.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/6e660537-ed9b-4c90-b7b8-9f57c3cf9686.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/75ab6bb5-949c-4bed-a9dc-f8359febcde1.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/494eb1cf-2260-41b7-b389-1d31a66490ea.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/09f2c2f9-17a2-48af-a518-8e96ff5ba26c.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/48267caa-a52b-4b4d-a220-706b4c781277.png",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/d0ab46b7-9f3c-446b-8a7a-5d9e3d5b0a41.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/e6d4d4d5-cc18-4c7c-a07e-aec120faf529.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/d5407055-2801-4e76-84ad-5c5a6667705d.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/d8062c95-e1f1-43c5-84c2-a04383bd45d2.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202610/b91515b5-b81f-44dc-aab6-e0c40355e3a3.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "i8la7v4Hx6": {
+  "status": "ok",
+  "name": "레오나르도 순수생육 연어 (캣)",
+  "nutrition": {
+   "protein": 35,
+   "fat": 22,
+   "ash": 7.5,
+   "fiber": 2.5,
+   "moisture": 10,
+   "calcium": 0.6,
+   "phosphorus": 0.6
+  },
+  "kcal": 4050,
+  "ingredients": "연어생육(43%), 가금류(닭, 칠면조) 생육(42%), 완두콩, 아마란스, 건조 크릴새우, 계란, 가수분해해수어, 가수분해닭간, 치아시드, 맥주효모, 캐롭껍질, 사과박, 당근, 파스닙, 비트뿌리, 리크, 클로렐라, 인산이칼슘, 염화칼륨, 로완, 로즈힙, 블루베리, 엘더베리, 커런트, 크랜베리, 허브(쐐기풀, 용담초뿌리, 카모마일, 펜넬, 캐러웨이, 겨우살이, 서양톱풀, 블랙베리잎), 올리브추출물, 비타민(A, D3, E, C), 타우린, 미네랄(구리, 철, 망간, 아연, 요오드, 셀레늄), 레시틴, 천연토코페롤",
+  "note": "같은 내용의 다른 이미지 파일에서 같은 값 확인",
+  "goodsId": "GI251049748",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202505/ee013b7d-2615-4981-9364-d475a26855a2.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "iXN290fsIe": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GP251077059",
+  "images": [],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "iXN29zt8hg": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GI251094724",
+  "images": [],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
  "iXN3aCqNO0": {
   "status": "ok",
   "name": "아카나 하이프로틴 키튼",
@@ -123,6 +581,14 @@
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202511/acadc4fa-dcce-4d72-af2f-c40b14b186aa.jpg",
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202610/934802d0-bf9d-44ea-91d6-7c4e06c9e940.jpg"
   ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "iXN9H19712": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GP251077069",
+  "images": [],
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
@@ -392,6 +858,34 @@
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
+ "iXNURlvrPM": {
+  "status": "ok",
+  "name": "로얄캐닌 엑스스몰 퍼피 (건식)",
+  "nutrition": {
+   "protein": 29,
+   "fat": 18,
+   "calcium": 1.096,
+   "phosphorus": 0.84,
+   "fiber": 2.5,
+   "ash": 8.9,
+   "moisture": 10.5
+  },
+  "kcal": 4054,
+  "ingredients": "육분(닭, 오리), 쌀, 옥수수, 밀 글루텐, 동물성 지방(닭, 오리), 동물성 유도단백질(닭, 칠면조), 사탕무박, 혼합광물질류 합제, 옥수수 글루텐, 대두유, 차전자피, 어유, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료)(0.20%), 효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카 추출물, 소르빈산칼륨, 항산화제",
+  "note": "다른 판매 페이지 이미지에서도 같은 값 확인",
+  "goodsId": "PI000001059",
+  "images": [
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/080461a2-fee9-4a26-afe2-ce0feae7609c.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/ba61d9d0-1ff6-477e-b159-9b14b9e357a9.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/87481a4f-c7a5-4334-a9f3-3ccce00e8888.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/c802c1ea-9bef-4892-a043-0fb44515ed65.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/3876f846-9ea2-4eb5-8be7-1a473bae67de.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/e3b63989-67f0-4936-98c9-05194b3cc47f.jpg",
+   "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/8412c165-da68-4836-acd9-223aa054fd43.jpg"
+  ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
  "iXO0K53jsO": {
   "status": "skip",
   "reason": "우리 상품은 '면역 앤 하이포알러제닉', 어바웃펫에서 짝지은 상품은 '면역 앤 헤어볼'로 다른 제품",
@@ -430,6 +924,14 @@
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
+ "iXO0Lcee8i": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GI251118219",
+  "images": [],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
  "iXO0MeIETY": {
   "status": "ok",
   "name": "로투스 오븐 베이키드 도그 치킨 시니어",
@@ -450,6 +952,14 @@
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202312/c271a3dd-d7b3-494d-adb2-c035ad78cad2.jpg",
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202312/225f9629-3f37-4cbb-a842-fe3b41a119ec.jpg"
   ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "iXO0MkLGpM": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GI251130002",
+  "images": [],
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
@@ -768,6 +1278,14 @@
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
+ "iXOUtm4x3Y": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GI251118220",
+  "images": [],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
  "iXOhTPKviS": {
   "status": "ok",
   "name": "아카나 시니어 독",
@@ -827,6 +1345,14 @@
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/8f664889-7ec9-41cb-84f4-d47d02b843b2.jpg",
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202512/3ee994e0-aa60-401e-b233-3e98cb3811f2.jpg"
   ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "iXOhUwGX9w": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GI251094725",
+  "images": [],
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
@@ -947,6 +1473,14 @@
   "images": [
    "https://prd-main-cdn.aboutpet.co.kr/aboutPet/images/editor/goods_desc/202312/8dd30a48-d3c1-49ee-8c00-d44ee56a0060.jpg"
   ],
+  "readBy": "manual",
+  "readAt": "2026-12-03"
+ },
+ "iXPiIMWysK": {
+  "status": "none",
+  "reason": "어바웃펫 상세에 상품 설명 이미지가 없음",
+  "goodsId": "GI251133595",
+  "images": [],
   "readBy": "manual",
   "readAt": "2026-12-03"
  },
