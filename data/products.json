@@ -15757,11 +15757,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kp6n98FM",
@@ -24314,11 +24310,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lkMGpbYy",
@@ -29111,11 +29103,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lOR9njwa",
@@ -32673,11 +32661,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-05",
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-05"
     },
     {
       "id": "i2l949n3Tx",
@@ -43353,7 +43337,7 @@
         "productId": "9742995627",
         "itemId": "29163476561",
         "vendorItemId": "96384373771",
-        "name": "이나바 챠오츄르 고양이 짜먹는 간식 20p",
+        "name": "이나바 챠오츄르 고양이 짜먹는 간식 20p, 혼합맛(가다랑어/가츠오부시), 280g, 1개",
         "keyword": "이나바 챠오츄르 고양이 짜먹는 간식 20p",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -43363,11 +43347,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6cjmB0sqi",
@@ -48980,11 +48960,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kuLXSQjA",
