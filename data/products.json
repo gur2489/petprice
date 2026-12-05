@@ -29069,11 +29069,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lOR9njwa",
@@ -46572,7 +46568,7 @@
         "productId": "6863889864",
         "itemId": "26470977559",
         "vendorItemId": "94707956133",
-        "name": "인터펫코리아 도비 강아지사료 12개월미만 퍼피 4.5kg x 3개 1박스 무료배송, 4.5kg, 3개, 곡물",
+        "name": "인터펫코리아 도비 강아지사료 12개월미만 퍼피 4.5kg x 3개 1박스 무료배송",
         "keyword": "인터펫코리아 도비 강아지사료 12개월미만 퍼피 4.5kg x 3개 1박스 무료배송, 4.5",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
