@@ -14025,10 +14025,6 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GS251141189",
         "name": "로얄캐닌 미니 스타터 마더 앤 베이비독 (건식)"
-      },
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -18626,11 +18622,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kIHBDg0O",
@@ -33766,11 +33758,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i3S5P089Js",
