@@ -12376,7 +12376,7 @@
       "category": "dog-food",
       "brand": "now",
       "name": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료, 칠면조, 5.44kg, 1개",
-      "link": "https://link.coupang.com/a/jeYG8bsXMi",
+      "link": "https://link.coupang.com/a/jgmrq2uARU",
       "image": "https://ads-partners.coupang.com/image1/tX_jAwyR9rIQ9qUTtbxI1dMBSY25L7POUVr7YaUFthY5VOZMRjNgeu_pxxQ-Q9xNUQTzOr7fMT9fMoHKkHFBztcPAaA7dfH1v9qtC5y3Fv4greTgZQgKQ--_OJV9osA6FHaESEEEs6OsLHTkWriD1XxCz9g50p_xLBEjVIPNoOqnzgwUFSilN1Gaa01Fas1mn3hrw5bSLZY9D2Fmfp0rbhtpmpmUMB954sZmHUcJ--K7j4rPBzRxerHfg8yMMMIS9DMOAyaWjToljXP8ajtkjMUfGtxIwAas4DGuG0txmpHwvbSw5snche39rxelYTrZ6SKJ_ITZy1VeUAAuhZO-CfV7kvk46px78DDHRAskp3vG2vlfCzsN-rfSyHLiKj1MUEY34S7FgmdUwY-4Gs0cFqE0e_2h5C5-K4JED9FBsufdmDI5Zs0RN52Bm7g4xYRiV8e3Y-iIdu_uGLVE8gBPlhyXosKxNppp1HkGOyKvcdYGRVOeR2Jr8KFt0fDLKJ9dbQTmG3ZkB0FUbsN7xibaziYnkcN6KGDbqPLRMk-QSYZx46FZc3JQv7YDsp4nBdAR7FdHy_be_4TTCUTvTpw3",
       "imageSource": {
         "site": "coupang",
@@ -12386,12 +12386,15 @@
       "coupang": {
         "productId": "8596108828",
         "itemId": "23925486441",
-        "vendorItemId": "95759870645",
+        "vendorItemId": "92235921144",
         "name": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료, 칠면조, 5.44kg, 1개",
         "keyword": "now 그레인프리 스몰브리드",
         "linkedBy": "seller",
         "linkedAt": "2026-12-06",
-        "linkFor": "95759870645"
+        "linkFor": "92235921144",
+        "grams": 5440,
+        "gramsSource": "coupang-page",
+        "gramsAt": "2026-11-26"
       },
       "nutrition": {
         "protein": 26.0,
@@ -37386,11 +37389,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXLGo8q",
@@ -52763,10 +52762,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-long-hair-2549",
         "name": "인도어 롱헤어"
-      },
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
