@@ -38493,11 +38493,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i576XHTKXk",
@@ -46226,7 +46222,7 @@
       "category": "dog-food",
       "brand": "스맥",
       "name": "[공식] 스맥 독 포크 1.5kg 디하이드레이티드 강아지사료 스맥사료",
-      "link": "https://link.coupang.com/a/jeY73v3y6C",
+      "link": "https://link.coupang.com/a/jf00guB5Nc",
       "image": "https://ads-partners.coupang.com/image1/DrBWp9Eumbg3kp7UDtLsT-4UJBAawtBPgQKvhEEovvgSNL8pN-2Ba4VG49SQRRsSKKxqR2R2ynGbt2_DnbdGuZxHtk00xI9DuB5SRiqgqkCHdTVsLeDgFxJTsJJ1pD4ZRqTDQX7FygqSZd6R_AHnXt1HJJHIFO3Y4hKIYF3P1n2pLagUDkiADcKXhR7DX14Nha21iJmzlBnG8dzLQTwqfI8UngHgbv500I2ub5j4unxHf6my2G4Arfnits3ohWkx-GiQJLRiVeEMhVeaY7LnaJYsO-RojLghQTRrc0nQmqInmot4KY4J4zx99zBDtdN9O3XLyouIelquw98fi27dQ584Qk3GISuibj5xfDmKUattHHEZsR0mwx4ht3zI4GSYiKPttR4Uofkq3GLBGTS8cZfEOji1GMJ1Mtj1c_mj6dhktTdrn0BBe2mQq3HbHbKU2GwKKX7pjMXpX0Eot-kgXhKnE9ipqk6y78DQlMePUhEyatPMBCXKvwPCd0NfIf6v_W_i6sbAKl8G8TDBYCmuzv11yxqSYohXDp4vUpY85I_RR1nWD_boUzNH0GNBhRC3lY0ml0t1IjVSDLosi7L69iiWF9fN5FcXdOZX",
       "imageSource": {
         "site": "coupang",
@@ -46236,12 +46232,12 @@
       "coupang": {
         "productId": "1986208639",
         "itemId": "3379695101",
-        "vendorItemId": "71366370844",
+        "vendorItemId": "90270018393",
         "name": "[공식] 스맥 독 포크 1.5kg 디하이드레이티드 강아지사료 스맥사료",
         "keyword": "[공식] 스맥 독 포크 1.5kg 디하이드레이티드 강아지사료 스맥사료",
-        "linkedBy": "relink",
+        "linkedBy": "seller",
         "linkedAt": "2026-12-06",
-        "linkFor": "71366370844"
+        "linkFor": "90270018393"
       },
       "nutrition": null,
       "ingredients": null,
