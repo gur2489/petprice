@@ -15439,11 +15439,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYQRLYi",
@@ -15656,7 +15652,7 @@
       "category": "dog-food",
       "brand": "ANF",
       "name": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
-      "link": "https://link.coupang.com/a/i57qhSfxRc",
+      "link": "https://link.coupang.com/a/jgY4qb6OYe",
       "image": "https://image3.coupangcdn.com/image/vendor_inventory/99fb/1f66a43a6044124fb6dfb8f329ff6be525dba1f258bc5b7bb3f8032d358d.jpg",
       "imageSource": {
         "site": "coupang",
@@ -15666,13 +15662,13 @@
       "coupang": {
         "productId": "8181555076",
         "itemId": "23980243748",
-        "vendorItemId": "90450140538",
+        "vendorItemId": "91290120671",
         "name": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
         "keyword": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-07",
         "sizeTriedAt": "2026-12-05",
-        "linkFor": "90450140538"
+        "linkFor": "91290120671"
       },
       "nutrition": null,
       "ingredients": null,
@@ -18225,7 +18221,7 @@
         "productId": "9423222890",
         "itemId": "28009000498",
         "vendorItemId": "94966371895",
-        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고 편안한 강아지 소파, 1개, 연회색",
+        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고 편안한 강아지 소파",
         "keyword": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -19622,7 +19618,7 @@
         "productId": "8915480058",
         "itemId": "26048159837",
         "vendorItemId": "93218778164",
-        "name": "초코펫하우스 강아지 마이베이비 오가닉 하우스, 단일색상, 1개",
+        "name": "초코펫하우스 강아지 마이베이비 오가닉 하우스",
         "keyword": "초코펫하우스 강아지 마이베이비 오가닉 하우스",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -22225,7 +22221,7 @@
       "category": "dog-supplement",
       "brand": "바이오핏",
       "name": "바이오핏 강아지 오메가3  강아지 면역 항산화 피부 피모 심장 스트레스케어",
-      "link": "https://link.coupang.com/a/i9CYCs0X0K",
+      "link": "https://link.coupang.com/a/jgY4qhg3um",
       "image": "https://ads-partners.coupang.com/image1/v_yJQRDivqhfwDotv4jjMtZzP6D2p0zY5IlFaHaxCe4qlWOU8etT3a8aR2bPnNy4amcjIFBpeI9DLOQfk3mdAs2h3jrPxOXH73OkSUGqXzEprWO0hw_VzWTQBp4XvcjYLLjpSB5-4k2Eh49BtIQWeTI4Cv9te_gfZn18s253CpnTfgHHN77AZk9zV_Qo4V6P4KphAGtu3VfF5unov8Pg0PJV_7i7jjVSPnA9BOrLsSYeGTEdq3T-B3P_-ULf7kNiJbTrOAdbv5mgQFmb6tttNpSF0viOCDrVgMkADmSensE2qrjaeqI9A8a4eqQ-_OoP9yT1CJ5UvWk_aG-I0GVuX6pIor-DdiwZvBGNh0hXCM7IVBD1GJSylpgGSd_qZBQM5pOD13WaNcvNKxjVzfrHosDWkKqy6XyqfECawckqEd8EkMTQuv1PH__GvIwEtok0WTUTgz3Cg1HdbGVQcgBm3ejPfFuiTDqEuBH8dVssSMQuIAyssp5aF5RZDRg7BN75a9VIz1W2nrmJVbh-4rova_7AS8dqoGKijDYFzcNKaLOoGA==",
       "imageSource": {
         "site": "coupang",
@@ -22235,13 +22231,13 @@
       "coupang": {
         "productId": "9702120489",
         "itemId": "29023803861",
-        "vendorItemId": "95951443209",
+        "vendorItemId": "95951443210",
         "name": "바이오핏 강아지 오메가3 강아지 면역 항산화 피부 피모 심장 스트레스케어, 1세트, 면역/항산화, 90g",
         "keyword": "바이오핏 강아지 오메가3  강아지 면역 항산화 피부 피모 심장 스트레스케어",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-02",
+        "linkedAt": "2026-12-07",
         "sizeTriedAt": "2026-11-30",
-        "linkFor": "95951443209"
+        "linkFor": "95951443210"
       },
       "nutrition": null,
       "ingredients": null,
@@ -28570,11 +28566,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lKoZ6JUW",
@@ -29129,11 +29121,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lOR9njwa",
@@ -30589,7 +30577,7 @@
       "category": "cat-treat",
       "brand": "뉴트리플랜",
       "name": "동원뉴트리플랜 고양이 간식 습식캔",
-      "link": "https://link.coupang.com/a/i2lWrZtX64",
+      "link": "https://link.coupang.com/a/jgY4zAGCey",
       "image": "https://ads-partners.coupang.com/image1/zfy5_7Dt6lFf6RuDzdo4DbVKTA5gjNPhYB5u0tnzELTGrtQgmDFsU_VvCFPEr-OCYVTxnCHP2N0LpJhnLqw4duuG0QCGlHkAQC2vdO-aoMp45YnJnYj_vtqBRG0m7BlOpY6EiOlG4Cl7L-6JrZ9vYgH93MHzO8itkUk3T4aC0hrpfPa0hkCSQ4tJLFIT0cmIdunZsx_PxKwMW7cXQxdRE3iIpF-Djy6Rhdi9EK_iP6SiJOR5nN0KttZZyCit8jki0zy6lb9DurG730v2p0ihD9CjjdK-6VcYsJjboz50tCVYOB4fTKbdGGUSH30AcbF_yCGKcdXH7kkdVddMCqo6YvqlBTNBpHCiG5oKroIN2jwKJGaKdtNqjetsC5vCwz9IO9mGXW4XW4yDKPH2SqZPLg0EdqEoHzE1DdSuIjYS-5lBclxLiiaPXclAvbQ99NdAdPry_6e-yyvTUNJOCeljNVU8ZB5CR3J6OSUihPnGmQbtSGqfRpItAAOi6GR-jT0waHfn2AMJdu7Tz2GGgYxNAsaLaGF2k8Vu7EHdYtfiS8fv6MgvOv3-vk0JwGOjMljQCNRGETdlyexozP-zB-yicg==",
       "imageSource": {
         "site": "coupang",
@@ -30603,17 +30591,14 @@
         "name": "동원뉴트리플랜 고양이 간식 습식캔",
         "keyword": "동원뉴트리플랜 고양이 간식 습식캔",
         "linkedBy": "discover",
-        "linkedAt": "2026-11-28"
+        "linkedAt": "2026-11-28",
+        "linkFor": "75963689588"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-28",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2lX646R2q",
@@ -35636,11 +35621,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-03",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57JcWt24W",
