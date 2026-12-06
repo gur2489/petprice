@@ -347,7 +347,7 @@
       "category": "cat-food",
       "brand": "아카나",
       "name": "아카나 전연령 고양이 리지널 와일드 프레이리 건식사료",
-      "link": "https://link.coupang.com/a/jaXwD5cMJo",
+      "link": "https://link.coupang.com/a/jgDEmFEm28",
       "image": "https://ads-partners.coupang.com/image1/UOu8i0s-28sj6k8HUPOoNZ69J-cOQQXK-GtkW1pWPY9qb1iFXds7ZtoGmFi4LMtGxrBTEWbv6lZBcJCAjMtXM94OCmVdP6ht2HhgDLrj4UBkYrxvCLdwHwTnFWVqKLHILmG1gGDJ1vQjPIwpz-53jU-ch0gYpOlO6hqVW4VUbMV7PKGMiZgzqrYr3VhL2YhY7uNmcjMsBmuqqatQVuJZpDm0KHFzWwqBdJbjAxoYlv13RZy4Uz9CxcWRSXWiIDkr84ym90xpbXCQXfz0xUUjMFK2oPyKqujr7ksUopBdvq_RWe6LU7oqT6TCZNASJr4nLH9-pWNYu9I3kduvvTfeHzHS0xZzAvXTvngHq7Qr4qXCe1u9IfQo0uBaLAPqSUJlXqqZ4uLkDMYihXv6Sjk9rnR6mO_tRLI4VYkWDBJueqwsxofcZnrPlPAEdjHtTTfnc-lPctkBvr8wKy0UGVqJHTBoYAyrMtFfViCOWFj4Sq08_NvSANsjO2SdxuY3SqbN7CgbVhJQToUvl7jqsEe0mB-G_ymTyte0sPoE2Ep5c0QQOQ==",
       "imageSource": {
         "site": "coupang",
@@ -357,15 +357,15 @@
       "coupang": {
         "productId": "8858928484",
         "itemId": "11592991678",
-        "vendorItemId": "95337450201",
+        "vendorItemId": "91027242911",
         "name": "아카나 전연령 고양이 리지널 와일드 프레이리 건식사료, 닭, 4.5kg, 1개",
         "keyword": "아카나 캣 와일드 프레이리",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-03",
+        "linkedAt": "2026-12-07",
         "grams": 4500,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "95337450201"
+        "linkFor": "91027242911"
       },
       "nutrition": {
         "protein": 36.0,
@@ -387,10 +387,6 @@
         "site": "aboutpet",
         "id": "GI251025590",
         "name": "[최대7천원쿠폰] 아카나 캣 와일드 프레이리 4.5kg"
-      },
-      "inactive": {
-        "since": "2026-12-03",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -2297,7 +2293,11 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GI251092308",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "iXNF0D0ytw",
@@ -2399,6 +2399,10 @@
         "site": "apac.orijenpetfoods.com",
         "url": "https://apac.orijenpetfoods.com/en/dogs/dog-food/ap-ori-ns-original.html",
         "name": "Original Dry Dog Food"
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -2890,6 +2894,10 @@
         "url": "https://www.harimpetfood.com/product/%EB%8D%94%EB%A6%AC%EC%96%BC-%EC%BA%A3-%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC-%ED%81%AC%EB%9F%B0%EC%B9%98-%EB%8B%AD%EA%B3%A0%EA%B8%B0-%EC%96%B4%EB%8D%9C%ED%8A%B8/1274/",
         "name": "더리얼 캣 그레인프리 크런치 닭고기 어덜트",
         "ordered": true
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -3877,7 +3885,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "[로얄캐닌] 강아지사료 엑스스몰 퍼피 3KG",
-      "link": "https://link.coupang.com/a/i9U8m6oo2e",
+      "link": "https://link.coupang.com/a/jgD7yjwP2O",
       "image": "https://ads-partners.coupang.com/image1/NPV0tCLw4oHOrlJiNFsA6K6Qn6Yz_koK3oGG1FAG-OcveAZ_MCDIDOgZSDYzOqgbeTOClCMwBr8z7P7U1W1x0rcdZYLNH_DD1nD7dtAsWiWqS8LyfKFnZhPCBrzRb-2IWTOI4yV-ndu51sNbrup3hl_aV4IE9-CBioru4zBTRgKCbt3NUGgi-vMjuIviTn0w-lHWQ5-SpNfSsgHyezRYTp79vVagT3NJI_mCRfDXagL5X5VBOo9kcFhwniTwiejNnxuRia-NDT_e4sfnWLHZdjP17NDXAO2izwnsDxmUKBPvbrQowfB5Tno5HgL_v2g3kVg7VwSkif-4TcxKY_lG-Ni50MGbP4nu8mptuo1DuVezNiIeEGnlqXmw7-Gn8niXYSoqKO4ML99orHd2skw-2_0d5Ehu0TmpT7R1D8hfUlzT3vOZZmORdm5lbsQ8oyn-93aO9IEQkHZICByQfyCCh4aUuABtaT_vvYO9cXJit3rqR0dbCbMi-3twFsNlcclZcIY_IystpxQTFqNu0SdEGtZf7X0MCmpL0oXjvpglQw==",
       "imageSource": {
         "site": "coupang",
@@ -3886,13 +3894,13 @@
       },
       "coupang": {
         "productId": "5932997631",
-        "itemId": "29292791730",
-        "vendorItemId": "87465936876",
+        "itemId": "29247866352",
+        "vendorItemId": "90395214701",
         "name": "[로얄캐닌] 강아지사료 엑스스몰 퍼피 3KG",
         "keyword": "로얄캐닌 독 엑스스몰 퍼피 면역력",
-        "linkedBy": "seller",
-        "linkedAt": "2026-12-03",
-        "linkFor": "87465936876"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-07",
+        "linkFor": "90395214701"
       },
       "nutrition": {
         "protein": 29,
@@ -3919,10 +3927,6 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=PI000001059",
         "name": "로얄캐닌 엑스스몰 퍼피 (건식)"
-      },
-      "inactive": {
-        "since": "2026-12-03",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -4787,6 +4791,10 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%942-%EB%8D%95/21/",
         "name": "에코2 오리"
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5143,14 +5151,18 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8-%EC%9E%91%EC%9D%80%EC%9E%85%EC%9E%90-10kg/1823/",
         "name": "에코1 양고기 작은입자"
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
       "id": "iXN9HN66yj",
       "category": "dog-food",
       "brand": "로얄캐닌",
-      "name": "로얄캐닌 미니 스타터 마더앤베이비 독 강아지 사료",
-      "link": "https://link.coupang.com/a/i5WiUzZDAi",
+      "name": "로얄캐닌 미니 스타터 마더 베이비독 1kg",
+      "link": "https://link.coupang.com/a/jgEdQcZZi8",
       "image": "https://ads-partners.coupang.com/image1/3kyE1XCg6JJDVTw03oPZ4yt7CPv6y2PM-CN5yNEdpOipU3BIfzr9jacBkUQpBfEJ90vpxIKTh5jEJG-J8gGFSIP_6hI4ZEP1Gxs0dmaRjvl8l2BNgvZpHTI6Vg_H48VATT9j_uwsP35dFKsOnRDw0goXL5yK8gkV79ye1vlFPSCtVfKAVB3lpfCeAtjjTd1wjTiH_OZRPt4brs_lYpOv3oFyszS50zzJ3fXDmkOb6rOm5N4lUKQwT6jtYvb4k3RR0syOqKyC97XOUr8-lyFdXQS1pq8YmudIhc50C-adnoi_Zcf8skC8OrXNpHPjCPx8Djm9ppUVv2mUr958HI1zfvDltFhccEAHpsqOjLzgBG-6sfrkkTn0Ll1Wh_FRYMqlmuF34e-scv1UcZ0qjMy84gkKDspKWxmDX5AcLIY-DvH8KDhE0IkiKq-QtMFhNdZ1mUnnQULRsc9_ez-qRlCFRobDotA--o7aeUauGJvgsJlzfvhXmCrqDfUuCDU23mR7LOxm4ienLzvFoylh8Sa6lLkkTrYMzLfrGUmmYIhePOI=",
       "imageSource": {
         "site": "coupang",
@@ -5158,15 +5170,14 @@
         "name": "로얄캐닌 미니 스타터 마더앤베이비 독 강아지 사료"
       },
       "coupang": {
-        "productId": "9851871967",
-        "itemId": "29510192608",
-        "vendorItemId": "96417317858",
-        "name": "로얄캐닌 미니 스타터 마더앤베이비 독 강아지 사료",
+        "productId": "9824256667",
+        "itemId": "29424664299",
+        "vendorItemId": "96362562081",
+        "name": "로얄캐닌 미니 스타터 마더 베이비독 1kg",
         "keyword": "로얄캐닌 독 미니 스타터 마더&베이비",
-        "linkedBy": "relink",
-        "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
-        "linkFor": "96417317858"
+        "linkedBy": "size",
+        "linkedAt": "2026-12-07",
+        "linkFor": "96362562081"
       },
       "nutrition": null,
       "ingredients": "쌀, 육분   (닭, 오리), 동물성 지방 (닭, 오리), 밀 글루텐, 옥수수, 사탕무박, 혼합광물질류   합제, 동물성 유도단백질(닭, 칠면조), 대두유, 어유, 프락토올리고당, 해조유(DHA의   원료), 가수분해 효모(만난올리고당의 원료) (0.20%), 낙산나트륨, 효모 추출물(베타글루칸의   원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철,   요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제\n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -6354,7 +6365,7 @@
         "keyword": "후새 캣 링크스 시니어",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "96194963056"
       },
       "nutrition": {
@@ -7339,6 +7350,10 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/yorkshire-terrier-adult-3051",
         "name": "요크셔테리어 어덜트",
         "ordered": true
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -7752,6 +7767,10 @@
         "site": "aboutpet",
         "id": "PI000005738",
         "name": "레오나르도 그레인프리 폴트리 1.8kg"
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -9545,7 +9564,7 @@
       "category": "dog-food",
       "brand": "윌로펫",
       "name": "윌로펫 헬시포뮬러 헬시웨이트 1.2kg",
-      "link": "https://link.coupang.com/a/iXO0K0i5FA",
+      "link": "https://link.coupang.com/a/jgDEwYyUcS",
       "image": "https://ads-partners.coupang.com/image1/Zy22PQA3zcoL2e8WZ4AF8l957jQLlO-x5OLQLG_46p6PrthViVFA8ZP2fV_8bjIQ4otObrkRuQ-Qnkad1S4btMmSrGznlmZQZa5AnKVuD46Z8pCmPiv4cmz6UOK52nQdBKknXMZJGVIaKNmPyoq0LJBhVX0xPpjLRcFhMtxeYUc_wF9MMLu9bqOWgzNTZYp1JekruFZEl8K3m5Vg3bkDdvcvFgM6E4LXA9vUEcUTdLtNxGmTL4sh0S644l5d8wAj-t_xGpbhHwYzJUvnOJCFoKkfqgsQWcN5Kru2Vzlq751r_xEVO3ruIe3gQFgWXokN9mTe09Gx7CQH_xNHSsgrG74N_XGamEvOXsUvRdt1IFdEGeJkBqvjkjYLCBrwiy1DaPuG1lX2jiCvxH8uHvXqnJ1BQZy05zAF_2ixGnKN8eSyqZi_UGy2X3L7nPQbwbS1AhroRpP1E9CjCA6BuAm9JhZucYJ-P2Ydp06csUHrKtqQ-mE1QceiXf21dZbUGUeKt415kl7ZT-kZpcBH92SpYdMbjt-zufv8eaUx9mrcJ23U",
       "imageSource": {
         "site": "coupang",
@@ -9559,7 +9578,8 @@
         "name": "윌로펫 헬시포뮬러 헬시웨이트 1.2kg",
         "keyword": "윌로펫 헬시포뮬러 헬시웨이트",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "linkFor": "93538680733"
       },
       "nutrition": null,
       "ingredients": null,
@@ -9567,11 +9587,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GI251129314",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-11-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXO0K53jsO",
@@ -11711,8 +11727,8 @@
       "id": "i2jAsBszWC",
       "category": "dog-food",
       "brand": "이즈칸",
-      "name": "이즈칸 강아지 알러지프리 기능성 사료",
-      "link": "https://link.coupang.com/a/jdkeH5xgL6",
+      "name": "이즈칸 강아지 독 알러지프리 기능성 사료",
+      "link": "https://link.coupang.com/a/jgD7ypiNsy",
       "image": "https://ads-partners.coupang.com/image1/3JME3Ze-_x9L_4bl3H9wtY1PnA23CZPaLdZvTkkt_Ptn58mrUqgJ1eKS4HJeeLazBja_-t1cT3z4uX7jtgEBsYe7QJIRyvJvg9U9xtpdvI7aIx3SpCtzNNLaulBJ8NQ3YHiuSAi7wlNxyFXyb1oz7VtLs8r31M2NMfA44X4AGTcA-FCdl4dzjKvQgoZq8-Osa4MoXUcaaJn6rGgctXCk6oArJa-0OICYrWl8bUPIoU__EzwMy4NtKuafjtAVtFZcAcaae167H1byzKlLwP3wRY3lvWW6lRNVrNig8zjDpMQ3-KxU-3XOSb9EVPYpa6STx9fIFHCSxceZEdtC_ky84h34cNHvUjIktsvLbBGZ5hrgRcAcbUlnfXltQne6-ReQlowqU--e0HItvfx693PFCKIyr_OqSfz_XdN8RLFZLNxwDnd46ZKcx42q_tOm981_grOAq-2ksWoBN3UiSh6RuoXKOmarSe6Cc0W30mqRSKnAzxlMcLak6X0mbAo8RrvthgDdGdhJSonVP5VKdgzyEzWFvdwUt8wxS05mQOKTzrEX",
       "imageSource": {
         "site": "coupang",
@@ -11721,14 +11737,14 @@
       },
       "coupang": {
         "productId": "1462268",
-        "itemId": "29299545766",
-        "vendorItemId": "96215239055",
-        "name": "이즈칸 강아지 알러지프리 기능성 사료",
+        "itemId": "6891358440",
+        "vendorItemId": "95139948623",
+        "name": "이즈칸 강아지 독 알러지프리 기능성 사료",
         "keyword": "이즈칸 독 버라이어티 알러지프리",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-05",
-        "linkFor": "96215239055",
-        "sizeTriedAt": "2026-12-05"
+        "linkedAt": "2026-12-07",
+        "linkFor": "95139948623",
+        "sizeTriedAt": "2026-12-07"
       },
       "nutrition": {
         "protein": 21,
@@ -12055,6 +12071,10 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-27-2529",
         "name": "인도어"
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13224,7 +13244,7 @@
       "category": "dog-food",
       "brand": "아카나",
       "name": "아카나 독 요크셔 포크 전연령 강아지사료 2kg, 돼지, 2kg, 1개",
-      "link": "https://link.coupang.com/a/jafhJ6DafY",
+      "link": "https://link.coupang.com/a/jgDEmyFi9s",
       "image": "https://ads-partners.coupang.com/image1/Yg-v4MbkLNsPvH8wYi35bo2ZOThbBbRO4mebO3ejsruLYas3A3ieBawkLDpiNGx-4ycJt2hSUzNR6EhKTxIbz0pU99Z_LUx37fEalRQyTGsQEV8wDd2TGs2inQIHGjzD264bi6kMmUsDnr1UziiuhW-duS1UH-jZoCHIzLuZ5bNictVyHQTO3FcQG24vgJ1VwYak5PdL2EO98PyIv_wFUX3ajzAY3i89kUsjbPRIQE76BQTCal04v6ogr7_g-i8Euu9lWVA-lT2UscduprMxqYVUa6ZuBjMOhDDkIpJ1eT0akngAHfzxwzoeRX5g0cha4MX_fnXwSswu474p1VkbyuwxQV6cks-BiI1w5aKME6hh9cgB-lFcTUOVZpmsiyk8fp4690DsVEVpD1BmdnUbFoiL5cMDaHaxlzp5QreMt3XX2ZFTA-OxviIy0xh7J9KPTi6sjgZK8gVwkPDQIVD2KGNCsKkLUmIoF84Yq15MT-Y-02VmDnopfR5ord7motRoKUB3yZUg49Zrd_Db1BJvT-CiaAceKDRT2Gt2aPLu0QM=",
       "imageSource": {
         "site": "coupang",
@@ -13234,12 +13254,12 @@
       "coupang": {
         "productId": "6714195804",
         "itemId": "2069116988",
-        "vendorItemId": "96348531977",
+        "vendorItemId": "96406803775",
         "name": "아카나 독 요크셔 포크 전연령 강아지사료 2kg",
         "keyword": "아카나 독 요크셔 포크",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-03",
-        "linkFor": "96348531977"
+        "linkedAt": "2026-12-07",
+        "linkFor": "96406803775"
       },
       "nutrition": {
         "protein": 31.0,
@@ -13261,10 +13281,6 @@
         "site": "aboutpet",
         "id": "GI251025549",
         "name": "[10%쿠폰] 아카나 독 요크셔 포크 2kg"
-      },
-      "inactive": {
-        "since": "2026-12-03",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13366,8 +13382,8 @@
       "id": "i2j4QtOq4a",
       "category": "dog-food",
       "brand": "로얄캐닌",
-      "name": "로얄캐닌 미니 스타터 마더앤베이비 독",
-      "link": "https://link.coupang.com/a/i52DnsTsn6",
+      "name": "로얄캐닌 미니스타터 마더 앤 베이비독 건식사료, 1개, 8.5kg, 마더앤베이비",
+      "link": "https://link.coupang.com/a/jgEdQi6Z1U",
       "image": "https://ads-partners.coupang.com/image1/9Lo-bPOSP3HIqTfD9NBqaH_c25-Nv2Gnq9QW5a8mduLZy06wdkf9VXoHiN-9y44yqfXsKytuCG-UDSiUEG1Alyucr_We_9Ja03RP9Oo9gEFfloalB77qm2f9ToL5eUZhZcCtrktCQ8nYbtRZYvdUNlWi7dsJ0XWrW6Wlf7hjBt2K1j-6StyTUDQHUlhtlQuRr1bX9W8uTiAl2_qkQ_2CKUkohZSmYg3OzC4jti3UBk8rZ3WLQFXinCtuIfYrseUBFAQbYMYdfEBaRka9Ci5W5Gk_9ssrbOH0Fvms_cZD3Qi3Z5bpqn4rbeenppXPRxCx3WT-Q-mNl2D_wUp8GY5QS6xMmj_N01McjkMPMTdq_sMlBw0SJYHOV075LOANRunNRhpyXf-FRG4qg-TIlmK-ryKkq2vA_FRsXeMth9NNDjoLyo5ufwuzUe8P7ZCLVDAb9h3HdF944fbN4QmMu1TkF6B-za6jyvMUL8Nd9TUHxqD18zJwzsKot0ZYZ9liBy0-BcV_5zmZkHKaaI7-lOXDvoFgqr_dIS75jxG4x-xceKc-Cl4=",
       "imageSource": {
         "site": "coupang",
@@ -13375,15 +13391,14 @@
         "name": "로얄캐닌 미니 스타터 마더앤베이비"
       },
       "coupang": {
-        "productId": "9851910522",
-        "itemId": "29510293797",
-        "vendorItemId": "96417376466",
-        "name": "로얄캐닌 미니 스타터 마더앤베이비 독",
+        "productId": "9715081812",
+        "itemId": "29069574380",
+        "vendorItemId": "95995814862",
+        "name": "로얄캐닌 미니스타터 마더 앤 베이비독 건식사료, 1개, 8.5kg, 마더앤베이비",
         "keyword": "로얄캐닌 미니 스타터",
-        "linkedBy": "relink",
-        "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
-        "linkFor": "96417376466"
+        "linkedBy": "size",
+        "linkedAt": "2026-12-07",
+        "linkFor": "95995814862"
       },
       "nutrition": null,
       "ingredients": "쌀, 육분   (닭, 오리), 동물성 지방 (닭, 오리), 밀 글루텐, 옥수수, 사탕무박, 혼합광물질류   합제, 동물성 유도단백질(닭, 칠면조), 대두유, 어유, 프락토올리고당, 해조유(DHA의   원료), 가수분해 효모(만난올리고당의 원료) (0.20%), 낙산나트륨, 효모 추출물(베타글루칸의   원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철,   요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제\n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -14189,7 +14204,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 푸들 퍼피 1.5kg x 2개 강아지사료",
-      "link": "https://link.coupang.com/a/i7R769AvBI",
+      "link": "https://link.coupang.com/a/jgD7ytTPIy",
       "image": "https://ads-partners.coupang.com/image1/iVEV6Q8sbnQPwtl9iXeKEldSFVZxNIPZH8kYSxrkKQKufBSSpJ3TPofJ4odzdcukbw2WzphoDOn9OkNPQh2D4t_e3q-tTytZgeYTYCaP7THkzlmwjvKX2VJOz7Dwep9GokehepPh9lf2O4dk176n4D3H4xvpmuWIw9zyWQO6iND53ckZiy9gebmA7A1geI57T8Xbe-kNPuE7L5DZxJ3Lqy9X2hiEmeaiD-h8-BxgQIIG4RvtMj0-DvJpjifAlBh8J6nDU3YNBa8YtMZ_fCRIrcUUAYc7PPGEFSnbyQyjPbkqfBRnG0RLdBhh-hlralUTaVc68dP6vU_px4ROB47Mrpc_E1AQxuLApnlnPVjwySIh-GwXaIyKkL1lsD_nvBCkPJBCTbVP9ZfOq4exydrPy-L6uUTeigcv4fcRblYmti57jz6RAvXW6k9ccLT2gapxIG8raBix8iRnm0Td9rKra_3LEpltbjup3Sj3A8XJcXYEx9Pf5u5nX4R79AUpeqfiqbUvn-uTvyK9YWBJ2MfacUrScY_TdxOE2Kx2ceCfiKzE9DTZ",
       "imageSource": {
         "site": "coupang",
@@ -14199,12 +14214,12 @@
       "coupang": {
         "productId": "8330645149",
         "itemId": "23995378991",
-        "vendorItemId": "82241021952",
+        "vendorItemId": "71981833790",
         "name": "로얄캐닌 푸들 퍼피 1.5kg x 2개 강아지사료",
         "keyword": "로얄캐닌 푸들 퍼피",
-        "linkedBy": "seller",
-        "linkedAt": "2026-12-01",
-        "linkFor": "82241021952"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-07",
+        "linkFor": "71981833790"
       },
       "nutrition": {
         "protein": 33.0,
@@ -14229,10 +14244,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-puppy-3080",
         "name": "푸들 퍼피"
-      },
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -15440,7 +15451,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2knYQRLYi",
@@ -15676,7 +15691,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2knZeH4TI",
@@ -16560,7 +16579,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kuAaGbD2",
@@ -17432,7 +17455,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kBoVmrro",
@@ -17488,7 +17515,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kBo5zZ7I",
@@ -18210,7 +18241,7 @@
         "productId": "9423222890",
         "itemId": "28009000498",
         "vendorItemId": "94966371895",
-        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고 편안한 강아지 소파",
+        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고 편안한 강아지 소파, 1개, 연회색",
         "keyword": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -18220,11 +18251,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kHXhQJzM",
@@ -18336,7 +18363,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kHXEBotg",
@@ -19047,7 +19078,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kN3cNY3E",
@@ -19835,7 +19870,7 @@
         "keyword": "네츄럴코어 전연령 강아지 에코플러스6 건식사료",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "3847399539"
       },
       "nutrition": null,
@@ -21163,7 +21198,7 @@
       "category": "cat-food",
       "brand": "캣퓨어",
       "name": "캣퓨어 유산균 포뮬러 고양이사료 1kg-유리너리",
-      "link": "https://link.coupang.com/a/jbz2FJjGkm",
+      "link": "https://link.coupang.com/a/jgD7yyB6zI",
       "image": "https://ads-partners.coupang.com/image1/3Ym6uBsPrN20cfSc3RKJ5d6gCCAKCTr-Ceup4pX1phNpHE59psk2Aq7PpbXJCeKrqJbKceNEik1Iq2crbEAIk-1d2JR0yGNgvQGurkjUuUdIhDn8kUhjnlJPYREnXXpd9iiyFebvkzVJcXi8lYI2GxBOQgKZN4vQH1ZzO6igTvLAxx2qic4jSnwvEUXc3AfSs4y0GkBlX4yrHg4w12pl9RXN8Uc2ZOyh0-afxStdCgr1o4giNgeTJOq18s1Ihf-n7Q0DNWrTEwaKBeJHXnzGsP8cBVd-bAp57WQN8mE8tbbLwagcLYWhskUQW6tWCyBJP_U-prmQ6cbb9jPOtnZxEwHB1wBjo5xJayC7K034fQmvNK1BLzXbeDbpghMCZzCIZz9m5OPDXDSnzu8tuMyPEomZMAMdxrQ-O2LxT2BDCMXF0FiFQI9rFyuhuafmO4pPs1orux4V1SH2QbhU0urCDJ33si-KmABwN8WDUq6sOWnrwzAWTboTH8e_0AetSvhYTwCAQj9SObPSGSuJJrJSvlc=",
       "imageSource": {
         "site": "coupang",
@@ -21172,13 +21207,13 @@
       },
       "coupang": {
         "productId": "9659646353",
-        "itemId": "28876601484",
-        "vendorItemId": "95747037241",
+        "itemId": "29170630857",
+        "vendorItemId": "95816654630",
         "name": "캣퓨어 유산균 포뮬러 고양이사료 1kg-유리너리",
         "keyword": "캣퓨어 고양이 유산균 포뮬러 기능성 사료",
-        "linkedBy": "seller",
-        "linkedAt": "2026-12-04",
-        "linkFor": "95747037241"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-07",
+        "linkFor": "95816654630"
       },
       "nutrition": null,
       "ingredients": null,
@@ -22229,7 +22264,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2k5Vk6b9g",
@@ -23250,7 +23289,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2ldd2fqcS",
@@ -23542,7 +23585,7 @@
         "keyword": "건강백서 강아지 사료 건강한 피부",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "96015602533"
       },
       "nutrition": null,
@@ -27556,7 +27599,7 @@
         "keyword": "우프앤먀오 강아지 영양제",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "80471432779"
       },
       "nutrition": null,
@@ -28543,7 +28586,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lKoZ6JUW",
@@ -29098,7 +29145,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lOR9njwa",
@@ -29620,7 +29671,7 @@
         "keyword": "위스카스 주니어 고양이 오션피쉬 건식사료",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "86892929229"
       },
       "nutrition": null,
@@ -29678,7 +29729,7 @@
         "keyword": "플라그오프 캣 영양제",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "93553272112"
       },
       "nutrition": null,
@@ -30351,7 +30402,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lVnF9T8C",
@@ -30647,7 +30702,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
-      "link": "https://link.coupang.com/a/jdyYgAQg9s",
+      "link": "https://link.coupang.com/a/jgDEmLzp80",
       "image": "https://ads-partners.coupang.com/image1/V9AMamdudkP3NWRXVwEPml6Z-6uCCOIJU-iXptvInwYCkC9VRhC3Zg79OtRkbFvvN38XTuu1x4u0OXgZS9eucKGOous7h--iz56jchMM9EtGE2a90LC_6gD7BskEC-JlhAyYGnEodUS__PtYthXErahNbRE5b1VlDT8eu8tO329NrzylxbBIkb5PUUPsiQDb3Rl5t8A1BNPGDgUNl4TTdNMhnWXgHkgPx0FuyxDeIM-wwSpFhQvjPVUuelSoULaa3G0soEdKb7fbLMx7F49JKNcFariK6lltOeqEKd4YRWAqvGWcbhWl2ZBSdPdMnqf--i3ISPHLzWrwb2XvmILX7UXKi_eLOXXsQa0j6y7yvLQqywARtI4VJCjVBTmw6KF7Tq6N96zXXgmmSONN2fhQBQbNp_Cp3HiTMO34SxZ6LkEk7yn1faMu02x-I8Mvy88Z4Ye2W5buZw4_VLX0lvu0fSdWv35xdJVbbrEQharlc5k3M5FjRlNGbQKWvDipiUAhrX_VKYXzXYyw36gmSet1_CfHNI10sYBriIcutKlFIrFU-K-BH4NxFrT7gCxe22XENZEZUmxULDUEc7H2p2L8dxeomHXeHaZuByvVAE8uUbc=",
       "imageSource": {
         "site": "coupang",
@@ -30657,13 +30712,13 @@
       "coupang": {
         "productId": "8287981477",
         "itemId": "23900634645",
-        "vendorItemId": "94464217945",
+        "vendorItemId": "70366652886",
         "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료, 오리, 7.6kg, 1개",
         "keyword": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-05",
+        "linkedAt": "2026-12-07",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "94464217945"
+        "linkFor": "70366652886"
       },
       "nutrition": null,
       "ingredients": null,
@@ -31330,7 +31385,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l27EZ3Qq",
@@ -31533,7 +31592,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l3e7VJ3Q",
@@ -32561,7 +32624,7 @@
         "keyword": "한끼뚝딱 전연령 강아지 황태담은 소프트사료",
         "linkedBy": "relink",
         "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-11-30",
+        "sizeTriedAt": "2026-12-07",
         "linkFor": "95513764370"
       },
       "nutrition": null,
@@ -32656,7 +32719,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-05"
+      "ingredientTriedAt": "2026-12-05",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l949n3Tx",
@@ -33925,7 +33992,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i3S87MbsGa",
@@ -35109,7 +35180,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57HTCQen6",
@@ -37001,7 +37076,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57SyYvHVI",
@@ -37393,7 +37472,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57YXLGo8q",
@@ -37477,7 +37560,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57YX5ChjM",
@@ -37901,7 +37988,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i570zM0XPU",
@@ -38496,7 +38587,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i576XHTKXk",
@@ -40689,7 +40784,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6bYPKw7gW",
@@ -43097,7 +43196,7 @@
       "category": "cat-food",
       "brand": "퓨리나",
       "name": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
-      "link": "https://link.coupang.com/a/jeY73rUuvA",
+      "link": "https://link.coupang.com/a/jgD7yEw9FA",
       "image": "https://ads-partners.coupang.com/image1/wpX1vDUw9C9F2wk2wvpDkqNZVpUqxPmjKrFPlrLJfNDS9PhiCm-eRPqpd7VGWfiBThxf73iJIfZokHTaSTP61ebQ3argVd4pkvoBIlv4rMj_zHL2qQlp3imLV9-BNm2udX8rouf-dxdIDzSUJpjcdijOYog9YmkCsZmztNg-cczxOVef5-VzZWvDJwvoMYsdcvrS1TQ8YkMReUi4TTqy9yxsS10T1UYf3UaRT5R0AQ51M5KvGyOSHd9EJk3AtFwSZ3aTkUOvEDVV56ZcNQ-RT2QWjGYJJDFXly-7SMaKieGxt3w8iZgSWjYrY0wrxCVTEVRgPFApdCvFxxnQaJmhmWRZgh2z7JoWomPVf3n8KDhdxPFxgIgpree9hhLH1KJvFz-SK7XBKaoVaL7sl96OyaQCGuO9tCR9hTeWvTY1AhH6sGhAmEkEBqtiOTUp6YWtg-wzN4ggrvfSaDzzaAk6jI35l1-hIgnTfOE-KtO1kpZIF8Fjy_1qywVUMbrRQLI_1AWXdR2ZKFWSvJbfr7FwuzsXC0kzxf6F46Byp-2nASPcAcE9",
       "imageSource": {
         "site": "coupang",
@@ -43106,13 +43205,13 @@
       },
       "coupang": {
         "productId": "1593850924",
-        "itemId": "25148861581",
-        "vendorItemId": "3027142042",
+        "itemId": "25868601763",
+        "vendorItemId": "95780263359",
         "name": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
         "keyword": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-06",
-        "linkFor": "3027142042"
+        "linkedAt": "2026-12-07",
+        "linkFor": "95780263359"
       },
       "nutrition": null,
       "ingredients": null,
@@ -43550,7 +43649,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6cjvuN9Q4",
@@ -48616,7 +48719,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kqDxRdca",
@@ -48935,7 +49042,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kuLXSQjA",
@@ -49422,11 +49533,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i6ku6VdlYG",
@@ -49741,7 +49848,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kyN6Ffm8",
@@ -51570,8 +51681,8 @@
       "id": "i6HxwoOJAi",
       "category": "cat-food",
       "brand": "로얄캐닌",
-      "name": "로얄캐닌 캣 헤어볼 고양이 사료 2kg",
-      "link": "https://link.coupang.com/a/i6HxwoOJAi",
+      "name": "로얄캐닌 캣 헤어볼 2kg",
+      "link": "https://link.coupang.com/a/jgD7yJJUPc",
       "image": "https://ads-partners.coupang.com/image1/1QRvNbJpqZNgelj61eOIL47c33-oROUXM0TE-tDgGkU8fNEJN3MoFcESAc4Jkx3eMR42TCgZh2R9E5wgdHWAcRuy_7q8GaEZrtG9ya7GdkUo4Lmz1-uQ3RbCgtP0lUNYs3jupFHBBqVIOEjtL9QRWouBVamvDfbZdKWvsgTJVT3olUO3EPyEX5VBRnsPPFaSqd4U1ndWowT9xdfBxKJJs_UmwoRczzNtEPVim28sc5wzJqUcSMuVapNLhrbY1OKVeXIKqQSGOtEYrnMrbY81X7lIomJD6Vf56918aa2DJu61Y8sqE92iP_TLPQf242C2uueFLWjD5otLDsp9ewNjaHd_Vvh-UlX9CJbS2MSZDZG3JsY7q8l8z20wbEjbgW40HCpC-saEYU0BrbA98kqZg6ziFTIPEMm7sM5C5-q9pHv66UrLX1dSrqVJyZN-C0vP9Cc2GrrDyeJYjA7u_R222rj_75c9U5Me2Fi0f9PRDhLimWyEOGmhuntwEqwVILOrERhofjCObRq7Hp9Ss1GDLwKj_WVWX6pkfO1G7ORS8ngu5Q==",
       "imageSource": {
         "site": "coupang",
@@ -51579,14 +51690,14 @@
         "name": "로얄캐닌 캣 헤어볼 고양이 사료 2kg"
       },
       "coupang": {
-        "productId": "9842225084",
-        "itemId": "29481759033",
-        "vendorItemId": "96032228412",
-        "name": "로얄캐닌 캣 헤어볼 고양이 사료 2kg",
+        "productId": "9826333060",
+        "itemId": "29431278665",
+        "vendorItemId": "96362575252",
+        "name": "로얄캐닌 캣 헤어볼 2kg",
         "keyword": "로얄캐닌 헤어볼 케어",
-        "linkedBy": "catalog",
-        "linkedAt": "2026-12-01",
-        "linkFor": "96032228412"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-07",
+        "linkFor": "96362575252"
       },
       "nutrition": {
         "protein": 32,
@@ -51619,8 +51730,8 @@
       "id": "i6HxwsXObk",
       "category": "cat-food",
       "brand": "아카나",
-      "name": "아카나 고양이사료 바운티풀 캐치 캣",
-      "link": "https://link.coupang.com/a/i6HxwsXObk",
+      "name": "아카나 고양이 바운티풀 캐치 건식사료",
+      "link": "https://link.coupang.com/a/jgD7yPKWJw",
       "image": "https://ads-partners.coupang.com/image1/MTdbq-r19BsXkQLQMaPfBH_AFM7v131Tp4UmaTDc64k-H_zetlkDxhlcmyA_Xej71DAWg8rJ1di1-dMGFHWiDlVlgyE8eCX0mwG5ZSQ1I0UnlrcLQCAQ2fEJU1Zk5s9eSR8SqweqSUXij2tdY2Ztvt3KV3tPrg_gwEfCJd2UmO8OmOtetekMBBp06S8A-x8xm2FUB_b1sMLXwP1kDRsEBUfpLrXj28nZuQE25DCCw4JNneiVgQDvWBQPcVfoQXbpQUQucc0wVQ3-HKgDprBtxrRPjajc6eV9Sp_FcVACGf23menFXTbEWGlQeXn1SnZ81XBh6InMFjrqnlix8CXZcsQS-bgqD8WEaQgioNRKBtdypNRb6SHS9BkhtwbbMTwy7UIoeXn7u94X5DWDpthIsWf4vMHhCY2i3PYFGUwL70TjkeDtHM6e-Ik8uQJeuyMy5FOz17EM97aRgC3pc6qob1iX1E7jD79sawvz__UbjU07KlcDgJx5MsKyGVw1MJE2cshe_X7V4h5Tc4r2ctLQM_N3mn0B49zTcWtmlVsuvhGd",
       "imageSource": {
         "site": "coupang",
@@ -51628,15 +51739,15 @@
         "name": "아카나 고양이사료 바운티풀 캐치 캣"
       },
       "coupang": {
-        "productId": "9849129772",
-        "itemId": "29502312428",
-        "vendorItemId": "96409745787",
+        "productId": "7866017973",
+        "itemId": "28391257452",
+        "vendorItemId": "88530212820",
         "name": "아카나 고양이 바운티풀 캐치 건식사료",
         "keyword": "아카나 바운티풀 캐치",
-        "linkedBy": "catalog",
-        "linkedAt": "2026-12-01",
-        "linkFor": "96409745787",
-        "sizeTriedAt": "2026-12-02"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-07",
+        "linkFor": "88530212820",
+        "sizeTriedAt": "2026-12-07"
       },
       "nutrition": {
         "protein": 34,
@@ -52289,7 +52400,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6HAPyZ5bw",
@@ -52766,6 +52881,10 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-long-hair-2549",
         "name": "인도어 롱헤어"
+      },
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -53612,7 +53731,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-06",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i90aIgLSAm",
