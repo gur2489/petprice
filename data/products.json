@@ -5191,10 +5191,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/starter-mother-%26-babydog---mini-2990",
         "name": "미니 스타터 마더 앤 베이비독",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -7767,10 +7763,6 @@
         "site": "aboutpet",
         "id": "PI000005738",
         "name": "레오나르도 그레인프리 폴트리 1.8kg"
-      },
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13413,10 +13405,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/starter-mother-%26-babydog---mini-2990",
         "name": "미니 스타터 마더 앤 베이비독",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -17455,11 +17443,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kBoVmrro",
@@ -30402,11 +30386,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lVnF9T8C",
@@ -31385,11 +31365,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l27EZ3Qq",
