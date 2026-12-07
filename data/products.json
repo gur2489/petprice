@@ -2263,7 +2263,7 @@
       "category": "dog-supplement",
       "brand": "인트라젠",
       "name": "인트라젠 반려동물 플러스 영양제",
-      "link": "https://link.coupang.com/a/jcA4UE53Gm",
+      "link": "https://link.coupang.com/a/jh1nZA1JaC",
       "image": "https://ads-partners.coupang.com/image1/Uc-_QmZRohb1-ep3UTJ-ags9dUojLZ9JIPBCIPr1x8lhwirigNMgL3OEfwPaC_gQ7N5VLfrH9wPIBYZavHhYHZxxMga5jCDGyvDPjQWu2d1aFzmdxKrWRmOUuxGXaejay88VXicNQ4RcwM08GNwlML2GR_mvnmr9YJUaXjdIqtm8QZvM_1Ep9KBrk4WizdGPGoIC2LQ5KsrWwEXh284pRuXhwDG8ITYvNcOVkHfOexNhwUVBBcU5ch2qVegjFyqHCj345X9PMB5rlttjo0I301AAW36dKCUnDOFuMd7uZw4QEhiMLfUODsVQ9KpfjYSQt0hISW_xl89odVB-1AS3FigBngs6_e2RHwDL6Xli2YXLsJR-gX-nWxtijX2tk9b6X0SHuyrVu4v_ZiyGEyI7OND4uBPYi6YFNqSUyifhArkXJmZxJxbIXvJD99rB16FDvop3Xvqy7xL9kiEoQL9Iq2ZmO-rMnX2cxFDsjAeQWLjQO1HSg7eRfatFUzFoOrhDd8MgpW8EhV2O96l83C7aTEyIaLzNhFS-Ia0cDgaV",
       "imageSource": {
         "site": "coupang",
@@ -2273,15 +2273,15 @@
       "coupang": {
         "productId": "243953644",
         "itemId": "29220704977",
-        "vendorItemId": "95710497857",
+        "vendorItemId": "90971203570",
         "name": "인트라젠 반려동물 플러스 영양제",
         "keyword": "인트라젠 플러스 영양제",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-04",
+        "linkedAt": "2026-12-07",
         "grams": 240,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "95710497857"
+        "linkFor": "90971203570"
       },
       "nutrition": null,
       "ingredients": null,
@@ -15632,7 +15632,7 @@
       "category": "dog-food",
       "brand": "ANF",
       "name": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
-      "link": "https://link.coupang.com/a/jgY4qb6OYe",
+      "link": "https://link.coupang.com/a/jh1nZIAQBE",
       "image": "https://image3.coupangcdn.com/image/vendor_inventory/99fb/1f66a43a6044124fb6dfb8f329ff6be525dba1f258bc5b7bb3f8032d358d.jpg",
       "imageSource": {
         "site": "coupang",
@@ -15642,13 +15642,13 @@
       "coupang": {
         "productId": "8181555076",
         "itemId": "23980243748",
-        "vendorItemId": "91290120671",
+        "vendorItemId": "90450140538",
         "name": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
         "keyword": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-07",
         "sizeTriedAt": "2026-12-05",
-        "linkFor": "91290120671"
+        "linkFor": "90450140538"
       },
       "nutrition": null,
       "ingredients": null,
@@ -36985,11 +36985,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57SyYvHVI",
@@ -50253,11 +50249,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-11-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kDgYE2wK",
