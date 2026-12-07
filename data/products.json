@@ -2722,7 +2722,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-01",
         "linkFor": "76563609976",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": {
         "protein": 30.0,
@@ -5940,7 +5940,11 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128946",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "iXOhU7BeDs",
@@ -7295,7 +7299,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 독 요크셔테리어 어덜트 1.5kg",
-      "link": "https://link.coupang.com/a/jeY726kYCG",
+      "link": "https://link.coupang.com/a/jiiYkncztc",
       "image": "https://ads-partners.coupang.com/image1/vXgJGVcfTJ6YH6_FvSccPL9YOemphBsjEQS0SDtyc7EmexJaWuI5HqEIv543oZA8QYh0uv7qo0hs1ZCQ9TnREVwY5ZSVE4VYuRzqvxd5k50jhdj8JG3X34ObsTftw82Ha8h8WtWrL5egamoVtOO55yCq6w-txGkcitZ0jb8m86oHIC8zX6qhKfehE10Zi2X03Y_OUvABcLDj2_EUwG41IUHo8hY7VYyh2MTwVSPLh3GycBusIvOFtTMnzfp3T0-pQmI176Vn4lIq2ot_gUlW9rxTl-KAJeaiOYND2LFnSDW0kRG8pUwYu2KjWqpqTiubRRbxuqkpqvsqf-FaHVbZSuiw95Wb0DaHZJbCrlYJIsPige9ZJL5iH4buxztyrgzMsNMZ86pW0L99U9XMYKw6BSIWsPiVCrqsnzSPIu94XlaGZoriaBaly8Wn0VYBGqgVNkPn4gehbtFbqKkn0baXjh19aOadVKHP0xP5bIb6xvqW2IWceP07WjpscBd5z36tAql6vxHZTgcHmTYOF8tQcCgNDABveXnctQP065PHpGjP5g==",
       "imageSource": {
         "site": "coupang",
@@ -7305,12 +7309,12 @@
       "coupang": {
         "productId": "9781174713",
         "itemId": "29282707120",
-        "vendorItemId": "96428416479",
+        "vendorItemId": "96419997018",
         "name": "로얄캐닌 독 요크셔테리어 어덜트 1.5kg",
         "keyword": "로얄캐닌 독 요크셔테리어 어덜트 피모관리",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-06",
-        "linkFor": "96428416479"
+        "linkedAt": "2026-12-08",
+        "linkFor": "96419997018"
       },
       "nutrition": {
         "protein": 28.0,
@@ -7334,10 +7338,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/yorkshire-terrier-adult-3051",
         "name": "요크셔테리어 어덜트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -8246,7 +8246,7 @@
       "category": "dog-food",
       "brand": "go",
       "name": "고 GO 솔루션 LID 칠면조 레시피",
-      "link": "https://link.coupang.com/a/iXOMmabQfQ",
+      "link": "https://link.coupang.com/a/jiiYksM9ue",
       "image": "https://ads-partners.coupang.com/image1/WszPvIqsDmoajcryWp8s8k6nzk1GAPXjpYlgmcBaOMsj5yiv1tR0SgUPulRZrFJ7boGxHeOhluxoMHhy2r5vKHNO5PZPhZ-kKxuiKwGYCeIJ2vR8RxOTk1Dwn2q8HrFw_y-y5rTr6gBzIOZcK9eawV9V72pz45hlVYKPJGngwVopQWJ4RI4OQOBUQUPuZ53AxbPSQy2hwBTv2dhSwDVCaL4Hdoqpen6Ee6J76Kng5JnndADohoNqeO2GjoJY3f6sOMNrikqsoPcuXYZMIjW5pTqgPanzH4vbrJrJDFLLuE4dexpEerEDy1rSpaFKLgXf-QKYDRcOXr4YRXC-cVKarsiWoRiOLsHhBaceurKnfxZEZ2ao-M3ETuzoz-hryUR0pLSjNDYo-eF44dj1wqzk_-3hDpIAdnEcfRtmqk_PmAUmzwAYYJxByZQMtcyeTcnrbmwjHcqqYLYLHlo0fzaGHAdNDXlvlK2oUge3VOI8qdXggw7HyTL68-tJ8iX7xs1u7GHp4oO5AxzBGKjtWbu2rIsjGEaM1DHQ7VeNYjpGe84=",
       "imageSource": {
         "site": "coupang",
@@ -8254,24 +8254,34 @@
         "name": "고 GO 솔루션 LID 칠면조 레시피"
       },
       "coupang": {
-        "productId": "9764808222",
-        "itemId": "29224941565",
-        "vendorItemId": "96144426405",
+        "productId": "9865713625",
+        "itemId": "29551195763",
+        "vendorItemId": "96456790902",
         "name": "고 GO 솔루션 LID 칠면조 레시피",
         "keyword": "go! 솔루션 LID 칠면조 레시피",
-        "linkedBy": "catalog",
-        "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-05"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-08",
+        "linkFor": "96456790902",
+        "sizeTriedAt": "2026-12-08"
       },
-      "nutrition": null,
-      "ingredients": null,
-      "age": null,
-      "origin": null,
+      "nutrition": {
+        "protein": 25.0,
+        "fat": 13.0,
+        "fiber": 4.0,
+        "ash": 9.0,
+        "calcium": 1.0,
+        "phosphorus": 0.9,
+        "moisture": 10.0
+      },
+      "ingredients": "칠면조,완두콩,타피오카,렌즈콩,병아리콩,카놀라유,코코넛유,비타민합제(비타민A,D3,E,C,B12),미량광물질류합제(아연,철,구리)",
+      "age": "전연령용",
+      "origin": "캐나다",
       "note": null,
       "aboutpetId": "PI000001477",
-      "inactive": {
-        "since": "2026-11-25",
-        "reason": "쿠팡 검색에서 찾지 못함"
+      "ingredientSource": {
+        "site": "aboutpet",
+        "id": "PI000001477",
+        "name": "go! 솔루션 LID 칠면조 레시피 2.72kg"
       }
     },
     {
@@ -9567,7 +9577,11 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GI251129314",
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "iXO0K53jsO",
@@ -11566,7 +11580,7 @@
       "category": "dog-food",
       "brand": "하림펫푸드",
       "name": "하림펫푸드밥이보약 강아지 기능성 사료",
-      "link": "https://link.coupang.com/a/jeY73lmy7M",
+      "link": "https://link.coupang.com/a/jiiYkxtnxI",
       "image": "https://ads-partners.coupang.com/image1/HabkG8uMjIZ-9RacHbWTiFH0TSDRpKjpO3O1caENh4yspM1KOoNryvr3YyisNbeo5RDSwNd4UM5diYoPL6sKAfmAMiwCbD8PaVOCzEJTl2RF7EvgQ1c3QQumumTV8yuiFinA3_JIA_bPJibGT_qbXZ9By71iPIFsTz5C7mV-aTEb0Jb5B-apJ_s0hkxijdKHcPrivMPhnO0FilMld8doY6c7CC3WPeoeOC7tH9WocAbQTLKKUQ-O6ZT_NuXH7Uk3AskB7i_tFCsXH0445eVv384q-2zmyVxNx8Gp6Qcz4CUSOsEn1gVJXXuqxsXiQJ2efeyUNBLBm29dUd-d0DSPr03tHrFCQiV8LOqqkyoXtHVtQtRmfKMHYgLIlLn5lnIbWUIp0ILOrMZaP01DkuLFcr1ygIIzrmB1s5hjl7ANvrUlEjbyqMr5rx-Id9X_A89H2qtJsGRZD-q4jtlCM-b7bfGULbOAtP8UP8r-F8tFP3TxmAaNmRscfAJleqyvTdNLElBbNNocByyw0w4dxlkMIpWuxGzlLE9qskrqGilXwMN2onky8VVc8BPWinDi4IqFIDdBPms_P_1mi8fS_VTgnZTcrCr69K_hOwJTf1bk",
       "imageSource": {
         "site": "coupang",
@@ -11574,15 +11588,15 @@
         "name": "하림펫푸드밥이보약 강아지 기능성 사료"
       },
       "coupang": {
-        "productId": "8636089233",
-        "itemId": "25057940842",
-        "vendorItemId": "92062211843",
+        "productId": "8204719419",
+        "itemId": "23530943079",
+        "vendorItemId": "88767406598",
         "name": "하림펫푸드밥이보약 강아지 기능성 사료",
         "keyword": "하림펫푸드 밥이보약 건강한",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-06",
-        "linkFor": "92062211843",
-        "sizeTriedAt": "2026-12-06"
+        "linkedAt": "2026-12-08",
+        "linkFor": "88767406598",
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": {
         "protein": 22.0,
@@ -12422,6 +12436,10 @@
         "site": "aboutpet",
         "id": "PI000000456",
         "name": "now 그레인프리 스몰브리드 어덜트 2.7kg"
+      },
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13261,6 +13279,10 @@
         "site": "aboutpet",
         "id": "GI251025549",
         "name": "[10%쿠폰] 아카나 독 요크셔 포크 2kg"
+      },
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13626,7 +13648,11 @@
         "name": "Senior Cat Turkey, Salmon & Duck Grain-Free Dry Cat Food"
       },
       "kcal": 3528,
-      "ingredientsEn": "de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned sal mon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary"
+      "ingredientsEn": "de-boned turkey, potatoes, peas, pea fibre, potato flour, whole dried egg, natural flavour, flaxseed, canola oil (preserved with mixed tocopherols), de-boned sal mon, de-boned duck, suncured alfalfa, coconut oil (preserved with mixed tocopherols), calcium carbonate, tomato, apples, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, cottage cheese, DL-methionine, taurine, choline chloride, salt, dried chicory root, phosphoric acid, vitamins (vitamin E supplement, niacin, L-ascorbyl-2-polyphosphate (a source of vitamin C), thiamine mononitrate, biotin, vitamin A supplement, d-calcium pantothenate, beta-carotene, riboflavin, pyridoxine hydrochloride, vitamin B12 supplement, vitamin D3 supplement, folic acid), minerals (zinc proteinate, ferrous sulphate, zinc oxide, iron proteinate, copper sulphate, sodium selenite, copper proteinate, manganese proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, L-lysine, potassium chloride, yucca schidigera extract, L-carnitine, dried rosemary",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2j4XpcHrE",
@@ -14220,6 +14246,10 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/poodle-puppy-3080",
         "name": "푸들 퍼피"
+      },
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -16659,7 +16689,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kwV6fn4K",
@@ -19426,7 +19460,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kOMn6vf2",
@@ -19807,7 +19845,7 @@
       "category": "dog-food",
       "brand": "네츄럴코어",
       "name": "네츄럴코어 전연령 강아지 에코플러스6 건식사료",
-      "link": "https://link.coupang.com/a/i6bPYHcL9M",
+      "link": "https://link.coupang.com/a/jiiYkBxOrk",
       "image": "https://ads-partners.coupang.com/image1/mdg2XptpHTJ-wvR8mf0kpSVuaXQC-iiIan5LQWQnTr2K7vUndjZn4AXAQWK5A7E_Kf8qSLx7AgjzdiZSbtyRZZUyTNAlcGxmR81C2lzUpPMT413FTFvSK02q8Lrb7tF7Pr2K7IHeUE8Dl3d2afbsOWR3q1P_qVjGR2Qgr9SpVMXpkQmERz330I7rEnbjREhE4TyXpEp6A7Bm_f7xe9dUU2sCyDa5DH71U_68kIm1RtIynZaZ7eSf-2WGYF6Cv-Oc6DW-76vrDdZ6TI25ifWxyCJm08uxXtyMtdkoqdzw6PZ99a52C4dyJFsqOJtC2U7WLy0cFHjXdwNaYnDuwUKp8KvBlqQGdCvrQyGtukRqjl3ims9qYSoFW3WFtWRr3aafwMrd-RzSfzaJMxZ4fjp7lU_Y7FZkmdppnHN6tNhM8qfie5b5_WV7vobxHkk-hvfv3OSziMu3-ElTZzBOJkUXqC7ZVwjbgVbXzD0UlVLTcu97Npm4R5-WZiPr08pBaFzvwhGAOOUBTT6TO-o61U8Ii88z__VZZ7zH22FkxQQ2udF_QGKACAQS",
       "imageSource": {
         "site": "coupang",
@@ -19815,15 +19853,15 @@
         "name": "네츄럴코어 전연령 강아지 에코플러스6 건식사료"
       },
       "coupang": {
-        "productId": "115784832",
-        "itemId": "346919245",
-        "vendorItemId": "3847399539",
+        "productId": "7851830676",
+        "itemId": "21403370823",
+        "vendorItemId": "88459964648",
         "name": "네츄럴코어 전연령 강아지 에코플러스6 건식사료",
         "keyword": "네츄럴코어 전연령 강아지 에코플러스6 건식사료",
         "linkedBy": "relink",
-        "linkedAt": "2026-11-30",
-        "sizeTriedAt": "2026-12-07",
-        "linkFor": "3847399539"
+        "linkedAt": "2026-12-08",
+        "linkFor": "88459964648",
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -21761,7 +21799,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-01",
         "linkFor": "95921223619",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -21850,7 +21888,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-01",
         "linkFor": "95883455304",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -23448,7 +23486,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2leQJNRHE",
@@ -25677,7 +25719,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
         "linkFor": "96333959059",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -25771,7 +25813,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2luCsM3jg",
@@ -26095,7 +26141,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lu8aNAGq",
@@ -27013,7 +27063,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-01",
         "linkFor": "96419272584",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -27820,7 +27870,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lFWFXyPk",
@@ -27849,7 +27903,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lGy9J45A",
@@ -28530,7 +28588,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lKoZ6JUW",
@@ -28912,7 +28974,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lNxQwjgy",
@@ -29085,7 +29151,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lOR9njwa",
@@ -30338,7 +30408,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lVnF9T8C",
@@ -30562,7 +30636,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lX646R2q",
@@ -30591,7 +30669,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lX69RHFd",
@@ -31338,7 +31420,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l27JiNhI",
@@ -31366,7 +31452,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l27OClkO",
@@ -32230,7 +32320,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l7TnWK72",
@@ -32640,11 +32734,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-05",
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-05"
     },
     {
       "id": "i2l949n3Tx",
@@ -33885,7 +33975,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i3S87GmmgC",
@@ -34933,7 +35027,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57EJfosvI",
@@ -35017,7 +35115,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57EJymvuu",
@@ -35357,7 +35459,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57H1Kfhts",
@@ -36541,7 +36647,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57QPkEcoe",
@@ -36632,7 +36742,7 @@
       "category": "cat-goods",
       "brand": "New",
       "name": "New World 고양이 캣 휠 워커 트레드밀 스크래쳐 펫 롤링 장난감 무소음 고양이 러닝머신 고양이 기어오르기 장난감 고양이 그릇 일체형 MPD02",
-      "link": "https://link.coupang.com/a/i57QPzPpBs",
+      "link": "https://link.coupang.com/a/jiiwOsoVeC",
       "image": "https://ads-partners.coupang.com/image1/IB0m09Ngf0UAAq_WIHX4mtgZzz0XgbYsIHBdwp06bsp8SfI0j6rxjL7wgIDYCJi3ZBtPYqV1i2-8lB11gUUjfxuwvb_6fkhKlUJ3zX6oQFFRgWBBM9UlGalLyAsWGCOGqL9p7YdQKe5gEP6uUweLzDr9iRmC4lTE-FEkaWL5W7holgtVSgtCDWBJIaJHPpSEEMIjtEFcveephDLGCHQpexD4f_tF8Gt9oXmevAfOW8ytSbAkqzDMoftSDRNqUkRtE5FqcjiQlxRcVIxVNmHl1MThjpOu66M8sSSFM803Nls61t14vURQ7ZT-y-U6m2B6U3d8cv51C6QAFizgUzEbPsDp3C3Q9INEJ1dWod9h4KHgKEszSNlwn5so5BHN0c-wRqa-wN6jggPp6KnWhwXA4qwHI_1kbiv2WD7sb0LunpwCQ19muTIBPWIQXDGlWjyn8lo_x4vZZjJg8OUDvgzE94S957xlG6YAp4hZDv98N5oCO7xrzMGWKfyIbgJmVDeSnAwhlgS4C4xmQ5k6H4kdCM4C_v3Kl2-b3qAZ1Bn6kE8=",
       "imageSource": {
         "site": "coupang",
@@ -36642,22 +36752,18 @@
       "coupang": {
         "productId": "8883046460",
         "itemId": "29042328023",
-        "vendorItemId": "95969424794",
+        "vendorItemId": "96366226001",
         "name": "New World 고양이 캣 휠 워커 트레드밀 스크래쳐 펫 롤링 장난감 무소음 고양이 러닝머신 고양이 기어오르기 장난감 고양이 그릇 일체형 MPD02",
         "keyword": "New World 고양이 캣 휠 워커 트레드밀 스크래쳐 펫 롤링 장난감 무소음 고양이 러닝",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "95969424794"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-08",
+        "linkFor": "96366226001"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-04",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57QPE8ouq",
@@ -37385,11 +37491,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXLGo8q",
@@ -37473,7 +37575,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57YX5ChjM",
@@ -38144,7 +38250,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "93543673299",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -38771,7 +38877,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "93161262677",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -38801,7 +38907,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "90540046983",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -38889,7 +38995,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96236795112",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -38919,7 +39025,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96243847136",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -38978,7 +39084,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95725436192",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39008,7 +39114,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "78302138935",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39038,7 +39144,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "93972817673",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39068,7 +39174,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91733180771",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39126,7 +39232,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92709409739",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39156,7 +39262,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92707873306",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39215,7 +39321,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "93671162389",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39245,7 +39351,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "79665819578",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39275,7 +39381,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
         "linkFor": "94393413368",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39512,7 +39618,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i58bASgZ4u",
@@ -39593,7 +39703,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92243505508",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39652,7 +39762,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "75574125003",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39908,7 +40018,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95364258131",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40029,7 +40139,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96243832799",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40092,7 +40202,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i58fULpikC",
@@ -40171,7 +40285,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92476258195",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40454,7 +40568,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "73582460921",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40745,7 +40859,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6bYPULgbs",
@@ -41226,7 +41344,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6bY7AIvoy",
@@ -41306,7 +41428,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "80580111443",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -41336,7 +41458,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "94976349332",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -41487,7 +41609,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "86892825230",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -41893,7 +42015,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6b9xaWAMe",
@@ -42476,7 +42602,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "88037500192",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -42506,7 +42632,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-03",
         "linkFor": "95060092145",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -42870,8 +42996,8 @@
       "id": "i6cd9lzAcu",
       "category": "dog-food",
       "brand": "벨버드",
-      "name": "애니펫 강아지 벨버드 명품명가 올스테이지 플러스 건식사료",
-      "link": "https://link.coupang.com/a/i6cd9lzAcu",
+      "name": "애니펫 강아지 벨버드 명품명가 올스테이지 플러스 건식사료, 양, 5kg, 1개",
+      "link": "https://link.coupang.com/a/jijRsXV6ce",
       "image": "https://ads-partners.coupang.com/image1/fMj1XAPod16wqW0-fFKKTi4Rg0YVLZikxBiKZwRcq0qZpnFEsl-mkV4Xt8MAyEbDpEYwExoosZF--8qcMDOo-upl4NSy_8btaooYODjfE49DXCHcIEkRDYVsBMqNQRibPcdg8tiPpuz0itZ4yH6oZpq05alkxBHHCtF6bQtvjhz62l4tH4QTGjNYosiuS26I6kF55yjAf3WEotSsQvaCH9Xf_x6xMdyOtlGyWoCanb4OoWUQw4hvpw0w3YsV89ALOz7U-5LolggdJ-W3wmnVJoBvqoMLgixKXo2sufePZQSZzGaqIGvRk4Xe8-tj5e7OREr7HdS5xOXFSPBEqld0ZtKFfoMcmj_ynmb9Np59xbSVrzAWW3f2TdPEB0EDarVPCZClGemHVyK_OHzNoXd-2qrszCtPjC4gvl93D542igs4xTnlBDIHmc08c_um-gmegERXj7AmEHMXpSjA4EYwhQZU1dfMIYU0kAQzBX5hEtJZmAeN36f26j_WWlEzndQb5ys34b0pgCn9168TL4RdaHResvGQ11kvlxJhabLzCfOULWFpdxWHzwYAiv2GmjbVH8zasOLs8XFiECDNNqsbcsw=",
       "imageSource": {
         "site": "coupang",
@@ -42879,15 +43005,14 @@
         "name": "애니펫 강아지 벨버드 명품명가 올스테이지 플러스 건식사료"
       },
       "coupang": {
-        "productId": "8735090754",
-        "itemId": "25273644220",
-        "vendorItemId": "95555802948",
-        "name": "애니펫 강아지 벨버드 명품명가 올스테이지 플러스 건식사료",
+        "productId": "7623409002",
+        "itemId": "24772535896",
+        "vendorItemId": "95549960073",
+        "name": "애니펫 강아지 벨버드 명품명가 올스테이지 플러스 건식사료, 양, 5kg, 1개",
         "keyword": "애니펫 강아지 벨버드 명품명가 올스테이지 플러스 건식사료",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "95555802948",
-        "sizeTriedAt": "2026-12-01"
+        "linkedBy": "size",
+        "linkedAt": "2026-12-08",
+        "linkFor": "95549960073"
       },
       "nutrition": null,
       "ingredients": null,
@@ -43097,7 +43222,7 @@
       "category": "cat-food",
       "brand": "퓨리나",
       "name": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
-      "link": "https://link.coupang.com/a/jgD7yEw9FA",
+      "link": "https://link.coupang.com/a/jiiYkGvijA",
       "image": "https://ads-partners.coupang.com/image1/wpX1vDUw9C9F2wk2wvpDkqNZVpUqxPmjKrFPlrLJfNDS9PhiCm-eRPqpd7VGWfiBThxf73iJIfZokHTaSTP61ebQ3argVd4pkvoBIlv4rMj_zHL2qQlp3imLV9-BNm2udX8rouf-dxdIDzSUJpjcdijOYog9YmkCsZmztNg-cczxOVef5-VzZWvDJwvoMYsdcvrS1TQ8YkMReUi4TTqy9yxsS10T1UYf3UaRT5R0AQ51M5KvGyOSHd9EJk3AtFwSZ3aTkUOvEDVV56ZcNQ-RT2QWjGYJJDFXly-7SMaKieGxt3w8iZgSWjYrY0wrxCVTEVRgPFApdCvFxxnQaJmhmWRZgh2z7JoWomPVf3n8KDhdxPFxgIgpree9hhLH1KJvFz-SK7XBKaoVaL7sl96OyaQCGuO9tCR9hTeWvTY1AhH6sGhAmEkEBqtiOTUp6YWtg-wzN4ggrvfSaDzzaAk6jI35l1-hIgnTfOE-KtO1kpZIF8Fjy_1qywVUMbrRQLI_1AWXdR2ZKFWSvJbfr7FwuzsXC0kzxf6F46Byp-2nASPcAcE9",
       "imageSource": {
         "site": "coupang",
@@ -43106,13 +43231,13 @@
       },
       "coupang": {
         "productId": "1593850924",
-        "itemId": "25868601763",
-        "vendorItemId": "95780263359",
+        "itemId": "25148861581",
+        "vendorItemId": "3027142042",
         "name": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
         "keyword": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-07",
-        "linkFor": "95780263359"
+        "linkedAt": "2026-12-08",
+        "linkFor": "3027142042"
       },
       "nutrition": null,
       "ingredients": null,
@@ -43198,7 +43323,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92322835032",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -43228,7 +43353,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95191024903",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -43287,7 +43412,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "3000261779",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -44121,7 +44246,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92244325855",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -44687,7 +44812,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91967449860",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45074,7 +45199,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
         "linkFor": "96181665885",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45279,7 +45404,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96418418057",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45366,7 +45491,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "90859080588",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45396,7 +45521,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91515687769",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45426,7 +45551,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "94923778184",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45462,7 +45587,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6gbdnS2Cq",
@@ -45514,7 +45643,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92187303790",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45601,7 +45730,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95436476458",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45747,7 +45876,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95242571746",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45777,7 +45906,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95681116808",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45835,7 +45964,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91822786023",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45921,7 +46050,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91009141114",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45951,7 +46080,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92923375917",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46067,7 +46196,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "5468702826",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46097,7 +46226,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "5468703736",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46155,7 +46284,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92278743937",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46274,7 +46403,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "4548798045",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46310,7 +46439,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6gh0Pwuw8",
@@ -46486,7 +46619,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-03",
         "linkFor": "91057679654",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46499,8 +46632,8 @@
       "id": "i6gj6DsQay",
       "category": "dog-food",
       "brand": "대한사료",
-      "name": "대한사료 도그라인 대포장 강아지사료",
-      "link": "https://link.coupang.com/a/jidKuY5e0a",
+      "name": "대한사료 도그라인 대포장 강아지사료, 1개, 15kg",
+      "link": "https://link.coupang.com/a/jijRs3KnsG",
       "image": "https://ads-partners.coupang.com/image1/ATMZmoRCUXlVatVbAZmC6sPsUuyTg_GkN5ynoSblx4Z88nZx-B7Wp0R1HFaEz-n1pUeFlGQKfoXVQoH8FJaKxiWeOexh8932Xt28J-6R7HMAphqAqrws_aOLYrxR4DMgNwxDxOsOlCH2ksvEkD2tl1KIKINc-B1BNByWEuY-jXnCq8ikTSQBioTEjKvKOixoFWC91oZu-pyW1LAxTWrmbqTFFWlaZTlKHAvju02zO2AvpzyW0H3BjnlMRJgPopjqsrseRfLVtVdaeKivWOHL0g2nR2-NLSJnaccgfkzDIS5Q2kSXmiF1d7O7pPflb7iOE5L-2MUReWMvUraocw0XsdYNcVup3ptC0ObAwGx5UxWf8xw7vmGwZE5UMSl_Wc-OPSwOiW5ksKjBuQUlFS-4qGca1aadwypQ0NlTVe5Ky9j6pQZSa1NKRV-yeIKZ0yxJOokuXGSNcvk20u5NPwqBNAqFGCy95YP12kbyVFdsCice5C8rt-nb7I2PjMu1u9-OxoTSDw1BHgqqAtgPfa4uxaPUk99qNcV2qVpv50gCWH0sSxJH",
       "imageSource": {
         "site": "coupang",
@@ -46508,15 +46641,14 @@
         "name": "대한사료 도그라인 대포장 강아지사료"
       },
       "coupang": {
-        "productId": "6126123293",
-        "itemId": "24950936830",
-        "vendorItemId": "83987271313",
-        "name": "대한사료 도그라인 대포장 강아지사료",
+        "productId": "7843082153",
+        "itemId": "16806917219",
+        "vendorItemId": "83987270945",
+        "name": "대한사료 도그라인 대포장 강아지사료, 1개, 15kg",
         "keyword": "대한사료 도그라인 대포장 강아지사료",
-        "linkedBy": "seller",
+        "linkedBy": "size",
         "linkedAt": "2026-12-08",
-        "linkFor": "83987271313",
-        "sizeTriedAt": "2026-12-01"
+        "linkFor": "83987270945"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46749,7 +46881,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "70777140813",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46816,7 +46948,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kdgMKcF2",
@@ -46867,7 +47003,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "88195747170",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46897,7 +47033,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "94726364565",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47137,7 +47273,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-04",
         "linkFor": "73870094157",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47150,8 +47286,8 @@
       "id": "i6khHDdlgi",
       "category": "cat-food",
       "brand": "캐츠랑",
-      "name": "캐츠랑 키튼 고양이 건식 사료",
-      "link": "https://link.coupang.com/a/i6khHDdlgi",
+      "name": "캐츠랑 리브레 5kg 키튼사료",
+      "link": "https://link.coupang.com/a/jijRtaKW72",
       "image": "https://ads-partners.coupang.com/image1/AbDqxfh15aoXwrDeAa3uJeJhUpAb7OLEGm7M4vRnIPWsmjT-e6N7tpaBbTBAOl8D5JN6lwT3ENYaU7eTsbhzpwJb89W6-DYIzw6hBZiIlxOC9vfuRRpPoBiMmutq88S9LArJZlK28YyHk5Br99yIURetwYQL0OvVcBgA2Nbt-UB4qCv2qGIJ2Fl4PEOgX-vJaPf-UPZusya-qOAGj4tcgPB0DSdy-0GuCiyYOneH5iMX0UwgCNi1mtJcUYgXUBKV45QiYkqsCvVETz-4oVsdBOWZNQNxK8_mPga2hx1oGDESZbPgz_STp1x2uIudf74SzY6oOLrqBoa2DkwJqWpo3F3at2kOi3o6sKh_T6k1FI9RkNNX_nJVNBtbZe2rqBF--7OPltT_ApCc2cWzKhgIziQJYbVt79LH5TyKqdChjIhdyWXQb6wyqiFEaw3lci9_MIbYj8sKGdgyy0XiB64dgTdT7W9SB0MAhPBwlrhlgac4_CUbpwEhzvUAgnxQeV20t9XFAOCPmI6RcBrBRvKF5z872d21abEsjPH7Euf_5Zkyw1LULFb_rgcv1MF14rA7cTzuwOXQwTC2trg=",
       "imageSource": {
         "site": "coupang",
@@ -47159,15 +47295,14 @@
         "name": "캐츠랑 키튼 고양이 건식 사료"
       },
       "coupang": {
-        "productId": "1785268681",
-        "itemId": "27632914897",
-        "vendorItemId": "94595723789",
-        "name": "캐츠랑 키튼 고양이 건식 사료",
+        "productId": "9845531094",
+        "itemId": "29491851821",
+        "vendorItemId": "94496297222",
+        "name": "캐츠랑 리브레 5kg 키튼사료",
         "keyword": "캐츠랑 키튼 고양이 건식 사료",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "94595723789",
-        "sizeTriedAt": "2026-12-01"
+        "linkedBy": "size",
+        "linkedAt": "2026-12-08",
+        "linkFor": "94496297222"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47261,7 +47396,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "93896471781",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47291,7 +47426,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-04",
         "linkFor": "95916857931",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47321,7 +47456,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95916237727",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47351,7 +47486,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95681638209",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47440,7 +47575,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-01",
         "linkFor": "95694536902",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47585,7 +47720,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95256942223",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47677,7 +47812,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92215199997",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47707,7 +47842,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "92215271995",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47737,7 +47872,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-01",
         "linkFor": "71874567841",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48056,7 +48191,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91302900819",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48264,7 +48399,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95977234460",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48294,7 +48429,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95948510574",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48410,7 +48545,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "4200416468",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48526,7 +48661,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95947405843",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48620,7 +48755,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kqDxRdca",
@@ -48701,7 +48840,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96357616569",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48760,7 +48899,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96018318142",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48790,7 +48929,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96236795886",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49111,7 +49250,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-08",
         "linkFor": "93535541753",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49141,7 +49280,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
         "linkFor": "96274585906",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49430,7 +49569,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-11-30",
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6ku6VdlYG",
@@ -49482,7 +49625,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "87942280092",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49512,7 +49655,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "3932854182",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49570,7 +49713,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "85055546741",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49605,7 +49748,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-07",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kyNCMPpk",
@@ -50933,7 +51080,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "3932832862",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51021,7 +51168,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "96243850891",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51309,7 +51456,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "91459854175",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51423,7 +51570,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "94863552328",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51453,7 +51600,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95092189396",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51483,7 +51630,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "94914406665",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51513,7 +51660,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
         "linkFor": "95093043431",
-        "sizeTriedAt": "2026-12-01"
+        "sizeTriedAt": "2026-12-08"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51574,8 +51721,8 @@
       "id": "i6HxwoOJAi",
       "category": "cat-food",
       "brand": "로얄캐닌",
-      "name": "로얄캐닌 캣 헤어볼 2kg",
-      "link": "https://link.coupang.com/a/jgD7yJJUPc",
+      "name": "로얄캐닌 캣 헤어볼 고양이 사료 2kg",
+      "link": "https://link.coupang.com/a/jiiYkLOhcy",
       "image": "https://ads-partners.coupang.com/image1/1QRvNbJpqZNgelj61eOIL47c33-oROUXM0TE-tDgGkU8fNEJN3MoFcESAc4Jkx3eMR42TCgZh2R9E5wgdHWAcRuy_7q8GaEZrtG9ya7GdkUo4Lmz1-uQ3RbCgtP0lUNYs3jupFHBBqVIOEjtL9QRWouBVamvDfbZdKWvsgTJVT3olUO3EPyEX5VBRnsPPFaSqd4U1ndWowT9xdfBxKJJs_UmwoRczzNtEPVim28sc5wzJqUcSMuVapNLhrbY1OKVeXIKqQSGOtEYrnMrbY81X7lIomJD6Vf56918aa2DJu61Y8sqE92iP_TLPQf242C2uueFLWjD5otLDsp9ewNjaHd_Vvh-UlX9CJbS2MSZDZG3JsY7q8l8z20wbEjbgW40HCpC-saEYU0BrbA98kqZg6ziFTIPEMm7sM5C5-q9pHv66UrLX1dSrqVJyZN-C0vP9Cc2GrrDyeJYjA7u_R222rj_75c9U5Me2Fi0f9PRDhLimWyEOGmhuntwEqwVILOrERhofjCObRq7Hp9Ss1GDLwKj_WVWX6pkfO1G7ORS8ngu5Q==",
       "imageSource": {
         "site": "coupang",
@@ -51583,14 +51730,14 @@
         "name": "로얄캐닌 캣 헤어볼 고양이 사료 2kg"
       },
       "coupang": {
-        "productId": "9826333060",
-        "itemId": "29431278665",
-        "vendorItemId": "96362575252",
-        "name": "로얄캐닌 캣 헤어볼 2kg",
+        "productId": "9842225084",
+        "itemId": "29481759033",
+        "vendorItemId": "96032228412",
+        "name": "로얄캐닌 캣 헤어볼 고양이 사료 2kg",
         "keyword": "로얄캐닌 헤어볼 케어",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-07",
-        "linkFor": "96362575252"
+        "linkedAt": "2026-12-08",
+        "linkFor": "96032228412"
       },
       "nutrition": {
         "protein": 32,
@@ -52271,7 +52418,7 @@
       "category": "dog-food",
       "brand": "본아페티",
       "name": "본아페티 강아지 기능성 사료, 호흡기/기관지, 1kg, 1개",
-      "link": "https://link.coupang.com/a/i6HAIoiqn6",
+      "link": "https://link.coupang.com/a/jiiYkQ9KAS",
       "image": "https://ads-partners.coupang.com/image1/dlIYSbAUlKwMTeXMdrDjDNW5tapWGTZA5aEtUKEeUVSKJAYfqQZn_HP9ghYDzf1vlFHUjHWRAIgwuhRzaWKPZvqTQ55bCFsCc7S8TAJy1GAXz4rTWkaXeRUmggCuC821RpjCnVLuqtAJbYYXBFzQtEq3kBwI1AufixolPYqw74sae9D5pMD0Y6rJ5G13W8fkj8GGp5NQLnR6pBHVP4XTkqJicjxPzQSMfCTUWwlLMZ-PRzLsh7hKZOfCrj3DjujKjGcftKclOQbaMznS3EL4DUnSrYJra25JdnUjDcVoEmrGlJyHEu2-qcpWnBongWSTIN4H0Hd5G_fe-DgRkMZK1pbaiyb8dARcYJAh-Ns95g8L0q6cbIob-KRou1N6CSbuwiWMiEclS0EG15lrpl9M1FEx4GfRHUx0Cqwi7EzGb4U2jpMbjUgAWUD1YbxseLfp4KJWEGDHDqHZRuKd3dKLfL4qw2yclg_9HjRw7zCaIQAMr6EvJ6yS8Jhfh0u-z6Or1OgrazRTjA==",
       "imageSource": {
         "site": "coupang",
@@ -52279,25 +52426,21 @@
         "name": "본아페티 강아지 기능성 사료, 호흡기/기관지, 1kg, 1개"
       },
       "coupang": {
-        "productId": "8989477365",
-        "itemId": "26331013202",
-        "vendorItemId": "93308278753",
+        "productId": "6927497653",
+        "itemId": "19083612962",
+        "vendorItemId": "91380280570",
         "name": "본아페티 강아지 기능성 사료, 호흡기/기관지, 1kg, 1개",
         "keyword": "본아페티 강아지 기능성 사료, 호흡기/기관지, 1kg, 1개",
-        "linkedBy": "discover",
-        "linkedAt": "2026-12-01",
-        "linkFor": "93308278753"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-08",
+        "linkFor": "91380280570"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i6HAPyZ5bw",
@@ -53060,7 +53203,7 @@
       "category": "dog-goods",
       "brand": "멍케어",
       "name": "멍케어 강아지옷 겨울 뽀글이 올인원 하네스옷",
-      "link": "https://link.coupang.com/a/jde4BAqBpY",
+      "link": "https://link.coupang.com/a/jiiwOxD0eW",
       "image": "https://ads-partners.coupang.com/image1/fFK3PG-2W5BT7dQyfPi5m1f_EUH2HZDlGq1Bfuq1pMCyaFIMhae60ocV-WHCJUazP8OZHb0q5Sj472aMInUf48UT-qmjpMSvPv5JN3CwIPbdjWJAq4E5RG8SPEX0szfWxpTHbgcHXPOyYbtx-aHKOlaKa3GLlqTtfb6uCN8WGamqS6t7DtJw83_uuLP1BJUB3Hjxpy-9d5GCz5V8qRCchhKYiQsodOP1ldoEowNISTfUf0pQL14kixNtI6A4w53Iqzf6OZtzFR4Tc41s9oS42YrHwe-XigOISoJaeB-evouNag_FdujI0b2cJRozWSlIcx0vEphdGTrgu7vof-9VS3hPM7jFPBNPOwURuO_vlQaj4vR6pjyN2SLDq7N48xWOOenjHRHx7_aADYvh3I5Wktx0zFg7QZfydP-BAqZE_-9gd2_4AQJisNW5Yuf484Pbb-AmwLdCb59QxH2qz6doKcl1tH_yUq7RjrJLctPbfFMG737hbCPkapdBlahD7VJ7QCFw5gmLu2tp0Ud3fbGfGScA_JK4mspFiv6cYqsqP9sgvw==",
       "imageSource": {
         "site": "coupang",
@@ -53070,22 +53213,18 @@
       "coupang": {
         "productId": "9715088047",
         "itemId": "29069596374",
-        "vendorItemId": "95995835896",
+        "vendorItemId": "95995835859",
         "name": "멍케어 강아지옷 겨울 뽀글이 올인원 하네스옷",
         "keyword": "멍케어 강아지옷 겨울 뽀글이 올인원 하네스옷",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-05",
-        "linkFor": "95995835896"
+        "linkedAt": "2026-12-08",
+        "linkFor": "95995835859"
       },
       "nutrition": null,
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i8ljU8cRxs",
