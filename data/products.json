@@ -3877,7 +3877,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "[로얄캐닌] 강아지사료 엑스스몰 퍼피 3KG",
-      "link": "https://link.coupang.com/a/jgD7yjwP2O",
+      "link": "https://link.coupang.com/a/jhFWkcvqLs",
       "image": "https://ads-partners.coupang.com/image1/NPV0tCLw4oHOrlJiNFsA6K6Qn6Yz_koK3oGG1FAG-OcveAZ_MCDIDOgZSDYzOqgbeTOClCMwBr8z7P7U1W1x0rcdZYLNH_DD1nD7dtAsWiWqS8LyfKFnZhPCBrzRb-2IWTOI4yV-ndu51sNbrup3hl_aV4IE9-CBioru4zBTRgKCbt3NUGgi-vMjuIviTn0w-lHWQ5-SpNfSsgHyezRYTp79vVagT3NJI_mCRfDXagL5X5VBOo9kcFhwniTwiejNnxuRia-NDT_e4sfnWLHZdjP17NDXAO2izwnsDxmUKBPvbrQowfB5Tno5HgL_v2g3kVg7VwSkif-4TcxKY_lG-Ni50MGbP4nu8mptuo1DuVezNiIeEGnlqXmw7-Gn8niXYSoqKO4ML99orHd2skw-2_0d5Ehu0TmpT7R1D8hfUlzT3vOZZmORdm5lbsQ8oyn-93aO9IEQkHZICByQfyCCh4aUuABtaT_vvYO9cXJit3rqR0dbCbMi-3twFsNlcclZcIY_IystpxQTFqNu0SdEGtZf7X0MCmpL0oXjvpglQw==",
       "imageSource": {
         "site": "coupang",
@@ -3887,12 +3887,12 @@
       "coupang": {
         "productId": "5932997631",
         "itemId": "29247866352",
-        "vendorItemId": "90395214701",
+        "vendorItemId": "96377247174",
         "name": "[로얄캐닌] 강아지사료 엑스스몰 퍼피 3KG",
         "keyword": "로얄캐닌 독 엑스스몰 퍼피 면역력",
-        "linkedBy": "relink",
+        "linkedBy": "seller",
         "linkedAt": "2026-12-07",
-        "linkFor": "90395214701"
+        "linkFor": "96377247174"
       },
       "nutrition": {
         "protein": 29,
@@ -4741,7 +4741,7 @@
       "category": "dog-food",
       "brand": "네츄럴코어",
       "name": "네츄럴코어 에코2 유기농 오리고기 M(중간알) 애견사료",
-      "link": "https://link.coupang.com/a/jhkvdnk100",
+      "link": "https://link.coupang.com/a/jhFWkg3z0C",
       "image": "https://ads-partners.coupang.com/image1/t7PyP0Gx58D77Lr4tzhc85BStJLq3b21GsXE0U4ejbX6dYJeltrtYUBCB0BSqZQvb1IDBRdF4s8c8oKC98X3twa-2-FD_rX_PoFJrZ-f6bLknRRwk4eHc6bR8ijaIFs7kg9xAobreMmyVqrmVDcDijbdgoKqpyQNHh9JzTmaH-z1s4wY3H0ZJxRGS7Ir0-5ju0amVAba6XkJXUyhN0jdmAbTXAjFrSyidunSu6TLvKbiq_jyENFxdU765H9RIal6vD-JR-osBw8-of_KoIDxI0hZT6lvOLtYFQqUzRkNc0kw_d-wK4nFiWqDitr_sKff7fa79IzcQCxEjTXG4JmAw8IOR0k2A9TLdpGNG_4x8zQCkGNpGHhrlwRvW6QU7UDzI1ufjd6qausx05ZROa2v5ohlc4f7rHRN7l5aurolDQIeAnZY7jUQcVxxqyBm1rJCjVrMBIgYJ04Dt5CZizo4GveDJOuUFo02XA5vqKlXlrYFH38XDHkRzRUD7rqe7lCTRvksx5n0AGAQ3UJIepry1StQDs1ohAKUqS_ZOtSkPqu3TvwV8nwWvv0mkvhj9asHiyF7HSEoiC7ngwvmyAqLux1GhIIe2SjH69GKVIbg",
       "imageSource": {
         "site": "coupang",
@@ -4751,7 +4751,7 @@
       "coupang": {
         "productId": "7689821776",
         "itemId": "16566463",
-        "vendorItemId": "4819644102",
+        "vendorItemId": "4819103076",
         "name": "네츄럴코어 전연령 강아지 에코2 오리고기 중간입자 6kg (증정 리얼고구마200g)",
         "keyword": "네츄럴코어 유기농 에코2 오리고기 중간입자",
         "linkedBy": "seller",
@@ -4759,7 +4759,7 @@
         "grams": 6000,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "4819644102"
+        "linkFor": "4819103076"
       },
       "nutrition": {
         "protein": 24.0,
@@ -5135,10 +5135,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8-%EC%9E%91%EC%9D%80%EC%9E%85%EC%9E%90-10kg/1823/",
         "name": "에코1 양고기 작은입자"
-      },
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -18193,7 +18189,7 @@
         "productId": "9423222890",
         "itemId": "28009000498",
         "vendorItemId": "94966371895",
-        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고 편안한 강아지 소파",
+        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고 편안한 강아지 소파, 1개, 연회색",
         "keyword": "EHEYCIGA 메모리폼 함유 오르토페딕 L자형 사이드 쿠션 반려견 방석 사계절용 푹신하고",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -21146,7 +21142,7 @@
       "category": "cat-food",
       "brand": "캣퓨어",
       "name": "캣퓨어 유산균 포뮬러 고양이사료 1kg-유리너리",
-      "link": "https://link.coupang.com/a/jgD7yyB6zI",
+      "link": "https://link.coupang.com/a/jhFWkmO2wu",
       "image": "https://ads-partners.coupang.com/image1/3Ym6uBsPrN20cfSc3RKJ5d6gCCAKCTr-Ceup4pX1phNpHE59psk2Aq7PpbXJCeKrqJbKceNEik1Iq2crbEAIk-1d2JR0yGNgvQGurkjUuUdIhDn8kUhjnlJPYREnXXpd9iiyFebvkzVJcXi8lYI2GxBOQgKZN4vQH1ZzO6igTvLAxx2qic4jSnwvEUXc3AfSs4y0GkBlX4yrHg4w12pl9RXN8Uc2ZOyh0-afxStdCgr1o4giNgeTJOq18s1Ihf-n7Q0DNWrTEwaKBeJHXnzGsP8cBVd-bAp57WQN8mE8tbbLwagcLYWhskUQW6tWCyBJP_U-prmQ6cbb9jPOtnZxEwHB1wBjo5xJayC7K034fQmvNK1BLzXbeDbpghMCZzCIZz9m5OPDXDSnzu8tuMyPEomZMAMdxrQ-O2LxT2BDCMXF0FiFQI9rFyuhuafmO4pPs1orux4V1SH2QbhU0urCDJ33si-KmABwN8WDUq6sOWnrwzAWTboTH8e_0AetSvhYTwCAQj9SObPSGSuJJrJSvlc=",
       "imageSource": {
         "site": "coupang",
@@ -21156,12 +21152,12 @@
       "coupang": {
         "productId": "9659646353",
         "itemId": "29170630857",
-        "vendorItemId": "95816654630",
+        "vendorItemId": "95747037241",
         "name": "캣퓨어 유산균 포뮬러 고양이사료 1kg-유리너리",
         "keyword": "캣퓨어 고양이 유산균 포뮬러 기능성 사료",
-        "linkedBy": "relink",
+        "linkedBy": "seller",
         "linkedAt": "2026-12-07",
-        "linkFor": "95816654630"
+        "linkFor": "95747037241"
       },
       "nutrition": null,
       "ingredients": null,
@@ -30587,11 +30583,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-03",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lX69RHFd",
@@ -33355,7 +33347,7 @@
       "category": "cat-treat",
       "brand": "네츄럴코어",
       "name": "네츄럴코어 미트스틱 2종 혼합 고양이 대용량 간식 20p",
-      "link": "https://link.coupang.com/a/i6Bfrt4cma",
+      "link": "https://link.coupang.com/a/jhFWj3Wdtk",
       "image": "https://ads-partners.coupang.com/image1/WFdaGcCv-NsLvJegWCQG7CX3UbHze-LUOUjIsP2ZY4vcAzIZ0BFrBAwuuC2Q23s4RzisbHRSFbnRR0RB7TTUQrX8BcbGemy_K2dpO9F-SxW9qcRjv-5S7f7HcVYkAmZd29J0TpJW61TicR7yyknxRslLskr2KDhvfFEDRxw65daDwZtKfFda18ejJR1ra4j7uI4twSRilpCcLZ2PlhWf5PunVmGwSzhZQlZQ6su0mwsPHTT0kVOJjXPRVHP3p6v-N5A6jaN4LmQo-8yxFCitDpcm8qLZVMpPdUaSpPVEeITf5LwzZSkLQmwxMS2g12UQ3QoFWdCO_hIlM3-ojmKyCaQjJ7ru3qMzGIi6RvzbnAg5qEOyxJscmOshRiINIcGbpIH7S8Ou_f7cXtNWlXWLe-3gel9Wa8bNtklGXCvg67t56-J-HRVe13HI82AkrE5mVR38gyAY2QRIdtV40UjGsvdtqAaiEb6q56JMkwVySTbZEuYMMmWIctj0JWU1C6WrSSnpZ_F78obG7AowxEGrB3zm5inywaGa8WWuaR9mwZkPCAAw1EjzthSVctH2jHxGKzlMu4Vjr6cPLqUogi2IxBoMnZvynQe8f3hvtuIakQ==",
       "imageSource": {
         "site": "coupang",
@@ -33365,12 +33357,12 @@
       "coupang": {
         "productId": "8206518505",
         "itemId": "24437795040",
-        "vendorItemId": "90567991193",
+        "vendorItemId": "91996156930",
         "name": "네츄럴코어 미트스틱 혼합C 20p 고양이 간식 대용량 낱개포장 한국제조(총2세트,다양한 맛)",
         "keyword": "네츄럴코어 미트스틱 2종 혼합 고양이 대용량 간식 20p",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "linkFor": "90567991193"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-07",
+        "linkFor": "91996156930"
       },
       "nutrition": null,
       "ingredients": null,
@@ -37477,11 +37469,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YX5ChjM",
@@ -53636,11 +53624,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i90aIgLSAm",
