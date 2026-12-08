@@ -270,7 +270,7 @@ def main() -> int:
                 print(f"\n상품 수 상한({MAX_PRODUCTS}개, 보이는 상품 기준)에 이르러 멈춥니다.")
                 break
             if len(doc["products"]) + len(picks) >= MAX_TOTAL:
-                print(f"\n숨긴 상품까지 합친 상한({MAX_TOTAL}개, Cloudflare 파일 수 한도)에 이르러 멈춥니다.")
+                print(f"\n숨긴 상품까지 합친 상한({MAX_TOTAL}개)에 이르러 멈춥니다.")
                 break
             if client.calls >= args.max_calls:
                 print(f"\n호출 {client.calls}회에 이르러 멈춥니다. 남은 검색어는 다음 실행에서 이어서 합니다.")

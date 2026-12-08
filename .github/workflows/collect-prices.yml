@@ -195,7 +195,7 @@ jobs:
           import collect_prices as c, coupang_add as a
           st = c.load_state(c.today_kst())
           doc = json.loads(c.PRODUCTS.read_text(encoding="utf-8"))
-          # 보이는 상품 상한과, 숨긴 상품까지 합친 상한(Cloudflare 파일 수 한도) 중 작은 쪽
+          # 보이는 상품 상한과, 숨긴 상품까지 합친 상한 중 작은 쪽 (2026-12-08: 2,300 / 2,500)
           room = min(a.MAX_PRODUCTS - a.active_count(doc), a.MAX_TOTAL - len(doc["products"]))
           if not st.get("dailyDone") or room <= 0:
               print("오늘 할 일이 남았거나 빈자리가 없어 건너뜁니다", room)
