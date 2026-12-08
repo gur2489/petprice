@@ -1,6 +1,6 @@
 {
 "_설명": "쿠팡 파트너스 API로 매일 기록한 가격 (tools/collect_prices.py가 자동으로 씀). products[상품 id] = {h: [[날짜, 가격]] 가격이 바뀐 날만, seen: 마지막 확인 날짜, rocket: 로켓배송}",
-"updatedAt": "2026-12-08T16:09+09:00",
+"updatedAt": "2026-12-08T17:07+09:00",
 "products": {
   "i2j4P0mu7M": {"h":[["2026-11-28",18000]],"seen":"2026-12-03","rocket":false,"via":"api","t":"05:17"},
   "i2j4P4MY8a": {"h":[["2026-11-28",33400],["2026-12-03",25700]],"seen":"2026-12-08","rocket":false,"via":"api","t":"10:16"},
@@ -1949,8 +1949,8 @@
   "jjbKPcwmXI": {"h":[["2026-12-08",23840]],"seen":"2026-12-08","t":"16:08","rocket":false,"via":"api"},
   "jjbKPhLrX3": {"h":[["2026-12-08",10890]],"seen":"2026-12-08","t":"16:09","rocket":true,"via":"api"},
   "jjbKPnDC68": {"h":[["2026-12-08",17550]],"seen":"2026-12-08","t":"16:09","rocket":false,"via":"api"},
-  "jjfGsEJ2LQ": {"h":[["2026-12-08",62000]],"seen":"2026-12-08","t":"16:09","rocket":false,"via":"api"},
-  "jjfGstlbum": {"h":[["2026-12-08",34000]],"seen":"2026-12-08","t":"16:09","rocket":false,"via":"api"},
-  "jjfGsyiFmC": {"h":[["2026-12-08",40000]],"seen":"2026-12-08","t":"16:09","rocket":false,"via":"api"}
+  "jjfGsEJ2LQ": {"h":[["2026-12-08",62000]],"seen":"2026-12-08","t":"17:07","rocket":false,"via":"api"},
+  "jjfGstlbum": {"h":[["2026-12-08",34000]],"seen":"2026-12-08","t":"17:07","rocket":false,"via":"api"},
+  "jjfGsyiFmC": {"h":[["2026-12-08",40000]],"seen":"2026-12-08","t":"17:07","rocket":false,"via":"api"}
 }
 }

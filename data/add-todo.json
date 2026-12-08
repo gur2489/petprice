@@ -610,14 +610,5 @@
 "url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BB%A8%ED%8A%B8%EB%A1%A4"
 }
 ],
-"queries": [
-{
-"query": "후코홀릭 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%BD%94%ED%99%80%EB%A6%AD+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "후코홀릭 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%BD%94%ED%99%80%EB%A6%AD+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-}
-]
+"queries": []
 }
