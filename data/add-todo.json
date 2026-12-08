@@ -1,613 +1,214 @@
 {
 "catalog": [
 {
-"aboutpetId": "GP251123124",
+"aboutpetId": "GI251034751",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 인도어 변냄새 감소",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%9D%B8%EB%8F%84%EC%96%B4+%EB%B3%80%EB%83%84%EC%83%88+%EA%B0%90%EC%86%8C"
 },
 {
-"aboutpetId": "GI251035046",
+"aboutpetId": "PI000000445",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 헤어볼 케어 헤어볼 배출촉진",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BC%80%EC%96%B4+%ED%97%A4%EC%96%B4%EB%B3%BC+%EB%B0%B0%EC%B6%9C%EC%B4%89%EC%A7%84"
 },
 {
-"aboutpetId": "GI251076111",
-"brand": "오리젠",
-"name": "오리젠 캣 오리지널",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
-},
-{
-"aboutpetId": "GI251035042",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 유리너리 케어 요로계케어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%9C%A0%EB%A6%AC%EB%84%88%EB%A6%AC+%EC%BC%80%EC%96%B4+%EC%9A%94%EB%A1%9C%EA%B3%84%EC%BC%80%EC%96%B4"
-},
-{
-"aboutpetId": "GI251037675",
-"brand": "오리젠",
-"name": "오리젠 독 오리지널",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
-},
-{
-"aboutpetId": "PI000000693",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 센서블 소화기건강",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%84%BC%EC%84%9C%EB%B8%94+%EC%86%8C%ED%99%94%EA%B8%B0%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "GI251035043",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 라이트 웨이트 케어 체중관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%9D%BC%EC%9D%B4%ED%8A%B8+%EC%9B%A8%EC%9D%B4%ED%8A%B8+%EC%BC%80%EC%96%B4+%EC%B2%B4%EC%A4%91%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251093272",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 키튼 면역기능 강화",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%82%A4%ED%8A%BC+%EB%A9%B4%EC%97%AD%EA%B8%B0%EB%8A%A5+%EA%B0%95%ED%99%94"
-},
-{
-"aboutpetId": "GI251093273",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 마더&베이비 면역증진",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
-},
-{
-"aboutpetId": "GI251034773",
+"aboutpetId": "GI251025394",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미니 인도어 퍼피 면역력",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%9D%B8%EB%8F%84%EC%96%B4+%ED%8D%BC%ED%94%BC+%EB%A9%B4%EC%97%AD%EB%A0%A5"
 },
 {
-"aboutpetId": "GI251103456",
-"brand": "오리젠",
-"name": "오리젠 독 퍼피",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EB%8F%85+%ED%8D%BC%ED%94%BC"
-},
-{
-"aboutpetId": "PI000001584",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 덴탈 케어 치아관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%8D%B4%ED%83%88+%EC%BC%80%EC%96%B4+%EC%B9%98%EC%95%84%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251034742",
+"aboutpetId": "GI251034741",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 캣 FIT 피트 어덜트 체중관리",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+FIT+%ED%94%BC%ED%8A%B8+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B2%B4%EC%A4%91%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251049747",
-"brand": "레오나르도",
-"name": "레오나르도 순수생육 오리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%88%9C%EC%88%98%EC%83%9D%EC%9C%A1+%EC%98%A4%EB%A6%AC"
-},
-{
-"aboutpetId": "PI000001668",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 스타터 마더&베이비 면역증진",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%83%80%ED%84%B0+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
-},
-{
-"aboutpetId": "GI251049748",
-"brand": "레오나르도",
-"name": "레오나르도 순수생육 연어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84+%EC%88%9C%EC%88%98%EC%83%9D%EC%9C%A1+%EC%97%B0%EC%96%B4"
-},
-{
-"aboutpetId": "PI000000737",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 헤어&스킨 케어 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%97%A4%EC%96%B4%26%EC%8A%A4%ED%82%A8+%EC%BC%80%EC%96%B4+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251103452",
+"aboutpetId": "GI251025550",
 "brand": "아카나",
 "name": "아카나 독 요크셔 포크",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%9A%94%ED%81%AC%EC%85%94+%ED%8F%AC%ED%81%AC"
 },
 {
-"aboutpetId": "GI251034765",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 스테럴라이즈드 중성화묘용",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%A4%91%EC%84%B1%ED%99%94%EB%AC%98%EC%9A%A9"
-},
-{
-"aboutpetId": "GI251103180",
+"aboutpetId": "PI000005783",
 "brand": "로우즈",
 "name": "로우즈 캣 밀프리 치킨&칠면조",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EC%BA%A3+%EB%B0%80%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%EC%B9%A0%EB%A9%B4%EC%A1%B0"
 },
 {
-"aboutpetId": "GI251034680",
-"brand": "게더",
-"name": "게더 캣 프리에이커 치킨 레시피",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EA%B2%8C%EB%8D%94+%EC%BA%A3+%ED%94%84%EB%A6%AC%EC%97%90%EC%9D%B4%EC%BB%A4+%EC%B9%98%ED%82%A8+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "GI251053471",
-"brand": "아카나",
-"name": "아카나 퍼스트 피스트 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%ED%8D%BC%EC%8A%A4%ED%8A%B8+%ED%94%BC%EC%8A%A4%ED%8A%B8+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251025376",
+"aboutpetId": "GI251040097",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 푸들 어덜트 피모관리",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%ED%91%B8%EB%93%A4+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251024553",
-"brand": "퍼시캣",
-"name": "퍼시캣 연어 레시피",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%8D%BC%EC%8B%9C%EC%BA%A3+%EC%97%B0%EC%96%B4+%EB%A0%88%EC%8B%9C%ED%94%BC"
-},
-{
-"aboutpetId": "PI000001733",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 맥시 어덜트 대형견 관절건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%A7%A5%EC%8B%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%8C%80%ED%98%95%EA%B2%AC+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "PI000000730",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 소고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251103179",
-"brand": "로우즈",
-"name": "로우즈 캣 밀프리 치킨&화이트피쉬",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EC%BA%A3+%EB%B0%80%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%ED%99%94%EC%9D%B4%ED%8A%B8%ED%94%BC%EC%89%AC"
-},
-{
-"aboutpetId": "GI251025397",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 라브라도리트리버 어덜트 관절건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%9D%BC%EB%B8%8C%EB%9D%BC%EB%8F%84%EB%A6%AC%ED%8A%B8%EB%A6%AC%EB%B2%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "GI251026218",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 고등어&양고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "PI000003600",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 트라이프&양고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "PI000001700",
+"aboutpetId": "PI000001060",
 "brand": "로얄캐닌",
 "name": "로얄캐닌 독 미디엄 퍼피 중형견 면역증진",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%94%94%EC%97%84+%ED%8D%BC%ED%94%BC+%EC%A4%91%ED%98%95%EA%B2%AC+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
 },
 {
-"aboutpetId": "GI251035169",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 브리티쉬 숏헤어 관절건강",
+"aboutpetId": "PI000005785",
+"brand": "로우즈",
+"name": "로우즈 캣 밀프리 치킨&화이트피쉬",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%B8%8C%EB%A6%AC%ED%8B%B0%EC%89%AC+%EC%88%8F%ED%97%A4%EC%96%B4+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%9A%B0%EC%A6%88+%EC%BA%A3+%EB%B0%80%ED%94%84%EB%A6%AC+%EC%B9%98%ED%82%A8%26%ED%99%94%EC%9D%B4%ED%8A%B8%ED%94%BC%EC%89%AC"
 },
 {
-"aboutpetId": "PI000003602",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 양고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "GI251025553",
-"brand": "아카나",
-"name": "아카나 독 퍼피 스몰브리드",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%8D%BC%ED%94%BC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C"
-},
-{
-"aboutpetId": "GI251045382",
-"brand": "윌로펫",
-"name": "윌로펫 뉴트리탑 시니어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "GI251062111",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 닭고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
-},
-{
-"aboutpetId": "PI000000448",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 페르시안 어덜트 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%8E%98%EB%A5%B4%EC%8B%9C%EC%95%88+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251034788",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 더마컴포트 피부보호",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8D%94%EB%A7%88%EC%BB%B4%ED%8F%AC%ED%8A%B8+%ED%94%BC%EB%B6%80%EB%B3%B4%ED%98%B8"
-},
-{
-"aboutpetId": "GI251062110",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 고등어&양고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
-},
-{
-"aboutpetId": "PI000003603",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 양고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
-},
-{
-"aboutpetId": "PI000000876",
-"brand": "go",
-"name": "go 솔루션 스킨앤코트 치킨 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%8A%A4%ED%82%A8%EC%95%A4%EC%BD%94%ED%8A%B8+%EC%B9%98%ED%82%A8+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251018625",
-"brand": "지위픽",
-"name": "지위픽 에어드라이 닭고기 독",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EB%8F%85"
-},
-{
-"aboutpetId": "PI000001843",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 샴 근건강유지",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EC%83%B4+%EA%B7%BC%EA%B1%B4%EA%B0%95%EC%9C%A0%EC%A7%80"
-},
-{
-"aboutpetId": "GI251062865",
-"brand": "아투",
-"name": "아투 독 오리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%98%A4%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251062861",
-"brand": "아투",
-"name": "아투 독 치킨",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251034779",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 비숑 프리제 어덜트 요로건강",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%B9%84%EC%88%91+%ED%94%84%EB%A6%AC%EC%A0%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%9A%94%EB%A1%9C%EA%B1%B4%EA%B0%95"
-},
-{
-"aboutpetId": "GI251103441",
-"brand": "아카나",
-"name": "아카나 독 시니어",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "GI251025386",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 치와와 어덜트 치석관리",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%B9%98%EC%99%80%EC%99%80+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%EC%84%9D%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251017382",
+"aboutpetId": "GI251017383",
 "brand": "now",
 "name": "now 그레인프리 스몰브리드 시니어",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%8B%9C%EB%8B%88%EC%96%B4"
 },
 {
-"aboutpetId": "GI251045379",
-"brand": "윌로펫",
-"name": "윌로펫 뉴트리탑 어덜트",
+"aboutpetId": "GI251103442",
+"brand": "아카나",
+"name": "아카나 독 시니어",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%EB%89%B4%ED%8A%B8%EB%A6%AC%ED%83%91+%EC%96%B4%EB%8D%9C%ED%8A%B8"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%EC%8B%9C%EB%8B%88%EC%96%B4"
 },
 {
-"aboutpetId": "PI000000132",
+"aboutpetId": "GI251062290",
 "brand": "지위픽",
-"name": "지위픽 에어드라이 사슴고기 독",
+"name": "지위픽 에어드라이 트라이프&양고기 독",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%82%AC%EC%8A%B4%EA%B3%A0%EA%B8%B0+%EB%8F%85"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "GI251034795",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 다이제스티브 케어 소화도움",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8B%A4%EC%9D%B4%EC%A0%9C%EC%8A%A4%ED%8B%B0%EB%B8%8C+%EC%BC%80%EC%96%B4+%EC%86%8C%ED%99%94%EB%8F%84%EC%9B%80"
-},
-{
-"aboutpetId": "GI251062109",
+"aboutpetId": "PI000001784",
 "brand": "지위픽",
-"name": "지위픽 에어드라이 소고기 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EC%BA%A3"
+"name": "지위픽 에어드라이 닭고기 독",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EB%8B%AD%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "GI251081012",
-"brand": "내추럴발란스",
-"name": "내추럴발란스 오리지널 울트라 닭&연어 고양이 사료",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%9A%B8%ED%8A%B8%EB%9D%BC+%EB%8B%AD%26%EC%97%B0%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"aboutpetId": "GI251019449",
-"brand": "now",
-"name": "now 그레인프리 키튼",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%ED%82%A4%ED%8A%BC"
-},
-{
-"aboutpetId": "GI251101749",
-"brand": "후새",
-"name": "후새 캣 링크스 시니어",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EB%A7%81%ED%81%AC%EC%8A%A4+%EC%8B%9C%EB%8B%88%EC%96%B4"
-},
-{
-"aboutpetId": "GI251062868",
+"aboutpetId": "GI251062863",
 "brand": "아투",
-"name": "아투 독 연어",
+"name": "아투 독 치킨",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%97%B0%EC%96%B4"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%98%ED%82%A8"
 },
 {
-"aboutpetId": "GI251106719",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 스타터 마더&베이비",
+"aboutpetId": "GI251062866",
+"brand": "아투",
+"name": "아투 독 오리",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%83%80%ED%84%B0+%EB%A7%88%EB%8D%94%26%EB%B2%A0%EC%9D%B4%EB%B9%84"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%98%A4%EB%A6%AC"
 },
 {
-"aboutpetId": "GI251035050",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 랙돌 어덜트 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%EB%9E%99%EB%8F%8C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "PI000001842",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 캣 페르시안 키튼 피모관리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EC%BA%A3+%ED%8E%98%EB%A5%B4%EC%8B%9C%EC%95%88+%ED%82%A4%ED%8A%BC+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
-},
-{
-"aboutpetId": "PI000003148",
-"brand": "go",
-"name": "go 솔루션 카니보 치킨&칠면조&오리 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%B9%B4%EB%8B%88%EB%B3%B4+%EC%B9%98%ED%82%A8%26%EC%B9%A0%EB%A9%B4%EC%A1%B0%26%EC%98%A4%EB%A6%AC+%EC%BA%A3"
-},
-{
-"aboutpetId": "PI000001825",
-"brand": "now",
-"name": "now 그레인프리 스몰브리드 어덜트 피쉬",
+"aboutpetId": "GI251032190",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 양고기 독",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EC%89%AC"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "PI000002315",
+"aboutpetId": "PI000002316",
 "brand": "go",
 "name": "go 솔루션 LID 오리 캣",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%98%A4%EB%A6%AC+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251081017",
-"brand": "내추럴발란스",
-"name": "내추럴발란스 LID 완두&닭 고양이 사료",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+LID+%EC%99%84%EB%91%90%26%EB%8B%AD+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"aboutpetId": "GI251062871",
-"brand": "아투",
-"name": "아투 독 칠면조",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%A0%EB%A9%B4%EC%A1%B0"
-},
-{
-"aboutpetId": "GI251034801",
+"aboutpetId": "GI251034793",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 독 미니 스테럴라이즈드 중성화견",
+"name": "로얄캐닌 독 미니 다이제스티브 케어 소화도움",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%A4%91%EC%84%B1%ED%99%94%EA%B2%AC"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EB%8B%A4%EC%9D%B4%EC%A0%9C%EC%8A%A4%ED%8B%B0%EB%B8%8C+%EC%BC%80%EC%96%B4+%EC%86%8C%ED%99%94%EB%8F%84%EC%9B%80"
 },
 {
-"aboutpetId": "GI251101748",
-"brand": "후새",
-"name": "후새 캣 오퍼스링크스",
+"aboutpetId": "PI000003147",
+"brand": "go",
+"name": "go 솔루션 스킨앤코트 치킨 캣",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%98%A4%ED%8D%BC%EC%8A%A4%EB%A7%81%ED%81%AC%EC%8A%A4"
+"url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%8A%A4%ED%82%A8%EC%95%A4%EC%BD%94%ED%8A%B8+%EC%B9%98%ED%82%A8+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251018928",
-"brand": "now",
-"name": "now 그레인프리 시니어 캣",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8B%9C%EB%8B%88%EC%96%B4+%EC%BA%A3"
-},
-{
-"aboutpetId": "GI251017703",
+"aboutpetId": "GI251017704",
 "brand": "go",
 "name": "go 솔루션 스킨앤코트 연어 인도어 캣",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=go+%EC%86%94%EB%A3%A8%EC%85%98+%EC%8A%A4%ED%82%A8%EC%95%A4%EC%BD%94%ED%8A%B8+%EC%97%B0%EC%96%B4+%EC%9D%B8%EB%8F%84%EC%96%B4+%EC%BA%A3"
 },
 {
-"aboutpetId": "GI251034772",
+"aboutpetId": "GI251034771",
 "brand": "로얄캐닌",
-"name": "로얄캐닌 독 엑스스몰 어덜트 피모관리",
+"name": "로얄캐닌 독 맥시 어덜트 대형견 관절건강",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EC%97%91%EC%8A%A4%EC%8A%A4%EB%AA%B0+%EC%96%B4%EB%8D%9C%ED%8A%B8+%ED%94%BC%EB%AA%A8%EA%B4%80%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%A7%A5%EC%8B%9C+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EB%8C%80%ED%98%95%EA%B2%AC+%EA%B4%80%EC%A0%88%EA%B1%B4%EA%B0%95"
 },
 {
-"aboutpetId": "GI251081014",
-"brand": "내추럴발란스",
-"name": "내추럴발란스 오리지널 울트라 그레인프리 인도어 닭&연어 고양이 사료",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%82%B4%EC%B6%94%EB%9F%B4%EB%B0%9C%EB%9E%80%EC%8A%A4+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90+%EC%9A%B8%ED%8A%B8%EB%9D%BC+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%9D%B8%EB%8F%84%EC%96%B4+%EB%8B%AD%26%EC%97%B0%EC%96%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-},
-{
-"aboutpetId": "GI251034774",
-"brand": "로얄캐닌",
-"name": "로얄캐닌 독 맥시 퍼피 대형견 면역증진",
+"aboutpetId": "GI251032191",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 소고기 독",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%A7%A5%EC%8B%9C+%ED%8D%BC%ED%94%BC+%EB%8C%80%ED%98%95%EA%B2%AC+%EB%A9%B4%EC%97%AD%EC%A6%9D%EC%A7%84"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EC%86%8C%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "GI251129312",
-"brand": "윌로펫",
-"name": "윌로펫 헬시포뮬러 하이포알러제닉",
-"category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9C%8C%EB%A1%9C%ED%8E%AB+%ED%97%AC%EC%8B%9C%ED%8F%AC%EB%AE%AC%EB%9F%AC+%ED%95%98%EC%9D%B4%ED%8F%AC%EC%95%8C%EB%9F%AC%EC%A0%9C%EB%8B%89"
-},
-{
-"aboutpetId": "GI251037558",
-"brand": "후새",
-"name": "후새 캣 메리타임 크로케터 렉스",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EB%A9%94%EB%A6%AC%ED%83%80%EC%9E%84+%ED%81%AC%EB%A1%9C%EC%BC%80%ED%84%B0+%EB%A0%89%EC%8A%A4"
-},
-{
-"aboutpetId": "GI251103438",
+"aboutpetId": "GI251103437",
 "brand": "아카나",
 "name": "아카나 독 퍼피",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%8D%BC%ED%94%BC"
 },
 {
-"aboutpetId": "GI251103431",
-"brand": "아카나",
-"name": "아카나 독 프레이리 폴트리",
+"aboutpetId": "GI251032192",
+"brand": "지위픽",
+"name": "지위픽 에어드라이 고등어&양고기 독",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%95%84%EC%B9%B4%EB%82%98+%EB%8F%85+%ED%94%84%EB%A0%88%EC%9D%B4%EB%A6%AC+%ED%8F%B4%ED%8A%B8%EB%A6%AC"
+"url": "https://www.coupang.com/np/search?q=%EC%A7%80%EC%9C%84%ED%94%BD+%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EB%93%B1%EC%96%B4%26%EC%96%91%EA%B3%A0%EA%B8%B0+%EB%8F%85"
 },
 {
-"aboutpetId": "GI251020173",
+"aboutpetId": "GI251062872",
+"brand": "아투",
+"name": "아투 독 칠면조",
+"category": "dog-food",
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%B9%A0%EB%A9%B4%EC%A1%B0"
+},
+{
+"aboutpetId": "GI251017701",
 "brand": "now",
 "name": "now 그레인프리 스몰브리드 퍼피",
 "category": "dog-food",
 "url": "https://www.coupang.com/np/search?q=now+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EC%8A%A4%EB%AA%B0%EB%B8%8C%EB%A6%AC%EB%93%9C+%ED%8D%BC%ED%94%BC"
 },
 {
-"aboutpetId": "GI251017380",
-"brand": "go",
-"name": "go! 솔루션 LID 연어 레시피",
+"aboutpetId": "GI251062869",
+"brand": "아투",
+"name": "아투 독 연어",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=go%21+%EC%86%94%EB%A3%A8%EC%85%98+LID+%EC%97%B0%EC%96%B4+%EB%A0%88%EC%8B%9C%ED%94%BC"
+"url": "https://www.coupang.com/np/search?q=%EC%95%84%ED%88%AC+%EB%8F%85+%EC%97%B0%EC%96%B4"
 },
 {
-"aboutpetId": "GI251023114",
-"brand": "블랙우드",
-"name": "블랙우드 캣 그레인프리 닭고기&완두콩",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EB%B8%94%EB%9E%99%EC%9A%B0%EB%93%9C+%EC%BA%A3+%EA%B7%B8%EB%A0%88%EC%9D%B8%ED%94%84%EB%A6%AC+%EB%8B%AD%EA%B3%A0%EA%B8%B0%26%EC%99%84%EB%91%90%EC%BD%A9"
-},
-{
-"aboutpetId": "GI251118222",
-"brand": "플래티넘",
-"name": "플래티넘 미트 크리스프 어덜트 치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%EC%96%B4%EB%8D%9C%ED%8A%B8+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251118220",
-"brand": "플래티넘",
-"name": "플래티넘 미트 크리스프 스테럴라이즈드 치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98+%EB%AF%B8%ED%8A%B8+%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%94%84+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251109277",
-"brand": "후새",
-"name": "후새 캣 유리너리",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%9C%A0%EB%A6%AC%EB%84%88%EB%A6%AC"
-},
-{
-"aboutpetId": "GI251101746",
-"brand": "후새",
-"name": "후새 캣 컴플릿 크로케터 치킨",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%EC%BB%B4%ED%94%8C%EB%A6%BF+%ED%81%AC%EB%A1%9C%EC%BC%80%ED%84%B0+%EC%B9%98%ED%82%A8"
-},
-{
-"aboutpetId": "GI251129316",
-"brand": "요세라",
-"name": "요세라 독 미니 오리감자",
+"aboutpetId": "GI251034799",
+"brand": "로얄캐닌",
+"name": "로얄캐닌 독 미니 스테럴라이즈드 중성화견",
 "category": "dog-food",
-"url": "https://www.coupang.com/np/search?q=%EC%9A%94%EC%84%B8%EB%9D%BC+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%98%A4%EB%A6%AC%EA%B0%90%EC%9E%90"
+"url": "https://www.coupang.com/np/search?q=%EB%A1%9C%EC%96%84%EC%BA%90%EB%8B%8C+%EB%8F%85+%EB%AF%B8%EB%8B%88+%EC%8A%A4%ED%85%8C%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A6%88%EB%93%9C+%EC%A4%91%EC%84%B1%ED%99%94%EA%B2%AC"
 },
 {
-"aboutpetId": "GS251141254",
+"aboutpetId": "GS251141253",
 "brand": "오리젠",
 "name": "오리젠 캣 피트앤트림",
 "category": "cat-food",
 "url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%ED%94%BC%ED%8A%B8%EC%95%A4%ED%8A%B8%EB%A6%BC"
 },
 {
-"aboutpetId": "GS251141250",
+"aboutpetId": "GS251141251",
 "brand": "오리젠",
-"name": "오리젠 캣 6피쉬",
+"name": "오리젠 캣 오리지널",
 "category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+6%ED%94%BC%EC%89%AC"
-},
-{
-"aboutpetId": "GI251129000",
-"brand": "후새",
-"name": "후새 캣 헤어볼 컨트롤",
-"category": "cat-food",
-"url": "https://www.coupang.com/np/search?q=%ED%9B%84%EC%83%88+%EC%BA%A3+%ED%97%A4%EC%96%B4%EB%B3%BC+%EC%BB%A8%ED%8A%B8%EB%A1%A4"
+"url": "https://www.coupang.com/np/search?q=%EC%98%A4%EB%A6%AC%EC%A0%A0+%EC%BA%A3+%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90"
 }
 ],
 "queries": []
