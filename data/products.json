@@ -55809,11 +55809,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-08",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jiZAYOkhie",
