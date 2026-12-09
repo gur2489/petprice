@@ -9903,8 +9903,8 @@
       "aboutpetId": "GP251125233",
       "nutritionSource": {
         "site": "brit.pet",
-        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sterilized-sensitive-7-kg-800-kg-for-free",
-        "name": "Brit Care Cat Grain-Free Sterilized Sensitive 7 kg + 800 kg FOR FREE"
+        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sterilized-sensitive",
+        "name": "Brit Care Cat Grain-Free Sterilized Sensitive"
       },
       "kcal": 3610,
       "ingredientsEn": "Fresh rabbit meat (26%), dehydrated rabbit (26%), yellow peas (16%), chickpeas (10%), poultry fat (preserved with tocopherols, 6%), dried apples (6%), salmon oil (2%), hydrolyzed chicken liver (2%), brewer´s yeast (2%), psyllium husk and seeds (1%), linseed (1%), dried nasturtium (0.5%), dried chamomile (0.5%), minerals, dried sea buckthorn (0.3%), dried cranberries (0.2%), fructo-oligosaccharides (0.015%), mannan-oligosaccharides (0.015%), Mojave yucca (0.008%), Lactobacillus acidophilus HA – 122 inactivated (15x109 cells/kg)."
@@ -62861,16 +62861,18 @@
         "omega3": 0.52,
         "omega6": 2.27
       },
-      "ingredients": "차전자피와 씨(0.5%),생선 오일,비타민(A, D3 등),미네랄(철, 구리 등),사탕무 과육,동물성 지방(닭, 칠면조),가수분해 동물성 단백질,탈수 가금육(닭, 칠면조),식물성 단백질 분리물,쌀,효모와 그 일부분,옥수수,밀,아미노산(글리신, 타우린, 메티오닌, L-카르니틴),콩 오일,옥수수 분말",
+      "ingredients": "육분(닭, 오리), 분말셀룰로오스, 옥수수, 밀 글루텐, 옥수수 글루텐, 밀가루, 동물성 유도단백질(닭, 칠면조), 밀, 쌀, 동물성 지방(닭, 오리), 혼합광물질류 합제, 사탕무박, 효모, 어유, 차전자피식이섬유(0.5%), 대두유, L-카르니틴, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": "1세 이상",
       "origin": "대한민국",
       "note": null,
       "aboutpetId": "GI251035043",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251035043",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 캣 라이트 웨이트 케어 400g 체중관리"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
+        "name": "라이트 웨이트케어",
+        "ordered": true
+      },
+      "kcal": 3351
     },
     {
       "id": "jj3WZu7Gii",
@@ -62904,16 +62906,18 @@
         "omega3": 0.65,
         "omega6": 3.45
       },
-      "ingredients": "옥수수분말,차전자피와씨,옥수수글루텐,동물성지방(닭,칠면조),탈수가금육(닭,칠면조),생선오일,옥수수,밀,가수분해동물성단백질,프럭토올리고당,식물성단백질분리물,사탕무과육,식물성식이섬유,콩오일,미네랄(철,구리 등),비타민(A,D3 등),쌀,아미노산(글리신,타우린,메티오닌 등)",
+      "ingredients": "육분(닭, 오리), 쌀, 옥수수, 동물성 지방(닭, 오리), 분말셀룰로오스, 밀 글루텐, 동물성 유도단백질(닭, 칠면조), 밀, 옥수수가루, 밀가루, 옥수수 글루텐, 혼합광물질류 합제, 사탕무박, 어유, 대두유, 프락토올리고당, 차전자피식이섬유, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": "생후 13개월 이상의 치석과 치태가 형성되기 쉬운 반려묘",
       "origin": "대한민국",
       "note": "타우린 0.18%, 아르기닌 1.55%, 라이신 1.04%, 메티오닌 0.89%, 메티오닌+시스틴 1.33%, 나트륨 0.60%, 염소 0.81%, 칼륨 0.7%, 마그네슘 0.07%, 구리 15mg/kg, 철 124mg/kg, 망간 60mg/kg, 아연 136mg/kg, 셀레늄 0.3mg/kg, 요오드 4.1mg/kg, 비타민A 27000IU/kg, 비타민D3 700IU/kg, 비타민E 620mg/kg, 비타민C 310mg/kg, B1티아민 13mg/kg, B2리보플라빈 46.7mg/kg, 판토텐산칼슘 59.1mg/kg, B6피리독신 52.9mg/kg, B12시아노코발라민 0.13mg/kg, 나이아신 144.6mg/kg, 비오틴 4.25mg/kg, 엽산 17.5mg/kg, 콜린 3100mg/kg, 전분 28.2%, 식이섬유 11.8%, 리놀레익산 3.31%, 아라키돈산 0.08%, EPA+DHA 0.21%",
       "aboutpetId": "PI000001584",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "PI000001584",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 캣 덴탈 케어 8kg 치아관리"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/oral-care-2532",
+        "name": "덴탈케어",
+        "ordered": true
+      },
+      "kcal": 3716
     },
     {
       "id": "jj3WZz4m9A",
@@ -62943,16 +62947,18 @@
         "fiber": 4.59,
         "ash": 7.2
       },
-      "ingredients": "금잔화 추출물(루테인의 원료),밀가루,생선 오일,효모,가수분해 효모(만난-올리고당의 원료),식물성 섬유소,쌀,동물성 지방,밀,옥수수,탈수 돈육 단백질,사탕무과육,콩 오일,탈수 가금육,미네랄",
+      "ingredients": "육분(닭, 오리), 쌀, 밀 글루텐, 밀, 옥수수, 동물성 지방(닭, 오리), 밀가루, 동물성 유도단백질(닭, 칠면조, 어류), 분말셀룰로오스, 옥수수 글루텐, 효모, 혼합광물질류 합제, 사탕무박, 대두유, 어유, 차전자피식이섬유, 효모(만난올리고당의 원료), 금잔화 분말, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 염화암모늄, 항산화제.",
       "age": "생후 13개월부터 7세",
       "origin": "대한민국",
       "note": "NFE 35.7%",
       "aboutpetId": "GI251034742",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251034742",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 캣 FIT 피트 어덜트 1.2kg 체중관리"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/fit-32-2520",
+        "name": "피트",
+        "ordered": true
+      },
+      "kcal": 3839
     },
     {
       "id": "jj3WZD3tJc",
@@ -63016,16 +63022,18 @@
         "omega3": 1.14,
         "omega6": 5.29
       },
-      "ingredients": "옥수수분말,보리지오일,옥수수글루텐,동물성지방(닭,칠면조),탈수가금육(닭,칠면조),생선오일(EPA,DHA),쌀,효모와그일부분,금잔화추출물(루테인의원료),옥수수,밀,가수분해동물단백질,식물성단백질분리물,사탕무과육,식물성식이섬유,콩오일,아미노산(타우린,아르기닌,메티오닌,콜라겐 등),비타민(A, D3 등),미네랄(철, 구리 등)",
+      "ingredients": "육분(닭, 오리), 동물성 지방(닭, 오리), 쌀, 밀 글루텐, 분말셀룰로오스, 옥수수 글루텐, 옥수수, 밀가루, 동물성 유도단백질(닭, 칠면조), 효모, 밀, 혼합광물질류 합제, 대두유, 사탕무박, 어유, 보리지유, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 항산화제",
       "age": "생후 13개월부터 7년",
       "origin": "대한민국",
       "note": "타우린 0.28%, 아르기닌 0.71%, 라이신 1.18%, 메티오닌 1%, 메티오닌+시스틴 1.58%, 나트륨 0.5%, 염소 0.81%, 칼륨 0.75%, 마그네슘 0.07%, 구리 15mg/kg, 철 124mg/kg, 망간 62mg/kg, 아연 141mg/kg, 셀레늄 0.32mg/kg, 요오드 4.2mg/kg, 비타민A 28500IU/kg, 비타민D3 700IU/kg, 비타민E 710mg/kg, 비타민C 320mg/kg, B1(티아민) 24.1mg/kg, B2(리보플라빈) 43.3mg/kg, 판토텐산칼슘 129.4mg/kg, B6(피리독신) 67.5mg/kg, B12(시아노코발라민) 0.12mg/kg, 나이아신 430.5mg/kg, 비오틴 2.74mg/kg, 엽산 12.2mg/kg, 콜린 3400mg/kg, 전분 21%, 식이섬유 11.5%, 리놀레익산 5.05%,루테인 5mg/kg, 아라키돈산 0.11%, EPA+DHA 0.41%",
       "aboutpetId": "PI000000737",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "PI000000737",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 캣 헤어&스킨 케어 10kg 피모관리"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/hair-%26-skin-care-2526",
+        "name": "헤어 앤 스킨 케어",
+        "ordered": true
+      },
+      "kcal": 4146
     },
     {
       "id": "jj3WZMIOmi",
@@ -63101,16 +63109,18 @@
         "omega3": 0.74,
         "omega6": 3.23
       },
-      "ingredients": "탈수가금육,동물성지방,마이즈,탈수돈육단백질,밀,사탕무과육,밀가루,쌀,마이즈분말,가수분해동물단백질,식물성단백질분리물,마이즈글루텐,생선오일,효모,콩오일,미네랄,프락토올리고당,가수분해효모,금잔화추출물",
+      "ingredients": "육분 (닭,   오리), 옥수수, 동물성 지방 (닭, 오리), 밀 글루텐, 밀, 사탕무박, 옥수수 글루텐, 쌀, 동물성 유도단백질(닭, 칠면조),   혼합광물질류 합제, 효모, 대두유, 어유, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료) (0.20%),   효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3,   철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카추출물, 소르빈산칼륨, 항산화제\n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
       "age": "생후 3개월부터 12개월까지",
       "origin": "대한민국",
       "note": "NFE 30.3%, 타우린 0.21%, 아르기닌 1.81%, 라이신 1.29%, 메티오닌 0.68%, 메티오닌+시스틴 1.26%, 나트륨 0.4%, 염소 0.88%, 칼륨 0.7%, 마그네슘 0.07%, 황 0.4%, 구리 15mg/kg, 철 240mg/kg, 망간 73mg/kg, 아연 164mg/kg, 셀레늄 0.39mg/kg, 요오드 5.1mg/kg, 비타민A 17500IU/kg, 비타민D3 1000IU/kg, 비타민E 520mg/kg, 비타민C 410mg/kg, 비타민 B1 4.3mg/kg, 비타민 B2 6.7mg/kg, 판토텐산칼슘 26.1mg/kg, 비타민 B6 8.4mg/kg, 비타민 B12 0.07mg/kg, 나이아신 45.2mg/kg, 비오틴 1.11mg/kg, 엽산 0.9mg/kg, 콜린 2600mg/kg, 전분 24.2%, 식이섬유 7.8%, 루테인 5mg/kg, 베타카로틴 5%, 아라키톤산 0.08%, 리놀레익산 2.97%, EPA+DHA 0.3%",
       "aboutpetId": "PI000001700",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "PI000001700",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 독 미디엄 퍼피 10kg 중형견 면역증진"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/puppy---medium-3003",
+        "name": "미디엄 퍼피",
+        "ordered": true
+      },
+      "kcal": 4125
     },
     {
       "id": "jj3WZWdN3k",
@@ -63135,12 +63145,19 @@
         "linkFor": "96428428781"
       },
       "nutrition": null,
-      "ingredients": null,
+      "ingredients": "육분(닭, 오리), 쌀, 옥수수, 밀, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 옥수수 글루텐, 동물성 유도단백질(닭, 칠면조), 대두유, 혼합광물질류 합제, 치커리 펄프, 어유, 효모, 프락토올리고당, 차전자피식이섬유, 보리지유, 글루코사민, 금잔화 분말, 뮤코다당단백(콘드로이틴의 원료), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251034779",
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "kcal": 3862,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/bichon-frise-adult-4134",
+        "name": "비숑프리제 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "jj3WZ1D6RM",
@@ -63164,13 +63181,33 @@
         "linkedAt": "2026-12-09",
         "linkFor": "92016168110"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 28.0,
+        "fat": 20.0,
+        "calcium": 0.65,
+        "phosphorus": 0.57,
+        "fiber": 2.8,
+        "ash": 6.7,
+        "moisture": 9.0
+      },
+      "ingredients": "육분(닭), 쌀가루, 동물성 지방(닭, 오리, 돼지), 밀가루, 동물성 유도단백질(닭, 칠면조, 돼지), 밀 글루텐, 옥수수 글루텐, 보리, 사탕무박, 효모, 어유, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 프럭토올리고당, 금잔화 분말, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨 - 항산화제.",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251034795",
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-digestive-care-2447",
+        "name": "미니 다이제스티브 케어"
+      },
+      "kcal": 4257,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-digestive-care-2447",
+        "name": "미니 다이제스티브 케어",
+        "ordered": true
+      }
     },
     {
       "id": "jj3WZ6AJsO",
@@ -63197,22 +63234,29 @@
       "nutrition": {
         "protein": 30.0,
         "fat": 16.0,
-        "fiber": 5.0,
-        "ash": 8.3,
         "calcium": 0.76,
         "phosphorus": 0.65,
+        "fiber": 5.0,
+        "ash": 8.3,
         "moisture": 6.5
       },
-      "ingredients": "차전자피,뮤코다당단백(콘드로이틴의 원료),효모,L-카르니틴,분말셀룰로스,보리지유,가수분해 효모(만난 올리고당의 원료),쌀,어유,치커리 펄프,옥수수,밀,밀 글루텐,육분(닭,오리),프락토올리고당,대두유,혼합광물질류 합제,글루코사민,글루텐,동물성 유도단백질(닭),금잔화 추출물,동물성 지방(닭,오리)",
+      "ingredients": "육분(닭, 오리), 밀 글루텐, 옥수수, 밀, 동물성 지방(닭, 오리), 쌀, 옥수수 글루텐, 동물성 유도단백질(닭), 분말셀룰로스, 치커리펄프, 혼합광물질류 합제, 대두유, 어유, 효모, 차전자피, 프락토올리고당, 가수분해 효모(만난 올리고당의 원료), 보리지유, 글루코사민, 금잔화추출물, L-카르니틴, 뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 항산화제\n\n※ 본 페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
       "age": "생후 13개월 이상",
       "origin": "대한민국",
       "note": "오메가 6 지방산 4.44%, 오메가 3 지방산 0.88%, EPA/DHA 0.4%, 타우린 0.3%",
       "aboutpetId": "GI251035050",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "GI251035050",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 캣 랙돌 어덜트 10kg 피모관리"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/ragdoll-adult-2515",
+        "name": "랙돌 어덜트",
+        "ordered": true
+      },
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/ragdoll-adult-2515",
+        "name": "랙돌 어덜트"
+      },
+      "kcal": 3987
     },
     {
       "id": "jj3W8xQXPU",
@@ -63237,12 +63281,19 @@
         "linkFor": "96426056241"
       },
       "nutrition": null,
-      "ingredients": null,
+      "ingredients": "쌀, 육분   (닭, 오리), 동물성 지방 (닭, 오리), 밀 글루텐, 옥수수, 사탕무박, 혼합광물질류   합제, 동물성 유도단백질(닭, 칠면조), 대두유, 어유, 프락토올리고당, 해조유(DHA의   원료), 가수분해 효모(만난올리고당의 원료) (0.20%), 낙산나트륨, 효모 추출물(베타글루칸의   원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철,   요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제\n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251106719",
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "kcal": 4209,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/starter-mother-%26-babydog---mini-2990",
+        "name": "미니 스타터 마더 앤 베이비독",
+        "ordered": true
+      }
     },
     {
       "id": "jj3W8B7FxA",
@@ -63276,16 +63327,18 @@
         "omega3": 1.06,
         "omega6": 4.97
       },
-      "ingredients": "쌀,옥수수,효모,금잔화추출물(루테인의 원료),가수분해효모(만난올리고당의원료),동물성지방,차전자피와씨,보라지오일,프럭토올리고당,가수분해동물단백질,식물성단백질분리물,식물성섬유소,사탕무과육,탈수가금육,미네랄,콩오일,생선오일",
+      "ingredients": "육분(닭, 칠면조, 오리), 쌀, 동물성 지방(닭, 칠면조, 오리), 옥수수, 밀글루텐, 동물성 유도단백질(닭, 칠면조),   분말셀룰로스, 사탕무박, 혼합광물질류 합제, 어유, 대두유, 프락토올리고당, 차전자피, 가수분해효모(만난올리고당의 원료),   효모추출물(베타글루칸의 원료), 보리지유, 금잔화추출물, 밀, L-카르니틴, 프로비타민A(베타카로틴), 아미노산제 합제, 비타민A, 비타민   D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 항산화제",
       "age": "생후 4개월 이후부터 12개월까지",
       "origin": "대한민국",
       "note": "타우린 0.30%, 아르기닌 1.86%, 라이신 1.53%, 메티오닌 0.74%, 메티오닌 + 시스틴 1.20%, L-카르니틴 50mg/kg, 나트륨 0.60%, 염소 0.84%, 칼륨 0.60%, 마그네슘 0.08%, 구리 15mg/kg , 철 227mg/kg, 망간 62mg/kg, 아연 187mg/kg, 셀레늄 0.35mg/kg, 요오드 4.50mg/kg, 비타민A 32000IU/kg, 비타민D3 800IU/kg, 비타민E 600mg/kg, 비타민C 300mg/kg, B1(티아민) 26.70mg/kg, B2(리보플라빈) 48.10mg/kg, 판토텐산칼슘 143.5mg/kg, B6(피리독신) 74.90mg/kg, B12(시아노코발라민) 0.13mg/kg, 나이아신 477.40mg/kg, 비오틴 3.04mg/kg, 엽산 13.50mg/kg, 콜린 2500mg/kg, 전분 25.40%, 식이섬유 8%, 리놀레익산 4.68%, 루테인 5.50mg/kg, 아라키돈산 0.11%, EPA+DHA 0.40%",
       "aboutpetId": "PI000001842",
       "ingredientSource": {
-        "site": "aboutpet",
-        "id": "PI000001842",
-        "name": "[최대 5,000원 쿠폰] 로얄캐닌 캣 페르시안 키튼 2kg 피모관리"
-      }
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/persian-kitten-2554",
+        "name": "페르시안 키튼",
+        "ordered": true
+      },
+      "kcal": 4218
     },
     {
       "id": "jj3W8Gfp5E",
@@ -63312,13 +63365,12 @@
       "nutrition": {
         "protein": 26.0,
         "fat": 16.0,
-        "fiber": 5.0,
-        "ash": 7.0,
-        "calcium": 1.0,
+        "fiber": 4.5,
+        "moisture": 10.0,
+        "calcium": 0.9,
         "phosphorus": 0.5,
-        "omega3": 1.8,
-        "omega6": 2.2,
-        "moisture": 10.0
+        "omega6": 1.8,
+        "omega3": 0.6
       },
       "ingredients": "뼈를발라낸송어,감자,통건조계란,완두콩,아마씨,카놀라오일,코코넛오일,사과,천연착향료,뼈를발라낸연어,뼈를발라낸청어,탄산칼슘,제2인산칼슘,토마토,알팔파,당근,호박,고구마,바나나,크렌베리,블랙베리,석류,파파야,렌틸콩,브로콜리,건조치커리,삼인산나트륨,염화나트륨,염화칼륨,염화콜린,비타민,미네랄,타우린,DL-메티오닌,L-리진,해초추출물,건조락토바실러스아시도필러스발효제품,건조엔테로코커스패시엄발효제품,파슬리,박하,녹차추출물,유카쉬디게라추출물,건조로즈마리",
       "age": "성견용 (권장연령 : 1세이상~9세이하)",
@@ -63329,7 +63381,14 @@
         "site": "aboutpet",
         "id": "PI000001825",
         "name": "now 그레인프리 스몰브리드 어덜트 피쉬 5.4kg"
-      }
+      },
+      "nutritionSource": {
+        "site": "nowfresh.com",
+        "url": "https://nowfresh.com/en/dog-food/dry/grain-free-small-breed-adult-recipe-with-trout-salmon-herring",
+        "name": "Small Breed Adult Trout, Salmon & Herring Grain-Free Dry Dog Food"
+      },
+      "kcal": 3657,
+      "ingredientsEn": "de-boned trout, whole dried egg, potatoes, peas, potato flour, pea flour, flaxseed, canola oil (preserved with mixed tocopherols), natural flavour, de-boned salm on, de-boned herring, coconut oil (preserved with mixed tocopherols), calcium carbonate, pea fibre, apples, monocalcium phosphate, tomato, suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, sodium tripolyphosphate, dried chicory root, choline chloride, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), taurine, dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, parsley, peppermint, green tea extract, yucca schidigera extract, dried rosemary"
     },
     {
       "id": "jj3W8LeK2S",
@@ -63353,13 +63412,30 @@
         "linkedAt": "2026-12-09",
         "linkFor": "96462440314"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 30.0,
+        "fat": 13.0,
+        "fiber": 6.4,
+        "ash": 5.3
+      },
+      "ingredients": "옥수수가루, 육분(닭), 밀가루, 동물성 유도단백질(닭, 칠면조, 돼지), 옥수수 글루텐, 분말셀룰로오스, 밀 글루텐, 동물성 지방(닭, 오리, 돼지), 사탕무박, 효모, 어유, 대두유, 차전자피식이섬유, 프럭토올리고당, 혼합광물질류 합제, 보리지유, 금잔화 분말, 아미노산제 합제(L-카르니틴 포함: 200mg) 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251034801",
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-sterilised-3185",
+        "name": "미니 스테럴라이즈드"
+      },
+      "kcal": 3450,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-sterilised-3185",
+        "name": "미니 스테럴라이즈드",
+        "ordered": true
+      }
     },
     {
       "id": "jj3W8P1h92",
@@ -63413,13 +63489,33 @@
         "linkedAt": "2026-12-09",
         "linkFor": "95191352800"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 22.0,
+        "fat": 16.0,
+        "calcium": 0.73,
+        "phosphorus": 0.56,
+        "fiber": 2.5,
+        "ash": 5.6,
+        "moisture": 10.5
+      },
+      "ingredients": "육분(닭, 오리), 밀가루, 쌀, 동물성 유지(닭, 오리), 옥수수, 옥수수가루, 유도 단백질(닭, 칠면조, 어류), 밀, 옥수수 글루텐, 밀 글루텐, 사탕무박, 양조효모, 대두유, 차전자피식이섬유, 비타민제 합제, 혼합광물질류 합제, 염화콜린, 어유, 정제소금, 프락토올리고당, 염화칼륨, 폴리인산나트륨(0.35%), 소르빈산칼륨, 비타민 E, 탄산칼슘, DL-메티오닌, L-라이신, 비타민 C, 해조유(EPA+DHA의 원료), 식물성 유지, 산화마그네슘, 로즈마리 추출물.",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251034772",
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/x-small-adult-1003",
+        "name": "엑스스몰 어덜트"
+      },
+      "kcal": 4001,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/x-small-adult-1003",
+        "name": "엑스스몰 어덜트",
+        "ordered": true
+      }
     },
     {
       "id": "jj3W8ZPJ36",
@@ -63444,12 +63540,19 @@
         "linkFor": "93990703562"
       },
       "nutrition": null,
-      "ingredients": null,
+      "ingredients": "옥수수,   육분 (닭, 오리), 밀 글루텐, 쌀, 동물성 지방 (닭, 오리), 혼합광물질류 합제, 밀, 동물성 유도단백질(닭, 칠면조), 옥수수   글루텐, 사탕무박, 분말셀룰로스, 대두유, 어유, 차전자피, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료)   (0.20%), 효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 글루코사민, 프로비타민A(베타카로틴),   뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트,   유카추출물, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251034774",
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "kcal": 3812,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/puppy---maxi-3006",
+        "name": "맥시 퍼피",
+        "ordered": true
+      }
     },
     {
       "id": "jj3W85FSpw",
