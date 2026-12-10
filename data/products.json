@@ -63688,13 +63688,33 @@
         "linkedAt": "2026-12-10",
         "linkFor": "96467441164"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 28.0,
+        "fat": 20.0,
+        "calcium": 0.65,
+        "phosphorus": 0.57,
+        "fiber": 2.8,
+        "ash": 6.7,
+        "moisture": 9.0
+      },
+      "ingredients": "육분(닭), 쌀가루, 동물성 지방(닭, 오리, 돼지), 밀가루, 동물성 유도단백질(닭, 칠면조, 돼지), 밀 글루텐, 옥수수 글루텐, 보리, 사탕무박, 효모, 어유, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 프럭토올리고당, 금잔화 분말, 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨 - 항산화제.",
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251034793",
-      "ingredientTriedAt": "2026-12-09"
+      "ingredientTriedAt": "2026-12-09",
+      "nutritionSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-digestive-care-2447",
+        "name": "미니 다이제스티브 케어"
+      },
+      "kcal": 4257,
+      "ingredientSource": {
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-digestive-care-2447",
+        "name": "미니 다이제스티브 케어",
+        "ordered": true
+      }
     },
     {
       "id": "jlDeLTyqlM",
@@ -63718,13 +63738,29 @@
         "linkedAt": "2026-12-10",
         "linkFor": "95136063589"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 28.0,
+        "fat": 18.0,
+        "fiber": 4.0,
+        "moisture": 10.0,
+        "calcium": 1.1,
+        "phosphorus": 1.0,
+        "omega6": 2.8,
+        "omega3": 0.8
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251017701",
-      "ingredientTriedAt": "2026-12-09"
+      "ingredientTriedAt": "2026-12-09",
+      "nutritionSource": {
+        "site": "nowfresh.com",
+        "url": "https://nowfresh.com/en/dog-food/dry/grain-free-small-breed-puppy-recipe-with-turkey-salmon-duck",
+        "name": "Small Breed Puppy Turkey, Salmon & Duck Grain-Free Dry Dog Food"
+      },
+      "kcal": 3773,
+      "ingredientsEn": "de-boned turkey, whole dried egg, peas, pea flour, potatoes, potato flour, canola oil (preserved with mixed tocopherols), natural flavour, monocalcium phosphate, coconut oil (preserved with mixed tocopherols), de-boned salmon, de-boned duck, flaxseed, apples, pea fibre, calcium carbonate, suncured alfalfa, tomato, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, marine microalgae oil, dried chicory root, choline chloride, taurine, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, potassium chloride, L-carnitine, dried rosemary"
     }
   ]
 }
