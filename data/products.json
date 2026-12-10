@@ -1597,7 +1597,7 @@
         "productId": "9722448304",
         "itemId": "29095337145",
         "vendorItemId": "96344977173",
-        "name": "윌로펫 뉴트리탑 시니어 강아지 소프트사료",
+        "name": "월로펫 시니어 강아지 뉴트리탑 소프트사료",
         "keyword": "윌로펫 뉴트리탑 시니어",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
@@ -1624,10 +1624,6 @@
         "site": "aboutpet",
         "id": "GI251045395",
         "name": "윌로펫 뉴트리탑 시니어 3kg"
-      },
-      "inactive": {
-        "since": "2026-12-08",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -11416,7 +11412,7 @@
         "productId": "9779601058",
         "itemId": "29277612313",
         "vendorItemId": "93974622467",
-        "name": "하림펫푸드 전연령 밥이보약 알맞은 체중 강아지사료",
+        "name": "밥이보약 Dog 알맞은 체중 8kg",
         "keyword": "하림펫푸드 밥이보약 독 알맞은 체중",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
@@ -16713,11 +16709,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kwV6fn4K",
@@ -19331,7 +19323,7 @@
       "category": "cat-goods",
       "brand": "하이포닉",
       "name": "하이포닉 알러제닉 저자극 모든고양이용 무향 샴푸",
-      "link": "https://link.coupang.com/a/i6BaYSXwnk",
+      "link": "https://link.coupang.com/a/jl6xLzOa8i",
       "image": "https://ads-partners.coupang.com/image1/z0FVtth75uuPPe93zzMOALrfEmJvpwIJkLUxG2XOuqFtClF84ilIVbH8r0z5xOevLI9yVQ_o4HaqHUnL5oKISOw0j33HDob745VGSWm6_hjFCc8FewiBPuuNP-oxPF3A23FBavLD88OQVGyrMScYrVacKoRWk41qOv9fLsw7d8wL-L_clOkICIAyVSROgrX6smyhjrnpRHtI6Mg8mc5_4JLAk4uI02y7U5TEYXXPMZXluGWvjx-NR7lzAYXEE63joiKFxRky4yvossdj3LZli_5uU55mmC4c96WGY1gMk5SrbX0xRR1Q3zejDyGUgeEK7vFOrQoxlENRxrk9vynbBHJbAF__KPX3SJuWYxFQA6Bmdtn3elcPYBDirJgrx8XLDT5xw5mOrk30Mz-neg-m8a0zLQLNvuSm0qjTKrwJqli9wH5CCJLC71FmJgWJu3OmS6t22XeW77L9WQ1jGRg_gEg7wLgMTI8wcMpyJu4xaB81c46wROtwaF3Uko7AB-uCOomx14X2-Wk-JZX2",
       "imageSource": {
         "site": "coupang",
@@ -19341,12 +19333,12 @@
       "coupang": {
         "productId": "22882897",
         "itemId": "88850218",
-        "vendorItemId": "3153249793",
-        "name": "하이포닉 알러제닉 저자극 모든고양이용 무향 샴푸",
+        "vendorItemId": "77044998267",
+        "name": "하이포닉 알러제닉 저자극 모든고양이용 무향 샴푸, 300ml, 1개",
         "keyword": "하이포닉 알러제닉 저자극 모든고양이용 무향 샴푸",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "linkFor": "3153249793"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-10",
+        "linkFor": "77044998267"
       },
       "nutrition": null,
       "ingredients": null,
@@ -19496,11 +19488,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kOMn6vf2",
@@ -21017,11 +21005,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2kZPdkUSG",
@@ -24252,11 +24236,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2ljj2INI4",
@@ -33491,11 +33471,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mgLvtY8y",
@@ -34032,11 +34008,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-06",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i3S87MbsGa",
@@ -43913,11 +43885,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6fYxPp3h6",
@@ -52266,7 +52234,7 @@
       "category": "dog-treat",
       "brand": "아침애",
       "name": "아침애간식 애견용 버거",
-      "link": "https://link.coupang.com/a/i9DTPO68pE",
+      "link": "https://link.coupang.com/a/jl6xLIP3L2",
       "image": "https://ads-partners.coupang.com/image1/ry-WuVDOeWjR7GCsrwhBRg849-mL1CbpEo9F2uSvMaLwAOFTFQ44Y0q0oGgLV3836pkPcg1KWPeN9WGLg8HJflg8-t8KVRuiGwQJRMOrMhTtcpbso59zbkLY2V0VrudGo7nA6atPJ7MIuCBVGiMPc0zBVZzia84LB2l71HTPFqXGKdsur1GHB4Z424r27EgoKOg_79WUfpl67JRVG0UAM_PI7faRsJHZBLgiyJ5iaJ6rrZteXotNdkDiM2jntcStqZniVMSmeXTmPWXzGBqgOs-aS1seanDNacv15mkQegLpPJ9ETNgQBq2s1aBwpdjv5uM-2_Pi_-m6crd7T8sqNbe9TybjV9fnGgAXWgbwGcF3ABE_6Wm-zKE-s6tMF_7k3d9AfaP4V_X7upmyThRiqpJDbxvSpouwuxrg7R5URFa__RF-iw7jhbrCL_3qbATljouTyhJTXwzoOozYh2TvVHijqNkWWRQAgS7V7AcsHcgiifQEV9oGgOzfZLA8t_yQErcmrXO6d_jC2Eqr1dxoLJBgNQCmcFgCTW-Y3NDIlR-CsXDjZyZCUs8azFygHLTtkFRcXOD2qwooW9MzC4M181yMIKHfN2X_g_c=",
       "imageSource": {
         "site": "coupang",
@@ -52276,12 +52244,12 @@
       "coupang": {
         "productId": "664294",
         "itemId": "24421306412",
-        "vendorItemId": "92134971375",
+        "vendorItemId": "91434629374",
         "name": "아침애간식 애견용 버거",
         "keyword": "아침애간식 애견용 버거",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-02",
-        "linkFor": "92134971375"
+        "linkedAt": "2026-12-10",
+        "linkFor": "91434629374"
       },
       "nutrition": null,
       "ingredients": null,
@@ -55923,11 +55891,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZFW8oj24",
@@ -60157,11 +60121,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji7ittCwvI",
