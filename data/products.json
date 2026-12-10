@@ -2300,7 +2300,7 @@
       "category": "dog-supplement",
       "brand": "인트라젠",
       "name": "인트라젠 반려동물 플러스 영양제",
-      "link": "https://link.coupang.com/a/jnlT3Ggpu8",
+      "link": "https://link.coupang.com/a/jnHe3acWJ2",
       "image": "https://ads-partners.coupang.com/image1/Uc-_QmZRohb1-ep3UTJ-ags9dUojLZ9JIPBCIPr1x8lhwirigNMgL3OEfwPaC_gQ7N5VLfrH9wPIBYZavHhYHZxxMga5jCDGyvDPjQWu2d1aFzmdxKrWRmOUuxGXaejay88VXicNQ4RcwM08GNwlML2GR_mvnmr9YJUaXjdIqtm8QZvM_1Ep9KBrk4WizdGPGoIC2LQ5KsrWwEXh284pRuXhwDG8ITYvNcOVkHfOexNhwUVBBcU5ch2qVegjFyqHCj345X9PMB5rlttjo0I301AAW36dKCUnDOFuMd7uZw4QEhiMLfUODsVQ9KpfjYSQt0hISW_xl89odVB-1AS3FigBngs6_e2RHwDL6Xli2YXLsJR-gX-nWxtijX2tk9b6X0SHuyrVu4v_ZiyGEyI7OND4uBPYi6YFNqSUyifhArkXJmZxJxbIXvJD99rB16FDvop3Xvqy7xL9kiEoQL9Iq2ZmO-rMnX2cxFDsjAeQWLjQO1HSg7eRfatFUzFoOrhDd8MgpW8EhV2O96l83C7aTEyIaLzNhFS-Ia0cDgaV",
       "imageSource": {
         "site": "coupang",
@@ -2310,7 +2310,7 @@
       "coupang": {
         "productId": "243953644",
         "itemId": "29220704977",
-        "vendorItemId": "92654136797",
+        "vendorItemId": "92085730832",
         "name": "인트라젠 반려동물 플러스 영양제",
         "keyword": "인트라젠 플러스 영양제",
         "linkedBy": "seller",
@@ -2318,7 +2318,7 @@
         "grams": 240,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "92654136797"
+        "linkFor": "92085730832"
       },
       "nutrition": null,
       "ingredients": null,
@@ -5015,10 +5015,6 @@
         "site": "aboutpet",
         "id": "PI000013066",
         "name": "닥터소프트 야채&식이섬유 1.2kg"
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5200,10 +5196,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8-%EC%9E%91%EC%9D%80%EC%9E%85%EC%9E%90-10kg/1823/",
         "name": "에코1 양고기 작은입자"
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -9600,11 +9592,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128185",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXO0KVlelU",
@@ -9704,10 +9692,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251129314",
         "name": "윌로펫 헬시포뮬러 헬시웨이트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13202,11 +13186,7 @@
         "name": "페르시안 어덜트",
         "ordered": true
       },
-      "kcal": 4136,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 4136
     },
     {
       "id": "i2j4PUCaWa",
@@ -13749,10 +13729,6 @@
         "site": "aboutpet",
         "id": "GI251045398",
         "name": "윌로펫 뉴트리탑 면역 3kg"
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -16510,11 +16486,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-05",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuzmrbCC",
@@ -16857,11 +16829,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kwV6fn4K",
@@ -18593,11 +18561,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kHXPsuZ2",
@@ -19644,11 +19608,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kOMn6vf2",
@@ -20726,11 +20686,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2kVmejYTA",
@@ -21169,11 +21125,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2kZPdkUSG",
@@ -23707,11 +23659,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2leQOyduC",
@@ -26005,11 +25953,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2luCsM3jg",
@@ -32651,7 +32595,7 @@
       "category": "cat-treat",
       "brand": "보노네이처",
       "name": "보노네이처 보노까까 고양이스낵, 60g, 48개, 혼합",
-      "link": "https://link.coupang.com/a/i6swPfKBiu",
+      "link": "https://link.coupang.com/a/jnHe22sEG4",
       "image": "https://ads-partners.coupang.com/image1/BF3nuJYu29YBUSEUBOKHo6eCYk1I3KMdTquT868ALDl8TFNjmfea73Gi2WSTg77C_HJuXg4kiF_yBg2Z8ftxZ8p8QKH3aRsJarpWvzqz87e7wOfXtk2vll6-y_jm6PgdlFYG2oYYBpPs5XRuyeutvrTO5wIZy_mAGsgfjLlYpvSHqkJHY9rBexEbuUrto67RqbxuCAtnWFepxsURCQ3PwR4LBTl7YEr2MnWN8GCz4TXm5cCE90gCsjc3jcT4K2T5LEoaMiWdpho1rb0eVx6FkNFjSZh3QGMYD-3a8ShYeMbCWBnif4cHqd6uqp5m_Xwe37y8s4RmVngHE6UfufpLyP_PKqpXYQuDu9VpwUxHdgrexfPz_2FYH7YbzkIMJdK0RppsJhdCaWbNcJUdDyEWbIwbM8_R-gj5c4moel7Y42fM45TBwWaMxZFhlJGuzfu3rq6QXRaF0t_RD12w-mKoqVhg75dkM5WFsnQo5VlvMHM0hnFAZkVyAO8fjBZMp1HhZK0OVzV8pDjo06JFlpZbtg==",
       "imageSource": {
         "site": "coupang",
@@ -32661,12 +32605,12 @@
       "coupang": {
         "productId": "9744347630",
         "itemId": "29169087356",
-        "vendorItemId": "96121756003",
+        "vendorItemId": "91423313373",
         "name": "보노네이처 보노까까 고양이스낵, 60g, 48개, 혼합",
         "keyword": "보노네이처 보노까까 고양이스낵, 60g, 48개, 혼합",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "linkFor": "96121756003"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-11",
+        "linkFor": "91423313373"
       },
       "nutrition": null,
       "ingredients": null,
@@ -37604,11 +37548,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXAKLiC",
@@ -38573,11 +38513,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i573qAZkNE",
@@ -38663,11 +38599,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i573qTcJRk",
@@ -39916,11 +39848,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i58bBeYUtE",
@@ -41036,11 +40964,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6bYPULgbs",
@@ -46325,11 +46249,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6gfNc3wl2",
@@ -47133,11 +47053,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kdgMKcF2",
@@ -47344,11 +47260,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kdhnJejQ",
@@ -50913,11 +50825,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6oEGSJW6m",
@@ -53220,11 +53128,7 @@
         "name": "페르시안 어덜트",
         "ordered": true
       },
-      "kcal": 4136,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 4136
     },
     {
       "id": "i8la7FHDwW",
@@ -56897,11 +56801,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jiZJ4cQrxA",
@@ -57977,7 +57877,7 @@
       "category": "dog-goods",
       "brand": "펫친구",
       "name": "펫친구 작품패드 가성비패드 배변패드 400매 강아지 애견패드 강아지패드",
-      "link": "https://link.coupang.com/a/jk4BsCNOMK",
+      "link": "https://link.coupang.com/a/jnHe276nHU",
       "image": "https://ads-partners.coupang.com/image1/zWlkcH2cEW1QVJ7szd6G9MCbo_z0MXwbqgWqR5ECEFbR4HyZrLcdBvAf-eUCJ6BAm-c_N-z1fkxtT53yxIFeq5R69_ANfyOweL-p-iCxphuEVx3gqum7xVjsPSzVSe4TF8PSgjqL-npBx98HxiNPwUif0vsAUowjUqUbaN2KVl4by9ztkv8Ib1bHjns70cHsh6oDYXH4XHt3bFSZpNvegOI1dUG8cNtj22kpHylD9ljBUeCpTfmBbkmxPh9uXR1rZUID2OI_sYYtbxwuMiyOyLM-THEsAaeSMa0ugY0rgrfE5H8CSRb6i531QMDGbS-iJGR5r2cO8xnR0GDrqzweSDBRpLPsU6bTypIV3j9OWE3azipDK9OH3cengcY9G5d4AmfL3K08lMe-JhMUvb3Opf2JoJgzKTCGuXpK_O0SL4nQgvvCUJ2Jlt81MjJrJhvJ6aHEAcB6idoUzSiewrFL1Gz2xwNqP81FTuM8cdGER0IdxqXcqA4_HBCoIBz6rReVQZ5jw3G0QnAdHBd-0MiVuQ49H9YkHler4b-H6ZCF1QkT_WR6qKU=",
       "imageSource": {
         "site": "coupang",
@@ -57987,12 +57887,12 @@
       "coupang": {
         "productId": "1202122649",
         "itemId": "13854786836",
-        "vendorItemId": "70185308142",
+        "vendorItemId": "92135876871",
         "name": "펫친구 작품패드 가성비패드 배변패드 400매 강아지 애견패드 강아지패드",
         "keyword": "펫친구 작품패드 가성비패드 배변패드 400매 강아지 애견패드 강아지패드",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-09",
-        "linkFor": "70185308142"
+        "linkedAt": "2026-12-11",
+        "linkFor": "92135876871"
       },
       "nutrition": null,
       "ingredients": null,
@@ -63160,11 +63060,7 @@
         "name": "라이트 웨이트케어",
         "ordered": true
       },
-      "kcal": 3351,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 3351
     },
     {
       "id": "jj3WZu7Gii",
