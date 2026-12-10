@@ -302,7 +302,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 포메라니안 어덜트 강아지 사료 (랜덤 간식 증정)",
-      "link": "https://link.coupang.com/a/iPh2sOHl4m",
+      "link": "https://link.coupang.com/a/jmNssTlswS",
       "image": "https://prd-image-optimizer-cdn.aboutpet.co.kr/aboutPet/images/goods/GI251025380/b0add5fd-30b1-4505-9e54-0733d5833dbd.jpg?type=f&w=288&h=288&quality=90&align=4",
       "nutrition": {
         "protein": 24.0,
@@ -340,6 +340,16 @@
       "inactive": {
         "since": "2026-11-26",
         "reason": "쿠팡 검색에서 찾지 못함"
+      },
+      "coupang": {
+        "productId": "2070709235",
+        "itemId": "23995336230",
+        "vendorItemId": "94280237757",
+        "name": "로얄캐닌 포메라니안 어덜트 1.5kg + 말랑 덴탈츄 1개 증정 피모 피부 장 관절건강",
+        "keyword": "로얄캐닌 포메라니안 어덜트 강아지 사료",
+        "linkedBy": "link",
+        "linkedAt": "2026-12-10",
+        "linkFor": "94280237757"
       }
     },
     {
@@ -23469,7 +23479,7 @@
         "productId": "9750898384",
         "itemId": "29197309649",
         "vendorItemId": "96117845304",
-        "name": "동원뉴트리플랜 전연령 강아지 데일리뮨 소프트 조인트 건식사료",
+        "name": "동원뉴트리플랜 어덜트 강아지 데일리뮨 소프트 조인트 건식사료",
         "keyword": "동원뉴트리플랜 전연령 강아지 데일리뮨 소프트 조인트 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -23481,11 +23491,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2leQuGin6",
@@ -27011,7 +27017,7 @@
       "category": "dog-food",
       "brand": "now",
       "name": "now 어덜트 강아지 프레쉬 스몰브리드 건식사료, 칠면조, 1.36kg, 1개",
-      "link": "https://link.coupang.com/a/jmrZxVSc1Y",
+      "link": "https://link.coupang.com/a/jmNssXt5qe",
       "image": "https://ads-partners.coupang.com/image1/HEIqvC1TXk1TYpOFHNxQKF0LnJNUCGKKODqdQpa3MHyV5A6vKItpWKUx2Fq45mttGC8SvyIx-prsjRWUari2tHew5Q57b6aEtJTDmNOjOKwZzBx3vZLNi4VHvCe6ChPxxpzrZ_Q6LHXhQI7J-hAkF4xrfkbGmQ0n40Kvaq2mqgAMsTMLPPvwjC8ghqbmG52MpiE0Sggz71V9Om6ypkIRSTnHAU17upIyASslNcrowtyGFzIOrNs8FexWmduDsQuoQS8OFLU0K1R07AIslyCjGrYOt6dJzkjmiAVSrvuPlfHIR5EPEUkiPXXCS1Gj3i_hQqDM0kLyDYIYfrUNqdAe43AW9pmJGAAxWjRQXcDWgz00VIcKOexKEPTyaE61hJ9hk3EvryvLMX_AoR45XBoPnbGdTEJ-ezdJk0iZO7l5Z7WZvFJ8lwDjCI6Q2918Xs5EOtQGYlY61sFGLxPf6n1LdBd-lMW4dtKnSHvpSmJz_Wq4NEdUVPtICESy6ZdV4-G481eOmorjx5j2IWZAq_LtxR6J8lqcLKupXbI5W1se-RjeZb3fM_IMRoOcPg5nQdwKhyxg5peKZcSe3zw=",
       "imageSource": {
         "site": "coupang",
@@ -27021,12 +27027,12 @@
       "coupang": {
         "productId": "8596108828",
         "itemId": "18331648856",
-        "vendorItemId": "96378164487",
+        "vendorItemId": "82298457551",
         "name": "now 어덜트 강아지 프레쉬 스몰브리드 건식사료, 칠면조, 1.36kg, 1개",
         "keyword": "now 어덜트 강아지 프레쉬 스몰브리드 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-10",
-        "linkFor": "96378164487"
+        "linkFor": "82298457551"
       },
       "nutrition": null,
       "ingredients": null,
@@ -37473,11 +37479,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXAKLiC",
@@ -38445,7 +38447,7 @@
       "category": "dog-food",
       "brand": "페츠베리머치",
       "name": "페츠베리머치 강아지사료 눈물사료 눈물자국 알러지 사료, 연어, 1kg, 5개",
-      "link": "https://link.coupang.com/a/jkYA12zyDI",
+      "link": "https://link.coupang.com/a/jmNss3JJ7s",
       "image": "https://ads-partners.coupang.com/image1/czgknLZ-6xmCZaaLczybYWavZ2XUxQooaViwEW8U11AULLQoN-xNl_XwZhfGeB7RxuywSNBk8Lv-DXCAgxwSqX6HkePR6fPRRprlWVDR3cqNWAgE5lo4l4MKnXSLmrS8QHcWF6-jJ4glZyp_N5eg1Mz4a1n5Z3HQABU-PGR2DkVo53hUQtMJ47ObWEY_wftkEGHxMDx15wqrRmgkBP2h1Q7Wi_xTTnKeIXUzZEjLvxwxSTFKSozjxUTGl-SIGY2Z72dyaaq1FQwe9568kl82LlQrj5I9ixSMEY8mJm8ExIbVKdmuHbxaFOb29uD0kj_DwiFHAbHOQAYVJp765ccDRIUWU4qlO5yPb8VVWUikEz04vbwQzvoG50rhXg7PKuEhm2xUufnc9wqEVBbS40pVgUaIA52fZXTfaMOVkv6xZoAYbgtgJMqFozDLgQleazLQmso09uixA1PVyCQjNoTrMeUSPe89KIKWyrohxJmtLvCo7VCLudHbJFsisxcvqtw6qqSYeX77qrNhyROUoDom4sEB-sJoR0yBMuU=",
       "imageSource": {
         "site": "coupang",
@@ -38455,12 +38457,12 @@
       "coupang": {
         "productId": "7716799975",
         "itemId": "20699020247",
-        "vendorItemId": "85709537695",
+        "vendorItemId": "86931701059",
         "name": "페츠베리머치 강아지사료 눈물사료 눈물자국 알러지 사료, 연어, 1kg, 5개",
         "keyword": "페츠베리머치 강아지사료 눈물사료 눈물자국 알러지 사료, 연어, 1kg, 5개",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-09",
-        "linkFor": "85709537695"
+        "linkedAt": "2026-12-10",
+        "linkFor": "86931701059"
       },
       "nutrition": null,
       "ingredients": null,
@@ -52036,10 +52038,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251109475",
         "name": "레오나르도 순수생육 연어 (캣)",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
