@@ -16182,7 +16182,7 @@
       "category": "dog-treat",
       "brand": "리첼",
       "name": "리첼 강아지 자연에서 온 건조간식",
-      "link": "https://link.coupang.com/a/jlK60VYgFg",
+      "link": "https://link.coupang.com/a/joJzlhoxMq",
       "image": "https://ads-partners.coupang.com/image1/g8ZWniNQgmHXPn4Bgz04Qs2BPfEqjXQ1_leq63Wk5qqWk_BgDuVcC3uWXOvRZmi52NVNeyTXedjQcYrudpJeXewGj9EvMjM1vHqTVcBTPXNTC3fwBAHbWOUT6rVYZfioTOI59_HvCkpYGZ9dagmObGqUfpnBi_NUcvdYO9zH1cQcSdyXyhjI9TZZ8vVO37S289PE-1WeF2VteNBgFRQ2xY0i5T5oq4PrYGmvMpYHlznNt9LulRxVbQb_4NoaOGA0FRJkZqugHT7oLBh6CzTzkrcM09_ShggF92zJViq-qeO4gzmzAAVY3ng0jmIbuIsmEj5uCa4KyFCgNe43xA8-ZuriLOY71I_MMBbHyqGvoNgKRKiCBMHIqUdBHseyhrbh1_shTqRBiaaz4oA3ep7Rkm7OMoy03cYN1CGnKgCgS9Gw14jyCUeYMmTlsQueH0sMGGf8tcQG3eZP39xsSCOF56KjDUet7p3mdCZa9xYifwHu67bDkhtIQP5mUq84AH6g_MyZL-BVup9oJZ9eBRy28js3YKl01G2DG8r2y4JVHme3gK7DQT5inot_gyDFRhyiKLD9_jGUU4pX2ukMP87R-H5_AMvXlepN7m0jLmVFUVAf2vlhmg==",
       "imageSource": {
         "site": "coupang",
@@ -16192,12 +16192,12 @@
       "coupang": {
         "productId": "7632505120",
         "itemId": "20260762451",
-        "vendorItemId": "91464747169",
+        "vendorItemId": "87348290688",
         "name": "리첼 강아지 자연에서 온 건조간식",
         "keyword": "리첼 강아지 자연에서 온 건조간식",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-10",
-        "linkFor": "91464747169"
+        "linkedAt": "2026-12-11",
+        "linkFor": "87348290688"
       },
       "nutrition": null,
       "ingredients": null,
@@ -49818,11 +49818,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyNK1Mpo",
