@@ -533,10 +533,6 @@
         "site": "aboutpet",
         "id": "GI251053473",
         "name": "[최대7천원쿠폰] 아카나 홈스테드 하비스트 캣 4.5kg"
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -4006,10 +4002,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/digestive-care-2555",
         "name": "다이제스티브 케어"
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -17382,11 +17374,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2ky9QrO9I",
@@ -54308,11 +54296,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-08",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZqzEQdmC",
