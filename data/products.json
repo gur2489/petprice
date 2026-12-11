@@ -1745,10 +1745,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/mini-indoor-adult-2434",
         "name": "미니 인도어 어덜트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-07",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -2293,7 +2289,7 @@
       "category": "dog-supplement",
       "brand": "인트라젠",
       "name": "인트라젠 반려동물 플러스 영양제",
-      "link": "https://link.coupang.com/a/jnHe3acWJ2",
+      "link": "https://link.coupang.com/a/jon7r6h5NI",
       "image": "https://ads-partners.coupang.com/image1/Uc-_QmZRohb1-ep3UTJ-ags9dUojLZ9JIPBCIPr1x8lhwirigNMgL3OEfwPaC_gQ7N5VLfrH9wPIBYZavHhYHZxxMga5jCDGyvDPjQWu2d1aFzmdxKrWRmOUuxGXaejay88VXicNQ4RcwM08GNwlML2GR_mvnmr9YJUaXjdIqtm8QZvM_1Ep9KBrk4WizdGPGoIC2LQ5KsrWwEXh284pRuXhwDG8ITYvNcOVkHfOexNhwUVBBcU5ch2qVegjFyqHCj345X9PMB5rlttjo0I301AAW36dKCUnDOFuMd7uZw4QEhiMLfUODsVQ9KpfjYSQt0hISW_xl89odVB-1AS3FigBngs6_e2RHwDL6Xli2YXLsJR-gX-nWxtijX2tk9b6X0SHuyrVu4v_ZiyGEyI7OND4uBPYi6YFNqSUyifhArkXJmZxJxbIXvJD99rB16FDvop3Xvqy7xL9kiEoQL9Iq2ZmO-rMnX2cxFDsjAeQWLjQO1HSg7eRfatFUzFoOrhDd8MgpW8EhV2O96l83C7aTEyIaLzNhFS-Ia0cDgaV",
       "imageSource": {
         "site": "coupang",
@@ -2303,7 +2299,7 @@
       "coupang": {
         "productId": "243953644",
         "itemId": "29220704977",
-        "vendorItemId": "92085730832",
+        "vendorItemId": "90971203570",
         "name": "인트라젠 반려동물 플러스 영양제",
         "keyword": "인트라젠 플러스 영양제",
         "linkedBy": "seller",
@@ -2311,7 +2307,7 @@
         "grams": 240,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "92085730832"
+        "linkFor": "90971203570"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8556,7 +8552,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 미디엄 라이트 웨이트 케어 12kg",
-      "link": "https://link.coupang.com/a/jggg9CgDPU",
+      "link": "https://link.coupang.com/a/jon7sbnBh6",
       "image": "https://ads-partners.coupang.com/image1/1bkV8eQMTm7kSWPI1fd-7_1h7mub97N6ptCqnZHlpqHz8UE6TtrcfUTIebRN3iDBhslO19e5h-98Y2AX-wCzaMzUgSXAQO2gx1ppo8sVOTaY5xp2RnEqXgg2UG_3OEGznKuoZNAF1Cuh0CH8Gav_TqwB1tfT7UtSSZ_5WPyHFetB7FBUZLJd47QPx6S5eapw9MgBjG2JWfGHlj2t94Puke_0bHDYStPbGH107pp8Pf--g6uj3FwUm7jazVioxrqnWG8mteKgrMyCbXYZWllVwQohXoMsGulms_sQ-rXH4cwj_-vjJSeMVI7o5quSZuoNosXvOI1UqJAEk9BObUGscod4I7rfB65uB01igQ6XSwkO46KcQSaUqJ2K1MAOy0VXXuAyze_S7LOFSBHg6JJUmZ3C4GjW1kK7qiqYxVSr5PZLTGrBvFy48osZfzNCsiYYekXTW_3vz6idRCTBNGG7V9YqHnyhRm9Yf1HkDnFiGQC2hPdulYVSo4zInXuvmMexq-pf00fDRyEPcKtPQnVI0pbjWdTatjlE97XQxpo7URA=",
       "imageSource": {
         "site": "coupang",
@@ -8566,12 +8562,12 @@
       "coupang": {
         "productId": "8159136550",
         "itemId": "23993686930",
-        "vendorItemId": "90920710997",
+        "vendorItemId": "83140285947",
         "name": "로얄캐닌 미디엄 라이트 웨이트 케어 12kg",
         "keyword": "로얄캐닌 독 미디엄 라이트웨이트케어",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-06",
-        "linkFor": "90920710997"
+        "linkedAt": "2026-12-11",
+        "linkFor": "83140285947"
       },
       "nutrition": {
         "protein": 25,
@@ -15582,11 +15578,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYQRLYi",
@@ -16698,11 +16690,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuAaGbD2",
@@ -32568,7 +32556,7 @@
       "category": "cat-treat",
       "brand": "보노네이처",
       "name": "보노네이처 보노까까 고양이스낵, 60g, 48개, 혼합",
-      "link": "https://link.coupang.com/a/jnHe22sEG4",
+      "link": "https://link.coupang.com/a/jon7sgH74S",
       "image": "https://ads-partners.coupang.com/image1/BF3nuJYu29YBUSEUBOKHo6eCYk1I3KMdTquT868ALDl8TFNjmfea73Gi2WSTg77C_HJuXg4kiF_yBg2Z8ftxZ8p8QKH3aRsJarpWvzqz87e7wOfXtk2vll6-y_jm6PgdlFYG2oYYBpPs5XRuyeutvrTO5wIZy_mAGsgfjLlYpvSHqkJHY9rBexEbuUrto67RqbxuCAtnWFepxsURCQ3PwR4LBTl7YEr2MnWN8GCz4TXm5cCE90gCsjc3jcT4K2T5LEoaMiWdpho1rb0eVx6FkNFjSZh3QGMYD-3a8ShYeMbCWBnif4cHqd6uqp5m_Xwe37y8s4RmVngHE6UfufpLyP_PKqpXYQuDu9VpwUxHdgrexfPz_2FYH7YbzkIMJdK0RppsJhdCaWbNcJUdDyEWbIwbM8_R-gj5c4moel7Y42fM45TBwWaMxZFhlJGuzfu3rq6QXRaF0t_RD12w-mKoqVhg75dkM5WFsnQo5VlvMHM0hnFAZkVyAO8fjBZMp1HhZK0OVzV8pDjo06JFlpZbtg==",
       "imageSource": {
         "site": "coupang",
@@ -32578,12 +32566,12 @@
       "coupang": {
         "productId": "9744347630",
         "itemId": "29169087356",
-        "vendorItemId": "91423313373",
+        "vendorItemId": "96121756003",
         "name": "보노네이처 보노까까 고양이스낵, 60g, 48개, 혼합",
         "keyword": "보노네이처 보노까까 고양이스낵, 60g, 48개, 혼합",
         "linkedBy": "seller",
         "linkedAt": "2026-12-11",
-        "linkFor": "91423313373"
+        "linkFor": "96121756003"
       },
       "nutrition": null,
       "ingredients": null,
@@ -41406,11 +41394,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-07",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6bY7AIvoy",
@@ -42113,11 +42097,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b9xgbgc0",
@@ -50361,7 +50341,7 @@
       "category": "cat-treat",
       "brand": "로얄",
       "name": "로얄 수피아, 고양이 간식캔, 85g, 30개, 콤보",
-      "link": "https://link.coupang.com/a/jlp5X5gi1k",
+      "link": "https://link.coupang.com/a/jon7slu3Hw",
       "image": "https://ads-partners.coupang.com/image1/IMc0VOcVlnTVnHKHIArVs9nenHQPNhEWbLcere46V7BVH0PnxE6LP3IciSrTYXc6AcbRBtRLUPzl04haPlH4zFVlU9Op_bxJOqflJ75lTAhCEUDTsqRAg3ppF_diieLW6NKoFx0AWSc47wQKVA5L37L-BoBMTPVk_aeCyGVyB085gVRIC1bkE_g2NZn9G42wnJFqle6UCrjMT8hxLTdUxOJGM0n078LHjxO1pAQCl8D_HjVElgILCwTVVJFjIWQXWYpJQvzmVSOXNFYa8mRWPxHNNlKbSuC1A9ryXzzHbHSXxH221MD3jW_cY1lNAhphmJhNRMrgGneHqMsvKWNBc0dMD6nuVuUkpst-aO52qyRnjga3OHPCxgHWC_l8koMyW5MpxX0CimdDPwfuKbKpkGXS2Y5fVS7j8t3nLT2Fz4WDjQzP8adTcPf-pOc3lhQJ_52ThqKLTFUGM8iQBQ3EdmoJFFrYtEonrB4RzLPmV0sh96xREoyqhCZU4hS6O6BhoLG_-Ys8X9hhsr81zJmkNzTpbCSx5mM=",
       "imageSource": {
         "site": "coupang",
@@ -50371,12 +50351,12 @@
       "coupang": {
         "productId": "8618868749",
         "itemId": "28527118767",
-        "vendorItemId": "91191500290",
+        "vendorItemId": "94733689727",
         "name": "로얄 수피아, 고양이 간식캔, 85g, 30개, 콤보",
         "keyword": "로얄 수피아, 고양이 간식캔, 85g, 30개, 콤보",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-09",
-        "linkFor": "91191500290"
+        "linkedAt": "2026-12-11",
+        "linkFor": "94733689727"
       },
       "nutrition": null,
       "ingredients": null,
@@ -55447,11 +55427,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPZ4BEa",
@@ -57275,11 +57251,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji2XPZFxMy",
