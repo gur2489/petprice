@@ -2103,10 +2103,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103467",
         "name": "오리젠 스몰브리드 마린피쉬",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-03",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -3447,7 +3443,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 라브라도 리트리버 어덜트 3kg /강아지사료",
-      "link": "https://link.coupang.com/a/jlRiXb3MBM",
+      "link": "https://link.coupang.com/a/jpMfw46o4i",
       "image": "https://ads-partners.coupang.com/image1/rWDkHESczSi31aDbrc6Z7q5eTYmKPSikvQnEazUEXR1fhbG9JAGiX8E2VsVEaK8aB6SVYyPiRsnLW2-1GjY6KMmWJc0A1P1E9WwmcFWLrb7qTE5ra-xRMQpQ_YDb2rt-D-7MsxqnQ9YPXNbwgs1NB3SGoX6D7x8QOUvE2iZD7OcbGSyWxCuPloqacNcsTE4lodnmvnMrhWHSJ2DAXBWXzQEqoGjDRWGkTuNiAEeWMPPhwEC10UrCsH8mJyvp0sFKjXOkccNy4WTyplTJKF0Oo0TOnojc6bwJemQUzaMYkemNhH7HuZYLB34Pj75MhqaHj8KfbcVTnrRUd6sq2026qegVRheORzmiJN29LeBA6xNSaaT-a8JSvhGRhmgaXtWO0s3WDnkF90TytbrPh50pyRHP1FhRtUXfBbocsPTuOy9FVUNZeiN1TWPutTZ9QRRulvuNCKFnQRd8dVSrW8JNaiX3HlfnFs9lTylFYPvHAm8ojErKRA14B0IA3EGOJq5hU87IKNyvAZOpfTNEnxc4RJRH-zBFRVhyMph5JYaXZV3yqPizBxaALjQ6ZFoNK4rP3f79bSoYC0yRnW1O3Xkhq1_2KWmOplowmSe-LqV38A==",
       "imageSource": {
         "site": "coupang",
@@ -3457,12 +3453,12 @@
       "coupang": {
         "productId": "5560761653",
         "itemId": "9372767729",
-        "vendorItemId": "93858582099",
+        "vendorItemId": "91084146338",
         "name": "로얄캐닌 라브라도 리트리버 어덜트 3kg /강아지사료",
         "keyword": "로얄캐닌 라브라도리트리버 어덜트 관절건강",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-10",
-        "linkFor": "93858582099"
+        "linkedAt": "2026-12-12",
+        "linkFor": "91084146338"
       },
       "nutrition": {
         "protein": 28.0,
@@ -7874,10 +7870,6 @@
         "site": "aboutpet",
         "id": "PI000005738",
         "name": "레오나르도 그레인프리 폴트리 1.8kg"
-      },
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13631,10 +13623,6 @@
         "site": "aboutpet",
         "id": "GI251024552",
         "name": "퍼시캣 연어 레시피 1kg"
-      },
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -14010,11 +13998,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GI251111592",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-02",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2j4XJ4AWO",
@@ -15621,11 +15605,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYNY2bk",
@@ -17769,11 +17749,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kDuesUhM",
@@ -26348,11 +26324,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lu8aNAGq",
@@ -36915,11 +36887,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57QPkEcoe",
@@ -57146,11 +57114,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jiZKmjNCUu",
