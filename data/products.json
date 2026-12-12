@@ -868,11 +868,7 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
         "name": "라이트 웨이트케어"
       },
-      "kcal": 3351,
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 3351
     },
     {
       "id": "iXNsBz3oAe",
@@ -12992,10 +12988,6 @@
         "site": "aboutpet",
         "id": "GI251050969",
         "name": "아카나 바운티풀 캐치 캣 4.5kg"
-      },
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -16667,11 +16659,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuzB5Sgu",
@@ -56371,11 +56359,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-10",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZFW8oj24",
