@@ -15204,7 +15204,7 @@
       "category": "cat-treat",
       "brand": "이나바",
       "name": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
-      "link": "https://link.coupang.com/a/jnv3aUPCc8",
+      "link": "https://link.coupang.com/a/jp7GoJua0y",
       "image": "https://image15.coupangcdn.com/image/retail/images/70652565278571-e4409ae2-26b6-4c07-9bf2-fcbb298b3fa4.jpg",
       "imageSource": {
         "site": "coupang",
@@ -15214,12 +15214,12 @@
       "coupang": {
         "productId": "4802816",
         "itemId": "20133062372",
-        "vendorItemId": "87612432006",
+        "vendorItemId": "95975530457",
         "name": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
         "keyword": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-11",
-        "linkFor": "87612432006"
+        "linkedAt": "2026-12-12",
+        "linkFor": "95975530457"
       },
       "nutrition": null,
       "ingredients": null,
@@ -15630,11 +15630,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYQRLYi",
@@ -16746,11 +16742,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuAaGbD2",
@@ -58355,11 +58347,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji634DL0WO",
