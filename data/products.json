@@ -14604,10 +14604,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/dachshund-puppy-2437",
         "name": "닥스훈트 퍼피"
-      },
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -20775,11 +20771,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2kVmejYTA",
@@ -37848,11 +37840,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YX5ChjM",
