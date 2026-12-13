@@ -20735,11 +20735,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2kVmejYTA",
@@ -23464,7 +23460,7 @@
         "productId": "7505409523",
         "itemId": "18713063466",
         "vendorItemId": "82403712406",
-        "name": "보노네이처 케어1 유기농70% 가수분해 (피부&관절&눈건강) 기능성 강아지 오리사료, 가수분해 오리, 10kg, 1개",
+        "name": "보노네이처 케어1 유기농70% 가수분해 (피부&관절&눈건강) 기능성 강아지 사료, 가수분해 오리, 10kg, 1개",
         "keyword": "보노네이처 케어1 유기농70% 가수분해 (피부&관절&눈건강) 기능성 강아지 오리사료, 가수",
         "linkedBy": "seller",
         "linkedAt": "2026-12-13",
@@ -55572,7 +55568,7 @@
         "productId": "8989424705",
         "itemId": "26330860717",
         "vendorItemId": "93308130217",
-        "name": "댕댕스타 강아지 덴탈프랜즈 치아건강 챙기시개 간식",
+        "name": "댕댕스타 강아지 덴탈프랜즈 치아건강 챙기시개 간식, 블루베리, 300g, 2개",
         "keyword": "댕댕스타 강아지 덴탈프랜즈 치아건강 챙기시개 간식",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -55582,11 +55578,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-08",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPUqFQy",
