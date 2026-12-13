@@ -1062,10 +1062,6 @@
         "site": "apac.orijenpetfoods.com",
         "url": "https://apac.orijenpetfoods.com/en/dogs/dog-food/ap-ori-ns-small-breed.html",
         "name": "Small Breed Dry Dog Food"
-      },
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -1959,10 +1955,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/x-small-adult-1003",
         "name": "엑스스몰 어덜트"
-      },
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -4748,10 +4740,6 @@
         "site": "aboutpet",
         "id": "GI251017696",
         "name": "[20%쿠폰] 인섹트도그 미니 2kg"
-      },
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5664,10 +5652,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%946-%EC%82%B4%EB%AA%AC/27/",
         "name": "에코6 연어"
-      },
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -10303,10 +10287,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251103028",
         "name": "로투스 오븐 베이키드 도그 치킨 시니어",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -14584,7 +14564,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 닥스훈트 퍼피 1.5kg 강아지사료",
-      "link": "https://link.coupang.com/a/joyzvSJJaS",
+      "link": "https://link.coupang.com/a/jskSOH2vMy",
       "image": "https://ads-partners.coupang.com/image1/2EaEuLXu0_nj3M_T2EWAvuddGQU1lAbEemxmS_vVd_uuRooLthqvOxdX0LF-R-GixlivW7u_pXYiS7n8v-RjScqtYMZwz77nUjC_sKO5ghrwA7AUMgqqu_6eX6kRVYIBduxKTWGsjBIZUp54a-BWZGtFcgnQYD8b2S2I7S_qTP9_vdAqCNvCoAt1zzmbyVdIuQpFwqncr00ymbc_LjSY-CA47oCeYe_Uzibc2x_L0lc7zETNjkM2HrvjbG_QWsMmAIr5FUF3nIVFCFGPe0YXx89LtFspd6Qil7pxlR9F8kenWaQpP_smJWaB1rZNnlNOupHO8Q1EuCdFsw2OXxV5tx45tyv-LZ7gQB3CPFFjl0DYssrd3JtFQlwZ0VF7VSsgEUA6u4TC9hGuTPWUSeXnmlT4b7T1xS1cKxIDL-MO_C9L172I1xrtU99oVpofirc4bVRrDllMWPSSUIZMpayP_4aRkv_ibJbe9RGZ_KlKTa1S_ETPvrLLcL8S4QjQKGj2_E7QGrAC-bcX9GjoVNRbXv1xlQA-7nKl5XXY2DL3jA-fPD2B7GswSMGZ-T7GgxoemdHBaLetTF1KsT1wtFr7NRkRQR8MYvu9l7O2",
       "imageSource": {
         "site": "coupang",
@@ -14594,12 +14574,12 @@
       "coupang": {
         "productId": "332688055",
         "itemId": "19988104562",
-        "vendorItemId": "4174485610",
+        "vendorItemId": "94482792321",
         "name": "로얄캐닌 닥스훈트 퍼피 1.5kg 강아지사료",
         "keyword": "로얄캐닌 닥스훈트 퍼피",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-11",
-        "linkFor": "4174485610"
+        "linkedAt": "2026-12-14",
+        "linkFor": "94482792321"
       },
       "nutrition": {
         "protein": 30.0,
@@ -15305,11 +15285,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2klDUEF7Q",
@@ -16395,11 +16371,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2ksuzleBU",
@@ -16830,11 +16802,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuAaGbD2",
@@ -26093,11 +26061,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2luCsM3jg",
@@ -27556,11 +27520,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lB31eQx2",
@@ -27589,11 +27549,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2lB35WVGu",
@@ -27651,11 +27607,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2lB4hpYXI",
@@ -32629,11 +32581,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l7TnWK72",
@@ -33787,11 +33735,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mgLvtY8y",
@@ -34300,11 +34244,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i3S87GmmgC",
@@ -37764,11 +37704,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXAKLiC",
@@ -37884,11 +37820,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXZ03Sm",
@@ -50121,11 +50053,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyNCMPpk",
@@ -53677,11 +53605,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-01",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-01"
     },
     {
       "id": "i8ljVirQE8",
@@ -55261,11 +55185,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZwoF0na8",
@@ -55726,11 +55646,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPOHNam",
@@ -56229,11 +56145,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZA7F9ifc",
@@ -57219,11 +57131,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jiZKmjNCUu",
@@ -58861,11 +58769,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji68t0nYxU",
@@ -59268,11 +59172,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji68DuckQC",
@@ -59751,11 +59651,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji7dZYLJkW",
@@ -62181,11 +62077,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jjbDxq4VaK",
