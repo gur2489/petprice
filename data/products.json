@@ -50555,7 +50555,7 @@
         "productId": "9734940761",
         "itemId": "29133122106",
         "vendorItemId": "94492813189",
-        "name": "대용량 캣맘 로얄캔 4종콤보(치킨,연어,게살,헤어볼), 48개, 160g, 혼합",
+        "name": "로얄 캣맘, 영양+음수량충족 고양이캔 전연령, 참치+치킨외 4종 혼합콤포, 160g, 48개, 48개, 160g, 혼합",
         "keyword": "로얄 캣맘, 대용량 고양이간식캔, 160g, 48개, 혼합맛(콤보)",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -50565,11 +50565,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kDgOOfHU",
