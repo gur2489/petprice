@@ -5221,10 +5221,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%941-%EB%9E%A8-%EC%9E%91%EC%9D%80%EC%9E%85%EC%9E%90-10kg/1823/",
         "name": "에코1 양고기 작은입자"
-      },
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -26721,7 +26717,7 @@
       "category": "cat-food",
       "brand": "오리젠",
       "name": "오리젠 전연령 캣앤키튼 고양이 건식사료",
-      "link": "https://link.coupang.com/a/jtnbHa0aTA",
+      "link": "https://link.coupang.com/a/jtIBFfXy9Y",
       "image": "https://ads-partners.coupang.com/image1/hi3ePdxU3NeqRQhkhmOCuTl_f5eA0ofKUheLEM4l4zRkzQUO9abDeiE-5Bfo_8R00x_CP758vZnP7c4CNW_FsHv4DqjEFZp2zsXGBPntNVGmMQxCLp4etL1rTWCkTcuEFyVw5HQruZRxZ3u4pEsIZir-ITHWkshZS1mqTRiAeeeHeL-UP6GkaeljamfLTxrQoK-cLSKICSjX__iKUVJ16T1vkEwkfRx0OYUdmQ5EKNiZxXrn0xXFBn8PUuuXDjpJLs6k5e73fH3zrUN2P9YQMotrpp2ERaZSObuJocQM35jSwQ8wOj6e3lM6ynzluT4tJL9azOA1NpIw10UncqX7JoQC9qwLeGEIhpWtX_IrKfWSwj0QSe1wwBGviR8G5B8i2VGegnR9nlGJ8UQx9DvmeyIExi_uXEX_dHolKYKy22iS8VEsip_mPha1-YPOSYGai89kYVWnYn-ISGuT9cJfTriwBm7lUi8WMyiOXaNtqoYYyyKU-rPKo1qhAlpek4jlimz0UBqs92haQX_2p2aCpx2pS5_W4Ju1DctAX4E5KU4iW18JbPw_LEycvkAJG2sCXQrS5AfTzuy7I-MYb6EjBQKcVxGJ9UJ4U667-i6349fedCZ7kSumPDHSeFBeyzJhrwnUDU2WCGIQPj1-eg==",
       "imageSource": {
         "site": "coupang",
@@ -26731,13 +26727,13 @@
       "coupang": {
         "productId": "5665615025",
         "itemId": "11803556638",
-        "vendorItemId": "95763179155",
+        "vendorItemId": "95599251679",
         "name": "오리젠 전연령 캣앤키튼 고양이 건식사료, 340g, 닭, 1개",
         "keyword": "오리젠 전연령 캣앤키튼 고양이 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-14",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "95763179155"
+        "linkFor": "95599251679"
       },
       "nutrition": {
         "protein": 40.0,
@@ -55526,11 +55522,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPKsFuC",
