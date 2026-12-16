@@ -451,7 +451,7 @@
       "category": "cat-food",
       "brand": "아카나",
       "name": "아카나 고양이 패시피카 건식사료, 청어, 1.8kg, 1개",
-      "link": "https://link.coupang.com/a/jwpUgYWmTk",
+      "link": "https://link.coupang.com/a/jwLlqrutXM",
       "image": "https://ads-partners.coupang.com/image1/SqXmVuFCwPZLa4QdSt_j29hmhdspSJBdl76py48ZMLnl9kkbvqzcTjMgvtMiGsGrhwbNo_EQCt7rXNfyIPoPAaoh4WtLaVLU6Whs6LZKLS9KXYspr2HhNA7QtRAblr1d4TDH04mu73QGv82f4tCZxdArBWuq8G484o7RBIXFlR-iSH-cWPhawL12GWbyT3sHhzNa0T-69VuiCGv1CR5WlmTSvFpIuld_yDo5ta-jxpGVDqCsgohynP481gFfvNphOU2MdWtcQ3jWthnjkp3NJ2SvgYFutiMoEHTZGeQpfW4b7aIRlEBCRbccrbk0OIUhnY5-gmLtZS5al3g4jgpDweJ-H1kP0IBv32H3NNhtAmp1d1M_iFtoYlCbbBryOGxEebBgueIDWwmZLdmYRUZka2daz9N-ap3R9Ft_e6JYSHa9EqiSEyI3zN7XfGr7kp_3-Qa-pWVD31m3ilcEHtH2o5Qd4V6Aehy5ouUno593QLiGs4iHIlE6t697Q7dzTaFXk2vhgLDgaVvYado6TJDajH2dh13JZ7S_sdkSprIvX-t-Fg==",
       "imageSource": {
         "site": "coupang",
@@ -461,12 +461,12 @@
       "coupang": {
         "productId": "6108003923",
         "itemId": "23422106174",
-        "vendorItemId": "92799407373",
+        "vendorItemId": "95382522292",
         "name": "아카나 고양이 패시피카 건식사료, 청어, 1.8kg, 1개",
         "keyword": "아카나 캣 패시피카",
         "linkedBy": "seller",
         "linkedAt": "2026-12-16",
-        "linkFor": "92799407373"
+        "linkFor": "95382522292"
       },
       "nutrition": {
         "protein": 37.0,
@@ -6064,18 +6064,14 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128946",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXOhU7BeDs",
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 어덜트 곡물 비숑 프리제 강아지사료",
-      "link": "https://link.coupang.com/a/jtZLj6jeii",
+      "link": "https://link.coupang.com/a/jwLlqaaW1Q",
       "image": "https://ads-partners.coupang.com/image1/OSBTirzdSrp3jcXLOaN6UjSKIzEXB8clQBFo-_-T39L4ZaLHQrzX5wT_gVcybhgxL8SBgeI1WPxJUhQVv_DIVqdaXU2jaShgVGLgOqOQb6krYHluAoUHEPQL_xey_ohJpeQLbPd23xxSIUTw_jkPi5g49gQYbvksiyH_8bIuijU8ROn4Xax2JjOlTcecQelBHpzA6eJ7VAcFxuubAnHbR-rjJvDmO8Sm2R5TgRqixc-bLf3fjI0rbGZj6g1gnTvN-hWoicQyrJJCen5Uu5DlaqAnpBRVLCAfRtEqExswcrKgyB9AyluDSq9HDE3eQFRtxXaCbzXk720f6w_M6cuOp0a5AZeQSbG9GTsdqvjWqtbBLEnauj9lnC44rU-eytV6XM3t7cgvY2c0iDjZTAzUFCeXLX31a7tyP98hVapuBmey_fqOC5GLvd5SZ0FPvBdQjWKdKN-RZ8W5WtK1Y7I88-N2VVHDJMdrT2oiFKrbca0-BZOeU-Fam0kEpMrL7fpPAFk5RVLcw-YIVZ3ogzSnKvXgQ1A6kcns4wuP",
       "imageSource": {
         "site": "coupang",
@@ -6085,15 +6081,15 @@
       "coupang": {
         "productId": "7856292519",
         "itemId": "21294464882",
-        "vendorItemId": "87297364685",
+        "vendorItemId": "96025588152",
         "name": "로얄캐닌 어덜트 곡물 비숑 프리제 강아지사료, 오메가3, 1.5kg, 1개",
         "keyword": "로얄캐닌 독 비숑 프리제 어덜트 요로건강",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-15",
+        "linkedAt": "2026-12-16",
         "grams": 1500,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "87297364685"
+        "linkFor": "96025588152"
       },
       "nutrition": {
         "protein": 27,
@@ -7924,7 +7920,7 @@
       "category": "cat-food",
       "brand": "힐스",
       "name": "힐스사이언스다이어트 어덜트 고양이 기능성 사료",
-      "link": "https://link.coupang.com/a/jvI4lDa8Bw",
+      "link": "https://link.coupang.com/a/jwLlqzlNO8",
       "image": "https://ads-partners.coupang.com/image1/XodYgqzcZKfNXzYNXrfIx7jMnzbp4AdMjLG4LZEJTXqclonOyTFOe9MHmT_cGxe4KScb-nyp3ZHDunRpUCLhel9BXmc9lHI0TDHhnoTZrRzOtm_iiVQxjy4lK3Kj_B2xIKC8-_P1tTebHN0tERe43K7fU_NZn6bQxdoGqDrNXlL6DSCny7iesNXqGDY5--2bxuC4Payaz4tlP34jFTxy5wxuOql2bCkJF-TjDve2MGi42T1YPjHPB-gqor-_bgn3XlYwftTQSgaxx__foY0XS-nUNsk9LBzYsW8WZMahejOn7hkF7CjzX2A36KaEQxSAPGecBRWmGkr7zXFIODM3F_wVdHOJVeZukKJvzTCRncPFSjfHp41NTClUCfh7E7DkQ8yhZBq_n1yfnLAaBTpffLjC6Jqg6T4HTQo3wl_n0LiyPsvGz1REEn4AkiY4I42e2lSJLSHoQGfMoI2XC7ctXeMtvr7It4LKJeISF2TvHe76bHzUqWCX8YP2W5l5bpUCTTS2nIfZUFVvFJzWgJp8dKg=",
       "imageSource": {
         "site": "coupang",
@@ -7934,7 +7930,7 @@
       "coupang": {
         "productId": "7716589999",
         "itemId": "753382131",
-        "vendorItemId": "87030118125",
+        "vendorItemId": "5380428975",
         "name": "힐스사이언스다이어트 어덜트 고양이 기능성 사료",
         "keyword": "힐스 캣 어덜트",
         "linkedBy": "seller",
@@ -7942,7 +7938,7 @@
         "grams": 1580,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "87030118125"
+        "linkFor": "5380428975"
       },
       "nutrition": null,
       "ingredients": "닭고기,통밀,옥수수단백질박,통옥수수,계유,계육분,쌀,건조사탕무박,대두박,천연착향료(닭간),대두유,젖산,어유,황산칼슘,염화칼륨,L-라이신,가공소금,염화콜린,통귀리,프락토올리고당(FOS),비타민합제(비타민E,비타민C),타우린,미량광물질류합제(황산제일철,산화아연),d-토코페롤,천연착향료,베타카로틴",
@@ -8200,10 +8196,6 @@
         "url": "https://wooriwa.com/iskhan-dog-soft-salmon/",
         "name": "이즈칸 독 소프트 살몬",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -15287,7 +15279,7 @@
       "category": "cat-treat",
       "brand": "이나바",
       "name": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
-      "link": "https://link.coupang.com/a/jp7GoJua0y",
+      "link": "https://link.coupang.com/a/jwLlp0q8Pc",
       "image": "https://image15.coupangcdn.com/image/retail/images/70652565278571-e4409ae2-26b6-4c07-9bf2-fcbb298b3fa4.jpg",
       "imageSource": {
         "site": "coupang",
@@ -15297,12 +15289,12 @@
       "coupang": {
         "productId": "4802816",
         "itemId": "20133062372",
-        "vendorItemId": "95975530457",
+        "vendorItemId": "80238318051",
         "name": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
         "keyword": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-12",
-        "linkFor": "95975530457"
+        "linkedAt": "2026-12-16",
+        "linkFor": "80238318051"
       },
       "nutrition": null,
       "ingredients": null,
@@ -16945,11 +16937,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kwV6fn4K",
@@ -21638,11 +21626,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2k1shONno",
@@ -26776,7 +26760,7 @@
       "category": "cat-food",
       "brand": "오리젠",
       "name": "오리젠 전연령 캣앤키튼 고양이 건식사료",
-      "link": "https://link.coupang.com/a/jt9p7fdj0S",
+      "link": "https://link.coupang.com/a/jwLlqf0d52",
       "image": "https://ads-partners.coupang.com/image1/hi3ePdxU3NeqRQhkhmOCuTl_f5eA0ofKUheLEM4l4zRkzQUO9abDeiE-5Bfo_8R00x_CP758vZnP7c4CNW_FsHv4DqjEFZp2zsXGBPntNVGmMQxCLp4etL1rTWCkTcuEFyVw5HQruZRxZ3u4pEsIZir-ITHWkshZS1mqTRiAeeeHeL-UP6GkaeljamfLTxrQoK-cLSKICSjX__iKUVJ16T1vkEwkfRx0OYUdmQ5EKNiZxXrn0xXFBn8PUuuXDjpJLs6k5e73fH3zrUN2P9YQMotrpp2ERaZSObuJocQM35jSwQ8wOj6e3lM6ynzluT4tJL9azOA1NpIw10UncqX7JoQC9qwLeGEIhpWtX_IrKfWSwj0QSe1wwBGviR8G5B8i2VGegnR9nlGJ8UQx9DvmeyIExi_uXEX_dHolKYKy22iS8VEsip_mPha1-YPOSYGai89kYVWnYn-ISGuT9cJfTriwBm7lUi8WMyiOXaNtqoYYyyKU-rPKo1qhAlpek4jlimz0UBqs92haQX_2p2aCpx2pS5_W4Ju1DctAX4E5KU4iW18JbPw_LEycvkAJG2sCXQrS5AfTzuy7I-MYb6EjBQKcVxGJ9UJ4U667-i6349fedCZ7kSumPDHSeFBeyzJhrwnUDU2WCGIQPj1-eg==",
       "imageSource": {
         "site": "coupang",
@@ -26786,13 +26770,13 @@
       "coupang": {
         "productId": "5665615025",
         "itemId": "11803556638",
-        "vendorItemId": "95508856025",
+        "vendorItemId": "95599251679",
         "name": "오리젠 전연령 캣앤키튼 고양이 건식사료, 340g, 닭, 1개",
         "keyword": "오리젠 전연령 캣앤키튼 고양이 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-15",
+        "linkedAt": "2026-12-16",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "95508856025"
+        "linkFor": "95599251679"
       },
       "nutrition": {
         "protein": 40.0,
@@ -28088,7 +28072,7 @@
       "category": "dog-food",
       "brand": "힐스",
       "name": "힐스 w/d 강아지용 멀티베네핏 wd 애견용 드라이사료",
-      "link": "https://link.coupang.com/a/jvI4lwCXeK",
+      "link": "https://link.coupang.com/a/jwLlqHxU0y",
       "image": "https://ads-partners.coupang.com/image1/raYLl1HWBy0bKWwzreOHWjpsKYaOq0b6an4uHv2R8og9PiUAEf26ickE4tZrYEzOz9eNeGR1MU-85sdK99tmlVrPuWq190LUlMn_57bzG4AfDwFuLRiIzJG84jC3i80Xjy_rfIKnULENjM75N3sy-u_5HkA2qHBBRRKIlv2MD3jBnBkRS-Wu2_ggnXgzQRTcQeV7anboisyC-xHOLN8kFTNHtaBsGO67tXCZ57KqzdRbzg8xdNtbpi7oEqBtzHd_PmFf3s2V5OMgjRZdeZo5J30v7nLFmNVNXHrxXDc-xRz6hbW4AdUV3rx0sLcGfwF31suEjsKJXpaaQ3LPASZ9BlJgxix3lqCjAr-heR3_1OsjixOAdow6ciXoU3W7_v1veObuRQFi36G26mOuzpID955p58TIdlJUM8wPpX4BkaWV6aYBPN3eTdo5eNjNYkq4MzCf1A8_hvOSLVFsY32IDsc0SrjrgJ05tR-Y4oUOqWQ-PLhwp9JHMmXeGyBiDmb40ZNUkdAmALN0krvVyZDhgGexFuXQcouaMX3qj194PsLZ",
       "imageSource": {
         "site": "coupang",
@@ -28098,13 +28082,13 @@
       "coupang": {
         "productId": "6439008901",
         "itemId": "24024684436",
-        "vendorItemId": "85991439424",
+        "vendorItemId": "95099677986",
         "name": "[동물병원직영] 힐스 독 w/d 강아지다이어트 강아지당뇨사료, 1.5kg, 1개, 다이어트(체중감소)",
         "keyword": "힐스 w/d 강아지용 멀티베네핏 wd 애견용 드라이사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-16",
         "sizeTriedAt": "2026-12-05",
-        "linkFor": "85991439424"
+        "linkFor": "95099677986"
       },
       "nutrition": null,
       "ingredients": null,
@@ -44452,7 +44436,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
-      "link": "https://link.coupang.com/a/ju121ewLca",
+      "link": "https://link.coupang.com/a/jwLlqmzQYe",
       "image": "https://ads-partners.coupang.com/image1/tuP6anzf2UXRA9UFtkgDgk46WJIFLdkIo6lU_YrH8TY0LGOXR7VeS2_G1hGn6pEA_yQRa6HUKj3OJn--Hrw74yzLsyy09czevP0reywT8QxHFbiKxEGjs8cyf0cG-TnW7r47gNVX9YW_TfQobXpMnfhAQwuL81v8zBEd7NbJGj6yAHJ0kZ1sbqjHryWxA07Adb-OT73otEhMa7731tKyCU09wqUIj6wrweh2ziQamI_mS_I3NIeX_ahGC67Kobc9MQ7RZB2HfnUOlNaVys2GrEMoGLMflCTHDopsBNu-P-OEc05mnZAOb2bHahkONafaAoGvt4o4IjstqGOsJWivrJDRd9sB3HEi0_Xl4ajZ0LtcEJVYEYMeLam8uPQ4osbqhj7EdE7MxxxSVMz1sbfFHnzLsZRSqTcrtsxevig2Bu9Dh-Sj10CqIVTlVQgiUyMJaXVO369jBCZptfQHRgolXNDMjG8FqzsTKqw4XA0yVGNOXhJTi7whSBtMzAaaNhdcieAmmGcofsNJdtYBSdMdoDJeSXT1t5ilD1MajOBquUeeTT_A",
       "imageSource": {
         "site": "coupang",
@@ -44462,12 +44446,12 @@
       "coupang": {
         "productId": "6134964612",
         "itemId": "28489466555",
-        "vendorItemId": "78999573665",
+        "vendorItemId": "95630359701",
         "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
         "keyword": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-15",
-        "linkFor": "78999573665"
+        "linkedAt": "2026-12-16",
+        "linkFor": "95630359701"
       },
       "nutrition": null,
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리, 돼지), 동물성 유도단백질(닭, 칠면조), 효모(만난올리고당의 원료), 계란 분말, 사탕무박, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 어유, 차전자피식이섬유, 프락토올리고당, 해조유(DHA의 원료), 금잔화 분말, 아미노산제 합제 (타우린 포함(1.5g)), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제.\n\n※ 본 페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -45560,11 +45544,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6ga34EO8O",
@@ -58625,7 +58605,7 @@
       "category": "cat-food",
       "brand": "힐스",
       "name": "[동물병원직영] 힐스 고양이 캣 z/d 고양이 하이포알러제닉사료, 1개, 닭, 1.81kg",
-      "link": "https://link.coupang.com/a/jwpUgRIHgO",
+      "link": "https://link.coupang.com/a/jwLlqMMoIC",
       "image": "https://ads-partners.coupang.com/image1/l4jqT4UPRCH29wEtlwO1WAzHaleaDvIM9p9Ar-PU2DwLBPlGD9mghPrp_LZtEuFNLWcpUzcw9tMtM21N5sskyxf0ZSbrbuP_Feiq0rXt_mPMQfrsoGI7tg2G6bgDF3IbaDBSIuxpsRt7K7rzT3CdLwpCUFcvryB20xd1dx2mc0VhykqCjiyz4eg8eShQPFfqYu6r6lTmmKoaw0XOkWcY01S2ErcKaQrWAJNwSwIEqgzHFDzFOHGDJqmEWTzNhmD5YTzeCX7QkdyZmDTzwCoJY8YVWLMWJ3bhMPtE8XHaraSjdiUoGQHvhHcLCfHigyg_8fd9rPDVIdYgngK4hScSe8LoxA0_-jBsJ-N-UuHUewdPvZWbEKjRgMRlxJ5Gi7KCmvq9iQ_Xfg2AeSjFGTVJfyC_h2ZEQDNhfsM6fSa1AkRQiECFsHZ2b-jTKSmsvggDNkIpgF7JSMdk0p50UbrUU1gl2Syvq9tTS5xuQOrSci5TOTtiLXeA4-EirZWYo-675B6MttOaPbaTXmqPRE9xCkOZYYXdwIxahw==",
       "imageSource": {
         "site": "coupang",
@@ -58635,12 +58615,12 @@
       "coupang": {
         "productId": "7662288923",
         "itemId": "20416968537",
-        "vendorItemId": "89472062949",
+        "vendorItemId": "95094340467",
         "name": "힐스 캣 zd z/d 1.81kg",
         "keyword": "[동물병원직영] 힐스 고양이 캣 z/d 고양이 하이포알러제닉사료, 1개, 닭, 1.81kg",
         "linkedBy": "seller",
         "linkedAt": "2026-12-16",
-        "linkFor": "89472062949"
+        "linkFor": "95094340467"
       },
       "nutrition": null,
       "ingredients": null,
