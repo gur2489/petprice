@@ -451,7 +451,7 @@
       "category": "cat-food",
       "brand": "아카나",
       "name": "아카나 고양이 패시피카 건식사료, 청어, 1.8kg, 1개",
-      "link": "https://link.coupang.com/a/jvbIb7UI7o",
+      "link": "https://link.coupang.com/a/jwpUgYWmTk",
       "image": "https://ads-partners.coupang.com/image1/SqXmVuFCwPZLa4QdSt_j29hmhdspSJBdl76py48ZMLnl9kkbvqzcTjMgvtMiGsGrhwbNo_EQCt7rXNfyIPoPAaoh4WtLaVLU6Whs6LZKLS9KXYspr2HhNA7QtRAblr1d4TDH04mu73QGv82f4tCZxdArBWuq8G484o7RBIXFlR-iSH-cWPhawL12GWbyT3sHhzNa0T-69VuiCGv1CR5WlmTSvFpIuld_yDo5ta-jxpGVDqCsgohynP481gFfvNphOU2MdWtcQ3jWthnjkp3NJ2SvgYFutiMoEHTZGeQpfW4b7aIRlEBCRbccrbk0OIUhnY5-gmLtZS5al3g4jgpDweJ-H1kP0IBv32H3NNhtAmp1d1M_iFtoYlCbbBryOGxEebBgueIDWwmZLdmYRUZka2daz9N-ap3R9Ft_e6JYSHa9EqiSEyI3zN7XfGr7kp_3-Qa-pWVD31m3ilcEHtH2o5Qd4V6Aehy5ouUno593QLiGs4iHIlE6t697Q7dzTaFXk2vhgLDgaVvYado6TJDajH2dh13JZ7S_sdkSprIvX-t-Fg==",
       "imageSource": {
         "site": "coupang",
@@ -461,12 +461,12 @@
       "coupang": {
         "productId": "6108003923",
         "itemId": "23422106174",
-        "vendorItemId": "95437845856",
+        "vendorItemId": "92799407373",
         "name": "아카나 고양이 패시피카 건식사료, 청어, 1.8kg, 1개",
         "keyword": "아카나 캣 패시피카",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-15",
-        "linkFor": "95437845856"
+        "linkedAt": "2026-12-16",
+        "linkFor": "92799407373"
       },
       "nutrition": {
         "protein": 37.0,
@@ -1597,7 +1597,7 @@
         "productId": "9867294741",
         "itemId": "29557250435",
         "vendorItemId": "96462527482",
-        "name": "지위픽 독 강아지 에어드라이 닭고기",
+        "name": "지위픽 전연령 에어드라이 독 건조사료",
         "keyword": "지위픽 에어드라이 닭고기 독",
         "linkedBy": "relink",
         "linkedAt": "2026-12-09",
@@ -1630,10 +1630,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251018625",
         "name": "지위픽 에어드라이 닭고기 독",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -2326,10 +2322,6 @@
         "site": "aboutpet",
         "id": "GI251045398",
         "name": "윌로펫 뉴트리탑 면역 3kg"
-      },
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5846,10 +5838,6 @@
         "site": "aboutpet",
         "id": "PI000001389",
         "name": "닥터소프트 그레인프리 오리 노령견용 1.2kg"
-      },
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6446,10 +6434,6 @@
         "url": "https://wooriwa.com/wealtz-cat-salmon/",
         "name": "웰츠 캣 연어",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -9692,11 +9676,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128185",
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "iXO0KVlelU",
@@ -15332,11 +15312,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2klDUEF7Q",
@@ -26112,11 +26088,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2luCsM3jg",
@@ -37854,11 +37826,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXZ03Sm",
@@ -48389,11 +48357,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i6kma9iwPQ",
@@ -50046,11 +50010,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyNrrsqW",
@@ -52742,11 +52702,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-14",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6HAIdHux2",
@@ -53869,11 +53825,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-14",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i8lj39HFlY",
@@ -58319,11 +58271,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji63Um5Kb6",
@@ -58681,7 +58629,7 @@
       "category": "cat-food",
       "brand": "힐스",
       "name": "[동물병원직영] 힐스 고양이 캣 z/d 고양이 하이포알러제닉사료, 1개, 닭, 1.81kg",
-      "link": "https://link.coupang.com/a/ji635oTqxw",
+      "link": "https://link.coupang.com/a/jwpUgRIHgO",
       "image": "https://ads-partners.coupang.com/image1/l4jqT4UPRCH29wEtlwO1WAzHaleaDvIM9p9Ar-PU2DwLBPlGD9mghPrp_LZtEuFNLWcpUzcw9tMtM21N5sskyxf0ZSbrbuP_Feiq0rXt_mPMQfrsoGI7tg2G6bgDF3IbaDBSIuxpsRt7K7rzT3CdLwpCUFcvryB20xd1dx2mc0VhykqCjiyz4eg8eShQPFfqYu6r6lTmmKoaw0XOkWcY01S2ErcKaQrWAJNwSwIEqgzHFDzFOHGDJqmEWTzNhmD5YTzeCX7QkdyZmDTzwCoJY8YVWLMWJ3bhMPtE8XHaraSjdiUoGQHvhHcLCfHigyg_8fd9rPDVIdYgngK4hScSe8LoxA0_-jBsJ-N-UuHUewdPvZWbEKjRgMRlxJ5Gi7KCmvq9iQ_Xfg2AeSjFGTVJfyC_h2ZEQDNhfsM6fSa1AkRQiECFsHZ2b-jTKSmsvggDNkIpgF7JSMdk0p50UbrUU1gl2Syvq9tTS5xuQOrSci5TOTtiLXeA4-EirZWYo-675B6MttOaPbaTXmqPRE9xCkOZYYXdwIxahw==",
       "imageSource": {
         "site": "coupang",
@@ -58691,12 +58639,12 @@
       "coupang": {
         "productId": "7662288923",
         "itemId": "20416968537",
-        "vendorItemId": "92808018070",
-        "name": "힐스 캣 zd z/d 1.81kg, 1개, 가수분해닭, 1.81kg",
+        "vendorItemId": "89472062949",
+        "name": "힐스 캣 zd z/d 1.81kg",
         "keyword": "[동물병원직영] 힐스 고양이 캣 z/d 고양이 하이포알러제닉사료, 1개, 닭, 1.81kg",
-        "linkedBy": "discover",
-        "linkedAt": "2026-12-08",
-        "linkFor": "92808018070"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-16",
+        "linkFor": "89472062949"
       },
       "nutrition": null,
       "ingredients": null,
@@ -62111,11 +62059,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jjbDxq4VaK",
@@ -64279,10 +64223,6 @@
         "site": "aboutpet",
         "id": "GI251025550",
         "name": "[최대7천원쿠폰] 아카나 독 요크셔 포크 6kg"
-      },
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
