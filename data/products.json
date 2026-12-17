@@ -6084,11 +6084,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128946",
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "iXOhU7BeDs",
@@ -6446,10 +6442,6 @@
         "url": "https://wooriwa.com/wealtz-cat-salmon/",
         "name": "웰츠 캣 연어",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -9688,11 +9680,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128185",
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "iXO0KVlelU",
@@ -12509,7 +12497,7 @@
       "category": "cat-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 고양이사료 헤어볼케어, 헤어볼, 400g, 1개",
-      "link": "https://link.coupang.com/a/jwCbehArwi",
+      "link": "https://link.coupang.com/a/jxJpYRtIwm",
       "image": "https://ads-partners.coupang.com/image1/rud3c3ZU4AkhJUuzrju1R9JLTQYIygLuUoHu_7_h1yXqeK8XOK656ryRWjCfONzvcftxqCVCNagmk-p9m8STiCxvB7gjtn9iaStf-OTQn3tOU3kcknyRHH3g_IiAVeT0K9U-z8YSrU4Oo_WyYHcTRB4xBQk2TY5bA3fn2ybnnd8Ltf3zv3ZaXFNY_PkJhpW5-MMfd2whABjrYmnFKmmGeKIq8QKlrS-bfxQ-4q7ekbea_czP20AnhtH6iYU7H-zby44jB_fbu7Jt1bM1zHHarDfwmVzSqGp_4APTKRkQFh2FtSZOk-IX87Ivd42y5g45t3ZCoQa_YHmcoKE9-kEWtcsgT8enK7ytNnWWNkaTVQLC2jHrm5js_zeuezCQ6Js13dUktgc7pdzLyL5xgaxvW97lQMGiOjNrjLvcSGgL3jNmLKE5ffxG-k9lP7gYEYL8etCzOMsTk0rNGC8IF2cDldY7Hn9KjepiTlnVCkxsdhaGwKWss0wR4Yq-6MBD6mSi1BSNP8wAWxjvBLR-4e4olU5AwcN-BNellmdtodd6G4VwgsXp",
       "imageSource": {
         "site": "coupang",
@@ -12519,12 +12507,12 @@
       "coupang": {
         "productId": "6355788320",
         "itemId": "10761694789",
-        "vendorItemId": "95183394883",
+        "vendorItemId": "96163998598",
         "name": "로얄캐닌 캣 헤어볼케어34 1.2kg(400g3)",
         "keyword": "로얄캐닌 캣 헤어볼 케어 헤어볼 배출촉진",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-16",
-        "linkFor": "95183394883"
+        "linkedAt": "2026-12-17",
+        "linkFor": "96163998598"
       },
       "nutrition": {
         "protein": 34.0,
@@ -15588,7 +15576,7 @@
         "productId": "9828925681",
         "itemId": "29394168879",
         "vendorItemId": "93160912457",
-        "name": "NEW 키튼 아기고양이수유묘 건식사료, 8kg, 1포, 닭+참치",
+        "name": "NEW 키튼 아기고양이수유묘 건식사료, 8kg, 1봉, 닭+L-테아린",
         "keyword": "캐츠랑 키튼 고양이 건식 사료",
         "linkedBy": "size",
         "linkedAt": "2026-11-29"
@@ -15598,11 +15586,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2klKSBkFU",
@@ -15717,11 +15701,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYNY2bk",
@@ -31022,7 +31002,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
-      "link": "https://link.coupang.com/a/jxnZJlZUQK",
+      "link": "https://link.coupang.com/a/jxJpYWwQXQ",
       "image": "https://ads-partners.coupang.com/image1/V9AMamdudkP3NWRXVwEPml6Z-6uCCOIJU-iXptvInwYCkC9VRhC3Zg79OtRkbFvvN38XTuu1x4u0OXgZS9eucKGOous7h--iz56jchMM9EtGE2a90LC_6gD7BskEC-JlhAyYGnEodUS__PtYthXErahNbRE5b1VlDT8eu8tO329NrzylxbBIkb5PUUPsiQDb3Rl5t8A1BNPGDgUNl4TTdNMhnWXgHkgPx0FuyxDeIM-wwSpFhQvjPVUuelSoULaa3G0soEdKb7fbLMx7F49JKNcFariK6lltOeqEKd4YRWAqvGWcbhWl2ZBSdPdMnqf--i3ISPHLzWrwb2XvmILX7UXKi_eLOXXsQa0j6y7yvLQqywARtI4VJCjVBTmw6KF7Tq6N96zXXgmmSONN2fhQBQbNp_Cp3HiTMO34SxZ6LkEk7yn1faMu02x-I8Mvy88Z4Ye2W5buZw4_VLX0lvu0fSdWv35xdJVbbrEQharlc5k3M5FjRlNGbQKWvDipiUAhrX_VKYXzXYyw36gmSet1_CfHNI10sYBriIcutKlFIrFU-K-BH4NxFrT7gCxe22XENZEZUmxULDUEc7H2p2L8dxeomHXeHaZuByvVAE8uUbc=",
       "imageSource": {
         "site": "coupang",
@@ -31032,13 +31012,13 @@
       "coupang": {
         "productId": "8287981477",
         "itemId": "23900634645",
-        "vendorItemId": "94464217945",
+        "vendorItemId": "70366652886",
         "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료, 오리, 7.6kg, 1개",
         "keyword": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-17",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "94464217945"
+        "linkFor": "70366652886"
       },
       "nutrition": null,
       "ingredients": null,
@@ -31428,7 +31408,7 @@
       "category": "cat-food",
       "brand": "PN",
       "name": "PN 프레스티지 캣 중성화 피쉬 헤어볼 소화 대용량 중성화 고양이 사료, 10kg, 1개",
-      "link": "https://link.coupang.com/a/i6sscWxHXw",
+      "link": "https://link.coupang.com/a/jxJpYEe4bI",
       "image": "https://ads-partners.coupang.com/image1/Ok2X_Vh19iYXzJEqOiiIrMBwMWQaO_KsFr40YvklK7pa3h3KRrtqAdxvHjKw5QTEsys1Snn9sydv8tQMraaJV7yjEnAM_ExARfx_l9wr-Xh-t5T9TYWz80vxHQKvJwGolsyzvplXynKCeZ1xJkBoxuMn0Y3rtzakyBbHD7C7lkv5qXy80W3_dAB5npWo2wBdvAsGs3Ut4kEhU-cL6b5BfW2aHAaTiDvJ4loWSrmS8rlfMfuNffN2jkC69q9qPSZm6RC2yBc_DZfz3DjSizw_rEUCxKKalBeseMjXICYLsPXWYo6tr754-BW_faeBqjOoRg-XkwN2BAj8SPf580c4Q-JVnlqEz1g0P2-7kIFBBJFGY8V-exjA2J4ZkDHoJO4lvtEGB4NUbIEj9vkU_YyT4hq5ZQcBEa-NViNXMYWcGG-7s3oF6lOu8DLy8xcqwcJYm8owkASZHxf06cH3mZIlb_T70pCQD-WKLkA3tNDHf4Hf4RmjO2Eb9TwIx7RGKn-PqJVzy4zay-Iw8TPWYDb7yrcM",
       "imageSource": {
         "site": "coupang",
@@ -31438,12 +31418,12 @@
       "coupang": {
         "productId": "8598444177",
         "itemId": "25169367767",
-        "vendorItemId": "92141810349",
+        "vendorItemId": "93828245666",
         "name": "PN 프레스티지 캣 중성화 피쉬 헤어볼 소화 대용량 중성화 고양이 사료, 10kg, 1개",
         "keyword": "PN 프레스티지 캣 중성화 피쉬 헤어볼 소화 대용량 중성화 고양이 사료, 10kg, 1개",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "linkFor": "92141810349"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-17",
+        "linkFor": "93828245666"
       },
       "nutrition": null,
       "ingredients": null,
@@ -33052,11 +33032,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-05",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-05"
     },
     {
       "id": "i2l949n3Tx",
@@ -34038,7 +34014,7 @@
       "category": "dog-supplement",
       "brand": "데이스포",
       "name": "데이스포 강아지 에이치시리즈 영양제",
-      "link": "https://link.coupang.com/a/jwQBoASE20",
+      "link": "https://link.coupang.com/a/jxJpYJ2ve0",
       "image": "https://ads-partners.coupang.com/image1/Pd3EUMk6Lgc17xNOPVk9w3l3xm2_cmaFN2aFRAUfpHVyKoFeVC2ILpuaeBTFi0ff47fu419yJov51ni8uk7udG-ifYRLTcMCEz4YJX3LeI4_21ltzngq2FHQ6N6t4LPt7sXfVVG52qNeZ8U8eZ3nL700s327XuPNw57d3twIBppjLOhN1pvidJQu3awfJpffUuIQjmE5In7W0lvMzMJfEDZuGw8OrE19mwhvFWDFfPhfHk_87QZ5nVeQtVqqFRH7OaJI2wTsWRUGRuyFlo3h1BYsasiyOVWaTTQtzSZz2OEtOSh7DSCc-EJLKttGGpDAgZeEcG-zhhStTFIl5bJwJyRzEoj9BVmpVsfWrzZ0uF0nZe_9lwiFQzi5QRP6bOpeaIrrHy4G4njwWKSyaVmaZQzD693ayWQJ58FtsAGpo8gd3dH7nz7AUUKojIb2ZpCbA9kkQ9FnAbNMMZrRmBZ8DwECgqtFkuhLxRea9wrG9t2zUhU1D81QT6o5a9VLS01cd6uW4tr7USslfFCQnsl_uS16WsJ2SYwfLF3I44_n2SpuMg==",
       "imageSource": {
         "site": "coupang",
@@ -34048,13 +34024,13 @@
       "coupang": {
         "productId": "276997564",
         "itemId": "544839866",
-        "vendorItemId": "4427478886",
+        "vendorItemId": "81225836225",
         "name": "데이스포 강아지 에이치시리즈 영양제, 뼈/관절강화, 500g, 1개",
         "keyword": "데이스포 강아지 에이치시리즈 영양제",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-16",
+        "linkedAt": "2026-12-17",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "4427478886"
+        "linkFor": "81225836225"
       },
       "nutrition": null,
       "ingredients": null,
@@ -35589,11 +35565,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57HTM8XNQ",
@@ -36641,11 +36613,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57NERWY8a",
@@ -37773,11 +37741,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXAKLiC",
@@ -45956,18 +45920,14 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i6gbdnS2Cq",
       "category": "cat-food",
       "brand": "캐비",
       "name": "[캐비밸런스] 캐비밸런스 8KG 고양이사료",
-      "link": "https://link.coupang.com/a/i6Hf5ps6mW",
+      "link": "https://link.coupang.com/a/jxJpYw2A9I",
       "image": "https://ads-partners.coupang.com/image1/XZi9_3mRFnwHxAFEXUMEiViVcFjoFo8RfeXJ4zIZUxEAPdeJm6P0h3IaLdjzWK7ZgwSKD0qVvszGl6cmMYdiaZRSwRJCF5pW6ho5cfDovXyfAn_OHdaLS7ahwzM70mmuZR8VsSpe2DeFX85SgK__Bfee4I25c0RGM3_jSPIimUpa2bdrDDRZP_PfuVpRBn9lzVJohWZKRpwEjtHrPprxts0D2qeB2b1TYv22byMes1VdPiq7_rcsarTxeNTaH9G-Q64UP9FnQVtLvVql337QHiPRAqyIXemBkiE9YY2IeClYtZEN-jC56R5zCOX8jkb3ni0hbcm4_mfuJTn4eAu9DPcGuTyZkwRSycqasjDNbXPqN9B8I6exTnINTEaB1EOm3noD60bPyLsTvAroAY0laXLvmyInM8qIwrtexopXQnOZX85dRdz2Nhdznh20YVmTfgpcehJJT1NfRDX45HL9WxFm1fYW5wim334icNDU7lqQLaWVHyUZfLzFnv5RPWgBcuqFxFW2XqqG4RPT8vGgcHV_",
       "imageSource": {
         "site": "coupang",
@@ -45977,12 +45937,12 @@
       "coupang": {
         "productId": "7958489197",
         "itemId": "25531750330",
-        "vendorItemId": "92384264668",
+        "vendorItemId": "92523455097",
         "name": "[캐비밸런스] 캐비밸런스 8KG 고양이사료",
         "keyword": "캐비 어덜트 고양이 밸런스 건식사료",
-        "linkedBy": "size",
-        "linkedAt": "2026-12-01",
-        "linkFor": "92384264668"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-17",
+        "linkFor": "92523455097"
       },
       "nutrition": null,
       "ingredients": null,
@@ -46516,11 +46476,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6gfNc3wl2",
@@ -54129,11 +54085,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i8lkdeQZcO",
@@ -54161,11 +54113,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i8lkEsDioe",
@@ -57527,11 +57475,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-14",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji2XPBf2A0",
@@ -59736,11 +59680,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji7dZYLJkW",
@@ -59942,11 +59882,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji7d9rsyoC",
@@ -60359,11 +60295,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji7isGNv8C",
@@ -60622,11 +60554,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji7ittCwvI",
@@ -62174,11 +62102,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jjbDxq4VaK",
@@ -62268,11 +62192,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jjbDxQldKu",
