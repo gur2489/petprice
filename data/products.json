@@ -17049,11 +17049,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kwWoYUE0",
@@ -23764,11 +23760,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-14",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2leQJNRHE",
@@ -27242,11 +27234,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lAo0tSj6",
@@ -39900,11 +39888,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i58bANaDiS",
@@ -42723,11 +42707,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b9GHVrAy",
@@ -49338,11 +49318,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-13",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i6kqEaiWQu",
@@ -60553,7 +60529,7 @@
       "category": "cat-food",
       "brand": "테이스트오브더와일드",
       "name": "테이스트오브더와일드 프레이 전연령용 LID 고양이 건식 사료",
-      "link": "https://link.coupang.com/a/jtihQiGEZU",
+      "link": "https://link.coupang.com/a/jx4QdmNXZ6",
       "image": "https://ads-partners.coupang.com/image1/iMbAV_gNrPOphRjQiCdHG3aTPvtEnaY3AFYUfPAMlqtg52xl-kdi4hF54Mpz-_b2YfMkSfgBckpfSakeAPci1E5dGt6V38lv5bXv3PmtecKUawXVhexGsX1PV4OWA0hKqvEeL0fazft_RrUKxLcvaAsPpmSNbdAQatb7NcZzgr9A3MmrZ67SbqYGBB7Vt-M8BaRXPFZSNFH1eU-TmApbZ0cUxDP4WcFdnaXSk21J7GXM5XcK02crd1o_tEqzyqiser-ztbI83uvIDlHeepa-1ErzJrjEABeIcQiJQBc0PJO6aFRJTa_HvBBmd59pZKJsV8_OJfss0F5qNEIG92Sx6vdt2umexOW39JUCsZUyS40WYBFnQ4VL7UmIZKE30nGs9V2X0kF-F4PQCiulLV-M9A6sgv_sstu7lEhbO25R1fnFRWsKWQp03yK1QeWS686zaCn8EVjd4DWtDI-s4qyKuka7HSiFQpAyxLZrBcZAZG6aDzJRfDjOEg4M7e5vK0qtQ9aPR6hKjIQGdorHqcABNtHy5XuiBeqBVv5fFoQoI19C1jyU",
       "imageSource": {
         "site": "coupang",
@@ -60563,12 +60539,12 @@
       "coupang": {
         "productId": "7612327652",
         "itemId": "2584250386",
-        "vendorItemId": "95826886042",
+        "vendorItemId": "96090740117",
         "name": "테이스트오브더와일드 프레이 전연령용 LID 고양이 건식 사료",
         "keyword": "테이스트오브더와일드 프레이 전연령용 LID 고양이 건식 사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-14",
-        "linkFor": "95826886042",
+        "linkedAt": "2026-12-17",
+        "linkFor": "96090740117",
         "sizeTriedAt": "2026-12-16"
       },
       "nutrition": null,
