@@ -2326,10 +2326,6 @@
         "site": "aboutpet",
         "id": "GI251045398",
         "name": "윌로펫 뉴트리탑 면역 3kg"
-      },
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -21259,11 +21255,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-15"
     },
     {
       "id": "i2kZPdkUSG",
@@ -27503,7 +27495,7 @@
       "category": "dog-food",
       "brand": "후새",
       "name": "후새 강아지 스테럴라이즈드 사료",
-      "link": "https://link.coupang.com/a/jyvuKvRhh6",
+      "link": "https://link.coupang.com/a/jzj7u2iO3U",
       "image": "https://ads-partners.coupang.com/image1/9taZQQd76Y45O4yP9hPdmeF1fJxJJP6g0_LMrofRpt9ZKcULYOMNbS714AOGmSH9bTj3BxfHwXmVEtUAVLFVGp3sigqErKWBR0ayxQigB0EgzrY8OhSQSLiwwzdmv_wgqx-HjDtFKmVAgcGG9iQN30Rc__rkNAgOUMEl3bemuTTKlX9PJXRFD4sisoDN1tqLbB_TGiRlES_MYWJkAXa1gPo4qT3ZPoLlqXFbNCQCm4LxVZDZrU3Dr8RvtX4gq4StNSNbZrZCi3ayBG7j3U1isab062uaQrm0LRaC7H4HfYKf1lxud1JW2YMRND9bQAndYIsdgNDetQ4K6wRMoJV2vHQJcbG6S2OEMBveoihzss0IaBMseQ0JlW7JLCUHjtxyjeAqOVlh_kSUFLUFfFcVvOx9rI2xs82rcY_VIzIPqmnmIiuWIshtTRgjXZbdfnPwzYpU8wzuCRLtmppoCt2uXEYrTnfw5oeq9zXTDqa-Scm5DF0iQw9pvAypz5ZTLM-boMA7MPYh_INzem59AM4jSD3XrZyy6L2yNBecQlaHrzThAvKs8c-MoMCahkaINHPi5jFwJ1WuNOhkXErn",
       "imageSource": {
         "site": "coupang",
@@ -27513,13 +27505,13 @@
       "coupang": {
         "productId": "9570258596",
         "itemId": "28563638991",
-        "vendorItemId": "96030912271",
-        "name": "후새 강아지 스테럴라이즈드 사료",
+        "vendorItemId": "96030912272",
+        "name": "후새 강아지 스테럴라이즈드 사료, 12kg, 1개, 다이어트(체중감소)",
         "keyword": "후새 강아지 스테럴라이즈드 사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-17",
+        "linkedAt": "2026-12-18",
         "sizeTriedAt": "2026-12-12",
-        "linkFor": "96030912271"
+        "linkFor": "96030912272"
       },
       "nutrition": null,
       "ingredients": null,
@@ -31025,7 +31017,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
-      "link": "https://link.coupang.com/a/jyYE3IUb0u",
+      "link": "https://link.coupang.com/a/jzj7vb0YYm",
       "image": "https://ads-partners.coupang.com/image1/V9AMamdudkP3NWRXVwEPml6Z-6uCCOIJU-iXptvInwYCkC9VRhC3Zg79OtRkbFvvN38XTuu1x4u0OXgZS9eucKGOous7h--iz56jchMM9EtGE2a90LC_6gD7BskEC-JlhAyYGnEodUS__PtYthXErahNbRE5b1VlDT8eu8tO329NrzylxbBIkb5PUUPsiQDb3Rl5t8A1BNPGDgUNl4TTdNMhnWXgHkgPx0FuyxDeIM-wwSpFhQvjPVUuelSoULaa3G0soEdKb7fbLMx7F49JKNcFariK6lltOeqEKd4YRWAqvGWcbhWl2ZBSdPdMnqf--i3ISPHLzWrwb2XvmILX7UXKi_eLOXXsQa0j6y7yvLQqywARtI4VJCjVBTmw6KF7Tq6N96zXXgmmSONN2fhQBQbNp_Cp3HiTMO34SxZ6LkEk7yn1faMu02x-I8Mvy88Z4Ye2W5buZw4_VLX0lvu0fSdWv35xdJVbbrEQharlc5k3M5FjRlNGbQKWvDipiUAhrX_VKYXzXYyw36gmSet1_CfHNI10sYBriIcutKlFIrFU-K-BH4NxFrT7gCxe22XENZEZUmxULDUEc7H2p2L8dxeomHXeHaZuByvVAE8uUbc=",
       "imageSource": {
         "site": "coupang",
@@ -31035,13 +31027,13 @@
       "coupang": {
         "productId": "8287981477",
         "itemId": "23900634645",
-        "vendorItemId": "94464217945",
+        "vendorItemId": "70366652886",
         "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료, 오리, 7.6kg, 1개",
         "keyword": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "94464217945"
+        "linkFor": "70366652886"
       },
       "nutrition": null,
       "ingredients": null,
@@ -31163,11 +31155,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2lX7IpV6W",
@@ -34290,7 +34278,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 강아지 소형견 전연령 우리아이 기능성 소프트 사료, 말티즈, 1.8kg, 1개",
-      "link": "https://link.coupang.com/a/jyvuKG0Qea",
+      "link": "https://link.coupang.com/a/jzj7u8WBNI",
       "image": "https://ads-partners.coupang.com/image1/ZLd-6q7qufvWnFxKZKZjZlJDxhvsJOh_DCXvNi_b_g8Av3SEkYmjgpRjd9ji5gLjYJK01JRjyzfpYYUXb2dR7wJptz8U5ZpgviTuVdpdjHSqyZrB_zE0FQbGD92ICN_SnnhsvmigoxcAhcgoVmKS5ijwOZjaHAU8L-zBknmSG9Np_xVBqFy3yvc1HMclfzErvz5iAM9QBnielKWuOg1o784qYs5mVkOlYaUzNb_Vvp0eK6waK8liUfbpHMWkpSd20MERwP7PCkIeHcONojYw2_gqxImAQ3JQTrP3enfA9VuFo2TcdLKtplDjFAeDdYoMOfHOLAg0IynIYKaOYavLBYM2v6PKstif8ymk4C3KmKWllTwruHRY-zBnLV1IRMKYj8NARtNFl5C7kYhYxoe5tm8hHBvm2hzjDCGjA5rM6qolyv1v7gdRZzpykhwn6D6sTj5OuFonn3W1e5M3ptHKawYpfPi06DliFUT0T-yDYbijj9kmZ6heS1egi3Vp81WDlAg2_FQgbDtOARL7JkQlEXXejghqr07pnzJM90z4pYPLn-dOhw_dqidU53SZyqcXJwVjWA==",
       "imageSource": {
         "site": "coupang",
@@ -34300,12 +34288,12 @@
       "coupang": {
         "productId": "9345938124",
         "itemId": "23643937404",
-        "vendorItemId": "95768470216",
+        "vendorItemId": "90746489746",
         "name": "데이스포 강아지 소형견 전연령 우리아이 기능성 소프트 사료, 말티즈, 1.8kg, 1개",
         "keyword": "데이스포 강아지 소형견 전연령 우리아이 기능성 소프트 사료, 말티즈, 1.8kg, 1개",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-17",
-        "linkFor": "95768470216"
+        "linkedAt": "2026-12-18",
+        "linkFor": "90746489746"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40869,7 +40857,7 @@
       "category": "dog-treat",
       "brand": "굿데이",
       "name": "굿데이 반려견을 위한 건강레시피 져키",
-      "link": "https://link.coupang.com/a/i58ijKuiQ0",
+      "link": "https://link.coupang.com/a/jzj7uX6DBc",
       "image": "https://ads-partners.coupang.com/image1/YEtjJ01Su4zoqIo_YHLjlgkeFq5sYR6NG8D4WmDLoahcXXMES6j2_yVqju15towjIDp5vEcf8QpcIx8U9TEYYy2CfIWkwajbGs3hgOUlRmSvzTsemy7d6yLxBA7hTKkEDxC4aa_6rEm8sg5iOaqm75LqgZ6SKu7IiISGJKULV-v5rIFR-tEAsvAhDElUeJkbFZxJR_y0o1up4shg8j6tnwVFRGse3c0H5MOPfnUmWERIOle8eBdsbXRfXbr1nRGBP4UvC9W0eMEOMB9F2zZMEvpV9wiQ4OSIup8s4HvGRBCQ5ib1Ms9wcp_rnYHzxJs8QTe0K8lN0Wmy1IX36Aury-NYx60B2Eu1NI4J2ZDjdIyVKoBuUG2N2vgwWM6B_IS6Odc6ja-dAxoPVUj1XTA2Kg50y-mnyI7UbnJ-NAyQXSzNCwRbWcXbGhk518Zw3qs55JAuuRPfWwTZwdUJhH0u-5SWznUef5_KsEQG1mNqQVb5LUNV0X-8b63UO8iGEnJOWFqH8l_Pqre4XQaxQpazZXA=",
       "imageSource": {
         "site": "coupang",
@@ -40879,12 +40867,12 @@
       "coupang": {
         "productId": "193972205",
         "itemId": "11498904089",
-        "vendorItemId": "92148863322",
+        "vendorItemId": "95001956484",
         "name": "굿데이 반려견을 위한 건강레시피 져키",
         "keyword": "굿데이 반려견을 위한 건강레시피 져키",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "92148863322"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-18",
+        "linkFor": "95001956484"
       },
       "nutrition": null,
       "ingredients": null,
@@ -42386,7 +42374,7 @@
       "category": "cat-treat",
       "brand": "로얄",
       "name": "로얄 미쵸캔 콤보, 고양이 간식캔, 85g, 30개, 로얄 미쵸 혼합맛",
-      "link": "https://link.coupang.com/a/jvnuJZ0iL6",
+      "link": "https://link.coupang.com/a/jzj7uOXFWS",
       "image": "https://ads-partners.coupang.com/image1/D0kKNV1H_8w6cvA2D_YwffCVpFAMiBZO2DLEzAD4pzvpiDEI-xHEv_uEOk-Uppt6L1reWN2jGEA2lZIwQFNu--iaScle2aJWYN3nw18P5wSDL2VnknLEMsKe_T-V9r_Ys-W45xH9YkCCuTefd-vXlYx_N3OC9n9G7y0qYmB4UtHDCiq9qeC_tIZzMPzPdZNhUs6NBAgbo1m4YzMsES0SIj7TB5_1oZL_uHe1MpF1ZFZu2D8rC-IIaEd-qWMvTvhy_vOGgmyHvc_1QIKh1XUUwbI396uuERssMsteHd1YjsA-w2fb39zFQdoIyC2d-ngLPJaNjvzRLcvHYBqSWo4ZjkvBFZnYEU2ttMMahEjmi82ilxTOdOoehVReKZXGPSZ3gw0pA5ZaUpetaGYBPACE0OUSdr5Ft0tbK6Ao6TLYxAsVipC-n7tKYUhtUB8pMHUob2nxvlPHFmbPJT7oLOEXFzBsqNwSWNIsxIJR5MsIwblzwwALWhDL_5IUuTNwWJYcpJfgrbGNIjcWDB-Cp7dDlJ4U",
       "imageSource": {
         "site": "coupang",
@@ -42396,12 +42384,12 @@
       "coupang": {
         "productId": "9778531308",
         "itemId": "29023716084",
-        "vendorItemId": "91001427888",
+        "vendorItemId": "91327804651",
         "name": "로얄 미쵸캔 콤보, 고양이 간식캔, 85g, 30개, 로얄 미쵸 혼합맛",
         "keyword": "로얄 미쵸캔 콤보, 고양이 간식캔, 85g, 30개, 로얄 미쵸 혼합맛",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-15",
-        "linkFor": "91001427888"
+        "linkedAt": "2026-12-18",
+        "linkFor": "91327804651"
       },
       "nutrition": null,
       "ingredients": null,
@@ -50158,11 +50146,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyNCMPpk",
@@ -50306,11 +50290,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyN6Ffm8",
@@ -57646,7 +57626,7 @@
       "category": "dog-treat",
       "brand": "간식",
       "name": "진짜육포 미니바이트 강아지 간식 져키 180g",
-      "link": "https://link.coupang.com/a/jyYE3MIOAK",
+      "link": "https://link.coupang.com/a/jzj7vgMmHc",
       "image": "https://ads-partners.coupang.com/image1/XscFPa4HmKAbzngdXoqcQpRn_x54DphZsG1L0zNMT5ZVaPQAHkpYlgNpptpgVUv054uOsL20U1jrUPk7hEfd-NtctrEYqIxgpS0LxHeXlWsPDBZic-iIGpG2HsbBu4JbbdRDMDaC1TyWFEy7vYg4afvL7iwa71Xm_cveTuGcyBllLgrVXdktPlOkhqZcE7ViBJsl-9cxalhSmihdj11MTKVjq7gn4c_YeXDxBgKoRqjZJkmgYpCHumQgiarpp4lly2lK9Sb838fyVn0FvNPufLzU1fFRHfzxvlYs-p8kvlSt0iZhRLNyBq1et4r53k2E8AY5yhp98XTXpkYQV4ijhmzmM0e4XAkxMhoS0mf-4aAriILX4Xt4wKM3hyRkdCSAFV8ts2PYbucoPIK4uJ15f5PUy1StjGb7psVfZyDPzFIHYm9IUAKIjy9flhgvcIgxXjlV9WCfbBR3CTCOaoshmK0esT3Kq-lVZH8_x-jww8ZQNTXyTdxik1UQVlrjAk_y61YTEOZdGlP-XEAcqUqy_vVArd1isO_uWR1yXXDIdMBN0w6_-WNk0HmkhLq1kQaIjOYQPMxZrOCL18uns1RRSTgZB7mE32-APgM=",
       "imageSource": {
         "site": "coupang",
@@ -57656,12 +57636,12 @@
       "coupang": {
         "productId": "9285384762",
         "itemId": "19177610175",
-        "vendorItemId": "86295570674",
+        "vendorItemId": "94146153650",
         "name": "진짜육포 미니바이트 강아지 간식 져키 180g",
         "keyword": "진짜육포 미니바이트 강아지 간식 져키 180g",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "linkFor": "86295570674"
+        "linkFor": "94146153650"
       },
       "nutrition": null,
       "ingredients": null,
