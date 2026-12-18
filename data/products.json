@@ -4351,7 +4351,7 @@
       "category": "cat-food",
       "brand": "퍼시캣",
       "name": "퍼시캣 전연령용 고양이 레시피 건식사료, 연어, 4.54kg, 1개",
-      "link": "https://link.coupang.com/a/jzFxKvtGuW",
+      "link": "https://link.coupang.com/a/jz0XnM12OG",
       "image": "https://ads-partners.coupang.com/image1/2ss8g2w2SIgEmVQP2vsSXS-D2itBexpu0HCVuViiLzzNMe0n6_z9rFlyxunoNTn2_-VrB5B7HXEifiqdAl-krQ0l6jA9itRbwvJSLvuUAaTtxOArpLt9aMLiCSEAaZeWJfaQ2NomqfHshVkNSkQpZbBmeX5lAbVHQMxLu-DxwKLUMZn3FddlTRqBMw1Z6sNL68tf91BjElIWgl7EtCpISdqQW3HYjjn7LkrETZY_MrbQOB5exscJyfCHJOFwTaozzLfalbuKKDarAv7q4VKv2iLiONFc1GxOx-lfU2VDcxRyG00mhPuji5y1jc20_38j9BBFvdIZNEAVaOBZ6ZG964rdlX2iWaOECG4TfmvP0yia2rEotpruI7goi1UJjIYClWVEqOHoPNgO5In9_0WXtXIAMP95fV_nP73az5PDjKaEbR9Z49KpBaCdHRJVCE0yWqcJ3O_MHvOoltskVqmSrqfzpxJnwewxmabEbVwEYsIjf2yqQ6j71ltP3QQ8mh2zWX-vZPmw8_hScY8nKcrYUoLLiWOAGui92di-YtNmjQ==",
       "imageSource": {
         "site": "coupang",
@@ -4361,12 +4361,12 @@
       "coupang": {
         "productId": "116295226",
         "itemId": "348323566",
-        "vendorItemId": "92411051858",
+        "vendorItemId": "95899717776",
         "name": "퍼시캣 전연령용 고양이 레시피 건식사료, 연어, 4.54kg, 1개",
         "keyword": "퍼시캣 연어 레시피",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "linkFor": "92411051858"
+        "linkFor": "95899717776"
       },
       "nutrition": {
         "protein": 35.0,
@@ -27576,11 +27576,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lB31eQx2",
@@ -30973,11 +30969,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lX69RHFd",
@@ -35580,11 +35572,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57HTM8XNQ",
@@ -57506,11 +57494,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji2XPBf2A0",
