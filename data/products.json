@@ -4351,7 +4351,7 @@
       "category": "cat-food",
       "brand": "퍼시캣",
       "name": "퍼시캣 전연령용 고양이 레시피 건식사료, 연어, 4.54kg, 1개",
-      "link": "https://link.coupang.com/a/jz0XnM12OG",
+      "link": "https://link.coupang.com/a/jAmpUbcAo0",
       "image": "https://ads-partners.coupang.com/image1/2ss8g2w2SIgEmVQP2vsSXS-D2itBexpu0HCVuViiLzzNMe0n6_z9rFlyxunoNTn2_-VrB5B7HXEifiqdAl-krQ0l6jA9itRbwvJSLvuUAaTtxOArpLt9aMLiCSEAaZeWJfaQ2NomqfHshVkNSkQpZbBmeX5lAbVHQMxLu-DxwKLUMZn3FddlTRqBMw1Z6sNL68tf91BjElIWgl7EtCpISdqQW3HYjjn7LkrETZY_MrbQOB5exscJyfCHJOFwTaozzLfalbuKKDarAv7q4VKv2iLiONFc1GxOx-lfU2VDcxRyG00mhPuji5y1jc20_38j9BBFvdIZNEAVaOBZ6ZG964rdlX2iWaOECG4TfmvP0yia2rEotpruI7goi1UJjIYClWVEqOHoPNgO5In9_0WXtXIAMP95fV_nP73az5PDjKaEbR9Z49KpBaCdHRJVCE0yWqcJ3O_MHvOoltskVqmSrqfzpxJnwewxmabEbVwEYsIjf2yqQ6j71ltP3QQ8mh2zWX-vZPmw8_hScY8nKcrYUoLLiWOAGui92di-YtNmjQ==",
       "imageSource": {
         "site": "coupang",
@@ -4361,12 +4361,12 @@
       "coupang": {
         "productId": "116295226",
         "itemId": "348323566",
-        "vendorItemId": "95899717776",
+        "vendorItemId": "92411051858",
         "name": "퍼시캣 전연령용 고양이 레시피 건식사료, 연어, 4.54kg, 1개",
         "keyword": "퍼시캣 연어 레시피",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "linkFor": "95899717776"
+        "linkFor": "92411051858"
       },
       "nutrition": {
         "protein": 35.0,
@@ -31005,7 +31005,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
-      "link": "https://link.coupang.com/a/jzj7vb0YYm",
+      "link": "https://link.coupang.com/a/jAmpT6hQ04",
       "image": "https://ads-partners.coupang.com/image1/V9AMamdudkP3NWRXVwEPml6Z-6uCCOIJU-iXptvInwYCkC9VRhC3Zg79OtRkbFvvN38XTuu1x4u0OXgZS9eucKGOous7h--iz56jchMM9EtGE2a90LC_6gD7BskEC-JlhAyYGnEodUS__PtYthXErahNbRE5b1VlDT8eu8tO329NrzylxbBIkb5PUUPsiQDb3Rl5t8A1BNPGDgUNl4TTdNMhnWXgHkgPx0FuyxDeIM-wwSpFhQvjPVUuelSoULaa3G0soEdKb7fbLMx7F49JKNcFariK6lltOeqEKd4YRWAqvGWcbhWl2ZBSdPdMnqf--i3ISPHLzWrwb2XvmILX7UXKi_eLOXXsQa0j6y7yvLQqywARtI4VJCjVBTmw6KF7Tq6N96zXXgmmSONN2fhQBQbNp_Cp3HiTMO34SxZ6LkEk7yn1faMu02x-I8Mvy88Z4Ye2W5buZw4_VLX0lvu0fSdWv35xdJVbbrEQharlc5k3M5FjRlNGbQKWvDipiUAhrX_VKYXzXYyw36gmSet1_CfHNI10sYBriIcutKlFIrFU-K-BH4NxFrT7gCxe22XENZEZUmxULDUEc7H2p2L8dxeomHXeHaZuByvVAE8uUbc=",
       "imageSource": {
         "site": "coupang",
@@ -31015,13 +31015,13 @@
       "coupang": {
         "productId": "8287981477",
         "itemId": "23900634645",
-        "vendorItemId": "70366652886",
+        "vendorItemId": "94464217945",
         "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료, 오리, 7.6kg, 1개",
         "keyword": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "70366652886"
+        "linkFor": "94464217945"
       },
       "nutrition": null,
       "ingredients": null,
@@ -43052,11 +43052,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6cd0qUzWS",
