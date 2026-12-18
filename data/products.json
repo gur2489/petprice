@@ -1070,6 +1070,10 @@
         "site": "apac.orijenpetfoods.com",
         "url": "https://apac.orijenpetfoods.com/en/dogs/dog-food/ap-ori-ns-small-breed.html",
         "name": "Small Breed Dry Dog Food"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -1448,6 +1452,10 @@
         "url": "https://www.harimpetfood.com/product/%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD-dog-%ED%8A%BC%ED%8A%BC%ED%95%9C-%EA%B4%80%EC%A0%88/1261/",
         "name": "밥이보약 dog 튼튼한 관절",
         "ordered": true
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -2326,6 +2334,10 @@
         "site": "aboutpet",
         "id": "GI251045398",
         "name": "윌로펫 뉴트리탑 면역 3kg"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -2843,7 +2855,7 @@
         "keyword": "아카나 독 어덜트 스몰브리드 레시피",
         "linkedBy": "seller",
         "linkedAt": "2026-12-17",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95461885659"
       },
       "nutrition": {
@@ -3459,7 +3471,7 @@
         "keyword": "벳플러스 캣 시스테이드 30캡슐",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90884576679"
       },
       "nutrition": null,
@@ -4937,7 +4949,7 @@
         "keyword": "now 그레인프리 시니어 캣",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96194898329"
       },
       "nutrition": {
@@ -5196,6 +5208,10 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251038670",
         "name": "스마트하트 나인케어 캣 체형관리",
         "ordered": true
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5668,6 +5684,10 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%946-%EC%82%B4%EB%AA%AC/27/",
         "name": "에코6 연어"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5842,6 +5862,10 @@
         "site": "aboutpet",
         "id": "PI000001389",
         "name": "닥터소프트 그레인프리 오리 노령견용 1.2kg"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6128,6 +6152,10 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251100076",
         "name": "로얄캐닌 비숑 프리제 어덜트 (건식)"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6405,7 +6433,7 @@
         "keyword": "웰츠 연어 캣",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95004166693"
       },
       "nutrition": {
@@ -6434,6 +6462,10 @@
         "url": "https://wooriwa.com/wealtz-cat-salmon/",
         "name": "웰츠 캣 연어",
         "ordered": true
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -7691,7 +7723,7 @@
         "keyword": "게더 프리 에이커 치킨 레시피 어덜트",
         "linkedBy": "relink",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "73473377236"
       },
       "nutrition": {
@@ -7815,7 +7847,7 @@
         "keyword": "포켄스 눈물얼룩 세정제",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -8083,7 +8115,7 @@
         "keyword": "go! 솔루션 LID 연어 스몰브리드 레시피",
         "linkedBy": "relink",
         "linkedAt": "2026-11-26",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "71367207311"
       },
       "nutrition": {
@@ -8376,7 +8408,7 @@
         "keyword": "디어니스트키친 클러스터 그레인프리 치킨",
         "linkedBy": "relink",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96357658311"
       },
       "nutrition": {
@@ -9091,7 +9123,7 @@
         "keyword": "알로키친 기관지 영양제 브레스 100파워",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85905656743"
       },
       "nutrition": null,
@@ -9658,7 +9690,7 @@
         "keyword": "플래티넘 미트 크리스프 스테럴라이즈드 치킨",
         "linkedBy": "seller",
         "linkedAt": "2026-12-03",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93233942893"
       },
       "nutrition": null,
@@ -9667,7 +9699,11 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128185",
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "iXO0KVlelU",
@@ -9902,7 +9938,7 @@
         "keyword": "요세라 독 하이포알러제닉",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -10735,7 +10771,7 @@
         "keyword": "딩동펫 반려동물 이코 수납 강아지 스텝 베이직형",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -10939,7 +10975,7 @@
         "keyword": "알로키친 자연식 디톡스화이트",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93382989865"
       },
       "nutrition": null,
@@ -11261,7 +11297,7 @@
         "keyword": "니즈펫닥터 우리아이 생 유산균31",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-25",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96161392440"
       },
       "nutrition": null,
@@ -11373,7 +11409,7 @@
         "keyword": "하림펫푸드 밥이보약 독 빛나는 피모",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70372743051"
       },
       "nutrition": {
@@ -11416,7 +11452,7 @@
         "keyword": "하림펫푸드 밥이보약 독 튼튼한 관절",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "4578811891"
       },
       "nutrition": {
@@ -11544,7 +11580,7 @@
         "keyword": "이즈칸 캣 퍼포먼스 올라이프",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95155869766"
       },
       "nutrition": {
@@ -11837,7 +11873,7 @@
         "keyword": "이즈칸 소프트 살몬",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91510080150"
       },
       "nutrition": {
@@ -11893,7 +11929,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "3000276008",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": {
         "protein": 28.0,
@@ -12046,7 +12082,7 @@
         "keyword": "이즈칸 독 퍼포먼스 어덜트",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96268797020"
       },
       "nutrition": {
@@ -12152,7 +12188,7 @@
         "keyword": "브릿 케어 그레인프리",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "89660860955"
       },
       "nutrition": {
@@ -12452,7 +12488,7 @@
         "keyword": "로얄캐닌 캣 FIT 피트 어덜트 체중관리",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95170662497"
       },
       "nutrition": {
@@ -12542,7 +12578,7 @@
         "keyword": "로얄캐닌 캣 유리너리 케어 요로계케어",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95855430187"
       },
       "nutrition": {
@@ -12584,7 +12620,7 @@
         "keyword": "로얄캐닌 미니 인도어",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90395589088"
       },
       "nutrition": {
@@ -12826,7 +12862,7 @@
         "keyword": "로얄캐닌 독 말티즈 어덜트 피모관리",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "83636756949"
       },
       "nutrition": {
@@ -12982,6 +13018,10 @@
         "site": "aboutpet",
         "id": "GI251025545",
         "name": "[10%쿠폰] 아카나 독 어덜트 스몰브리드 레시피 6kg"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13047,7 +13087,7 @@
         "keyword": "지위픽 에어드라이 양고기 독",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -13310,7 +13350,7 @@
         "keyword": "닥터페트라 캣즐 헤어볼&연어맛",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96397424619"
       },
       "nutrition": null,
@@ -13345,7 +13385,7 @@
         "keyword": "닥터페트라 캣즐 요로계&닭고기맛",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96397424391"
       },
       "nutrition": null,
@@ -13865,7 +13905,7 @@
         "keyword": "now 그레인프리 시니어 캣",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96405992613"
       },
       "nutrition": {
@@ -14012,7 +14052,7 @@
         "keyword": "로얄캐닌 맥시 퍼피",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93990496934"
       },
       "nutrition": {
@@ -14063,7 +14103,7 @@
         "keyword": "디어니스트키친 클러스터 그레인프리",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96235642489"
       },
       "nutrition": null,
@@ -14311,6 +14351,10 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GS251141189",
         "name": "로얄캐닌 미니 스타터 마더 앤 베이비독 (건식)"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -14764,7 +14808,7 @@
         "keyword": "윌로펫 헬시포뮬러 하이포알러제닉",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92289684266"
       },
       "nutrition": {
@@ -15098,7 +15142,7 @@
         "keyword": "윌로펫 헬시포뮬러 헬시웨이트",
         "linkedBy": "catalog",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92289684165"
       },
       "nutrition": {
@@ -15728,7 +15772,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2knYQRLYi",
@@ -15836,7 +15884,7 @@
         "keyword": "디어랩스 전연령 강아지 울애기쌩쌩 스팀베이크드 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95051779947"
       },
       "nutrition": null,
@@ -15952,7 +16000,7 @@
         "keyword": "ANF 전연령 독 식스프리 플러스 레드 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-07",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90450140538"
       },
       "nutrition": null,
@@ -16293,7 +16341,7 @@
         "keyword": "유한양행레시피브이 강아지 처방식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85644768971"
       },
       "nutrition": null,
@@ -20075,7 +20123,7 @@
         "keyword": "탐사 강아지 사료 연어 레시피",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70248727064"
       },
       "nutrition": null,
@@ -20105,7 +20153,7 @@
         "keyword": "하림펫푸드 어덜트 강아지 더리얼 그레인프리 오븐베이크드 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85641655905"
       },
       "nutrition": null,
@@ -20165,7 +20213,7 @@
         "keyword": "캣츠러브 전연령 오리 닭고기 고양이 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "4712511057"
       },
       "nutrition": null,
@@ -20195,7 +20243,7 @@
         "keyword": "하림펫푸드 어덜트 더리얼 캣 그레인프리 크런치 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70981877782"
       },
       "nutrition": null,
@@ -20333,7 +20381,7 @@
         "keyword": "네추럴발란스 어덜트 고양이 오리지날 울트라 그레인프리 인도어 레시피 드라이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90540046956"
       },
       "nutrition": null,
@@ -20393,7 +20441,7 @@
         "keyword": "내추럴발란스 고양이 LID 완두와 닭고기 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93244323768"
       },
       "nutrition": null,
@@ -20423,7 +20471,7 @@
         "keyword": "펫발란스 전연령 강아지 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-15",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96029798651"
       },
       "nutrition": null,
@@ -20519,7 +20567,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kTe3BWGO",
@@ -20541,7 +20593,7 @@
         "keyword": "코멧 베이직 전연령 고양이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92572038251"
       },
       "nutrition": null,
@@ -20601,7 +20653,7 @@
         "keyword": "탐사 전연령용 고양이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70149742855"
       },
       "nutrition": null,
@@ -20661,7 +20713,7 @@
         "keyword": "ANF 전연령용 독 소프트사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86125826730"
       },
       "nutrition": null,
@@ -20691,7 +20743,7 @@
         "keyword": "무마진 전연령 강아지 소프트사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "87540035254"
       },
       "nutrition": null,
@@ -20750,7 +20802,7 @@
         "keyword": "월로펫 퍼피 강아지 뉴트리탑 소프트사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "81678008387"
       },
       "nutrition": null,
@@ -20839,7 +20891,7 @@
         "keyword": "탐사 키튼 고양이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86831562205"
       },
       "nutrition": null,
@@ -20987,7 +21039,7 @@
         "keyword": "로얄캐닌 인도어 시니어 고양이 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-11",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95855449216"
       },
       "nutrition": null,
@@ -21067,7 +21119,7 @@
         "keyword": "프로플랜 캣 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "88855775658"
       },
       "nutrition": null,
@@ -21097,7 +21149,7 @@
         "keyword": "하림펫푸드 더리얼 캣 그레인프리 크런치 시니어 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70959975239"
       },
       "nutrition": null,
@@ -21127,7 +21179,7 @@
         "keyword": "풀무원아미오 강아지 날씬하개 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-12",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93526460800"
       },
       "nutrition": null,
@@ -21247,7 +21299,7 @@
         "keyword": "본아페티 강아지 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85904698332"
       },
       "nutrition": null,
@@ -21255,7 +21307,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-15",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2kZPdkUSG",
@@ -21277,7 +21333,7 @@
         "keyword": "ANF 식스프리플러스 캣 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90437656580"
       },
       "nutrition": null,
@@ -21357,7 +21413,7 @@
         "keyword": "풀무원아미오 고양이 날씬하냥 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93526460712"
       },
       "nutrition": null,
@@ -21387,7 +21443,7 @@
         "keyword": "캐비 캣 기능성 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92517794928"
       },
       "nutrition": null,
@@ -21506,7 +21562,7 @@
         "keyword": "닥터도비 강아지 기능성 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-08",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3019982164"
       },
       "nutrition": null,
@@ -21683,7 +21739,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "92290794735",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -21712,7 +21768,7 @@
         "keyword": "맛잘알 전연령 강아지 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94311044203"
       },
       "nutrition": null,
@@ -21772,7 +21828,7 @@
         "keyword": "라비앙독 가수분해 저분자피쉬콜라겐 피부&관절 유기농 강아지 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "75475591709"
       },
       "nutrition": null,
@@ -21802,7 +21858,7 @@
         "keyword": "히어로독 강아지 사료 프리미엄 가수분해 알러지 눈물 피부 말티즈 포메라니안 비숑 푸들 소중",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91295438750"
       },
       "nutrition": null,
@@ -21861,7 +21917,7 @@
         "keyword": "펫츠플라이 반려동물 강아지 올인원 영양제 기관지 면역 관절 심장 유산균 올케어 프로 플러스",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95888104552"
       },
       "nutrition": null,
@@ -21891,7 +21947,7 @@
         "keyword": "디어랩스 강아지 울애기쌩쌩 노견 눈 피부 관절 면역 장 종합영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95296313077"
       },
       "nutrition": null,
@@ -21921,7 +21977,7 @@
         "keyword": "디어랩스 강아지 울애기쌩쌩 이너플러스 기관지 심장 신장 간 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95296313073"
       },
       "nutrition": null,
@@ -21951,7 +22007,7 @@
         "keyword": "붐붐포 강아지 슈퍼바이트 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85706782440"
       },
       "nutrition": null,
@@ -22011,7 +22067,7 @@
         "keyword": "프로젝트21 고양이 하루채움 종합 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85573197609"
       },
       "nutrition": null,
@@ -22041,7 +22097,7 @@
         "keyword": "닥터바이 프로바이오틱스 강아지 영양제, 30회분, 장건강/유산균, 2개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91733144853"
       },
       "nutrition": null,
@@ -22101,7 +22157,7 @@
         "keyword": "페토메디 강아지 락토 생유산균 600 영양제 60포",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86752604613"
       },
       "nutrition": null,
@@ -22190,7 +22246,7 @@
         "keyword": "닥터바이 캣 프로바이오틱스 영양제, 3개, 장건강/유산균, 30회분",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91733172984"
       },
       "nutrition": null,
@@ -22220,7 +22276,7 @@
         "keyword": "페토메디 고양이 락토 생유산균 600 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95042745991"
       },
       "nutrition": null,
@@ -22250,7 +22306,7 @@
         "keyword": "페피테일 고양이 참 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95887517819"
       },
       "nutrition": null,
@@ -22309,7 +22365,7 @@
         "keyword": "닥터카엘 트리본 강아지 관절 영양제 슬개골 고함량, 3개, 뼈/관절강화, 40정",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92625719683"
       },
       "nutrition": null,
@@ -22339,7 +22395,7 @@
         "keyword": "씨스팡 강아지 닥터 멍멍팔팔 J 관절 영양제, 20정, 뼈/관절강화, 6개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95133215491"
       },
       "nutrition": null,
@@ -22399,7 +22455,7 @@
         "keyword": "닥터겔 고양이 엘라이신 영양제",
         "linkedBy": "seller",
         "linkedAt": "2026-12-03",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "5553380118"
       },
       "nutrition": null,
@@ -22429,7 +22485,7 @@
         "keyword": "프롬벳 고양이 엘라이신 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94677026355"
       },
       "nutrition": null,
@@ -22459,7 +22515,7 @@
         "keyword": "웰펫 고양이 엘라이신 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3396888488"
       },
       "nutrition": null,
@@ -22549,7 +22605,7 @@
         "keyword": "야옹섬 고양이 신장 오메가3 100mg 60캡슐 KD Pharma 미니 고순도 그레이코트 ",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94490424290"
       },
       "nutrition": null,
@@ -22579,7 +22635,7 @@
         "keyword": "마싯츄 리포좀 고양이 오메가3",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91146195047"
       },
       "nutrition": null,
@@ -22609,7 +22665,7 @@
         "keyword": "바이오핏 아이즈핏 강아지 눈 영양제 눈물 자국 눈물량 냄새 개선 루테인 항산화",
         "linkedBy": "seller",
         "linkedAt": "2026-12-04",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94392972881"
       },
       "nutrition": null,
@@ -22639,7 +22695,7 @@
         "keyword": "페노비스 강아지 인캡슐 루테인 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "82627350106"
       },
       "nutrition": null,
@@ -22669,7 +22725,7 @@
         "keyword": "펫또마망 강아지 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "89456065391"
       },
       "nutrition": null,
@@ -22699,7 +22755,7 @@
         "keyword": "베트리온 오메가3 어드밴스 강아지 피부 영양제 가려움증 알러지 습진 아토피",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93248118628"
       },
       "nutrition": null,
@@ -22729,7 +22785,7 @@
         "keyword": "인트라젠 신장케어 30p 신장 유산균 고양이 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95848794598"
       },
       "nutrition": null,
@@ -22759,7 +22815,7 @@
         "keyword": "펫시딘 종합 비타민 미네랄 강아지 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "84918903755"
       },
       "nutrition": null,
@@ -22789,7 +22845,7 @@
         "keyword": "닥터조이 강아지 케어 영양제",
         "linkedBy": "seller",
         "linkedAt": "2026-12-04",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93160275310"
       },
       "nutrition": null,
@@ -22877,7 +22933,7 @@
         "keyword": "Just Try 고양이 멀티비타민 영양제 종합영양 면역 건강",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95686921001"
       },
       "nutrition": null,
@@ -22907,7 +22963,7 @@
         "keyword": "뉴트리플러스젠 고양이 타우린 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91421479085"
       },
       "nutrition": null,
@@ -22996,7 +23052,7 @@
         "keyword": "베트리온 하트 어드밴스 강아지 심장 영양제 카디오 면역 혈류개선",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93248132106"
       },
       "nutrition": null,
@@ -23277,7 +23333,7 @@
         "keyword": "프로베스트 독 진도 강아지사료 대형견 대용량사료 (터키츄)",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96244097542"
       },
       "nutrition": {
@@ -23356,7 +23412,7 @@
         "keyword": "프로베스트 고양이 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "82786829591"
       },
       "nutrition": null,
@@ -23635,7 +23691,7 @@
         "keyword": "동원뉴트리플랜 전연령 강아지 데일리뮨 소프트 다이제스트 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96117845306"
       },
       "nutrition": null,
@@ -23665,7 +23721,7 @@
         "keyword": "동원뉴트리플랜 전연령 강아지 데일리뮨 소프트 조인트 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96117845304"
       },
       "nutrition": null,
@@ -23695,7 +23751,7 @@
         "keyword": "동원뉴트리플랜 강아지 소프트뮨 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "88807292694"
       },
       "nutrition": null,
@@ -23725,7 +23781,7 @@
         "keyword": "동원뉴트리플랜 전연령 강아지 데일리뮨 소프트 스킨앤코트 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96117845307"
       },
       "nutrition": null,
@@ -23818,7 +23874,7 @@
         "keyword": "건강백서 강아지 기능성 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92173221252"
       },
       "nutrition": null,
@@ -23890,7 +23946,7 @@
         "keyword": "뉴트리나건강백서 캣 건강한 인도어 건식사료 20p",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96025796343"
       },
       "nutrition": null,
@@ -23920,7 +23976,7 @@
         "keyword": "뉴트리나건강백서 캣 건강한 체중 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96057084930"
       },
       "nutrition": null,
@@ -23950,7 +24006,7 @@
         "keyword": "노묘사료 길고양이먹이 길고양이밥 건강백서캣 피모",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95309288936"
       },
       "nutrition": null,
@@ -23980,7 +24036,7 @@
         "keyword": "고양이먹이 길고양이밥 인도어 고양이 설사 사료 유리너리 건강백서캣",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95309305959"
       },
       "nutrition": null,
@@ -24010,7 +24066,7 @@
         "keyword": "뉴트리나 전연령 강아지 울트라 액티브 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95912711631"
       },
       "nutrition": null,
@@ -24040,7 +24096,7 @@
         "keyword": "뉴트리나 울트라 초이스 애견사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95699426009"
       },
       "nutrition": null,
@@ -24132,7 +24188,7 @@
         "keyword": "탐사 강아지 사료 치킨 레시피",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "83935569151"
       },
       "nutrition": null,
@@ -24162,7 +24218,7 @@
         "keyword": "탐사 강아지 사료 양고기 레시피",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "83935571244"
       },
       "nutrition": null,
@@ -24192,7 +24248,7 @@
         "keyword": "탐사 프리미엄 뉴트리션 도그 푸드 강아지 사료 관절&눈",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "84201108517"
       },
       "nutrition": null,
@@ -24222,7 +24278,7 @@
         "keyword": "탐사 고양이 사료 연어",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "73739333385"
       },
       "nutrition": null,
@@ -24252,7 +24308,7 @@
         "keyword": "탐사 고양이 사료 치킨",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "73739333605"
       },
       "nutrition": null,
@@ -24282,7 +24338,7 @@
         "keyword": "탐사 고양이 사료 참치",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "73739336074"
       },
       "nutrition": null,
@@ -24371,7 +24427,7 @@
         "keyword": "캣티즌 전연령 고양이 올라이프 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86892827529"
       },
       "nutrition": null,
@@ -24463,7 +24519,7 @@
         "keyword": "네츄럴코어 전연령 강아지 베네 M50 건식사료 작은입자",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96264038512"
       },
       "nutrition": null,
@@ -24493,7 +24549,7 @@
         "keyword": "네츄럴코어 전연령 강아지 에코플러스1 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3152835976"
       },
       "nutrition": null,
@@ -24565,7 +24621,7 @@
         "keyword": "네츄럴코어 전연령 강아지 에코2 하이포알러제닉 큰입자 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96233686985"
       },
       "nutrition": null,
@@ -24712,7 +24768,7 @@
         "keyword": "네츄럴코어 고양이 베네 M47 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3000206359"
       },
       "nutrition": null,
@@ -24950,7 +25006,7 @@
         "keyword": "프로플랜 강아지 스몰앤토이 기능성 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "89137385980"
       },
       "nutrition": null,
@@ -24980,7 +25036,7 @@
         "keyword": "[동물병원직영] 퓨리나 프로플랜 HA 강아지피부질환사료 하이포알러제닉",
         "linkedBy": "seller",
         "linkedAt": "2026-12-16",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95074217820"
       },
       "nutrition": null,
@@ -25068,7 +25124,7 @@
         "keyword": "프로플랜 어덜트 고양이 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-02",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "89135669709"
       },
       "nutrition": null,
@@ -25128,7 +25184,7 @@
         "keyword": "캣츠러브 길고양이 길냥이사료 오리와 닭고기",
         "linkedBy": "seller",
         "linkedAt": "2026-12-11",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96461317825"
       },
       "nutrition": null,
@@ -25380,8 +25436,8 @@
       "id": "i2lp9deymi",
       "category": "dog-food",
       "brand": "해피랑",
-      "name": "해피랑 파워자견 애견사료",
-      "link": "https://link.coupang.com/a/i6j2iagxlQ",
+      "name": "해피랑 파워자견 애견사료, 10kg, 1개, 곡물",
+      "link": "https://link.coupang.com/a/jABK0jI1N6",
       "image": "https://ads-partners.coupang.com/image1/2OqBusluO9fbtE8d2PlG7_Z9VSoTXy9KQnUdqICBhXGLotrJ1ECNkE249JJ0jLxg-J7Rq6MJZb7yJFfZGc1uMULmzvQTM7DccrmqyN802DQQ_XzWBbKuII7UBKH1T4riEtUSNub--CBlc_geEoJ1rKHsUFOgMUt-bEy6C4COAI_jYaprXBH3inr8UffsR-WNRy4aWHqC9V5t5on3ZfmSQODAncbJo6v9SQDrNF08bUrAaxpsgf9K6LIqsOkUt5qDWhLxx-bBysv72tszZz_P7Fpbtu__GdrVkUokVSUynpYWCjkwX1n7kSqLsjP8fEajU1XuAA0DMl_dpkWjF_-yfISoxtLvWnYNLpQGEJeV5iWtUnJitY8Mnt-Xit2eXVprY9MzFkL8Z1CycdfOmGUAeAC3Yq_lEWmjkUGKaRxDN2Qc_dx0yhjoCnllFp59VyqIOgwHPKfnqss5sf1yISfdDN9yskpm3PqjZLHF0DIHb12eNSIyDxTNPW06S0qmxslTbMwExfYS6JyIvwj3rtCetw9oBYrqk8vRN6vsShY1mw==",
       "imageSource": {
         "site": "coupang",
@@ -25391,13 +25447,12 @@
       "coupang": {
         "productId": "8331089533",
         "itemId": "82710645",
-        "vendorItemId": "96188861756",
-        "name": "해피랑 파워자견 애견사료",
+        "vendorItemId": "96283624434",
+        "name": "해피랑 파워자견 애견사료, 10kg, 1개, 곡물",
         "keyword": "해피랑 파워자견 애견사료",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
-        "linkFor": "96188861756"
+        "linkedBy": "size",
+        "linkedAt": "2026-12-19",
+        "linkFor": "96283624434"
       },
       "nutrition": null,
       "ingredients": null,
@@ -25426,7 +25481,7 @@
         "keyword": "해피랑 뉴히트 애견사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "4659363443"
       },
       "nutrition": null,
@@ -25463,7 +25518,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lp9s75DU",
@@ -25545,7 +25604,7 @@
         "keyword": "톰스패밀리 참치로 만든 고양이사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "80512040822"
       },
       "nutrition": null,
@@ -25664,7 +25723,7 @@
         "keyword": "펫발란스 오리고기와 쌀 강아지 건식사료 대용량",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96270165502"
       },
       "nutrition": null,
@@ -25694,7 +25753,7 @@
         "keyword": "펫발란스 노블레스 강아지 반려견 아티초크 건식 작은입자 소분 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96294362405"
       },
       "nutrition": null,
@@ -25842,7 +25901,7 @@
         "keyword": "사조동아원 케어독 전영령 강아지 베이직 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-11",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95295035010"
       },
       "nutrition": null,
@@ -25872,7 +25931,7 @@
         "keyword": "플래티넘 어덜트 강아지 소프트  사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-03",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96318116539"
       },
       "nutrition": null,
@@ -26082,7 +26141,7 @@
         "keyword": "캣누리 고양이사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95780712061"
       },
       "nutrition": null,
@@ -26173,7 +26232,7 @@
         "keyword": "브릿 프리미엄 독 바이트 건식사료 XL",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93893627932"
       },
       "nutrition": null,
@@ -26262,7 +26321,7 @@
         "keyword": "브릿 케어 캣 그레인프리 시니어 체중조절케어 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-08",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96377069404"
       },
       "nutrition": null,
@@ -26350,7 +26409,7 @@
         "keyword": "나인케어 스마트하트골드 강아지 신선팩 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "73343394193"
       },
       "nutrition": null,
@@ -26468,7 +26527,7 @@
         "keyword": "인디고 강아지 바이오뉴트리션 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "84932792522"
       },
       "nutrition": null,
@@ -26560,7 +26619,7 @@
         "keyword": "퓨어비타 독 강아지사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95850419633"
       },
       "nutrition": null,
@@ -26590,7 +26649,7 @@
         "keyword": "웰츠 어덜트 강아지 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-17",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91308192884"
       },
       "nutrition": {
@@ -26640,7 +26699,7 @@
         "keyword": "웰츠 강아지 저지방 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3152707044"
       },
       "nutrition": null,
@@ -26670,7 +26729,7 @@
         "keyword": "웰츠 퍼피 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3050679908"
       },
       "nutrition": null,
@@ -26678,7 +26737,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lxA8BvxY",
@@ -26700,7 +26763,7 @@
         "keyword": "웰츠 고양이 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3050679909"
       },
       "nutrition": null,
@@ -26730,7 +26793,7 @@
         "keyword": "웰츠 캣 올라이프 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3050679913"
       },
       "nutrition": {
@@ -26807,6 +26870,10 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/fussy-2531",
         "name": "캣 엑시전트",
         "ordered": true
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -27015,7 +27082,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2ly5kPAXd",
@@ -27097,7 +27168,7 @@
         "keyword": "월로펫 전연령 강아지 뉴트리탑 면역 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-10",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "81678008375"
       },
       "nutrition": null,
@@ -27127,7 +27198,7 @@
         "keyword": "윌로펫 전연령용 강아지 헬시포뮬러 기능성 소프트사료 카밍",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85399946634"
       },
       "nutrition": null,
@@ -27186,7 +27257,7 @@
         "keyword": "윌로펫 고양이 헬시포뮬러 연어 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91786408435"
       },
       "nutrition": null,
@@ -27216,7 +27287,7 @@
         "keyword": "윌로펫 전연령용 강아지 헬시포뮬러 기능성 소프트사료 스킨앤코트",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "85399946960"
       },
       "nutrition": null,
@@ -27275,7 +27346,7 @@
         "keyword": "now 어덜트 고양이 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "75661393430"
       },
       "nutrition": {
@@ -27317,7 +27388,7 @@
         "keyword": "now 고양이 그레인프리 피쉬 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "75661395071"
       },
       "nutrition": {
@@ -27421,7 +27492,7 @@
         "keyword": "후새 강아지 눈물사료 오션케어 미니(작은 알갱이)",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92148497361"
       },
       "nutrition": null,
@@ -27631,7 +27702,7 @@
         "keyword": "스텔라앤츄이스 전연령 강아지 로우 코티드 키블 스몰브리드 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "82876530191"
       },
       "nutrition": null,
@@ -27689,7 +27760,7 @@
         "keyword": "스텔라앤츄이스 로우코티드 키블 포 퍼피 케이지 프리 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94112324304"
       },
       "nutrition": null,
@@ -27747,7 +27818,7 @@
         "keyword": "go 전연령 강아지 솔루션 LID 오리 레시피 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70357570185"
       },
       "nutrition": null,
@@ -27777,7 +27848,7 @@
         "keyword": "go 전연령 고양이 LID 그레인프리 센서티브 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70511254172"
       },
       "nutrition": null,
@@ -27807,7 +27878,7 @@
         "keyword": "go 전연령 고양이 스킨앤코트 레시피 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70511254306"
       },
       "nutrition": null,
@@ -27838,7 +27909,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "70511254167",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -27867,7 +27938,7 @@
         "keyword": "우프앤먀오 강아지 황태 파우더 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "88308715631"
       },
       "nutrition": null,
@@ -27931,7 +28002,7 @@
         "keyword": "우프앤먀오 고양이 유산균 파우더 닭",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "78137713928"
       },
       "nutrition": null,
@@ -27961,7 +28032,7 @@
         "keyword": "레오나르도 어덜트 고양이 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92275382593"
       },
       "nutrition": null,
@@ -27991,7 +28062,7 @@
         "keyword": "레오나르도 고양이 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "4427223498"
       },
       "nutrition": null,
@@ -28115,7 +28186,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lFWu6siy",
@@ -28145,7 +28220,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lFWz8pdA",
@@ -28229,7 +28308,7 @@
         "keyword": "아투 포 독 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3116338777"
       },
       "nutrition": null,
@@ -28318,7 +28397,7 @@
         "keyword": "요세라 어덜트 강아지 미니 그레인프리 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92268270298"
       },
       "nutrition": null,
@@ -28332,8 +28411,8 @@
       "id": "i2lGzu1ZQq",
       "category": "dog-food",
       "brand": "요세라",
-      "name": "요세라 시니어 강아지 미니 건식사료",
-      "link": "https://link.coupang.com/a/i6osOW6QFM",
+      "name": "요세라 독 미니 시니어 900g",
+      "link": "https://link.coupang.com/a/jABK0pi97s",
       "image": "https://ads-partners.coupang.com/image1/2gXRhyj4MyYa1QdR2h-MjD8rvmFuSFZloqLi4IAxXV61D2cW6fOqBky4WnF6-N2aCaEHESbONVzYvKKN22MMHjkf8ZcDrdb4LDJVyNmSIRsYZMcVrneIlwCP5EOZyO-DFtzG8I9TyP9rrNX2F5Mp4tBXTe5-gMVz3TgR4cJeNrw2Lf52ffETpL57GZnUrKVSKWZwicEOcAkh8m5GUEQ-Hwb3bua1ylVEV18VaWvWesatwCap8C5KTonHte_DlapW5SoJ9wTP4DvcdRr1ex7KRY_N8Szqd0Wl-GR0lKpoHn1yqtzuq4-6E-zb-oijya4E9_YdzBYA9j8WIDrZMn6Qk44eg589TGhcxg4xMYd2olhNEvd6Vw2HUCYhGt_aUY6EeGJBPQbIHbXBsT3ZuWj_035CHWXMXI0_U403c8HNW78rxMHYG9i8AldCqpt9Fx8iRTz8vTM7VDwqCGenvYlaHQY0WI0Yj0PPqGiO_re479gLzbiJUITfhPCq4klUrw11MAg3REolOIp5kiUosVEUmLED1jMSx22N0YzEakY3rLjsppcjUAdbHuIKH8FgNN_0SBVgDZgFyGf06YI=",
       "imageSource": {
         "site": "coupang",
@@ -28341,15 +28420,14 @@
         "name": "요세라 시니어 강아지 미니 건식사료"
       },
       "coupang": {
-        "productId": "7258246440",
-        "itemId": "18480543533",
-        "vendorItemId": "94678565955",
-        "name": "요세라 시니어 강아지 미니 건식사료",
+        "productId": "9858213635",
+        "itemId": "29526708682",
+        "vendorItemId": "95899853802",
+        "name": "요세라 독 미니 시니어 900g",
         "keyword": "요세라 시니어 강아지 미니 건식사료",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
-        "linkFor": "94678565955"
+        "linkedBy": "size",
+        "linkedAt": "2026-12-19",
+        "linkFor": "95899853802"
       },
       "nutrition": null,
       "ingredients": null,
@@ -28378,7 +28456,7 @@
         "keyword": "요세라 어덜트 강아지 미니웰 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95649159062"
       },
       "nutrition": null,
@@ -28441,7 +28519,7 @@
         "keyword": "요세라 고양이 쿨리네스 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94605765869"
       },
       "nutrition": null,
@@ -28471,7 +28549,7 @@
         "keyword": "요세라 요시캣 고양이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96061135732"
       },
       "nutrition": null,
@@ -28534,7 +28612,7 @@
         "keyword": "블랙우드 강아지 벨런스트 전연령 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94175099624"
       },
       "nutrition": null,
@@ -28593,7 +28671,7 @@
         "keyword": "블랙우드 강아지 센서티브 전연령 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94175099621"
       },
       "nutrition": null,
@@ -28623,7 +28701,7 @@
         "keyword": "블랙우드 어덜트 인도어 캣 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "74754088768"
       },
       "nutrition": null,
@@ -28653,7 +28731,7 @@
         "keyword": "블랙우드 어덜트 고양이 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-16",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "74753965256"
       },
       "nutrition": {
@@ -28697,7 +28775,7 @@
         "keyword": "블랙우드 전연령 그레인프리 캣 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "79772842751"
       },
       "nutrition": {
@@ -28741,7 +28819,7 @@
         "keyword": "블랙우드 시니어 린 캣 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "79743823661"
       },
       "nutrition": null,
@@ -28771,7 +28849,7 @@
         "keyword": "내추럴발란스 어덜트 강아지 LI 그레인프리 레시피 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "84836860098"
       },
       "nutrition": null,
@@ -28834,7 +28912,7 @@
         "keyword": "네추럴발란스 전연령 고양이 오리지날 울트라 레시피 드라이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90436854828"
       },
       "nutrition": null,
@@ -28922,7 +29000,7 @@
         "keyword": "아보덤 고양이 인도어 포뮬러 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91981004157"
       },
       "nutrition": null,
@@ -28982,7 +29060,7 @@
         "keyword": "인스팅트 전연령 얼티밋 프로틴 캣 키블 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-12",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92088889089"
       },
       "nutrition": null,
@@ -29073,7 +29151,7 @@
         "keyword": "게더 어덜트 강아지 앤드레스 밸리 레시피 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-06",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86892927170"
       },
       "nutrition": null,
@@ -29103,7 +29181,7 @@
         "keyword": "트럼펫 전연령용 강아지 소프트클로버 힙앤조인트 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93993343447"
       },
       "nutrition": null,
@@ -29190,7 +29268,7 @@
         "keyword": "플래티넘 벳액티브 강아지 처방식 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93859399556"
       },
       "nutrition": null,
@@ -29250,7 +29328,7 @@
         "keyword": "플래티넘 미트 크리스프 스테럴라이즈드, 고양이 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-12",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91754634576"
       },
       "nutrition": null,
@@ -29286,7 +29364,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lNxQwjgy",
@@ -29394,7 +29476,7 @@
         "linkedBy": "seller",
         "linkedAt": "2026-12-15",
         "linkFor": "93717407810",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -29686,7 +29768,7 @@
         "keyword": "로우즈  Meal Free Dry Food 고단백 치킨 독 (강아지 사료)",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95883496698"
       },
       "nutrition": null,
@@ -29744,7 +29826,7 @@
         "keyword": "로우즈 고단백 치킨 고양이 사료 캣사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "73637667000"
       },
       "nutrition": null,
@@ -29891,7 +29973,7 @@
         "keyword": "빅스비 리버티 고양이 건사료 연어",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94038274023"
       },
       "nutrition": null,
@@ -29921,7 +30003,7 @@
         "keyword": "빅스비 리버티 고양이 건사료 치킨",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94038230801"
       },
       "nutrition": null,
@@ -29951,7 +30033,7 @@
         "keyword": "위스카스 고양이 어덜트 포켓 닭고기 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70049588840"
       },
       "nutrition": null,
@@ -30299,7 +30381,7 @@
         "keyword": "뉴트로 어덜트 캣 오리지널 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "90738885640"
       },
       "nutrition": null,
@@ -30969,7 +31051,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lX69RHFd",
@@ -31028,7 +31114,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lX7lJ6DA",
@@ -31143,7 +31233,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2lX7IpV6W",
@@ -31363,7 +31457,7 @@
         "keyword": "닥터펠리스 고양이 프로바이오틱스 30p",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94966371966"
       },
       "nutrition": null,
@@ -32041,7 +32135,7 @@
         "keyword": "테라펠리스 고양이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96141171765"
       },
       "nutrition": null,
@@ -32075,7 +32169,7 @@
         "keyword": "웰니스심플 스몰브리드 살몬 앤 포테이토 포뮬라 애견용 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95974481992"
       },
       "nutrition": null,
@@ -32105,7 +32199,7 @@
         "keyword": "웰니스코어 어덜트 강아지 스몰브리드 헬시 웨이트 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91067680045"
       },
       "nutrition": null,
@@ -32135,7 +32229,7 @@
         "keyword": "웰니스심플 어덜트 강아지 소형견 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "70357026731"
       },
       "nutrition": null,
@@ -32165,7 +32259,7 @@
         "keyword": "웰니스코어 어덜트 강아지 오션 포뮬라 그레인프리 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91081140734"
       },
       "nutrition": null,
@@ -32228,7 +32322,7 @@
         "keyword": "웰니스코어 고양이 오리지날 기능성 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "3216400597"
       },
       "nutrition": null,
@@ -32258,7 +32352,7 @@
         "keyword": "캣츠힐 고양이 전용 영양제 면역력 구내염 락토페린, 30개입",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "78874003477"
       },
       "nutrition": null,
@@ -32266,7 +32360,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l7H3mNH2",
@@ -32289,7 +32387,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-05",
         "linkFor": "96354391570",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -32347,7 +32445,7 @@
         "keyword": "푸치앤머트 강아지 기능성 슬랜더 체중조절 건식사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96287808299"
       },
       "nutrition": null,
@@ -32406,7 +32504,7 @@
         "keyword": "젠틀베이크 소고기 비프 강아지 오븐베이크 LID 그레인프리 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96239349882"
       },
       "nutrition": null,
@@ -32436,7 +32534,7 @@
         "keyword": "선데이펫 어덜트 젠틀베이크 그레인프리 오븐베이크 강아지사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-18",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96030926301"
       },
       "nutrition": null,
@@ -32552,7 +32650,7 @@
         "keyword": "반려묘케어 베토퀴놀 엘라이신 캣전용 영양제 100ml",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96074138500"
       },
       "nutrition": null,
@@ -32621,7 +32719,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l7TnWK72",
@@ -32643,7 +32745,7 @@
         "keyword": "맥아담스 치킨 시니어용 사료 관절케어 강아지",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96190916930"
       },
       "nutrition": null,
@@ -32651,7 +32753,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i2l7TsYH24",
@@ -32842,7 +32948,7 @@
         "keyword": "올리브 애견사료 - 에너지",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92062308652"
       },
       "nutrition": null,
@@ -32872,7 +32978,7 @@
         "keyword": "대주펫 올리브 에너지 강아지 건식사료 / 유통기한 27.2.6",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "93289918050"
       },
       "nutrition": null,
@@ -33086,7 +33192,7 @@
         "keyword": "프로젝트21 강아지 퓨어브레스케어 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86601364348"
       },
       "nutrition": null,
@@ -33147,7 +33253,7 @@
         "keyword": "프로젝트21 고양이 비오덴트 케어 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "86564990547"
       },
       "nutrition": null,
@@ -33235,7 +33341,7 @@
         "keyword": "인디고 고양이 펫오리진 프로바이오틱스 영양제, 30회분, 장건강/유산균, 3개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95032911754"
       },
       "nutrition": null,
@@ -33322,7 +33428,7 @@
         "keyword": "우리주 강아지 투뿔리아 LID알러지 가수분해 수제 소프트사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96239741187"
       },
       "nutrition": null,
@@ -33352,7 +33458,7 @@
         "keyword": "우리주 강아지 가수분해 투뿔리아 뼈와관절 소프트사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92052510959"
       },
       "nutrition": null,
@@ -33410,7 +33516,7 @@
         "keyword": "닥터페렌들리 올인맥스브라이트 멀티 시너지 20X 강아지 눈 영양제 간 눈물 눈꼽",
         "linkedBy": "seller",
         "linkedAt": "2026-12-13",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92808064130"
       },
       "nutrition": null,
@@ -33468,7 +33574,7 @@
         "keyword": "뉴트리벳 고양이 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "91548718616"
       },
       "nutrition": null,
@@ -33498,7 +33604,7 @@
         "keyword": "물생활 마이베프 생유 베리마치 액상사료 200ml 강아지치킨 강아지치즈",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96238142843"
       },
       "nutrition": null,
@@ -33532,7 +33638,7 @@
         "keyword": "마이베프 생유 베리마치 액상사료 200ml 강아지치킨 강아지치즈 eld5640IQ",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "95909107154"
       },
       "nutrition": null,
@@ -33651,7 +33757,7 @@
         "keyword": "더독 전연령용 강아지 닥터 명작 시그니처 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-15",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "92796124911"
       },
       "nutrition": null,
@@ -33857,7 +33963,7 @@
         "keyword": "애니멀에센셜 관절 팅크 강아지 연골 슬개골 고관절 영양제 관절염증 완화 NASC 영양제, ",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "84017863218"
       },
       "nutrition": null,
@@ -33887,7 +33993,7 @@
         "keyword": "니즈펫닥터 영양제 강아지 조인트 관절 슬개골",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96307718081"
       },
       "nutrition": null,
@@ -34062,7 +34168,7 @@
         "keyword": "본아페티 강아지 하트 캡스 영양제, 60정, 심장, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "96055848835"
       },
       "nutrition": null,
@@ -34092,7 +34198,7 @@
         "keyword": "알로키친 강아지 유산균 장누수 이너플로우",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
-        "sizeTriedAt": "2026-12-12",
+        "sizeTriedAt": "2026-12-19",
         "linkFor": "94053361764"
       },
       "nutrition": null,
@@ -34938,7 +35044,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-05",
         "linkFor": "95032568997",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -35344,7 +35450,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57EJfosvI",
@@ -35572,7 +35682,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57HTM8XNQ",
@@ -35600,7 +35714,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57HTTWVlQ",
@@ -37580,7 +37698,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57Szt5WwK",
@@ -37836,7 +37958,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57YXTMiAu",
@@ -37864,7 +37990,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i57YXZ03Sm",
@@ -39260,7 +39390,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i577TH4WAe",
@@ -40056,7 +40190,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i58bBeYUtE",
@@ -40629,7 +40767,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i58fU8LNAa",
@@ -41516,7 +41658,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6bYYRGtfo",
@@ -41601,7 +41747,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6bYY5jduu",
@@ -41788,7 +41938,7 @@
       "category": "cat-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 고양이 사료 키튼 건식 면역력강화에도움",
-      "link": "https://link.coupang.com/a/jwSRHBTf1U",
+      "link": "https://link.coupang.com/a/jAzAcbldca",
       "image": "https://ads-partners.coupang.com/image1/uxauYFnU827d5KH3u9_APo9_aq_ha6XDSU89cFnXxJzRgq5TrQTKpZS6fa3LZ__c0GPSVDpYFJU2Yr9VakYZ-DBrSPafXWfvAOztRt_q-2-TNCHma-mCyYXBFCg145rlDkfc69F_I5XWmFCDnbpYMUIv0d_1YNwAkWPUpqOX6aOcw9s7RWkaCYqpm5KrFXj6CzkYkSUlHyUpN3OZSKYmOW_slUhkNCOdZKRjx0bCJpNTBp9skunMEQVRm0EL0b8GbVUsNHe27ep5lwDOtEAu4reCEfn9H3x3h5G38vJlL9hUqCIe6RAgyqKNRaAvy-_McKtNs3N0Ib2m8vT1qlhlNHEnWxYRtqH69fjel8ELY0-SxhGlPy8PvuSZ2y5O-3SK2lfc8v9TaDbROaTa8FyjIgsDrsSMe-9EpI8f3KXojNtDU7UutbDhT1XzphIGZNCZ-dRrfZ932Ia41o3av7AGQC6GXFZIl9q9Uj-lJvwWmAhcoQjQh2CvJTn7KvMRpX9P99ZmHl1mLzir_eGT5-AremfK51eyOvsZZj9Y0GUIG3YNllQ=",
       "imageSource": {
         "site": "coupang",
@@ -41796,15 +41946,15 @@
         "name": "로얄캐닌 고양이 사료 키튼 건식 면역력강화에도움"
       },
       "coupang": {
-        "productId": "9779529912",
-        "itemId": "29277386954",
-        "vendorItemId": "96237661736",
+        "productId": "9793850733",
+        "itemId": "29323799854",
+        "vendorItemId": "95415373479",
         "name": "로얄캐닌 고양이 사료 키튼 건식 면역력강화에도움",
         "keyword": "로얄캐닌 고양이 사료 키튼 건식 면역력강화에도움",
-        "linkedBy": "seller",
-        "linkedAt": "2026-12-16",
-        "linkFor": "96237661736",
-        "sizeTriedAt": "2026-12-17"
+        "linkedBy": "relink",
+        "linkedAt": "2026-12-19",
+        "linkFor": "95415373479",
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": "육분 (닭, 오리), 쌀, 밀 글루텐, 동물성 지방 (닭, 오리), 옥수수가루, 동물성 유도단백질(닭, 칠면조, 어류), 밀가루, 옥수수 글루텐, 효모, 혼합광물질류 합제, 분말셀룰로오스, 사탕무박, 대두유, 어유, 차전자피식이섬유, 프락토올리고당, 효모(만난올리고당(0.19%) 및 베타글루칸의 원료), 해조유(DHA의 원료), 금잔화 추출물(루테인의 원료), 프로비타민A(베타-카로틴), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 항산화제. \n\n※ 본   페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의   사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -42367,7 +42517,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6b9xgbgc0",
@@ -43546,7 +43700,7 @@
       "category": "cat-food",
       "brand": "퓨리나",
       "name": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
-      "link": "https://link.coupang.com/a/jyUYtqRL8C",
+      "link": "https://link.coupang.com/a/jAzAcgV176",
       "image": "https://ads-partners.coupang.com/image1/wpX1vDUw9C9F2wk2wvpDkqNZVpUqxPmjKrFPlrLJfNDS9PhiCm-eRPqpd7VGWfiBThxf73iJIfZokHTaSTP61ebQ3argVd4pkvoBIlv4rMj_zHL2qQlp3imLV9-BNm2udX8rouf-dxdIDzSUJpjcdijOYog9YmkCsZmztNg-cczxOVef5-VzZWvDJwvoMYsdcvrS1TQ8YkMReUi4TTqy9yxsS10T1UYf3UaRT5R0AQ51M5KvGyOSHd9EJk3AtFwSZ3aTkUOvEDVV56ZcNQ-RT2QWjGYJJDFXly-7SMaKieGxt3w8iZgSWjYrY0wrxCVTEVRgPFApdCvFxxnQaJmhmWRZgh2z7JoWomPVf3n8KDhdxPFxgIgpree9hhLH1KJvFz-SK7XBKaoVaL7sl96OyaQCGuO9tCR9hTeWvTY1AhH6sGhAmEkEBqtiOTUp6YWtg-wzN4ggrvfSaDzzaAk6jI35l1-hIgnTfOE-KtO1kpZIF8Fjy_1qywVUMbrRQLI_1AWXdR2ZKFWSvJbfr7FwuzsXC0kzxf6F46Byp-2nASPcAcE9",
       "imageSource": {
         "site": "coupang",
@@ -43555,13 +43709,13 @@
       },
       "coupang": {
         "productId": "1593850924",
-        "itemId": "25148861581",
-        "vendorItemId": "3027142042",
+        "itemId": "25868601763",
+        "vendorItemId": "95780263359",
         "name": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
         "keyword": "퓨리나 캣차우 1세이상 인도어 2.86KG 고양이 사료",
         "linkedBy": "relink",
-        "linkedAt": "2026-12-18",
-        "linkFor": "3027142042"
+        "linkedAt": "2026-12-19",
+        "linkFor": "95780263359"
       },
       "nutrition": null,
       "ingredients": null,
@@ -44726,7 +44880,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6fYHxcfg4",
@@ -45212,7 +45370,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6f6J3VqUe",
@@ -45744,7 +45906,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "96383299089",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -48761,7 +48923,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-14",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6kmkeKh1U",
@@ -50492,7 +50658,7 @@
         "productId": "151478166",
         "itemId": "437269430",
         "vendorItemId": "5397039494",
-        "name": "캣필드 고양이 가는입자 두부모래, 7L, 6개, 오리지널",
+        "name": "캣필드 고양이 가는입자 두부모래",
         "keyword": "캣필드 고양이 가는입자 두부모래",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -52915,7 +53081,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i6HAPKDDwa",
@@ -53281,7 +53451,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "91764786684",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": {
         "protein": 30.0,
@@ -53613,7 +53783,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "i8ljU8cRxs",
@@ -53789,7 +53963,7 @@
       "category": "dog-food",
       "brand": "아침애",
       "name": "아침애 강아지 기능성 사료, 피부/피모, 2.6kg, 1개",
-      "link": "https://link.coupang.com/a/jxeX1S8kIC",
+      "link": "https://link.coupang.com/a/jAyyr2bFrU",
       "image": "https://ads-partners.coupang.com/image1/PWFNC1GJ3rqrtx8ZPZuVDTdqRaHrDVzWQop0m4sS5JB05ruv2_klo8tP6UE4WGpWjne7IBs0CUU3-F0I_4XQ07ntkSV-M3rktaX4FcPhW2hVfVTk9CtsXlMrKoUTeq7P0lfWpgg46c0WiLtpfWUuaNPJ0rsYEEbzJRaeDGku4XomZi_Fa_a3ulKJAMPvqu1XzDVDiNYGbLFQ7qcDg4S-poaXvb3tJcBVnObOxcwRvXqbaJUmabmOmgfrMQc7XW6XM6YXnrHOipFN9Ci_ja7rp7wFOdcClSjIx3P7kIJdOjzPO4ZSD014mudIiKhXMAR0DfsFzLM72Oa6k-OmhORjo67PKIOdT4z15M7piLvKv1Gp27q318Xt0e5llimtJbz83xKy82OW6Xg2glPkqAZkk43BRRSDMxtX0pnY-OSrMIeFJgva5Bf-YAGAE17x6eAsNtMgdOWHMvyVQc95Ts5OhUaAemTCw9lHYuTDo17DJ1_UkVKZV48Y-prVJ8SYch7ncfmHayTCnA==",
       "imageSource": {
         "site": "coupang",
@@ -53799,12 +53973,12 @@
       "coupang": {
         "productId": "5502666137",
         "itemId": "616011357",
-        "vendorItemId": "71388216710",
+        "vendorItemId": "4615966877",
         "name": "아침애 강아지 기능성 사료, 피부/피모, 2.6kg, 1개",
         "keyword": "아침애 강아지 기능성 사료, 피부/피모, 2.6kg, 1개",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-17",
-        "linkFor": "71388216710"
+        "linkedAt": "2026-12-19",
+        "linkFor": "4615966877"
       },
       "nutrition": null,
       "ingredients": null,
@@ -53944,7 +54118,7 @@
         "productId": "10208363",
         "itemId": "44842398",
         "vendorItemId": "87791561176",
-        "name": "몽이 고양이모래",
+        "name": "몽이 고양이모래, 5L, 4개",
         "keyword": "몽이 고양이모래, 5L, 4개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
@@ -54058,7 +54232,7 @@
         "productId": "9220843346",
         "itemId": "27247547888",
         "vendorItemId": "94106255111",
-        "name": "아타스 캣 프리미엄 고양이 습식 간식 그레인프리 캔, 80g",
+        "name": "아타스 캣 프리미엄 고양이 습식 간식 그레인프리 캔, 80g, 혼합(참치/오카카/가다랑어포), 80g, 24개",
         "keyword": "아타스 캣 프리미엄 고양이 습식 간식 그레인프리 캔, 80g, 혼합(참치/오카카/가다랑어포",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
@@ -54401,7 +54575,7 @@
         "linkedBy": "discover",
         "linkedAt": "2026-12-04",
         "linkFor": "95521686332",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -55250,7 +55424,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "jiZwoF0na8",
@@ -55444,7 +55622,7 @@
         "productId": "9345790683",
         "itemId": "20279369714",
         "vendorItemId": "80920257966",
-        "name": "펫쿡 대용량 강아지육포  간식 300g x 5봉",
+        "name": "펫쿡 대용량 강아지육포 간식 300g x 5봉, 300g, 1개, z03.치킨꽈베기사사미",
         "keyword": "펫쿡 대용량 강아지육포 간식 300g x 5봉, 300g, 1개, z03.치킨꽈베기사사미",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -55707,7 +55885,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "jiZAPOHNam",
@@ -55827,7 +56009,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "jiZAQcoNCS",
@@ -56823,7 +57009,7 @@
         "productId": "9779504139",
         "itemId": "29277313009",
         "vendorItemId": "96194112923",
-        "name": "오브홈 강아지 휴대용 간식통 물통  2in1",
+        "name": "오브홈 강아지 휴대용 간식통 물통 2in1, 1개, 150ml, 화이트",
         "keyword": "오브홈 강아지 휴대용 간식통 물통  2in1",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -56938,7 +57124,7 @@
         "productId": "116855469",
         "itemId": "349841805",
         "vendorItemId": "95516604273",
-        "name": "도그랑 파워매직(작은알) 강아지사료 20kg",
+        "name": "도그랑 파워매직(작은알) 강아지사료 20kg, 20kg, 1개, 닭",
         "keyword": "도그랑 파워매직(작은알) 강아지사료 20kg, 20kg, 1개, 닭",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -58624,7 +58810,7 @@
         "productId": "8244772292",
         "itemId": "7553370462",
         "vendorItemId": "91080952372",
-        "name": "슈슈 세븐웰 전연령 강아지 사료 4.5kg",
+        "name": "슈슈 세븐웰 전연령 강아지 사료 4.5kg, 4.5kg, 1개",
         "keyword": "슈슈 세븐웰 전연령 강아지 사료 4.5kg",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -58831,7 +59017,7 @@
         "productId": "1288821046",
         "itemId": "28712999391",
         "vendorItemId": "95653713427",
-        "name": "뉴웰 캣 그레인프리 18kg (6kg x 3개) 전연령 길고양이사료 길냥이 고양이밥",
+        "name": "뉴웰 캣 그레인프리 18kg (6kg x 3개) 전연령 길고양이사료 길냥이 고양이밥, 닭, 6kg, 3개",
         "keyword": "뉴웰 캣 그레인프리 18kg (6kg x 3개) 전연령 길고양이사료 길냥이 고양이밥",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -58988,7 +59174,11 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "ji68ux8cdU",
@@ -59146,7 +59336,7 @@
         "productId": "9486856551",
         "itemId": "19132129049",
         "vendorItemId": "5294608362",
-        "name": "모찌네 고양이 모래",
+        "name": "모찌네 고양이 모래, 8L, 3개, 무향",
         "keyword": "모찌네 고양이 모래",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -60094,7 +60284,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "96382872437",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -60595,7 +60785,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "ji7kXt8Y1Y",
@@ -61314,7 +61508,7 @@
         "productId": "9828540672",
         "itemId": "24121617147",
         "vendorItemId": "91140783874",
-        "name": "펫생각 강아지 데일리케얼 영양제, 31정, 뼈/관절강화, 3개",
+        "name": "펫생각 강아지 데일리케얼 영양제",
         "keyword": "펫생각 강아지 데일리케얼 영양제, 31정, 뼈/관절강화, 3개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -62207,7 +62401,11 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08"
+      "ingredientTriedAt": "2026-12-08",
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
+      }
     },
     {
       "id": "jjbDxQldKu",
@@ -63190,7 +63388,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "91742991784",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": null,
       "ingredients": null,
@@ -63215,7 +63413,7 @@
         "productId": "8783282917",
         "itemId": "25556894118",
         "vendorItemId": "94540253157",
-        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, 1개, 눈물개선/눈건강, 250정",
+        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호",
         "keyword": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, ",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -63911,7 +64109,7 @@
         "linkedBy": "relink",
         "linkedAt": "2026-12-12",
         "linkFor": "91275091892",
-        "sizeTriedAt": "2026-12-12"
+        "sizeTriedAt": "2026-12-19"
       },
       "nutrition": {
         "protein": 32.0,
@@ -64285,6 +64483,10 @@
         "site": "aboutpet",
         "id": "GI251025550",
         "name": "[최대7천원쿠폰] 아카나 독 요크셔 포크 6kg"
+      },
+      "inactive": {
+        "since": "2026-12-18",
+        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
