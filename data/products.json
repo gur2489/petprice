@@ -1452,10 +1452,6 @@
         "url": "https://www.harimpetfood.com/product/%EB%B0%A5%EC%9D%B4%EB%B3%B4%EC%95%BD-dog-%ED%8A%BC%ED%8A%BC%ED%95%9C-%EA%B4%80%EC%A0%88/1261/",
         "name": "밥이보약 dog 튼튼한 관절",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6987,7 +6983,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 맥시 퍼피 10kg",
-      "link": "https://link.coupang.com/a/iXOxJE61WC",
+      "link": "https://link.coupang.com/a/jA3i9NQ9PE",
       "image": "https://ads-partners.coupang.com/image1/H29aXHd1FNsQtLt9Hz4btydvFb71sLN_rDOYvX1qO-QniJH3LwTkc9gAMK_xfry0STTewAZXX2a9isbQ8kI7lzD0f4Q_ZK9sMnR-hCeB0z8m6OERZBZiwe86U2EMWwlx745Q0SdlaC6HL4h8Xq-srz4GnWJl71l1V2aknGA3MULQU-_WtEPVVYg37_3zNoSNfUoWG2EcmPR1mMJLUWLZUmp8me8ksoD4BZ4VE5yslFzEPo71dSuDZidNSS1HZ4qE2eXQKrcoRygwxQXOUw8fJ8NF3DHhcGNTnTWK441pKgVmZWFS9dW6Pq3JM-he1lvd7kvEh-wP1cxsHlkILDGY_UGHKMceZ5D_rpY0dQq4irSR0V8XePiLbVQPKcxf2zMF1u-55ffJMkWUBUfWweFKUCX5Ggk0Uc7dzYMQus_PznGTt5vJ818WBMxlQ3nmxc89nlS208npb-VQI7_tDpjEnjFaI4g1yElTkg0mwaGbtyD4Ewusu1H82x4QeOT9x-A3C6unvuGHwenIKW6m6GS_cTqNmusxlRuj2mBgWByhXATcGqkIIt8uV3Vm7z41ytzyk9ECKC-RRWztWyg8Op5tfVbtx8M5qO8HpJKDuWc=",
       "imageSource": {
         "site": "coupang",
@@ -7001,7 +6997,8 @@
         "name": "로얄캐닌 맥시 퍼피 10kg, 10kg, 1개, 닭+오리",
         "keyword": "로얄캐닌 독 맥시 퍼피 대형견 면역증진",
         "linkedBy": "catalog",
-        "linkedAt": "2026-11-25"
+        "linkedAt": "2026-11-25",
+        "linkFor": "95669512124"
       },
       "nutrition": null,
       "ingredients": "옥수수,   육분 (닭, 오리), 밀 글루텐, 쌀, 동물성 지방 (닭, 오리), 혼합광물질류 합제, 밀, 동물성 유도단백질(닭, 칠면조), 옥수수   글루텐, 사탕무박, 분말셀룰로스, 대두유, 어유, 차전자피, 프락토올리고당, 해조유(DHA의 원료), 가수분해 효모(만난올리고당의 원료)   (0.20%), 효모 추출물(베타글루칸의 원료), 금잔화 추출물(루테인의 원료), 글루코사민, 프로비타민A(베타카로틴),   뮤코다당단백(콘드로이틴의 원료), 아미노산제 합제, 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트,   유카추출물, 소르빈산칼륨, 항산화제",
@@ -7015,10 +7012,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/puppy---maxi-3006",
         "name": "맥시 퍼피",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-11-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -11934,11 +11927,7 @@
         "id": "GI251020496",
         "name": "뉴트리나 건강백서 푸들 6kg"
       },
-      "ingredientHold": "상품명이 '건강백서 기능성 사료'뿐이라 성분 출처 '건강백서 푸들'과 같은 제품인지 알 수 없음",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientHold": "상품명이 '건강백서 기능성 사료'뿐이라 성분 출처 '건강백서 푸들'과 같은 제품인지 알 수 없음"
     },
     {
       "id": "i2jAsBszWC",
@@ -15752,11 +15741,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2knYQRLYi",
@@ -21283,11 +21268,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15",
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-15"
     },
     {
       "id": "i2kZPdkUSG",
@@ -48828,7 +48809,7 @@
       "category": "dog-food",
       "brand": "비고앤세이지",
       "name": "비고앤세이지 릴리루트 뷰티 어덜트 강아지 사료",
-      "link": "https://link.coupang.com/a/jxfXXHSosC",
+      "link": "https://link.coupang.com/a/jA3i0y2Dls",
       "image": "https://ads-partners.coupang.com/image1/lp89iUmdZTur5gDXlrqQdz0IG-1E6-zzq083C7pbiMKIB8JdQJVrUr3w5ouBHJYhWUXif0Ob0q_8K9Fb5JkIKH7xC85qIq0y14DfUCaYQK8t4Za96AIEFGAYeyXbVzMZfBECYYTzEM0TTCZFsefvLsyzxd0St6DdXrSwQW2Zyjk2CRKUE4lxU0315Ls_hQ6FLxSkE7H7BxZ04O3RWK3YNh5cq_jXdRV45d2HKPmWR9w99gGg3SosHoEIenLftw-HC9tXVGyrxRAo2_MY3VLAEReghbY9gcbgYrM_vYqvdeK0M__oEBpAWtdRs_SBPI4BJz14inBFNFZQj_0H-iRF6aTu9URLY0XW342vnhD8C-Ciml5TYtcEoenb46rV_P3MNDYnPk7Kl0ldzSmubZdQcDQeHHQVhVPRBuew0mtsVFCLLrDAVDHDqylVMpZViD8qQvF3VdPpAA9oGpOBCqKDtXPAJSc3nT7r-0ybvovdJ2WUIn1Nu79D_89-h3JgyC8ynPXaCXti80BCheQKWHznQquIc7B6bf9G0Y2KLx51WbkJcNwXs1CUPs3iEsSWAVfBSA9Cz0FWhiRH2yQgCZw76K4Ey1ux7jceBcDD-0E=",
       "imageSource": {
         "site": "coupang",
@@ -48838,12 +48819,12 @@
       "coupang": {
         "productId": "7673599101",
         "itemId": "28986499795",
-        "vendorItemId": "95946543275",
-        "name": "비고앤세이지 릴리루트 뷰티 어덜트 강아지 사료",
+        "vendorItemId": "95915478280",
+        "name": "비고앤세이지 릴리루트 뷰티 어덜트 강아지 사료, 1개, 2kg, 연어",
         "keyword": "비고앤세이지 릴리루트 뷰티 어덜트 강아지 사료",
-        "linkedBy": "relink",
-        "linkedAt": "2026-12-17",
-        "linkFor": "95946543275",
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-19",
+        "linkFor": "95915478280",
         "sizeTriedAt": "2026-12-17"
       },
       "nutrition": null,
@@ -55352,11 +55333,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZwoF0na8",
