@@ -2334,10 +2334,6 @@
         "site": "aboutpet",
         "id": "GI251045398",
         "name": "윌로펫 뉴트리탑 면역 3kg"
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -3062,10 +3058,6 @@
         "site": "aboutpet",
         "id": "GI251025543",
         "name": "아카나 독 어덜트 레시피 모아보기(2kg/6kg/11.4kg)"
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5220,10 +5212,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251038670",
         "name": "스마트하트 나인케어 캣 체형관리",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5878,10 +5866,6 @@
         "site": "aboutpet",
         "id": "PI000001389",
         "name": "닥터소프트 그레인프리 오리 노령견용 1.2kg"
-      },
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6478,10 +6462,6 @@
         "url": "https://wooriwa.com/wealtz-cat-salmon/",
         "name": "웰츠 캣 연어",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -9724,11 +9704,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128185",
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "iXO0KVlelU",
@@ -10205,10 +10181,6 @@
         "site": "aboutpet",
         "id": "PI000004410",
         "name": "CP클래식 씨푸드 1.5kg"
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13051,10 +13023,6 @@
         "site": "aboutpet",
         "id": "GI251025545",
         "name": "[10%쿠폰] 아카나 독 어덜트 스몰브리드 레시피 6kg"
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13574,10 +13542,6 @@
         "site": "aboutpet",
         "id": "GI251025549",
         "name": "[10%쿠폰] 아카나 독 요크셔 포크 2kg"
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -20628,11 +20592,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2kTe3BWGO",
@@ -21338,11 +21298,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2kW7iPvKC",
@@ -26802,11 +26758,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lxA8BvxY",
@@ -27712,11 +27664,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lB31eQx2",
@@ -31179,11 +31127,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lX7lJ6DA",
@@ -31213,11 +31157,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lX7q6pa0",
@@ -31592,11 +31532,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lZUbVTMa",
@@ -32796,11 +32732,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l7TnWK72",
@@ -42113,11 +42045,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b44PqXxA",
@@ -42232,11 +42160,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i6b5djpFy8",
@@ -42349,11 +42273,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b5dHkvNA",
@@ -44782,10 +44702,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/vet-products/gastrointestinal-3911",
         "name": "독 가스트로인테스티널",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -56587,11 +56503,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZFW8oj24",
@@ -59239,11 +59151,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji68unkz0e",
@@ -62518,11 +62426,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jjbDxQldKu",
@@ -63238,11 +63142,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jjbHZ58BJk",
