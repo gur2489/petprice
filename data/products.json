@@ -13782,10 +13782,6 @@
         "site": "aboutpet",
         "id": "GI251024552",
         "name": "퍼시캣 연어 레시피 1kg"
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -16537,7 +16533,7 @@
       "category": "cat-treat",
       "brand": "아임캣",
       "name": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식, 10개, 닭고기",
-      "link": "https://link.coupang.com/a/jDuaajxT7Q",
+      "link": "https://link.coupang.com/a/jDXD1xqJj2",
       "image": "https://ads-partners.coupang.com/image1/xaTxjJoQIlXZaHkTxcihtRApoLisObfifnhKyooNPlUqHxdYv1zaDPgdFSV6iYfKugr4pX0XcDqhQNUKEkQC43K-F1jU4elgOA4tRykycpSGQNEzoA33sOCr3F3rfp0-jZJAQ1vbWuyBd3dr5JPwOTSdRhBglNJqWP7Qr7kBPfEew5fwuV_81YXx6lkgpYuJbnPqGHm_y-s7gP-h0PJYjq5Jxo5yAPRc0RGnbuwg1PujnKUT26x2cTUtQ-mJTy3A_2ZObV0-SOXR3CjB4WqrJL1iDrWuctU9m5G2SzBKboqM7drrOH-0bJGIz-ctjEXRPWVyh7_0pL5CfnhmD6lBk3_yhMh0dk3eQ9qHx3dTnz8fx8qcbLfFleAYOAxm7ybROZM6mHfCDxPGAzmQwNu0iS02XkWRRB_bYyBlniTpLj6YA1k2woslQrB68QqsG5GcPMJjmfqzssm-_zlPr4_w4hkW4KMKKeIcLYPUOOZDeOdQriJgfXUYeIgX5Yrhw3Uy08c7VXLCvCPkX2td5L6ePh4gvgqZeZn9jEg6H-af5MELZg0RPpCKnC534d3KcWJdzfu9ilf6b3k8Rp09j0_iPMqT",
       "imageSource": {
         "site": "coupang",
@@ -16547,12 +16543,12 @@
       "coupang": {
         "productId": "6694891416",
         "itemId": "26174844799",
-        "vendorItemId": "91742973973",
+        "vendorItemId": "90524797505",
         "name": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식",
         "keyword": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식, 10개, 닭고기",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-20",
-        "linkFor": "91742973973"
+        "linkedAt": "2026-12-21",
+        "linkFor": "90524797505"
       },
       "nutrition": null,
       "ingredients": null,
@@ -16706,11 +16702,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuzmrbCC",
@@ -16822,11 +16814,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuzKOBSm",
@@ -20081,7 +20069,7 @@
       "category": "dog-goods",
       "brand": "플러쉬퍼피",
       "name": "플러쉬퍼피 반려동물 슬리커 소프트 브러쉬 12 x 15.8 cm",
-      "link": "https://link.coupang.com/a/jyTUnwOQp2",
+      "link": "https://link.coupang.com/a/jDXD1mI72W",
       "image": "https://ads-partners.coupang.com/image1/D4zU3AHhDrjCAHP_Dx0WaVNKbkWIlGViKYYYpadq8Fg2rlzixeeVhW7KvtfTpgK-jGzp2TjhFsyD2JZ00YUOk6j_a7r1qG-HqS9zr5JtwhnNI1D-lBt4ZwwZ3IcLINTm9Z7k0A-Jbop1eNaNB5Ot9f357x3x4LKts1yJpC-9kR9tQavhrf2BYvWHwaDYtPyzbvgMiZucgY2tVMerxZurW6HSVJIrSO5YX1sPy9dSyhlErzC9aUgHoZzh_whpCO0tiL84feQ85c2Fqnfm2YwRr6mChXzZZUPZASDaS-pHG0yZVUMkYriko-EZcX1LPAvoGhy5DUphg7hvFiVKd26DD9QKiefB8gN60yBOTBFHMktXUJEWuErVwadgcnkwFhSLFXngQ6uhHzeAN5S7E_vYTPBta-hYxRXLwakpEoKjFRvfKM_50tAyw58p6v9qIFnEvWPprek7YxBZt1ndhknn3aKvMxmkeQIqfgwCfQr-3pw4nS6FtessDSyQL6QWsmTAwTfwFsXysjaKcwyKUoYP_FZCRYOi9-iH1UMSzoITs5JMYxvpdL5f_vdT_vtkrjtmcc6t5FrfVCz33gL2JjJ8BHmjzeYBy3cmNd7rdcvV",
       "imageSource": {
         "site": "coupang",
@@ -20091,12 +20079,12 @@
       "coupang": {
         "productId": "8691305106",
         "itemId": "23698291222",
-        "vendorItemId": "96400187945",
+        "vendorItemId": "76017005719",
         "name": "플러쉬퍼피 반려동물 슬리커 소프트 브러쉬 12 x 15.8 cm",
         "keyword": "플러쉬퍼피 반려동물 슬리커 소프트 브러쉬 12 x 15.8 cm",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-18",
-        "linkFor": "96400187945"
+        "linkedAt": "2026-12-21",
+        "linkFor": "76017005719"
       },
       "nutrition": null,
       "ingredients": null,
@@ -31851,11 +31839,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l27EZ3Qq",
@@ -31915,11 +31899,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l27OClkO",
@@ -32796,11 +32776,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l7TnWK72",
@@ -34475,11 +34451,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i3S87GmmgC",
@@ -42989,11 +42961,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b9GHVrAy",
@@ -44086,11 +44054,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6cjmNMt4K",
@@ -44753,7 +44717,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
-      "link": "https://link.coupang.com/a/jDkT2VIegC",
+      "link": "https://link.coupang.com/a/jDXD1qN62C",
       "image": "https://ads-partners.coupang.com/image1/tuP6anzf2UXRA9UFtkgDgk46WJIFLdkIo6lU_YrH8TY0LGOXR7VeS2_G1hGn6pEA_yQRa6HUKj3OJn--Hrw74yzLsyy09czevP0reywT8QxHFbiKxEGjs8cyf0cG-TnW7r47gNVX9YW_TfQobXpMnfhAQwuL81v8zBEd7NbJGj6yAHJ0kZ1sbqjHryWxA07Adb-OT73otEhMa7731tKyCU09wqUIj6wrweh2ziQamI_mS_I3NIeX_ahGC67Kobc9MQ7RZB2HfnUOlNaVys2GrEMoGLMflCTHDopsBNu-P-OEc05mnZAOb2bHahkONafaAoGvt4o4IjstqGOsJWivrJDRd9sB3HEi0_Xl4ajZ0LtcEJVYEYMeLam8uPQ4osbqhj7EdE7MxxxSVMz1sbfFHnzLsZRSqTcrtsxevig2Bu9Dh-Sj10CqIVTlVQgiUyMJaXVO369jBCZptfQHRgolXNDMjG8FqzsTKqw4XA0yVGNOXhJTi7whSBtMzAaaNhdcieAmmGcofsNJdtYBSdMdoDJeSXT1t5ilD1MajOBquUeeTT_A",
       "imageSource": {
         "site": "coupang",
@@ -44763,12 +44727,12 @@
       "coupang": {
         "productId": "6134964612",
         "itemId": "28489466555",
-        "vendorItemId": "86365015654",
+        "vendorItemId": "83901556849",
         "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
         "keyword": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-20",
-        "linkFor": "86365015654"
+        "linkedAt": "2026-12-21",
+        "linkFor": "83901556849"
       },
       "nutrition": null,
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리, 돼지), 동물성 유도단백질(닭, 칠면조), 효모(만난올리고당의 원료), 계란 분말, 사탕무박, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 어유, 차전자피식이섬유, 프락토올리고당, 해조유(DHA의 원료), 금잔화 분말, 아미노산제 합제 (타우린 포함(1.5g)), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제.\n\n※ 본 페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -51008,7 +50972,7 @@
       "category": "cat-treat",
       "brand": "로얄",
       "name": "로얄 캣맘, 대용량 고양이간식캔, 24개, 160g, 치킨",
-      "link": "https://link.coupang.com/a/jDfXcf1jBQ",
+      "link": "https://link.coupang.com/a/jDXD1BCUMK",
       "image": "https://ads-partners.coupang.com/image1/gORBmD6_C3zgmj5BgJxw4kHsN6-p71cK5M74oaKUw1CSd2MwZFL27LZEP5FrcTXRDMt-9WKfnWcbS6icdr6JCBcQCf1zL-HDRI-XAkrTnoEvTlga9N1kwbTkyFNWY8RnUlIUbQMqWyz6IMWN-sxdUxgU8QI1DmdkaMT4910mOfPHpwOJgdL1hGCmcvPo9fu1Ameh2uUaqHEYO_LQUlonrLn6RVJuuFygCqWvqoGOdXWIcSJILlNiYzHSTQ3p-sUwQGfhO6wYIp4CHCHkHLixea4YiUCKKFzKmGnMXiTF1b2vBl3eQbcofpNHK8GxwG4JWiu6DgeJxq5hryp1BU9t8BDs6NN85byTFbfONp66tOc4yUPZI9KMoPaCAlw3XW_BFC3mS68UXC4kjkVQhub8_DvlP60igxJoYZiylwkeKM1FB_UKbkSxEs2RRHa29n3E-9hrNvs2vIuqLgZ8EpOZFnNsPtW8MFnLG2OtFbJzUavr3tuH01K0pVShAkHvrvEQYBzvOBrIGqfg52Uj6B8SkrkxjUKxkB1h",
       "imageSource": {
         "site": "coupang",
@@ -51018,12 +50982,12 @@
       "coupang": {
         "productId": "9734950179",
         "itemId": "29133156214",
-        "vendorItemId": "96389036915",
+        "vendorItemId": "96057089191",
         "name": "로얄 캣맘, 대용량 고양이간식캔, 24개, 160g, 치킨",
         "keyword": "로얄 캣맘, 대용량 고양이간식캔, 24개, 160g, 치킨",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-20",
-        "linkFor": "96389036915"
+        "linkedAt": "2026-12-21",
+        "linkFor": "96057089191"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51569,11 +51533,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i6oEHqkotE",
@@ -54795,11 +54755,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-08",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZqy5A29I",
@@ -56042,11 +55998,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPOHNam",
@@ -58554,11 +58506,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji63TWf9u8",
@@ -58804,11 +58752,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji634x6TCK",
@@ -63608,11 +63552,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "jjbKPhLrX3",
