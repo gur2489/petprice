@@ -1541,10 +1541,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%84%BC%EC%8B%9C%ED%8B%B0%EB%B8%8C%EC%BC%80%EC%96%B4-%EB%B2%A0%EC%A7%80/577/",
         "name": "센시티브케어 베지"
-      },
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6148,10 +6144,6 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251100076",
         "name": "로얄캐닌 비숑 프리제 어덜트 (건식)"
-      },
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -19404,11 +19396,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kN3cNY3E",
@@ -23824,11 +23812,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2leQJNRHE",
@@ -41191,11 +41175,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i58ipDfgzs",
@@ -50837,11 +50817,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kDgOOfHU",
@@ -51433,11 +51409,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6oEHu3NE4",
@@ -55405,11 +55377,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZwoF0na8",
@@ -59337,7 +59305,7 @@
         "productId": "6662214896",
         "itemId": "19805970406",
         "vendorItemId": "86908207522",
-        "name": "백사장 응고형 고양이 벤토나이트 모래",
+        "name": "백사장 응고형 고양이 벤토나이트 모래, 6kg, 3개, 무향",
         "keyword": "백사장 응고형 고양이 벤토나이트 모래",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -59347,11 +59315,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-08",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji68DneFga",
