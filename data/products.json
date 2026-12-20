@@ -4909,10 +4909,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%942-%EB%8D%95/21/",
         "name": "에코2 오리"
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -15752,7 +15748,7 @@
       "category": "dog-treat",
       "brand": "슈퍼포우",
       "name": "슈퍼포우 강아지 오래츄 엑스트라스몰 덴탈껌",
-      "link": "https://link.coupang.com/a/i52L2cnetE",
+      "link": "https://link.coupang.com/a/jEi4rf0vPU",
       "image": "https://image3.coupangcdn.com/image/retail/images/343527086076667-06723b2e-6f46-4f91-a962-dadddc1d11c2.jpg",
       "imageSource": {
         "site": "coupang",
@@ -15762,12 +15758,12 @@
       "coupang": {
         "productId": "9345802429",
         "itemId": "23172165748",
-        "vendorItemId": "90542380564",
+        "vendorItemId": "88519151097",
         "name": "슈퍼포우 강아지 오래츄 엑스트라스몰 덴탈껌",
         "keyword": "슈퍼포우 강아지 오래츄 엑스트라스몰 덴탈껌",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-28",
-        "linkFor": "90542380564"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-21",
+        "linkFor": "88519151097"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40783,7 +40779,7 @@
       "category": "cat-treat",
       "brand": "러브잇",
       "name": "사조러브잇 고양이 레드라벨 간식캔",
-      "link": "https://link.coupang.com/a/i58fU30zrU",
+      "link": "https://link.coupang.com/a/jEi4rnteSW",
       "image": "https://ads-partners.coupang.com/image1/DmpM0BD6dQKJYxydDpNpxbh5YUS_2RVwDeTtzSjxm_8rKP_8JHhO1Bxw9-HLsYZLOHVmHW24xL35xxdy7o2VrxtBCW6LNA_kxzlOjt-5N5XrHaqniML2RxginLm1LRG8YbQNkx0I1ofOA0K5iEEiXYdeVhMq205e0yhEplSCxBhIIk3M7jkaVmywulN814PcdviEKQyIZqtgdluw_3bv8v7km1cyPptZxCeVU-MZmc2YNjM74ybVfrbnQumLje5nuyyGMREKiVxytzj_7mPxASDBozMq5InoBH3ScFlG7JEXNCuYtxRT89fy_FWqcrFGvMJ5SLGp_sWhe59Cro3b__jZRt-07iOC-uQ4o1GeAoYyWt6nuSV_0jQhbOwF_M7Bz3dikupYpfmOjgw2UgzP8Ei2L7FPPu6zCYz3O5cnP9BwnBStQ0QSuYcTLOAfegsHkWEUbpx_UVZp6cGh_p5hU5oK3-5L9Wst66EaLjY_pDy9L0foSEhGncVSZY_7buwUv03mjl2NvaS_uJEilMNRraVnP8hYrEypmhw3TDajNpu4eJYWXcAzuTBH",
       "imageSource": {
         "site": "coupang",
@@ -40793,12 +40789,12 @@
       "coupang": {
         "productId": "35330985",
         "itemId": "19790201172",
-        "vendorItemId": "86892825072",
+        "vendorItemId": "95667299731",
         "name": "사조러브잇 고양이 레드라벨 간식캔",
         "keyword": "사조러브잇 고양이 레드라벨 간식캔",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "86892825072"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-21",
+        "linkFor": "95667299731"
       },
       "nutrition": null,
       "ingredients": null,
@@ -60002,11 +59998,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji7dZYLJkW",
