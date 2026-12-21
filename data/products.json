@@ -737,7 +737,7 @@
       "category": "cat-food",
       "brand": "오리젠",
       "name": "오리젠 오리지널 캣 고양이 사료 1kg 2개 반려묘 먹이",
-      "link": "https://link.coupang.com/a/i5V5MGDk84",
+      "link": "https://link.coupang.com/a/jEEuAOiF3Y",
       "image": "https://ads-partners.coupang.com/image1/EccAo1Th2Ahlnc1bEROB3J9iTpcvAZcEOS58Wd3_DYKcq5u-lc83V8zYjWPXU8R7mfsLF09GMGsE6yb9jS6w_RVJTlzyLcANbY1NAZCXafFK2jqpGjrmVTb83S55FUoi5bNZY9el8bAzIrU7WF_yK76hAC2p4YBkUONjC6z87LcGeN74QFSMYR3LMUYEfIAiD8cpu_eqEYrxJMV1PZrUxI_ISZ8Fau9vgjzhj-Xh_HUbUwosqVwArejpIjbKZqUBxo99fGrRil5lnvAuZJxvVuHeeK8OVQE8CJdXdAdH4dH3Qk46Pp-NuioS7g3WNCnxbtDSxJ8quw1-Hkpm7lTdZqu81zuMsBWRD1smEJHpiGWBvCI93_J08v9fxqQvnToXH6KhxKqQHlWzgUsbXkBLj5Kl35qrznJR4O4x0lLEmSVglUrg1V_AlsUIUdF4GtKYN5uSA6q4x6e8ZvxHRJGgQNqgKJ_mTx-Pe82NcCfJ5Xj63SVBoVhwj0xwG_6kkTgjKqp7Pnab_SaLbvAbwHBl5lWSv6c97yk7GxFz7SeCcebNZFoipRT4MEmu-McIQc7LurLJI7dzKYTGenLr6zbaslQpnfAJ1GznmEIjL5BDKbQN",
       "imageSource": {
         "site": "coupang",
@@ -747,12 +747,12 @@
       "coupang": {
         "productId": "6143402410",
         "itemId": "28539229598",
-        "vendorItemId": "95763179154",
+        "vendorItemId": "95484115003",
         "name": "오리젠 오리지널 캣 고양이 사료 1kg 2개 반려묘 먹이",
         "keyword": "오리젠 캣 오리지널 캣앤키튼",
-        "linkedBy": "relink",
-        "linkedAt": "2026-11-29",
-        "linkFor": "95763179154"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-21",
+        "linkFor": "95484115003"
       },
       "nutrition": {
         "protein": 40.0,
@@ -2338,10 +2338,6 @@
         "site": "aboutpet",
         "id": "GI251045398",
         "name": "윌로펫 뉴트리탑 면역 3kg"
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -4871,7 +4867,7 @@
       "category": "dog-food",
       "brand": "네츄럴코어",
       "name": "네츄럴코어 에코2 유기농 오리고기 M(중간알) 애견사료",
-      "link": "https://link.coupang.com/a/jDkTUyUD92",
+      "link": "https://link.coupang.com/a/jEEuAVkQPk",
       "image": "https://ads-partners.coupang.com/image1/t7PyP0Gx58D77Lr4tzhc85BStJLq3b21GsXE0U4ejbX6dYJeltrtYUBCB0BSqZQvb1IDBRdF4s8c8oKC98X3twa-2-FD_rX_PoFJrZ-f6bLknRRwk4eHc6bR8ijaIFs7kg9xAobreMmyVqrmVDcDijbdgoKqpyQNHh9JzTmaH-z1s4wY3H0ZJxRGS7Ir0-5ju0amVAba6XkJXUyhN0jdmAbTXAjFrSyidunSu6TLvKbiq_jyENFxdU765H9RIal6vD-JR-osBw8-of_KoIDxI0hZT6lvOLtYFQqUzRkNc0kw_d-wK4nFiWqDitr_sKff7fa79IzcQCxEjTXG4JmAw8IOR0k2A9TLdpGNG_4x8zQCkGNpGHhrlwRvW6QU7UDzI1ufjd6qausx05ZROa2v5ohlc4f7rHRN7l5aurolDQIeAnZY7jUQcVxxqyBm1rJCjVrMBIgYJ04Dt5CZizo4GveDJOuUFo02XA5vqKlXlrYFH38XDHkRzRUD7rqe7lCTRvksx5n0AGAQ3UJIepry1StQDs1ohAKUqS_ZOtSkPqu3TvwV8nwWvv0mkvhj9asHiyF7HSEoiC7ngwvmyAqLux1GhIIe2SjH69GKVIbg",
       "imageSource": {
         "site": "coupang",
@@ -4881,15 +4877,15 @@
       "coupang": {
         "productId": "7689821776",
         "itemId": "16566463",
-        "vendorItemId": "4819644102",
+        "vendorItemId": "70551960949",
         "name": "네츄럴코어 전연령 강아지 에코2 오리고기 중간입자 6kg (증정 리얼고구마200g)",
         "keyword": "네츄럴코어 유기농 에코2 오리고기 중간입자",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-20",
+        "linkedAt": "2026-12-21",
         "grams": 6000,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "4819644102"
+        "linkFor": "70551960949"
       },
       "nutrition": {
         "protein": 24.0,
@@ -5228,10 +5224,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251038670",
         "name": "스마트하트 나인케어 캣 체형관리",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6124,11 +6116,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128946",
-      "ingredientTriedAt": "2026-12-17",
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-17"
     },
     {
       "id": "iXOhU7BeDs",
@@ -6486,10 +6474,6 @@
         "url": "https://wooriwa.com/wealtz-cat-salmon/",
         "name": "웰츠 캣 연어",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -16913,11 +16897,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-15",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuAaGbD2",
@@ -23869,11 +23849,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2leQOyduC",
@@ -25418,7 +25394,7 @@
         "productId": "9722468987",
         "itemId": "29142821839",
         "vendorItemId": "96194111273",
-        "name": "나비랑 전 연령 캣투스 골드 대용량 고양이 사료, 1개, 18kg, 닭",
+        "name": "나비랑 전연령 고양이 캣투스 골드 사료, 닭, 18kg, 1개",
         "keyword": "나비랑 전 연령 캣투스 골드 대용량 고양이 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -25430,11 +25406,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lp86fGbk",
@@ -26766,11 +26738,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lxA8BvxY",
@@ -32381,11 +32349,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2l7H3mNH2",
@@ -37043,11 +37007,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-09",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57QO8ijZc",
@@ -37970,7 +37930,7 @@
       "category": "dog-goods",
       "brand": "귀여운",
       "name": "귀여운 달 강아지 옷 배 보호 홈웨어 산책 리드줄연결 애견 후드 올인원",
-      "link": "https://link.coupang.com/a/jnhh18rjXM",
+      "link": "https://link.coupang.com/a/jEEuAIOsiO",
       "image": "https://ads-partners.coupang.com/image1/xeM7UOXDDgC2_ynVxd4SSnj__gAn0ax0xg52rShbTIzCwJWrWPr1zedVJ2dZZTfCKqQtZJSDw6PLpCZR--7Moejd5fI8SBkJM9BnMuTxRNAU3doruT6CWUHNS-4-dpq_Ey2h0sgoWhLeBUEuA85L0fx60L7qR2N2QSsfG1nLTjFVC0tseCah_Mx-7SDoP9ieOq6P1Pi9ovT07SP_e1cGgPD7R63QclT9_q515uJpizzTlnrz68CotEXYHB9pEdgLgQBfhXov0ftCDWBz4ziG4iQ6v1gJWMNCFDz1fsTpgaZbeKCRGLv9CDfajpXqty0nG9ne4Wf-Bn0AXSXCICSNNzdMupt0Eke_WGEqNE72t6j5mIcn9nPN1UmOGek8mYaOHEmPMdSNlVuLyKmxFWee4IIk2ey_-2v7akF_jW4vbx6YNtdtzGJEW3BqvSRAeGuDeLj1XerlKu4ZeJYRiIbL3gqKw2hznZxfiIIcuTxH7jmsNBol8dnkWAAlfIEAdFuWadVyT3UQ6UHUycnupOWz0OUiCxcfHz_DmjY_GPQk-WOnAaaKLg==",
       "imageSource": {
         "site": "coupang",
@@ -37980,12 +37940,12 @@
       "coupang": {
         "productId": "9774132703",
         "itemId": "29258485998",
-        "vendorItemId": "96300027504",
+        "vendorItemId": "96176408169",
         "name": "귀여운 달 강아지 옷 배 보호 홈웨어 산책 리드줄연결 애견 후드 올인원",
         "keyword": "귀여운 달 강아지 옷 배 보호 홈웨어 산책 리드줄연결 애견 후드 올인원",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-11",
-        "linkFor": "96300027504"
+        "linkedAt": "2026-12-21",
+        "linkFor": "96176408169"
       },
       "nutrition": null,
       "ingredients": null,
@@ -40940,7 +40900,7 @@
       "category": "cat-goods",
       "brand": "에버크린",
       "name": "에버크린 엑스트라 클럼프 벤토나이트 고양이 모래",
-      "link": "https://link.coupang.com/a/jzaiil412O",
+      "link": "https://link.coupang.com/a/jEEuA09MAe",
       "image": "https://ads-partners.coupang.com/image1/zHu9_lwyyH-Slp9qzMDT9_Hpe0dEoXigobqzp97rElKD5jS_1OTG52bmqowCmlPnkAaljIkybnauXgyanEzhqdtBrmWzVRjYe1YWgx3bSJItRjXvkGJuQ2-BcKEW2U2VIBqa-bWq8PzU3_ks-3gu5PHbjs1hcjl-gWOMUBKzAYftVcMSMMD3FmJzkVSx8c4jdVfwjIK7lk5iO7dB8d_LuX13DUh5QQtPnIv_sPuODYaS5EycgNro8HaB12pLturpxIKl5T_i814WnJW3yG_0fO7as8LHb0gxneC0d1fy4f1VTlyzJmc-b7VxDxH1PpgeMADR7a1AEtWUpzVYOavCygaf1URrfGgQgMmXLSPDfrrjO2i1oVsByStycAbKueju0UndoDjL79Mp27k6poNCw3BDJgHgzkl-dvkF-pQpExl-4SVrLmN6dQny3FCIppLNqco_ynu_Pkrvi9fII5Y5pwEQBSekSmiotYA3KJ5QvAEE7YwblSVwXBh1U9ghFw3qZaskmiuK6MRgaYKPkOaXJ7IpdP_nahOysUwU4F645YW_0v4=",
       "imageSource": {
         "site": "coupang",
@@ -40950,12 +40910,12 @@
       "coupang": {
         "productId": "8595409248",
         "itemId": "25754227494",
-        "vendorItemId": "96361435483",
+        "vendorItemId": "92742473890",
         "name": "에버크린 엑스트라 클럼프 벤토나이트 고양이 모래, 8.5kg, 1개, 프레쉬한 향",
         "keyword": "에버크린 엑스트라 클럼프 벤토나이트 고양이 모래",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-18",
-        "linkFor": "96361435483"
+        "linkedAt": "2026-12-21",
+        "linkFor": "92742473890"
       },
       "nutrition": null,
       "ingredients": null,
@@ -41662,7 +41622,7 @@
       "category": "dog-goods",
       "brand": "웁쉬",
       "name": "웁쉬 스며들개 고흡수 강아지 배변패드 두툼형 피톤치드향",
-      "link": "https://link.coupang.com/a/jxnZI5WeS4",
+      "link": "https://link.coupang.com/a/jEEuADA4MS",
       "image": "https://ads-partners.coupang.com/image1/vCiLABLzqZlwsTRxvAEH1yyf2i3_nwMCdtkFrU1_9QkT8nFpf0jSwSXn0yGz7vO2OPHiHn9THrA7E6UAlPHeZhi3qd0co4jjT9uo-ll3iVXa-UCErmhMHsoIMJmPeinUw1rKqBBmXb-EF5EPyr6OpPOYn2yisr7x7cBgRUEeimv0gR5I_j9POxhsstoKBHQjviwxk2EfHGIkQtOUS9eGz64YclAfSCsvB5UOyjO6kJQlU0ZDUE9Muoko1uv-StjyJ7DJ6q0d1NY2yiwOV_UFykn9pBnTSxZ2VAWWsnBh7kFSmj8WyDHLxdRsKDrRZblPcZJ3IezzMFfcqfkXP8x2dHaZLlHCl3h6g7g5ZH7E5O1ge7_P8DI2XrrqXzCjrjfoKyFUm91UNw3hMnqRjrGakqJL9_gNZ_1z65gKYY8_2UtO8fNjzvP_vFgfbncD4vG1j57b2hKk-8RIuLFtFNSyCR0rxUz9SorkgJ55ZBy7cQsSmDstG2q3jCVTX0NLiUlrKlib3s53etrmtRrhAOqjBy_cv2nxiHVWWQvKhV7urm3ZoNS5ZHOi5qhLlBkPB7UQDD4-dsHGaW1sAZGM-HlO94ByHy-AZ4IGsUXdHCtq",
       "imageSource": {
         "site": "coupang",
@@ -41672,12 +41632,12 @@
       "coupang": {
         "productId": "9237181833",
         "itemId": "27310986310",
-        "vendorItemId": "96297418775",
+        "vendorItemId": "96297418769",
         "name": "웁쉬 스며들개 고흡수 강아지 배변패드 두툼형 피톤치드향",
         "keyword": "웁쉬 스며들개 고흡수 강아지 배변패드 두툼형 피톤치드향",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-17",
-        "linkFor": "96297418775"
+        "linkedAt": "2026-12-21",
+        "linkFor": "96297418769"
       },
       "nutrition": null,
       "ingredients": null,
