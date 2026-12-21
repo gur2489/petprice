@@ -1533,10 +1533,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%84%BC%EC%8B%9C%ED%8B%B0%EB%B8%8C%EC%BC%80%EC%96%B4-%EB%B2%A0%EC%A7%80/577/",
         "name": "센시티브케어 베지"
-      },
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -17932,11 +17928,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kDuesUhM",
@@ -23908,11 +23900,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2leQOyduC",
@@ -29680,11 +29668,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lOSpSNye",
@@ -31155,7 +31139,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
-      "link": "https://link.coupang.com/a/jAmpT6hQ04",
+      "link": "https://link.coupang.com/a/jFX0KNlsNU",
       "image": "https://ads-partners.coupang.com/image1/V9AMamdudkP3NWRXVwEPml6Z-6uCCOIJU-iXptvInwYCkC9VRhC3Zg79OtRkbFvvN38XTuu1x4u0OXgZS9eucKGOous7h--iz56jchMM9EtGE2a90LC_6gD7BskEC-JlhAyYGnEodUS__PtYthXErahNbRE5b1VlDT8eu8tO329NrzylxbBIkb5PUUPsiQDb3Rl5t8A1BNPGDgUNl4TTdNMhnWXgHkgPx0FuyxDeIM-wwSpFhQvjPVUuelSoULaa3G0soEdKb7fbLMx7F49JKNcFariK6lltOeqEKd4YRWAqvGWcbhWl2ZBSdPdMnqf--i3ISPHLzWrwb2XvmILX7UXKi_eLOXXsQa0j6y7yvLQqywARtI4VJCjVBTmw6KF7Tq6N96zXXgmmSONN2fhQBQbNp_Cp3HiTMO34SxZ6LkEk7yn1faMu02x-I8Mvy88Z4Ye2W5buZw4_VLX0lvu0fSdWv35xdJVbbrEQharlc5k3M5FjRlNGbQKWvDipiUAhrX_VKYXzXYyw36gmSet1_CfHNI10sYBriIcutKlFIrFU-K-BH4NxFrT7gCxe22XENZEZUmxULDUEc7H2p2L8dxeomHXeHaZuByvVAE8uUbc=",
       "imageSource": {
         "site": "coupang",
@@ -31165,13 +31149,13 @@
       "coupang": {
         "productId": "8287981477",
         "itemId": "23900634645",
-        "vendorItemId": "94464217945",
+        "vendorItemId": "70366652886",
         "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료, 오리, 7.6kg, 1개",
         "keyword": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-18",
+        "linkedAt": "2026-12-22",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "94464217945"
+        "linkFor": "70366652886"
       },
       "nutrition": null,
       "ingredients": null,
@@ -32787,11 +32771,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l7TnWK72",
@@ -33183,7 +33163,7 @@
       "category": "dog-food",
       "brand": "목우촌펫",
       "name": "목우촌펫 강아지 9단 기능성 사료, 말티즈, 1.8kg, 2개",
-      "link": "https://link.coupang.com/a/julcrdFNnM",
+      "link": "https://link.coupang.com/a/jFX0KHyS1Q",
       "image": "https://ads-partners.coupang.com/image1/AhlDq9SKnJ4dAbsdAqdd9DjxnpbE-U1zezWq3oOxQv8pmqNpSAUhd8CIepr9E158qEhVzDlW7_on0ADTri6KENXHPJ90Mx_rS1xfNAOIi1W9z0GHnMDZ5qoauBbzJb_FX2EzSJoAbVbJg7id1A4H62ah9MtFoLijrzwOEH0jBRUPjquUMAnISOb5PExXS2IjbJjaxpUEWwsWFe3mKXjx1flUMKJBK9YIIXIIFjUgZgK0ENpiAAPJWozuUBby1aGjdMmclvGeMJ30282gKc5Ap3ltW1syQfzK3XiLUfHPSg3sYvYUYVfbxm-IjA7hXZtqLg9EGoNQDiWa-NEf93riaJMS1QeGgqRMBumWqRw1DxvREQsSp6WLQiwLIBLERlETuDm9E3lKGDLOk380U_J-y9UsscjD1hRxknOvDVFkwv7dRaEtMD3d72mAaNnXNru5vW7Tox_V2ULCsQdDSSd3m1egu9xG_i0Zgp1fdb6FXYP-DGfa0SJBsP82QLuckqW1M0KrOk8U31vm6Gp2H_8cZZ08gbVH",
       "imageSource": {
         "site": "coupang",
@@ -33193,12 +33173,12 @@
       "coupang": {
         "productId": "77387932",
         "itemId": "19790205283",
-        "vendorItemId": "95844399225",
+        "vendorItemId": "88332957268",
         "name": "목우촌펫 강아지 9단 기능성 사료, 말티즈, 1.8kg, 2개",
         "keyword": "목우촌펫 강아지 9단 기능성 사료, 말티즈, 1.8kg, 2개",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-15",
-        "linkFor": "95844399225"
+        "linkedAt": "2026-12-22",
+        "linkFor": "88332957268"
       },
       "nutrition": null,
       "ingredients": null,
@@ -35606,11 +35586,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-14",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57EJymvuu",
@@ -37770,11 +37746,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-19",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57Szt5WwK",
@@ -41630,11 +41602,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6bYYBE2Sa",
@@ -42199,11 +42167,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i6b5djpFy8",
@@ -56025,11 +55989,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-16",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPUqFQy",
