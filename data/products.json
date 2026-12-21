@@ -737,7 +737,7 @@
       "category": "cat-food",
       "brand": "오리젠",
       "name": "오리젠 오리지널 캣 고양이 사료 1kg 2개 반려묘 먹이",
-      "link": "https://link.coupang.com/a/jEEuAOiF3Y",
+      "link": "https://link.coupang.com/a/jFllrSpA6K",
       "image": "https://ads-partners.coupang.com/image1/EccAo1Th2Ahlnc1bEROB3J9iTpcvAZcEOS58Wd3_DYKcq5u-lc83V8zYjWPXU8R7mfsLF09GMGsE6yb9jS6w_RVJTlzyLcANbY1NAZCXafFK2jqpGjrmVTb83S55FUoi5bNZY9el8bAzIrU7WF_yK76hAC2p4YBkUONjC6z87LcGeN74QFSMYR3LMUYEfIAiD8cpu_eqEYrxJMV1PZrUxI_ISZ8Fau9vgjzhj-Xh_HUbUwosqVwArejpIjbKZqUBxo99fGrRil5lnvAuZJxvVuHeeK8OVQE8CJdXdAdH4dH3Qk46Pp-NuioS7g3WNCnxbtDSxJ8quw1-Hkpm7lTdZqu81zuMsBWRD1smEJHpiGWBvCI93_J08v9fxqQvnToXH6KhxKqQHlWzgUsbXkBLj5Kl35qrznJR4O4x0lLEmSVglUrg1V_AlsUIUdF4GtKYN5uSA6q4x6e8ZvxHRJGgQNqgKJ_mTx-Pe82NcCfJ5Xj63SVBoVhwj0xwG_6kkTgjKqp7Pnab_SaLbvAbwHBl5lWSv6c97yk7GxFz7SeCcebNZFoipRT4MEmu-McIQc7LurLJI7dzKYTGenLr6zbaslQpnfAJ1GznmEIjL5BDKbQN",
       "imageSource": {
         "site": "coupang",
@@ -747,12 +747,12 @@
       "coupang": {
         "productId": "6143402410",
         "itemId": "28539229598",
-        "vendorItemId": "95484115003",
+        "vendorItemId": "95484142605",
         "name": "오리젠 오리지널 캣 고양이 사료 1kg 2개 반려묘 먹이",
         "keyword": "오리젠 캣 오리지널 캣앤키튼",
         "linkedBy": "seller",
         "linkedAt": "2026-12-21",
-        "linkFor": "95484115003"
+        "linkFor": "95484142605"
       },
       "nutrition": {
         "protein": 40.0,
@@ -825,7 +825,7 @@
       "category": "cat-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 캣 라이트웨이트 케어 400g RT10 체중관리사료",
-      "link": "https://link.coupang.com/a/jy7ZM1RpUO",
+      "link": "https://link.coupang.com/a/jFllrGurD2",
       "image": "https://ads-partners.coupang.com/image1/3Nu2sZ2RsLDMBJOC3GpMIpJSnFjXxFiBk2nwR6rA_I3-vkPhgU2cXH5P_vecXR5VwGaM7P8SNQtXWEfvNlp5ibKD1p0ILHlsJuhs51UAy1xjp4odZBbq5QOhDEknCfQkUUrNpigPrke56IVJEOTiVwl5dvZEetm_9RWi2l2dHYgD5UGZuvDM-E6Lzou9mYOR2ez93R43NSUvzSmXvGfvLinq-Pd1sRd9XhGY8vp0YzClEF6XnUqGZpWsw-8r1ZbSm68V7R5wUhwewNefH45nPmzGw-d5mb1OnqktCdK6HBh9aC0_U5gY38YA-ScBqNi8_ebKqEOCyImrqWI_9b5-Uh0zw8OPn5HkeqXqTbUraaWCZvIA7wAqBUiJcvR-u-e3ohsGpKMiV-zihfLUC0bS9UwoVCt5pkyEBTLlnU7Y5iKiEy2tHFLW6wWXaeJgKUthZ3uGuaOt4_703W7RCqLo3rmX8FwoCTtxxIvQxUfkewj6WF_LEdVhsjUDRWYNRTIyACYmwKiJ2MXn2M3tAGBBbHpfWZT0DHTH0fcqxLF6m3VyjA==",
       "imageSource": {
         "site": "coupang",
@@ -835,12 +835,12 @@
       "coupang": {
         "productId": "7855780307",
         "itemId": "29178762453",
-        "vendorItemId": "96399571772",
+        "vendorItemId": "95476480693",
         "name": "로얄캐닌 캣 라이트웨이트 케어 400g RT10 체중관리사료",
         "keyword": "로얄캐닌 캣 라이트 웨이트 케어 체중관리",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-18",
-        "linkFor": "96399571772"
+        "linkedAt": "2026-12-21",
+        "linkFor": "95476480693"
       },
       "nutrition": {
         "protein": 40.0,
@@ -1395,11 +1395,7 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/sterilised-37-2537",
         "name": "스테럴라이즈드"
       },
-      "kcal": 3629,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 3629
     },
     {
       "id": "iXNAfLJWxw",
@@ -4859,7 +4855,7 @@
       "category": "dog-food",
       "brand": "네츄럴코어",
       "name": "네츄럴코어 에코2 유기농 오리고기 M(중간알) 애견사료",
-      "link": "https://link.coupang.com/a/jEEuAVkQPk",
+      "link": "https://link.coupang.com/a/jFllrYpdDM",
       "image": "https://ads-partners.coupang.com/image1/t7PyP0Gx58D77Lr4tzhc85BStJLq3b21GsXE0U4ejbX6dYJeltrtYUBCB0BSqZQvb1IDBRdF4s8c8oKC98X3twa-2-FD_rX_PoFJrZ-f6bLknRRwk4eHc6bR8ijaIFs7kg9xAobreMmyVqrmVDcDijbdgoKqpyQNHh9JzTmaH-z1s4wY3H0ZJxRGS7Ir0-5ju0amVAba6XkJXUyhN0jdmAbTXAjFrSyidunSu6TLvKbiq_jyENFxdU765H9RIal6vD-JR-osBw8-of_KoIDxI0hZT6lvOLtYFQqUzRkNc0kw_d-wK4nFiWqDitr_sKff7fa79IzcQCxEjTXG4JmAw8IOR0k2A9TLdpGNG_4x8zQCkGNpGHhrlwRvW6QU7UDzI1ufjd6qausx05ZROa2v5ohlc4f7rHRN7l5aurolDQIeAnZY7jUQcVxxqyBm1rJCjVrMBIgYJ04Dt5CZizo4GveDJOuUFo02XA5vqKlXlrYFH38XDHkRzRUD7rqe7lCTRvksx5n0AGAQ3UJIepry1StQDs1ohAKUqS_ZOtSkPqu3TvwV8nwWvv0mkvhj9asHiyF7HSEoiC7ngwvmyAqLux1GhIIe2SjH69GKVIbg",
       "imageSource": {
         "site": "coupang",
@@ -4869,7 +4865,7 @@
       "coupang": {
         "productId": "7689821776",
         "itemId": "16566463",
-        "vendorItemId": "70551960949",
+        "vendorItemId": "4819103076",
         "name": "네츄럴코어 전연령 강아지 에코2 오리고기 중간입자 6kg (증정 리얼고구마200g)",
         "keyword": "네츄럴코어 유기농 에코2 오리고기 중간입자",
         "linkedBy": "seller",
@@ -4877,7 +4873,7 @@
         "grams": 6000,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "70551960949"
+        "linkFor": "4819103076"
       },
       "nutrition": {
         "protein": 24.0,
@@ -34290,7 +34286,7 @@
       "category": "cat-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 캣 라이트웨이트 케어 400g RT10 체중관리사료",
-      "link": "https://link.coupang.com/a/jy7ZM1RpUO",
+      "link": "https://link.coupang.com/a/jFllrGurD2",
       "image": "https://ads-partners.coupang.com/image1/z47J4iKEEcj-u5pwz2Pi1PpfWSntMQ7SViBQM6AZXCi6_mBT8JWr8DzaMsdBZugUZnDT7iDzVKrciKp8-5eScd1Y45O_5wGL4MIxjoZvOf1LhQDUu3NQxmueGBnxwDiKT-m80hQz91r20jHdSCLBhRSd74G94ji3W7w6wVnQyNDv-8uAV7BkyrtLUopvPy6NEcgWFYay6aGjTZdI3Au1LtOIasuMH5FBr1j-syXwIXD9Cehnzzpv3WplZHF9ALLG1-9qxRo1N2vNNcqxtp7IGpACNqmhYFf5PJUwShpFaOMcju2QeDly2-pEzBkU6Qp2YPio7WesyKZykC7fvjHhrdklazZxcZNLcXfsGMPazpCw0vMaEouRKkiToDg4ZCW25xs2Oa-AubN3TSmR4wxbwo9Ox1Gn-ydndQX2xY912aUYUOK_2MqoAgXgTJxKXURjdPYhtVlN_jwdIk9XvM8kz8EMwGAW4NucabRcj46z75QrW0-yeMyZupvLyVVq6vJPwLJ4Mbkdtd5qaShqvtllnBPN2-A-IdlY10QfMfMbefwaag==",
       "imageSource": {
         "site": "coupang",
@@ -34300,12 +34296,12 @@
       "coupang": {
         "productId": "7855780307",
         "itemId": "29178762453",
-        "vendorItemId": "96399571772",
+        "vendorItemId": "95476480693",
         "name": "로얄캐닌 캣 라이트웨이트 케어 400g RT10 체중관리사료",
         "keyword": "로얄캐닌 캣 라이트 웨이트 케어 체중관리",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-18",
-        "linkFor": "96399571772"
+        "linkedAt": "2026-12-21",
+        "linkFor": "95476480693"
       },
       "nutrition": {
         "protein": 40.0,
@@ -42908,7 +42904,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌  강아지 엑스스몰 어덜트 500g",
-      "link": "https://link.coupang.com/a/i6Hf403Bbo",
+      "link": "https://link.coupang.com/a/jFllrM3grc",
       "image": "https://ads-partners.coupang.com/image1/6hs_ZzWaXOsC7b0q6vSKlsMv9ztqQHSG-nDtg7W8DaZYC1A7usN-aH8dyoxdlRFEXfw7Zk6O-H3zOXrV7VK1KK3HCbTlKi2CYwFxY-2z3cxkGN8pT5PAGc-BUrZMS3uMgCs53v-09E45bz3F7ofKs5QPmW2f_XWNhnDRB1Bmqpf5ByGtGFBOwgZsnkc9IC81989ZQ4nSTTBDinK87CSYfnb56rApbocn7QhjU7jkr_f-Tl5MrukzBE7CcMlDWQZ64opyF7_mm6UQWVlRRbb2DYWShRS2Jq1pago1FRuhVU2UNuh5de2zhLDyZZyZf6VrU9cFh5Oghac1MtYdX_MFWZbDTvnm8SiUM_zUh1N0bS72Uef6Bcv-tIrcuKFxo7z96q2Go2NYd76Om0iUtRsxhsBVAAl8mIHW-CwC2Oa-18gvWVpakwSOYGhfHPEroptd5l0ZovoSeOK5Hx1-zpiUHvGIwGeO_WL4ZpRIEGD4-2IVb6msb5kXQ-Hu3-mT_6r9S55eNlH2pqRlov9wiwYi0piZEvktupczpeV2FK9Rp7SaJ-BNZU2w8_XBiZ7eka9oMW2v7RNTPsv70VlLbW5LX69h1k2uHz56DhxPXhcm",
       "imageSource": {
         "site": "coupang",
@@ -42918,12 +42914,12 @@
       "coupang": {
         "productId": "121748362",
         "itemId": "13788829838",
-        "vendorItemId": "93885901378",
+        "vendorItemId": "96439852368",
         "name": "로얄캐닌  강아지 엑스스몰 어덜트 500g",
         "keyword": "로얄캐닌 어덜트 곡물 엑스스몰 애견사료",
-        "linkedBy": "size",
-        "linkedAt": "2026-12-01",
-        "linkFor": "93885901378"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-21",
+        "linkFor": "96439852368"
       },
       "nutrition": {
         "protein": 22.0,
@@ -47835,10 +47831,6 @@
         "url": "https://www.royalcanin.com/kr/cats/products/vet-products/hypoallergenic-3902",
         "name": "캣 하이포알러제닉",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -55841,7 +55833,7 @@
       "category": "cat-treat",
       "brand": "이나바",
       "name": "이나바 고양이 제이타크 퐁츄르 간식",
-      "link": "https://link.coupang.com/a/joE1TO3HiK",
+      "link": "https://link.coupang.com/a/jFllr44WMS",
       "image": "https://ads-partners.coupang.com/image1/yoA_A0IWtCfXJRT8yqX3F2FHN1-pN4mDTll61axkF9AQw2vZLlYZmETu7paK8hUj4zQLS4GGWdJYoGxTChncUCXn7t5pcBDeVMOmxwth-QnPGbdv11sc4x5aH9ITooQJVH59w3sEfC6_JOJw_wk-Ngsoj0OFrsXVQ-c189AkfnAkOJp8rbtxX3xwCHJW7b2yZRrzkxk0EtSNUcRREIMQzjWBJ-OnFEuYElFFutwLvqHaD3kZ9lO0g9oK2k4JdC0dKK3enE9v2aEK4RalruKCm6zYtBnW4r7Y_x2ir1KFr_KMXxIdWPl5KE8b-Meh7irS2FMjmh1FDZNel0L24GjXyuevGyeVts6odpXZX0bNMD50ZyTAwklWWQoeyNn0XsmnfS3WnsaLsUFVfouhWY3SoMzHtw-8RULYqmkLEmU0hBNc2o9U8XxQb18aDsoy6s9So3ob5IKhuejFLCwz8Sj2fshBEaukv4rtPotzISEUAaXwwCZe-ECXMOpmNNO6hAFt-9Kq7c7uFUHp-lGTjmYUlEFoPZPyOMZzJF0XmWOmBZGRbGInXqmsUXMgCcnS4PqVLJKLAaeo6Ww4AB1S8n8M4-3gmmyyU4T9P5LEIw==",
       "imageSource": {
         "site": "coupang",
@@ -55851,12 +55843,12 @@
       "coupang": {
         "productId": "6850744852",
         "itemId": "16319352195",
-        "vendorItemId": "85199311960",
+        "vendorItemId": "95745490684",
         "name": "이나바 고양이 제이타크 퐁츄르 간식",
         "keyword": "이나바 고양이 제이타크 퐁츄르 간식",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-11",
-        "linkFor": "85199311960"
+        "linkedAt": "2026-12-21",
+        "linkFor": "95745490684"
       },
       "nutrition": null,
       "ingredients": null,
@@ -58571,11 +58563,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji63UJesk8",
