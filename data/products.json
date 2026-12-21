@@ -774,11 +774,7 @@
         "name": "Original Cat Dry Cat Food"
       },
       "kcal": 4160,
-      "ingredientsEn": "Fresh chicken (20%), raw turkey (10%), raw whole herring (9%), fresh chicken giblets (liver, heart) (6%), raw whole hake (5%), raw turkey liver (5%), fresh eggs (5%), dehydrated chicken (4%), dehydrated turkey (4%), dehydrated mackerel (4%), dehydrated sardine (4%), dehydrated herring (4%), chicken fat (4%), whole red lentils, whole peas, whole green lentils, whole chickpeas, lentil fibre, whole pinto beans, pea starch, whole navy beans, pollock oil (1%), dried kelp, fresh whole pumpkin, fresh whole butternut squash, fresh whole zucchini, fresh whole carrots, fresh whole apples, fresh whole pears, dried chicory root, fresh kale, fresh spinach, fresh beet greens, fresh turnip greens, whole cranberries, whole blueberries, whole saskatoon berries, turmeric, milk thistle, burdock root, lavender, marshmallow root, rosehips",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientsEn": "Fresh chicken (20%), raw turkey (10%), raw whole herring (9%), fresh chicken giblets (liver, heart) (6%), raw whole hake (5%), raw turkey liver (5%), fresh eggs (5%), dehydrated chicken (4%), dehydrated turkey (4%), dehydrated mackerel (4%), dehydrated sardine (4%), dehydrated herring (4%), chicken fat (4%), whole red lentils, whole peas, whole green lentils, whole chickpeas, lentil fibre, whole pinto beans, pea starch, whole navy beans, pollock oil (1%), dried kelp, fresh whole pumpkin, fresh whole butternut squash, fresh whole zucchini, fresh whole carrots, fresh whole apples, fresh whole pears, dried chicory root, fresh kale, fresh spinach, fresh beet greens, fresh turnip greens, whole cranberries, whole blueberries, whole saskatoon berries, turmeric, milk thistle, burdock root, lavender, marshmallow root, rosehips"
     },
     {
       "id": "iXNsBqTcdg",
@@ -5874,10 +5870,6 @@
         "site": "aboutpet",
         "id": "PI000001389",
         "name": "닥터소프트 그레인프리 오리 노령견용 1.2kg"
-      },
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -37951,11 +37943,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXTMiAu",
@@ -40921,11 +40909,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i58ijxrarA",
@@ -41643,11 +41627,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6bYYRGtfo",
@@ -50877,11 +50857,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kDgOOfHU",
@@ -59056,11 +59032,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-08",
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-08"
     },
     {
       "id": "ji68t0nYxU",
