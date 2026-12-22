@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/format";
 
-export const metadata: Metadata = { alternates: { canonical: "/privacy/" }, title: "개인정보처리방침" };
+export const metadata: Metadata = { alternates: { canonical: "/privacy/" }, title: "개인정보처리방침", description: "멍냥밥이 수집하는 정보와 목적, 보관 기간, 쿠키·광고, 가격 알림 수신에 대해 안내해요." };
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="pt-2 text-base font-extrabold">{children}</h2>;
 

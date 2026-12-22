@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/format";
 
-export const metadata: Metadata = { alternates: { canonical: "/terms/" }, title: "이용약관·운영 정책" };
+export const metadata: Metadata = { alternates: { canonical: "/terms/" }, title: "이용약관·운영 정책", description: "멍냥밥 서비스 이용약관과 정보의 한계, 이용자 글 운영 정책, 회원 탈퇴를 안내해요." };
 
 const H = ({ children }: { children: React.ReactNode }) => <h2 className="pt-2 text-base font-extrabold">{children}</h2>;
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_NAME } from "@/lib/format";
 import { hasAnyPrice } from "@/lib/prices";
 
-export const metadata: Metadata = { alternates: { canonical: "/about/" }, title: "서비스 소개" };
+export const metadata: Metadata = { alternates: { canonical: "/about/" }, title: "서비스 소개", description: "멍냥밥이 사료 성분을 어디서 가져오고, 수분을 뺀 같은 기준으로 어떻게 비교하는지 소개해요." };
 
 export default function AboutPage() {
   return (

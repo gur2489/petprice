@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { CATEGORIES, PAGE_SIZE, getCategoryProducts, getProducts, type CategoryKey } from "@/lib/data";
+import { CATEGORIES, getCategoryProducts, getProducts, type CategoryKey } from "@/lib/data";
 import { SITE_URL } from "@/lib/format";
 import { GUIDES } from "@/lib/guides";
 import { vsPairs, vsSlug } from "@/lib/similar";
@@ -29,9 +29,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .map((b) => ({ url: `${SITE_URL}/brand/${b.slug}/` })),
     ...vsPairs().map(([a, b]) => ({ url: `${SITE_URL}/vs/${vsSlug(a, b)}/` })),
   ];
+  // 분류 목록은 1쪽만 넣는다. 2쪽부터는 검색 제외(noindex) 페이지이고,
+  // 예전처럼 전체 상품 수로 쪽수를 세면 성분표 있는 상품만 보여 주는 사료 목록에는 없는 쪽(404)이 생겼다 (네이버 '접근 불가', 2026-12-22)
   for (const key of Object.keys(CATEGORIES) as CategoryKey[]) {
-    const pages = Math.ceil(getCategoryProducts(key).length / PAGE_SIZE);
-    for (let n = 1; n <= pages; n++) urls.push({ url: `${SITE_URL}/c/${key}/${n === 1 ? "" : `${n}/`}` });
+    if (getCategoryProducts(key).length) urls.push({ url: `${SITE_URL}/c/${key}/` });
   }
   for (const p of getProducts()) urls.push({ url: `${SITE_URL}/p/${p.id}/` });
   // Next 는 주소를 <loc> 에 그대로 넣는다. &·< 등이 섞이면 XML 이 깨져 구글이 사이트맵 전체를 못 읽으므로 여기서 바꿔 둔다

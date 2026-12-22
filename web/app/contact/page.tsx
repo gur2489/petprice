@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/format";
 
-export const metadata: Metadata = { title: "문의하기", alternates: { canonical: "/contact/" } };
+export const metadata: Metadata = { title: "문의하기", description: "멍냥밥에 의견, 성분 정보 오류 제보, 제휴 문의를 보내 주세요.", alternates: { canonical: "/contact/" } };
 
 export default function ContactPage() {
   return (

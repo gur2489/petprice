@@ -21,6 +21,11 @@ export function generateStaticParams() {
 type Props = { params: Promise<{ pair?: string[] }> };
 
 const label = (p: Product) => `${p.brand ?? ""} ${shortName(p)}`.trim();
+const pct = (v: number | undefined) => (v === undefined ? "-" : `${Math.round(v * 10) / 10}%`);
+const nums = (a: Product, b: Product) => {
+  const x = a.ing?.dryMatter, y = b.ing?.dryMatter;
+  return x && y ? ` 단백질 ${pct(x.protein)} vs ${pct(y.protein)}, 지방 ${pct(x.fat)} vs ${pct(y.fat)}.` : "";
+};
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const slug = (await params).pair?.[0];
@@ -30,7 +35,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [a, b] = pair;
   return {
     title: `${label(a)} vs ${label(b)} 성분 비교`,
-    description: `${label(a)}와(과) ${label(b)}의 단백질·지방·탄수화물(수분 제외), 칼로리, 주의 원료를 나란히 비교했어요.`,
+    // 이름이 같은 변형 상품끼리는 설명문이 겹쳐서(네이버 SEO 진단) 수분 제외 단백질·지방 수치를 함께 적는다
+    description: `${label(a)}와(과) ${label(b)}의 단백질·지방·탄수화물(수분 제외), 칼로리, 주의 원료를 나란히 비교했어요.${nums(a, b)}`,
     alternates: { canonical: `/vs/${slug}/` },
     openGraph: { images: [{ url: `/og/vs/${slug}.png`, width: 1200, height: 630 }] },
   };
