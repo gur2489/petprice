@@ -6583,10 +6583,6 @@
         "site": "aboutpet",
         "id": "PI000000826",
         "name": "닥터소프트 치킨 어덜트 1.2kg"
-      },
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -21032,7 +21028,7 @@
       "category": "cat-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 인도어 시니어 고양이 사료",
-      "link": "https://link.coupang.com/a/jFgjURDHe8",
+      "link": "https://link.coupang.com/a/jGESpmE4L6",
       "image": "https://ads-partners.coupang.com/image1/o_WPNn_kAWrRDs4iozsg_Q6b2DY7ZKdY0DjJooZIzqdnDSMcvtAkeD2CRawsx6xeNkJmsvYVGETbfvLrTMG_BU1pVcUlSfS5YAs07_TKDzgyZ8T9ZJnHxQ9_SjkB7X9R2h9n8n04D0utvZOa1czeMHFpcRqUKWe-AywgUUCoQ0AMa77wbOc7B0mvht7UlvoWuDqEwDaDBaAykP89R0fYKq-3svu6vJEnCsB_w7icWM0KTNzRMhgwykYJuBdvxmbJGsW9dI0N6_Rz7HIrOvs5S6ipa16W3G3ZIYzdFH8jhwmV5JDA1bY5Ugom2ncQdqUvYvn7939K_LQcYD5yhaSEQ19PITXlRdO0BVLRoxs57rBSXAtphYLpmgpumzQqFNFUIeVWJ2YNTeos7CMraOv1Jvpwt2aSLafLfSteAzvYfwjiQz_d014u0gx6tWDeevQPZxC8Czp0CPnn9hIT7O7BECUwrQZTN5O5ryOMaAiNJW5lZ1_cB1ARHkj-SvO0vp3dThMaFG60rrF8R2SUphKF6n13CKolIJjBVb-g9BBHTu0OVM0krVhSwD_7m-FHmuBNJ0wJDekrZgvBy2lK0lG2tCo3eIUr71IVGdklKw==",
       "imageSource": {
         "site": "coupang",
@@ -21042,13 +21038,13 @@
       "coupang": {
         "productId": "1972606458",
         "itemId": "18864111186",
-        "vendorItemId": "87437541995",
+        "vendorItemId": "95855449216",
         "name": "로얄캐닌 인도어 시니어 고양이 사료",
         "keyword": "로얄캐닌 인도어 시니어 고양이 사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-21",
+        "linkedAt": "2026-12-22",
         "sizeTriedAt": "2026-12-19",
-        "linkFor": "87437541995"
+        "linkFor": "95855449216"
       },
       "nutrition": null,
       "ingredients": null,
@@ -31091,7 +31087,7 @@
       "category": "dog-food",
       "brand": "데이스포",
       "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
-      "link": "https://link.coupang.com/a/jFX0KNlsNU",
+      "link": "https://link.coupang.com/a/jGESprzpEy",
       "image": "https://ads-partners.coupang.com/image1/V9AMamdudkP3NWRXVwEPml6Z-6uCCOIJU-iXptvInwYCkC9VRhC3Zg79OtRkbFvvN38XTuu1x4u0OXgZS9eucKGOous7h--iz56jchMM9EtGE2a90LC_6gD7BskEC-JlhAyYGnEodUS__PtYthXErahNbRE5b1VlDT8eu8tO329NrzylxbBIkb5PUUPsiQDb3Rl5t8A1BNPGDgUNl4TTdNMhnWXgHkgPx0FuyxDeIM-wwSpFhQvjPVUuelSoULaa3G0soEdKb7fbLMx7F49JKNcFariK6lltOeqEKd4YRWAqvGWcbhWl2ZBSdPdMnqf--i3ISPHLzWrwb2XvmILX7UXKi_eLOXXsQa0j6y7yvLQqywARtI4VJCjVBTmw6KF7Tq6N96zXXgmmSONN2fhQBQbNp_Cp3HiTMO34SxZ6LkEk7yn1faMu02x-I8Mvy88Z4Ye2W5buZw4_VLX0lvu0fSdWv35xdJVbbrEQharlc5k3M5FjRlNGbQKWvDipiUAhrX_VKYXzXYyw36gmSet1_CfHNI10sYBriIcutKlFIrFU-K-BH4NxFrT7gCxe22XENZEZUmxULDUEc7H2p2L8dxeomHXeHaZuByvVAE8uUbc=",
       "imageSource": {
         "site": "coupang",
@@ -31101,13 +31097,13 @@
       "coupang": {
         "productId": "8287981477",
         "itemId": "23900634645",
-        "vendorItemId": "70366652886",
+        "vendorItemId": "94464217945",
         "name": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료, 오리, 7.6kg, 1개",
         "keyword": "데이스포 전연령 강아지 와이즈 퓨어 라지 소프트사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-22",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "70366652886"
+        "linkFor": "94464217945"
       },
       "nutrition": null,
       "ingredients": null,
@@ -51076,11 +51072,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kDpuQAvY",
@@ -56344,11 +56336,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZA7F9ifc",
