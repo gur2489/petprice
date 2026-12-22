@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CATEGORIES, isGoods, getAllActiveProducts, getCategoryProducts, getInactiveProducts, getProduct, type Product } from "@/lib/data";
+import { CATEGORIES, isGoods, getAllActiveProducts, getCategoryProducts, getInactiveProducts, getProduct, hasNutrients, type Product } from "@/lib/data";
 import { ProductRail } from "@/components/ProductCard";
 import { Thumb } from "@/components/Thumb";
 import { MacroBar, NutritionTable } from "@/components/NutritionTable";
@@ -72,6 +72,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       : `${p.name}의 영양 성분과 원료 구성을 확인하고 다른 ${CATEGORIES[p.category].kind}와 비교하세요.${summary}`,
     // 같은 제품의 다른 용량·판매처 페이지는 대표 페이지를 원본으로 알린다 (검색 결과 중복 방지)
     alternates: { canonical: `/p/${p.representative ?? p.id}/` },
+    // 성분표가 없는 페이지는 내용이 가격뿐이라 검색에 올리지 않는다 (링크는 따라가게. 사이트맵에서도 뺌, 2026-12-22)
+    robots: hasNutrients(p) ? undefined : { index: false, follow: true },
     // 공유 이미지: 성분 그래프 (app/og/p). 상품 사진은 권리 문제로 쓰지 않는다
     openGraph: { images: [{ url: `/og/p/${p.representative ?? p.id}.png`, width: 1200, height: 630 }] },
   };

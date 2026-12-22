@@ -38,6 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // 이름이 같은 변형 상품끼리는 설명문이 겹쳐서(네이버 SEO 진단) 수분 제외 단백질·지방 수치를 함께 적는다
     description: `${label(a)}와(과) ${label(b)}의 단백질·지방·탄수화물(수분 제외), 칼로리, 주의 원료를 나란히 비교했어요.${nums(a, b)}`,
     alternates: { canonical: `/vs/${slug}/` },
+    // 같은 틀에 숫자만 다른 페이지가 많고 상품이 바뀌면 사라져서 검색에는 올리지 않는다 (2026-12-22)
+    robots: { index: false, follow: true },
     openGraph: { images: [{ url: `/og/vs/${slug}.png`, width: 1200, height: 630 }] },
   };
 }
