@@ -28250,11 +28250,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-23",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lFWz8pdA",
@@ -33923,11 +33919,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-23",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mgLvtY8y",
@@ -37819,7 +37811,7 @@
       "category": "dog-goods",
       "brand": "WHH",
       "name": "WHH 반려동물 투명 울타리 강아지 실내용 조립식 펫펜스",
-      "link": "https://link.coupang.com/a/jIva84YGNE",
+      "link": "https://link.coupang.com/a/jJdoIarsJg",
       "image": "https://ads-partners.coupang.com/image1/bpXQxnxhG0oLRgxbbsyOnaQJ8SskLPJFbSa1d45TshyQ85eTiO6nyHoj5hwRcvsz5nfqzHA58md6nL1eWjOhPEuF3VNOd3XW1Mp5LGhNrd79-0OvAPeO4oNWCqAPZP1yYYtt8Uh9TV1W0KxgGw0mNzLrmEgxguJzOcaBboZRtt2d_ATrVeU-t5PWP1Nf9YPdzLgb6wnI52KIks3Qlx-aYwJtzsl6S-sxio2dugML1NdtHith4p0llR9MFWJDXbp56zV9JRbDzD1f0pus2jyBAslB2DtIYs5Nxa_UkFzP1DlfhjAbbgsgw1ZApsPiTB2e0Ozqlkl8WygTG0zpbF5QgvLE5lXOV8PZzxFszG6plvK4mmbeAOcRTYmoPriGocKHWrc447pegNraX-zMBiC5soWlBb26H-YIHobE2m6B-V4OIFHYoxiHdCWEyc_W0ZHMTDDrAyEd3NFau_fUJDvgKQqNFk6A9YTBJu6FMP5SU-EACpQpDk-YRPLxFHpaZC5RSJDs3SRrlaTXkfbuOkd7wcPXmRpdZMlNMaL1BYII8qiCah7jKQ==",
       "imageSource": {
         "site": "coupang",
@@ -37829,12 +37821,12 @@
       "coupang": {
         "productId": "9656168418",
         "itemId": "28863906148",
-        "vendorItemId": "95844083800",
+        "vendorItemId": "95839127282",
         "name": "WHH 반려동물 투명 울타리 강아지 실내용 조립식 펫펜스",
         "keyword": "WHH 반려동물 투명 울타리 강아지 실내용 조립식 펫펜스",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-23",
-        "linkFor": "95844083800"
+        "linkedAt": "2026-12-24",
+        "linkFor": "95839127282"
       },
       "nutrition": null,
       "ingredients": null,
@@ -38178,7 +38170,7 @@
         "productId": "8137625994",
         "itemId": "23117805149",
         "vendorItemId": "92229450270",
-        "name": "이눔 꽃수 73% 눈가얼룩 & 눈꼽 냄새제거 강아지 눈물자국 세정제, 1개, 100ml",
+        "name": "이눔 꽃수 73% 눈가얼룩 & 눈꼽 냄새제거 강아지 눈물자국 세정제",
         "keyword": "이눔 꽃수 73% 눈가얼룩 & 눈꼽 냄새제거 강아지 눈물자국 세정제, 1개, 100ml",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -39973,7 +39965,7 @@
         "productId": "9345785854",
         "itemId": "3345360369",
         "vendorItemId": "71332143745",
-        "name": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량, 1개, 15kg, 닭",
+        "name": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량",
         "keyword": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량",
         "linkedBy": "seller",
         "linkedAt": "2026-12-24",
@@ -41558,7 +41550,7 @@
         "productId": "9715344645",
         "itemId": "29070465663",
         "vendorItemId": "95996665379",
-        "name": "작은농장 연어봉 1kg 대용량 강아지 육포 간식, 1개, 1kg, 연어",
+        "name": "작은농장 연어봉 1kg 대용량 강아지 육포 간식",
         "keyword": "작은농장 연어봉 1kg 대용량 강아지 육포 간식, 1개, 1kg, 연어",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -44434,7 +44426,7 @@
         "productId": "8595820806",
         "itemId": "2043305688",
         "vendorItemId": "94848413537",
-        "name": "브리더랩 한입에 쿵 20g 강아지 간식, 연어 소고기, 20g, 20개",
+        "name": "브리더랩 한입에 쿵 20g 강아지 간식",
         "keyword": "브리더랩 한입에 쿵 20g 강아지 간식",
         "linkedBy": "seller",
         "linkedAt": "2026-12-15",
@@ -45149,7 +45141,7 @@
         "productId": "7735630004",
         "itemId": "20798541543",
         "vendorItemId": "90816143266",
-        "name": "네오핏 두툼한 냄새차단 렛츠고 풉백 강아지 배변봉투, 1개, 8개입, 퍼플",
+        "name": "네오핏 두툼한 냄새차단 렛츠고 풉백 강아지 배변봉투",
         "keyword": "네오핏 두툼한 냄새차단 렛츠고 풉백 강아지 배변봉투",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -47394,7 +47386,7 @@
       "category": "dog-food",
       "brand": "인터펫코리아",
       "name": "인터펫코리아 전연령 강아지 말랑말랑 스킨앤코트 소프트사료",
-      "link": "https://link.coupang.com/a/jGVkoWH9Gu",
+      "link": "https://link.coupang.com/a/jJdoIfYNl7",
       "image": "https://ads-partners.coupang.com/image1/EJhFMGXIvd6xJB_IEG82n-93wirv5tpGUQTzaDnrbH7LmcTg1W_6zWGVry43VVk32b-PNi3xwvte6nlbxhJF6ckAAGPrn2KvMZ8ecGqrD6cjBGJbL1H9v04vJGplatSXPydd7kQFsbIKrWzG2ltvek0roWLTZfAFr3qfQZruYVyXcAVHN-uDs2NVnLD2dRV98PP_SG5zqHW3zXg6Sprmk-EvyYdoYmnqnHEkZXkemkaHXlOtydNBpIzxSk8IBuLPD3PgIGVM3R529ZPZc6J8akEUCn0Lx7hlCUWcuOJYgmYmoI0Ntu0AuR1B0QjVhVYz7O2kSlFZKmPkzhILaNI10sND6hfwZf4ZEuMZCB1K49GybmNZ0eff-8zfQsqO7lc_fLG4UYegLIiysUxvKTrBCDyhmRrA9EQtm_hJQw_3_Jge_MOPVoqUXYGBGfeuBjtnV6eKzJUYIePgn-_TB9Rky27wGKEHZGtQYIOkNDx-k-n9xn4kpDGBT14NQuuc8JyOKld3EEyZMGtX6xqF8tkqTBkZTVIUN3Rl1tJD93kbWWPDe94=",
       "imageSource": {
         "site": "coupang",
@@ -47404,12 +47396,12 @@
       "coupang": {
         "productId": "285994209",
         "itemId": "7400512791",
-        "vendorItemId": "3046781676",
+        "vendorItemId": "76017531115",
         "name": "인터펫코리아 전연령 강아지 말랑말랑 스킨앤코트 소프트사료",
         "keyword": "인터펫코리아 전연령 강아지 말랑말랑 스킨앤코트 소프트사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-22",
-        "linkFor": "3046781676",
+        "linkedAt": "2026-12-24",
+        "linkFor": "76017531115",
         "sizeTriedAt": "2026-12-23"
       },
       "nutrition": null,
@@ -49804,7 +49796,7 @@
       "category": "dog-food",
       "brand": "목우촌펫",
       "name": "목우촌펫 강아지 펫9단 기능성 사료, 포메라니안, 1.8kg, 1개",
-      "link": "https://link.coupang.com/a/jghMzY6TiS",
+      "link": "https://link.coupang.com/a/jJdoIlzCh3",
       "image": "https://ads-partners.coupang.com/image1/5p8TT31IpfgCJxvV5qxo3RAJVNlizVbWoD5_e8w4aVRexO2LknGe2t8wsxELkQ9zqtDCXijbyOJ26NGZarjKX2xqa9RN-e5jhNok8CLBiB_rIJkvgDIujLqM6Dp97Teim6Y0X4dY31_J4hbHgxJQliK3bcj2bY3W4Irf7NxnALcTgvLMXpWN0qIckE_gSUpez8HAKCVmVBMZXq9UvLs8jDlOLm-S4iM53XEXIKOhH5HmZw23i45F2Z6AAwjhc5i5l7RQTymRFpXgM1Ei0yunsC8wPXh7jud7UyUlrH-COypmzfJ0U5WppegyWEv5YgfobuuacyPsz7ekm51MF8P-afUj4OoWDBtdYpOcs5fdkMaHtzv8BFaixu8LnrJJmIyB2sj1RhABkN41watSoQxtPokB_vNOi9UmMCV1lJ2OAn0G7r1cXIIt-MY63paH1DrRJKjetjQ49apiUmuxstUORitDnQDkIJ0y1nvT1rH0F6RHwjtOlECBybCMSjv3rvm2WJTvg2xGWAlw4x3cQGwO4DKr8YnNxdUNbNG-j0QRrIEHUvs=",
       "imageSource": {
         "site": "coupang",
@@ -49814,12 +49806,12 @@
       "coupang": {
         "productId": "6480227097",
         "itemId": "970771855",
-        "vendorItemId": "3610009988",
+        "vendorItemId": "93554100862",
         "name": "목우촌펫 강아지 펫9단 기능성 사료, 포메라니안, 1.8kg, 1개",
         "keyword": "목우촌펫 강아지 펫9단 기능성 사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-06",
-        "linkFor": "3610009988"
+        "linkedAt": "2026-12-24",
+        "linkFor": "93554100862"
       },
       "nutrition": null,
       "ingredients": null,
@@ -53573,7 +53565,7 @@
       "category": "cat-food",
       "brand": "레오나르도",
       "name": "레오나르도 순수생육 연어 홀리스틱 고양이사료",
-      "link": "https://link.coupang.com/a/jHTlMfxA72",
+      "link": "https://link.coupang.com/a/jJdoIqkZ0S",
       "image": "https://ads-partners.coupang.com/image1/e2IDQnyQKChFFC-KewqD4WO1e9KuEFFxLjVBaAKEbYE5AlBEWHqVs4qnAbv7SChzBb4r9IExS3ASVmBfixxh04KO4ieZ62bTS97279I-kebdJvc6-GuvpOFRhjrMI5arS2EJmRC5UhD7x6cnXFeHibZ3ahetm1rmI9gBWZ_yV5JiMahm47ZrURa9zfSJRPcTPRkmWVmmC7KbvrlhAH2KDiBe6F55IuS5_x9WgkCuNebq53wWsTFwQF4uhKLLxChH3ptErj5tB4MB09MmxgM2hrfMQZn17rSFO-qu8qpSFmkRyqQ9pQBKAYljUxbaCrS8zGsphE5vfzsO-58E3vwGR0CYNZntSk6ihwYYrJK9IPPhKRjwA7rlme85rnJu0KxA2HwB5qg9VErTKuRVjFKsbpFt82uyBGiEDiMP65Xn-DmTnPXHQN8GHFZfZe_MbwX0bQWLzrzQjP_osHrFnGo15PUL9Wn0_VLKX6dhg7vVb3gKgwrtoZPZLzDR_YO_d8UGPNaq10ehSKIYZcDdAScKqZsZ1D7nG2ugSRH7WEmpj6KcVR_y_cru9tUWZBpPuuvm3P6Qpln9K6d5Q1qH_mpR6SKQZjd4eyMP1do=",
       "imageSource": {
         "site": "coupang",
@@ -53583,12 +53575,12 @@
       "coupang": {
         "productId": "9856427211",
         "itemId": "17594570625",
-        "vendorItemId": "95816130974",
+        "vendorItemId": "93311125399",
         "name": "레오나르도 순수생육 연어 홀리스틱 고양이사료, 오리, 1.5kg, 1개",
         "keyword": "레오나르도 순수생육 연어",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-23",
-        "linkFor": "95816130974"
+        "linkedAt": "2026-12-24",
+        "linkFor": "93311125399"
       },
       "nutrition": {
         "protein": 35,
@@ -59454,7 +59446,7 @@
         "productId": "9486856551",
         "itemId": "19132129049",
         "vendorItemId": "5294608362",
-        "name": "모찌네 고양이 모래",
+        "name": "모찌네 고양이 모래, 8L, 3개, 무향",
         "keyword": "모찌네 고양이 모래",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -61532,7 +61524,7 @@
         "productId": "9705839311",
         "itemId": "29036990299",
         "vendorItemId": "96060647818",
-        "name": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제",
+        "name": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제, 1개, 장건강/유산균, 30정",
         "keyword": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -62735,7 +62727,7 @@
         "productId": "9834132829",
         "itemId": "29430887292",
         "vendorItemId": "96340686249",
-        "name": "씨스팡 고양이 염증 관리 영양제 닥터 냐옹팔팔 J, 1개, 종합영양제, 20정",
+        "name": "씨스팡 고양이 염증 관리 영양제 닥터 냐옹팔팔 J",
         "keyword": "씨스팡 고양이 염증 관리 영양제 닥터 냐옹팔팔 J",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -63272,7 +63264,7 @@
         "productId": "9507850932",
         "itemId": "28331132645",
         "vendorItemId": "95283512226",
-        "name": "펫생각 리포좀 하트 강아지 심장 영양제 면역 항산화제 헥헥거림 노견 노령견 도움",
+        "name": "펫생각 리포좀 하트 강아지 심장 영양제 면역 항산화제 헥헥거림 노견 노령견 도움, 1개, 심장, 60정",
         "keyword": "펫생각 리포좀 하트 강아지 심장 영양제 면역 항산화제 헥헥거림 노견 노령견 도움",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -63332,7 +63324,7 @@
         "productId": "9711571867",
         "itemId": "29056954320",
         "vendorItemId": "95983519761",
-        "name": "포웰 강아지 관절 영양제 슬개골 연골 뼈 강화 글루코사민, 1개, 관절, 30회분",
+        "name": "포웰 강아지 관절 영양제 슬개골 연골 뼈 강화 글루코사민",
         "keyword": "포웰 강아지 관절 영양제 슬개골 연골 뼈 강화 글루코사민",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -63546,7 +63538,7 @@
         "productId": "8783282917",
         "itemId": "25556894118",
         "vendorItemId": "94540253157",
-        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, 1개, 눈물개선/눈건강, 250정",
+        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호",
         "keyword": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, ",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
