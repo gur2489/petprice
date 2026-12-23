@@ -47,7 +47,7 @@
       "category": "dog-food",
       "brand": "오리젠",
       "name": "오리젠 피트앤트림 독 (85% 15% 0%) 6kg",
-      "link": "https://link.coupang.com/a/jGNC3icEb6",
+      "link": "https://link.coupang.com/a/jH2DARYT2y",
       "image": "https://ads-partners.coupang.com/image1/H8GoH33miqsbx-cOHyk9MwIQMspbp44DkguKxN8FUD-eRqmCMgZ5Z1cNuKecdEE_OCFVMVfveE5tLFJPPlMChubwszXKd3f594A5l3lM4am9fEB4quWRQ0LOTFHjrWuIJMiouIEkiwu9reoYW8OcykiZqAgVrFN1d6LxnyxQlOM3zm06Y-BhZClkm5OvG2zglHIUVdLfE3Bdyx8nqVNCRlGQcUdM-u4s3peHv7Z-kmgRAananSzU8Wb-N6I1HOaoDE-f2Ewp0A0U6BdFmQVKr7aN3Rt4DQAN8FFsVrHVCnNyIVDeG5X8rwKDEsksorwL0A-iAGAs3XLPIDIMU4qblvPkMKrph3Ju_1yze4t6iC_pMOVisuhzi71gV6OgDYC7m1W7c7BJHEDQqFHwEy1kzivnbKRUbe3kW8id2-uranIZFe1EwAEmhxMYqboZekEs8tJTHHZIyyGz4mMIN6Ei5BLEdfyPiAC_wZmyvZHXJGXhYUIJiBU58Fp33ae73S3syzadsz9I7RgaPIVtyGMGOp4HNHoUZ-hfi582O57TnA==",
       "nutrition": {
         "protein": 40.0,
@@ -82,12 +82,12 @@
       "coupang": {
         "productId": "7969356588",
         "itemId": "26322830507",
-        "vendorItemId": "96490898689",
+        "vendorItemId": "95252197608",
         "name": "오리젠 피트앤트림 독 (85% 15% 0%) 6kg",
         "keyword": "오리젠 강아지 전연령 피트앤트림 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-22",
-        "linkFor": "96490898689"
+        "linkedAt": "2026-12-23",
+        "linkFor": "95252197608"
       },
       "nutritionSource": {
         "site": "apac.orijenpetfoods.com",
@@ -16524,7 +16524,7 @@
       "category": "cat-treat",
       "brand": "아임캣",
       "name": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식, 10개, 닭고기",
-      "link": "https://link.coupang.com/a/jDXD1xqJj2",
+      "link": "https://link.coupang.com/a/jH2DAJDV5U",
       "image": "https://ads-partners.coupang.com/image1/xaTxjJoQIlXZaHkTxcihtRApoLisObfifnhKyooNPlUqHxdYv1zaDPgdFSV6iYfKugr4pX0XcDqhQNUKEkQC43K-F1jU4elgOA4tRykycpSGQNEzoA33sOCr3F3rfp0-jZJAQ1vbWuyBd3dr5JPwOTSdRhBglNJqWP7Qr7kBPfEew5fwuV_81YXx6lkgpYuJbnPqGHm_y-s7gP-h0PJYjq5Jxo5yAPRc0RGnbuwg1PujnKUT26x2cTUtQ-mJTy3A_2ZObV0-SOXR3CjB4WqrJL1iDrWuctU9m5G2SzBKboqM7drrOH-0bJGIz-ctjEXRPWVyh7_0pL5CfnhmD6lBk3_yhMh0dk3eQ9qHx3dTnz8fx8qcbLfFleAYOAxm7ybROZM6mHfCDxPGAzmQwNu0iS02XkWRRB_bYyBlniTpLj6YA1k2woslQrB68QqsG5GcPMJjmfqzssm-_zlPr4_w4hkW4KMKKeIcLYPUOOZDeOdQriJgfXUYeIgX5Yrhw3Uy08c7VXLCvCPkX2td5L6ePh4gvgqZeZn9jEg6H-af5MELZg0RPpCKnC534d3KcWJdzfu9ilf6b3k8Rp09j0_iPMqT",
       "imageSource": {
         "site": "coupang",
@@ -16534,12 +16534,12 @@
       "coupang": {
         "productId": "6694891416",
         "itemId": "26174844799",
-        "vendorItemId": "90524797505",
-        "name": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식",
+        "vendorItemId": "95086005836",
+        "name": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식, 10개, 닭고기",
         "keyword": "아임캣 바삭크런치 치킨맛, 겉바속촉 냥이간식, 10개, 닭고기",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-21",
-        "linkFor": "90524797505"
+        "linkedAt": "2026-12-23",
+        "linkFor": "95086005836"
       },
       "nutrition": null,
       "ingredients": null,
@@ -21736,11 +21736,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-22",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2k1shONno",
@@ -28210,11 +28206,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-22",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lFWu6siy",
@@ -34446,11 +34438,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-22",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i3S87MbsGa",
@@ -38928,7 +38916,7 @@
       "category": "dog-treat",
       "brand": "참좋은간식",
       "name": "헬로도기 참좋은간식 강아지 캔",
-      "link": "https://link.coupang.com/a/jGQgta4Q9Y",
+      "link": "https://link.coupang.com/a/jH2DAXbwFE",
       "image": "https://ads-partners.coupang.com/image1/luDhNGTQZNKPaaT7lmmgp9_DF_1ahZ44v_JtyoyADj-QXNZHD3rh6fhMtdpr6rhAb_rdOV1ERkl0mTRq5EakD_n7NnzjoxJEMr_AXt426b_Ws7mcsUqTN1cu3f8V1AAqpfmj3ffnVlApu789pNHO44KWqfYVMuErk-ZFpxjzzkUdFUAq2oMpBXwXup1Lylip_QVFaZGV11pMSUGCjJQkcL1k5V8N_XTUCenzUJlHNVzjbzpSICmQzi4X_VWJr63i6yBis9lrTCbMxNTuXd4Ob2cSahPloXOh623sKyD_LU4Q6VCoSLcMxbmAUt2U4qvTl5LweUSsHwmCWxMdGKpuwBduKqudvNdtpfojU2b9AxvFSa8PEeJOIxDgr5GV440l2LaLU-72nD4W2_J0sFUyyD4I_xziC5PMFu8KtzQkuunFkCvmWQAfY7JKz6Z_pPSw4-PB8yLWQN1ldSdTrYz3A7L6NKNH2kXeNKLzutaQpoaqd0yrubEm_6F0C46gJaEQhdppHKTo98V2wpXfjNqpmPr1Y-CJL4BgkuY-dVn8pw==",
       "imageSource": {
         "site": "coupang",
@@ -38938,12 +38926,12 @@
       "coupang": {
         "productId": "8823773619",
         "itemId": "26435709192",
-        "vendorItemId": "94717395803",
+        "vendorItemId": "95191187517",
         "name": "헬로도기 참좋은간식 강아지 캔",
         "keyword": "헬로도기 참좋은간식 강아지 캔",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-22",
-        "linkFor": "94717395803"
+        "linkedAt": "2026-12-23",
+        "linkFor": "95191187517"
       },
       "nutrition": null,
       "ingredients": null,
@@ -39065,11 +39053,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i576XHTKXk",
@@ -50312,11 +50296,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-22",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6kyNK1Mpo",
@@ -53846,7 +53826,7 @@
       "category": "dog-food",
       "brand": "소프트",
       "name": "피니키 소프트볼 치킨야채 강아지 건식사료",
-      "link": "https://link.coupang.com/a/jFxEoCZmoe",
+      "link": "https://link.coupang.com/a/jH2DA1Fjgq",
       "image": "https://ads-partners.coupang.com/image1/-Yy1YFxLJKW0PDp3-dhzlIMrA8lnAgs8NxoY7GT3MLEGSRMu5-JW6j4M7nOL0HqqRXc6_ZTq_wtmtVlLpdXrcJ3iiCJ-Vo3Y7X1YQ93rCG3eYfaU9SHPfzuamPKhRzeALFeHiK-lcURmD5ByUppGkKWlPIdT-5UnI7Z4N5y9FFi0RXGUMoiJ7Uw_q-zSBUJogy4YVKA4tOJQe7Ca1hybOrj9b7l2oZXRa5wTZU69t6x7DuItMmh7NkmSe8f5jYb7rAvElWMxCwZtbNOgk9LhHcOFl0e9LH32eGKdz6tlFiP5FHbLlEz26eVlp11cRQ34koexamlTBAFVN2VWv79bKxAGphYVjb0tnRcHDb5PoBZduZXDfqdZBnOtUSV96tzL0GMGj4qRMEwrk2lmJE3rOiSOh55ckLw_cuhayhg6Ut_ZeGAE9Rv6kDY78EQEpGz-O1GT8NK4Nj3Rbz4EPwgWiQ-8jdMuUxoV8CBGi49mtoy2pC-vG59-9aLgjiScqbmoX6A3k_hpFAnJEk5yx7awfqGR4rgRt4_ik4K74TUMdCPfXCyUpaMyDsQm1Zm7_hZN2fOgIFjf0kgb9vTpB5BYwanmhtn-Br8jCojYmvzT",
       "imageSource": {
         "site": "coupang",
@@ -53856,12 +53836,12 @@
       "coupang": {
         "productId": "2203814114",
         "itemId": "3748077333",
-        "vendorItemId": "4687336695",
+        "vendorItemId": "92521414061",
         "name": "피니키 소프트볼 치킨야채 강아지 건식사료, 닭+야채, 1.5kg, 1개",
         "keyword": "피니키 소프트볼 치킨야채 강아지 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-22",
-        "linkFor": "4687336695"
+        "linkedAt": "2026-12-23",
+        "linkFor": "92521414061"
       },
       "nutrition": null,
       "ingredients": null,
@@ -58405,11 +58385,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-22",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji63TWf9u8",
@@ -58437,11 +58413,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-17",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji63T2W5eK",
@@ -59220,7 +59192,7 @@
         "productId": "8294560092",
         "itemId": "2993109125",
         "vendorItemId": "70981403086",
-        "name": "니나오토슨 도그 노즈워크 워커 컴포지트(67337) 38x33.5x6.3cm 브라운색 애견훈련용품, 단일상품, 1개",
+        "name": "니나오토슨 [펫 파라다이스]도그 워커 컴포지트(67337) 장난감, 단일상품, 1개",
         "keyword": "니나오토슨 도그 노즈워크 워커 컴포지트(67337) 38x33.5x6.3cm 브라운색 애견",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -59230,11 +59202,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-18",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji68ux8cdU",
@@ -60469,7 +60437,7 @@
       "category": "dog-food",
       "brand": "소프트",
       "name": "스페푸 생육부심 강아지 가수분해 수제 소프트사료 5p, 연어, 1kg, 1개",
-      "link": "https://link.coupang.com/a/jG0ihX2nbo",
+      "link": "https://link.coupang.com/a/jH2DA73rhs",
       "image": "https://ads-partners.coupang.com/image1/fYrzsLfiJuEuW3cHfQQWzvfKCBKJZZ3QmmCOEpRxzkAr5MDH9T-ilgpDPy6xTK2rPJmFweJPWiLXwDwvSZD6eQJQxcBzLXSIsFxQaFxS3iu6VQ-wbJAueDxiLUrP3gxRG5-eXkuQ7IjPUMnoDIcxE1Q_ZhB0-BoLrapcS4ZwChuQagsxBhkE81Hj-mB3GwAtLHgXSIH3yQQbKd6fY13LWahxomPl9pLx0fRF2PSu8ILuzdTS1e7v3HmVyIRMtR9z1-tfLpngg18NASIFYXiihjopbQGppuD75JIvxfDhDzCwqFyJ9bPn1PWszqez3hDvabw2_Ofi4ElQMEQzN5A_fBd-l3M3c4_hgWa6wi8_nE4NnQZRIW9pBz2Gtdud65hjJcqLJ0LNlYe3TQEUK_2Ugknol8WjYtJgKYKs_6dXBbxt7co3UEFBoN6cHoh52f7hqDEbxXSRMgOEk33xHqOmAGv-HdrZxmBK1915BlEC0k6k4G9ucOH-qFEBI-bNqLuL6DrJQ61rvndDnBG_1-GfFlPkcsMhUdLbDuHSqaXznpeGHAF7Iefjcj8fIEi0mxahaw4BUbzUBnEzYKzn59bqzX-iXw==",
       "imageSource": {
         "site": "coupang",
@@ -60479,12 +60447,12 @@
       "coupang": {
         "productId": "7824063246",
         "itemId": "25914414266",
-        "vendorItemId": "94792572795",
+        "vendorItemId": "90271911342",
         "name": "스페푸 생육부심 강아지 가수분해 수제 소프트사료 5p, 연어, 1kg, 1개",
         "keyword": "스페푸 생육부심 강아지 가수분해 수제 소프트사료 5p, 연어, 1kg, 1개",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-22",
-        "linkFor": "94792572795"
+        "linkedAt": "2026-12-23",
+        "linkFor": "90271911342"
       },
       "nutrition": null,
       "ingredients": null,
