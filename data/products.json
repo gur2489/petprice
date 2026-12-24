@@ -29789,11 +29789,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-24",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lQV1djoG",
@@ -33790,11 +33786,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-24",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mgLvtY8y",
@@ -37181,7 +37173,7 @@
         "productId": "9472921670",
         "itemId": "28197186701",
         "vendorItemId": "95151548765",
-        "name": "멍묘인 고양이 창문 해먹 윈도우 캣타워 대형 흡착판 투명 해먹 15kg 하중 캣휠, 1개, 그레이",
+        "name": "멍묘인 고양이 창문 해먹 윈도우 캣타워 대형 흡착판 투명 해먹 15kg 하중 캣휠",
         "keyword": "멍묘인 고양이 창문 해먹 윈도우 캣타워 대형 흡착판 투명 해먹 15kg 하중 캣휠, 1개,",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -39836,7 +39828,7 @@
         "productId": "9345785854",
         "itemId": "3345360369",
         "vendorItemId": "71332143745",
-        "name": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량, 1개, 15kg, 닭",
+        "name": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량",
         "keyword": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량",
         "linkedBy": "seller",
         "linkedAt": "2026-12-24",
@@ -40312,7 +40304,7 @@
       "category": "dog-food",
       "brand": "아이디얼레시피",
       "name": "아이디얼레시피 강아지 어덜트 건식사료",
-      "link": "https://link.coupang.com/a/jIva9roZ4K",
+      "link": "https://link.coupang.com/a/jKSmm32IH6",
       "image": "https://ads-partners.coupang.com/image1/e_Ll94UTi076g8ghe3xzDyAq9MRa9U4SwLWKlS042CF6sdYeQbIDBpbe8vpGmGrhZe3Ha-zysTmH-nteeTpahtMzGaYrYqNeg2h8ubnAlnoEnk-SOxSVjO0Kt7ccfarydc2DrpRWy7r_Cv55j_AleOOT-OKQGmYuOMByVJzZO9G-vLhepe7bbps2IsLw4u4fOb2_xNiOQU1p49HoTWlaw4H-5CmjhpnQ6gJePAAzCHrPf_eWHw3fk597SUGCQph3e_R5IdQRhjqcxbfDsG0KQO9l2KCcdNPtsUTIWk2K7LliCHgupbSY77LCVgjWhOCpSPC-TCdGN7UXoP8FVFcriih_ro5Bjlkolq6miATPrx1d6cBI-Hi4akcBr23xunDrO_gM-qfMkAcnD7uIPFub4-4vIUw0jIVULScHVm0X7AMztjDGoKQFWRdUT9PPR9vkJv8nRTWNYvQJ4yQD77AR8ozvQm5ge6EroKfGfAZQuUSzjJGc55klTnH8Mpk4AJjMr7wacKJKSID8xTdp0qVGBjGDfitH-JwFq3BqMew-57LDxQ==",
       "imageSource": {
         "site": "coupang",
@@ -40322,12 +40314,12 @@
       "coupang": {
         "productId": "7119121232",
         "itemId": "28294870807",
-        "vendorItemId": "96283752858",
+        "vendorItemId": "87911299673",
         "name": "아이디얼레시피 강아지 어덜트 건식사료, 오리, 3kg, 1개",
         "keyword": "아이디얼레시피 강아지 어덜트 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-23",
-        "linkFor": "96283752858"
+        "linkedAt": "2026-12-25",
+        "linkFor": "87911299673"
       },
       "nutrition": null,
       "ingredients": null,
@@ -45008,7 +45000,7 @@
         "productId": "7735630004",
         "itemId": "20798541543",
         "vendorItemId": "90816143266",
-        "name": "네오핏 두툼한 냄새차단 렛츠고 풉백 강아지 배변봉투, 1개, 8개입, 퍼플",
+        "name": "네오핏 두툼한 냄새차단 렛츠고 풉백 강아지 배변봉투",
         "keyword": "네오핏 두툼한 냄새차단 렛츠고 풉백 강아지 배변봉투",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -45036,7 +45028,7 @@
         "productId": "8010768083",
         "itemId": "22348824942",
         "vendorItemId": "89393956599",
-        "name": "멍템 강아지 탈출방지 하네스, 비비드 옐로, 1개",
+        "name": "멍템 강아지 탈출방지 하네스",
         "keyword": "멍템 강아지 탈출방지 하네스, 비비드 옐로, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -45120,7 +45112,7 @@
         "productId": "9460060639",
         "itemId": "16878101966",
         "vendorItemId": "73348279785",
-        "name": "도그퓨어 위장건강 혼합유산균 애견사료 6kg",
+        "name": "도그퓨어 위장건강 혼합유산균 애견사료 6kg, 혼합 유산균, 6kg, 1개",
         "keyword": "도그퓨어 위장건강 혼합유산균 애견사료 6kg, 혼합 유산균, 6kg, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -46253,7 +46245,7 @@
         "productId": "8388187314",
         "itemId": "24245426894",
         "vendorItemId": "91262403929",
-        "name": "소꼼마 소변아 꼼짝마 1초흡수 두툼형 강아지 배변패드 무향, 100개입, 1개",
+        "name": "소꼼마 소변아 꼼짝마 1초흡수 두툼형 강아지 배변패드 무향",
         "keyword": "소꼼마 소변아 꼼짝마 1초흡수 두툼형 강아지 배변패드 무향",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -55958,11 +55950,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-20",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAQcoNCS",
@@ -61391,7 +61379,7 @@
         "productId": "9705839311",
         "itemId": "29036990299",
         "vendorItemId": "96060647818",
-        "name": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제",
+        "name": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제, 1개, 장건강/유산균, 30정",
         "keyword": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -61492,7 +61480,7 @@
         "productId": "9828540672",
         "itemId": "24121617147",
         "vendorItemId": "91140783874",
-        "name": "펫생각 강아지 데일리케얼 영양제",
+        "name": "펫생각 강아지 데일리케얼 영양제, 31정, 뼈/관절강화, 3개",
         "keyword": "펫생각 강아지 데일리케얼 영양제, 31정, 뼈/관절강화, 3개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -63405,7 +63393,7 @@
         "productId": "8783282917",
         "itemId": "25556894118",
         "vendorItemId": "94540253157",
-        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, 1개, 눈물개선/눈건강, 250정",
+        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호",
         "keyword": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, ",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
