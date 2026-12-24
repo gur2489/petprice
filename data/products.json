@@ -15116,7 +15116,7 @@
         "phosphorus": 0.8,
         "moisture": 10.5
       },
-      "ingredients": "육분(닭, 오리), 쌀, 옥수수가루, 동물성 지방(닭, 오리, 돼지), 밀 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 사탕무박, 혼합광물질류 합제(폴리인산나트륨 포함(0.35%)), 대두유, 어유, 효모, 프락토올리고당(0.5%), 효모(만난올리고당 및 베타글루칸의 원료), 보리지유(0.1%), 금잔화 분말, 프로비타민A(베타-카로틴), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 유카 추출물, 소르빈산칼륨, 항산화제",
+      "ingredients": "육분(닭, 오리), 쌀, 옥수수가루, 동물성 지방(닭, 오리, 돼지), 밀 글루텐, 동물성 유도단백질(닭, 칠면조, 돼지), 사탕무박, 혼합광물질류 합제(폴리인산나트륨 포함(0.35%), 대두유, 어유, 효모, 프락토올리고당(0.5%), 효모(만난올리고당 및 베타글루칸의 원료), 보리지유(0.1%), 금잔화 분말, 프로비타민A(베타-카로틴), 아미노산제 합제, 비타민A, 비타민D3, 철, 요오드, 구리, 망간, 아연, 셀레늄,  제올라이트, 유카 추출물, 소르빈산칼륨, 항산화제",
       "age": null,
       "origin": null,
       "note": null,
@@ -15128,11 +15128,12 @@
         "name": "로얄캐닌 요크셔테리어 퍼피 (건식)"
       },
       "ingredientSource": {
-        "site": "aboutpet-image",
-        "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=PI000001103",
-        "name": "로얄캐닌 요크셔테리어 퍼피 (건식)",
+        "site": "www.royalcanin.com",
+        "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/yorkshire-terrier-puppy-3972",
+        "name": "요크셔테리어 퍼피",
         "ordered": true
-      }
+      },
+      "kcal": 4083
     },
     {
       "id": "i2kjxy0moS",
@@ -26863,13 +26864,13 @@
       "ingredientTriedAt": "2026-11-30",
       "nutritionSource": {
         "site": "www.royalcanin.com",
-        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/fussy-2531",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/savour-exigent-2531",
         "name": "캣 엑시전트"
       },
       "kcal": 4358,
       "ingredientSource": {
         "site": "www.royalcanin.com",
-        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/fussy-2531",
+        "url": "https://www.royalcanin.com/kr/cats/products/retail-products/savour-exigent-2531",
         "name": "캣 엑시전트",
         "ordered": true
       }
@@ -64762,13 +64763,30 @@
         "linkedAt": "2026-12-24",
         "linkFor": "96516875466"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 32.0,
+        "fat": 13.0,
+        "fiber": 3.5,
+        "ash": 9.0,
+        "moisture": 10.0,
+        "calcium": 0.8,
+        "phosphorus": 0.7,
+        "omega3": 0.3,
+        "omega6": 1.5
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
       "note": null,
       "aboutpetId": "GI251142144",
-      "ingredientTriedAt": "2026-12-23"
+      "ingredientTriedAt": "2026-12-23",
+      "nutritionSource": {
+        "site": "brit.pet",
+        "url": "https://brit.pet/en/products/brit-care-cat-grain-free-sterilized-urinary-health-7-kg-800-g-for-free",
+        "name": "Brit Care Cat Grain-Free Sterilized Urinary Health 7 kg + 800 g FOR FREE"
+      },
+      "kcal": 3590,
+      "ingredientsEn": "Fresh chicken meat (26%), dehydrated chicken (26%), yellow peas (18%), chickpeas (8%), dried apples (7%), poultry fat (preserved with tocopherols, 5%), salmon oil (2%), hydrolyzed chicken liver (2%), brewer´s yeast (2%), psyllium husk and seeds (1%), linseed (1%), dried nasturtium (0.5%), dried chamomile (0.5%), minerals, dried sea buckthorn (0.3%), dried cranberries (0.2%), fructo-oligosaccharides (0.015%), mannan-oligosaccharides (0.015%), Mojave yucca (0.008%), Lactobacillus acidophilus HA – 122 inactivated (15x109 cells/kg)."
     },
     {
       "id": "jIS9JcAFbw",
