@@ -64666,13 +64666,30 @@
         "linkedAt": "2026-12-26",
         "linkFor": "95342735861"
       },
-      "nutrition": null,
+      "nutrition": {
+        "protein": 33.0,
+        "fat": 15.0,
+        "fiber": 6.0,
+        "ash": 7.0,
+        "moisture": 12.0,
+        "calcium": 1.4,
+        "phosphorus": 1.0,
+        "omega3": 1.2,
+        "omega6": 2.4
+      },
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
+      "note": "DHA 0.4%, EPA 0.4%",
       "aboutpetId": "GI251103446",
-      "ingredientTriedAt": "2026-12-25"
+      "ingredientTriedAt": "2026-12-25",
+      "nutritionSource": {
+        "site": "apac.acana.com",
+        "url": "https://apac.acana.com/en/dogs/dog-food/ap-ns-aca-puppy-large.html",
+        "name": "Puppy Large Breed Recipe Dry Dog Food"
+      },
+      "kcal": 3375,
+      "ingredientsEn": "Fresh chicken (22%), chicken meal (21%), whole red lentils, whole green peas, fresh chicken giblets (liver, heart) (6%), herring meal (4%), eggs (4%), raw flounder (4%), fish oil (4%), whole chickpeas, pea fibre, pea starch, turkey meal (2.5%), whole green lentils, whole yellow peas, chicken fat (2%), raw turkey livers (0.5%), salt, dried kelp, fresh whole apples, fresh whole butternut squash, fresh whole carrots, fresh whole pears, fresh whole pumpkin, fresh whole zucchini, fresh kale, fresh spinach, fresh turnip greens, fresh beet greens, fresh whole blueberries, fresh whole cranberries, fresh whole saskatoon berries, burdock root, lavender, marshmallow root, milk thistle, rosehips, turmeric"
     }
   ]
 }
