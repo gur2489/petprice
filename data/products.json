@@ -3448,7 +3448,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지사료 엑스 스몰 퍼피 500g",
-      "link": "https://link.coupang.com/a/jOkJOHy5iC",
+      "link": "https://link.coupang.com/a/jO1zUDACcu",
       "image": "https://ads-partners.coupang.com/image1/HWIWa1qY2vxNYIMiHVVyqNDN0u_icPFxSEUiCBgBbDZXhp0JY-1A_WVa2juMQttZ94ivcq4KiCh7G_zTqBPS6YG9EScXJ42dDNj_Ts2CvoNy01rkxJyklan8ndAwcXSydpcsqwIz9OubOQWH7sLJqXAmrk__YCI2bVwNdcgbBnJ21xQ2ngVF59gArGUiE6942QYnwq7U2l0WFKq6xFpehDpQCuUheOTAUeUeWT001JuhucME8zXCSj-Bvl_BZtS_GKASPQIsWM0HHJLNdyJMv0CEi9XE96Q4gySBBpVdXmuhL23kpo1_vfUipNfQT5SGRHQxBnR-xHkZt0vWdwsyoPw65o9u7SCZtiUdp-xG-b0OE0Wo8ISu8u2z7oc4tEdJriYjqKbLqd2cYLuH8SruXioPuDJXUPf5gdhCZE32-PbkaA-xQGy_Ec_CrBFTs_RIJ6qXu1-JgsQwiwx6c9dvipvWpi_-TO2LgRTEHWpVXXu4Lnu530cBs7TAfk2z2-MDX50OxLQExhEno2QQ9crXPhLDb3Pv5w-N7hRW91Vj4A==",
       "imageSource": {
         "site": "coupang",
@@ -3458,12 +3458,12 @@
       "coupang": {
         "productId": "5932997631",
         "itemId": "9376775418",
-        "vendorItemId": "96181008728",
+        "vendorItemId": "90395214709",
         "name": "로얄캐닌 강아지사료 엑스 스몰 퍼피 500g",
         "keyword": "로얄캐닌 엑스스몰 퍼피 면역력",
         "linkedBy": "seller",
         "linkedAt": "2026-12-27",
-        "linkFor": "96181008728"
+        "linkFor": "90395214709"
       },
       "nutrition": {
         "protein": 29,
@@ -27690,11 +27690,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lGzFXaUu",
@@ -30850,11 +30846,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-25",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2l27b2YzQ",
@@ -32877,11 +32869,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30",
-      "inactive": {
-        "since": "2026-12-12",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-11-30"
     },
     {
       "id": "i2mgBNBhi8",
@@ -51515,10 +51503,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/light-weight-care-2524",
         "name": "라이트 웨이트케어"
-      },
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -57049,11 +57033,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji2XPZFxMy",
