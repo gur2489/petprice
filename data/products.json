@@ -6238,10 +6238,6 @@
         "site": "aboutpet",
         "id": "GI251037554",
         "name": "후새 캣 링크스 시니어 7kg"
-      },
-      "inactive": {
-        "since": "2026-12-25",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -26882,11 +26878,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lB31eQx2",
@@ -33702,7 +33694,7 @@
       "category": "dog-treat",
       "brand": "굿데이",
       "name": "굿데이 자연소재 강아지간식",
-      "link": "https://link.coupang.com/a/i3S87TflZY",
+      "link": "https://link.coupang.com/a/jOF8EUrD3I",
       "image": "https://ads-partners.coupang.com/image1/YuFNpOb5PwkNs2rcYn4rD-XOpnEdwqJ1Zlq1SHDTglic3yf5H2yrK4hXwG7keYiFtGrcpYu5IYyWEjAPjhQKnGa4GNxb7Ea6upMTtZxsL2qIeTLO48X9Q36r8lO1T10BmVuWJPZVpIvzp05LLiiz3eLE_km6FSFB-yWDUZcp2OmPspB-ZPpP6x9s5nAshXyztOCx90zbpSRBQ-61PE2x2VkKkXQX774Z2X1pse-qkymUHtPFYhs82qLO3YnMXe4gi5yddRLfNmpSLj4PxRezPWRkD0uz6xF34SFpxYMBgOnKOupWTnQI4tpB64IGLwoRtlHGYFpabS373WuVwJlX3BMWhIlXVFk89pHToXGxyQrzSEWCtnv_Ob0WXeqt8kFWPDagPUIfazRn5I5yqoIvqG9LjPAfXMAMIxZfi9-Q6HewCq371LC3hV4f3dx4QXrDKimA5dq-U745clxT4s9TM6VWEB2VvET7gCx1BdV7pGsFzm5kctZGORVH6XzrcCuKRnSr_uUW2r0MllhPe2iBvc4XrlVW4aCKBHtHXIbz0MFz",
       "imageSource": {
         "site": "coupang",
@@ -33712,11 +33704,12 @@
       "coupang": {
         "productId": "25874533",
         "itemId": "19790399834",
-        "vendorItemId": "95707345429",
+        "vendorItemId": "93903297854",
         "name": "굿데이 자연소재 강아지간식",
         "keyword": "굿데이 자연소재 강아지간식",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-29"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-27",
+        "linkFor": "93903297854"
       },
       "nutrition": null,
       "ingredients": null,
@@ -37173,11 +37166,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXLGo8q",
@@ -37233,11 +37222,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-21",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57YXZ03Sm",
@@ -43911,7 +43896,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
-      "link": "https://link.coupang.com/a/jNZhyQUaRM",
+      "link": "https://link.coupang.com/a/jOF8EZtgJw",
       "image": "https://ads-partners.coupang.com/image1/tuP6anzf2UXRA9UFtkgDgk46WJIFLdkIo6lU_YrH8TY0LGOXR7VeS2_G1hGn6pEA_yQRa6HUKj3OJn--Hrw74yzLsyy09czevP0reywT8QxHFbiKxEGjs8cyf0cG-TnW7r47gNVX9YW_TfQobXpMnfhAQwuL81v8zBEd7NbJGj6yAHJ0kZ1sbqjHryWxA07Adb-OT73otEhMa7731tKyCU09wqUIj6wrweh2ziQamI_mS_I3NIeX_ahGC67Kobc9MQ7RZB2HfnUOlNaVys2GrEMoGLMflCTHDopsBNu-P-OEc05mnZAOb2bHahkONafaAoGvt4o4IjstqGOsJWivrJDRd9sB3HEi0_Xl4ajZ0LtcEJVYEYMeLam8uPQ4osbqhj7EdE7MxxxSVMz1sbfFHnzLsZRSqTcrtsxevig2Bu9Dh-Sj10CqIVTlVQgiUyMJaXVO369jBCZptfQHRgolXNDMjG8FqzsTKqw4XA0yVGNOXhJTi7whSBtMzAaaNhdcieAmmGcofsNJdtYBSdMdoDJeSXT1t5ilD1MajOBquUeeTT_A",
       "imageSource": {
         "site": "coupang",
@@ -43921,12 +43906,12 @@
       "coupang": {
         "productId": "6134964612",
         "itemId": "28489466555",
-        "vendorItemId": "96046335155",
+        "vendorItemId": "94210955413",
         "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
         "keyword": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-27",
-        "linkFor": "96046335155"
+        "linkFor": "94210955413"
       },
       "nutrition": null,
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리, 돼지), 동물성 유도단백질(닭, 칠면조), 효모(만난올리고당의 원료), 계란 분말, 사탕무박, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 어유, 차전자피식이섬유, 프락토올리고당, 해조유(DHA의 원료), 금잔화 분말, 아미노산제 합제 (타우린 포함(1.5g)), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제.\n\n※ 본 페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -53565,11 +53550,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i8lkdeQZcO",
@@ -54033,11 +54014,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZqzsS06e",
@@ -54731,11 +54708,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZwoF0na8",
