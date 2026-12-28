@@ -8247,10 +8247,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/french-bulldog-adult-3991",
         "name": "프렌치 불독 어덜트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -28192,11 +28188,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lKZPnjJA",
