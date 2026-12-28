@@ -1741,7 +1741,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 미니 인도어 퍼피 1.5kg",
-      "link": "https://link.coupang.com/a/jPVk4WjSkS",
+      "link": "https://link.coupang.com/a/jQCb8vkXAW",
       "image": "https://ads-partners.coupang.com/image1/01CyA1odQmD5xaLb07cKAOnOwXkDULQksSgqKE1IzXFK0ty_Xa9aTCoziXYY4X1XoBZAA5de7jYhrO4tNqjQa3NLKUwfF2DFLA3eRK5vL4KWwQBc96vQRl_5I72vQ6yFmWT7l5jZqxBFFi4vwKcxB87LdM4ls-cYRRccmbqzsbbg6voN1qad6xBoeeNSjU8h9H2KaBPLSOtkYybmkXuLy7fA5aAtJlgld0ohNj8O1bklvMukFRROInR8F-B7VkZdG9US9KbU84anvfGLIlkaHaycMlccfxYOyXr6tlFGks3-XuyUso44AU4Ty8sP8-YbtM-OQsDiRULSMvW_W6QIJL8oq3uFJXvOhZaTI67E_DC8Yu4QiGQ8UnZj4ZFNN7f2joMBd5UXfAXiMBJRD5bzLVePu2PpQKrZKvMBH5qHGVzTQP29HfMwVg2ay7MJEYh_yqd8ThjTNTATt5kh2M4nN2sjQyN-4Kk7MqbR9iOnc7gvJcj3BcE9Kep0bkU4PZznncAn84xDXwOAwnvXsbfjV_ka3aNAomGL0Znx0rALdA==",
       "imageSource": {
         "site": "coupang",
@@ -1751,12 +1751,12 @@
       "coupang": {
         "productId": "5346340118",
         "itemId": "15276064396",
-        "vendorItemId": "92843955997",
-        "name": "로얄캐닌 미니 인도어 퍼피 1.5kg",
+        "vendorItemId": "87465646183",
+        "name": "로얄캐닌 미니 인도어 퍼피 1.5kg, 닭+오리, 1.5kg, 1개",
         "keyword": "로얄캐닌 독 미니 인도어 퍼피 면역력",
         "linkedBy": "seller",
         "linkedAt": "2026-12-28",
-        "linkFor": "92843955997"
+        "linkFor": "87465646183"
       },
       "nutrition": {
         "protein": 25,
@@ -11953,7 +11953,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 푸들 어덜트 건식사료",
-      "link": "https://link.coupang.com/a/jNtfqJPlYq",
+      "link": "https://link.coupang.com/a/jQCb8rKL4S",
       "image": "https://ads-partners.coupang.com/image1/eek2ypVavu-NY85neSldD9D63hKcdI8xJvr3-pIbdrO3PnVz--Mwhv7Y458CpcqqSbHKGag18DkJLIOI_0moaguzirT9MM1h34VpjMhjR3gRM1A4NaU8SvwQDTCmvh9_k_VeV9FgJrl0dIdjcSKOSxAOnRmt7RkC_sMfJsSAR0UrTfbxpgMILEk6xJvOq0Q3zDdqJAH6hnThe4mMaKLEoYlOErx18XQiG1MHgGB6C4GYoIR5x9RUAlIYLKwGnevs_OJVlz-rn9-XyLPNMex9IndxCnjZp58XTmXSa6wiIfo_ciipgrXQ9W8a4WiwjzY5bSynPdTusOgcB-UMP_cfMZJQQ6mXmEnW7wR9QUao_YPMNNgSfD4OtQblk7pgZhMzoNV7Ypgd-gTzGslSu6tyHP15FPaHXBv2xWQ2RdjOwRHqeJRnhOsfbYj0T8fInTfe74zkR0ke6Fb-ecs9_PzKgTQ0NOtrYlXmIsZGPiyD1JQ79yXpR2wttXNaurtOorsDqFPaKznpEF-pooRUt5S5MeDsaUdnns7CHI9eM95b4UVjrbg=",
       "imageSource": {
         "site": "coupang",
@@ -11963,15 +11963,15 @@
       "coupang": {
         "productId": "8774060978",
         "itemId": "28489466562",
-        "vendorItemId": "90272858973",
+        "vendorItemId": "82477006232",
         "name": "로얄캐닌 강아지 푸들 어덜트 건식사료",
         "keyword": "로얄캐닌 푸들 어덜트",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-26",
+        "linkedAt": "2026-12-28",
         "grams": 3000,
         "gramsSource": "coupang-page",
         "gramsAt": "2026-11-26",
-        "linkFor": "90272858973"
+        "linkFor": "82477006232"
       },
       "nutrition": {
         "protein": 30.0,
@@ -15962,11 +15962,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kuAaGbD2",
@@ -29963,11 +29959,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-24",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lX69RHFd",
@@ -36573,11 +36565,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57Szt5WwK",
@@ -43539,7 +43527,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
-      "link": "https://link.coupang.com/a/jPzUo8E6ai",
+      "link": "https://link.coupang.com/a/jQCb8E5VbU",
       "image": "https://ads-partners.coupang.com/image1/tuP6anzf2UXRA9UFtkgDgk46WJIFLdkIo6lU_YrH8TY0LGOXR7VeS2_G1hGn6pEA_yQRa6HUKj3OJn--Hrw74yzLsyy09czevP0reywT8QxHFbiKxEGjs8cyf0cG-TnW7r47gNVX9YW_TfQobXpMnfhAQwuL81v8zBEd7NbJGj6yAHJ0kZ1sbqjHryWxA07Adb-OT73otEhMa7731tKyCU09wqUIj6wrweh2ziQamI_mS_I3NIeX_ahGC67Kobc9MQ7RZB2HfnUOlNaVys2GrEMoGLMflCTHDopsBNu-P-OEc05mnZAOb2bHahkONafaAoGvt4o4IjstqGOsJWivrJDRd9sB3HEi0_Xl4ajZ0LtcEJVYEYMeLam8uPQ4osbqhj7EdE7MxxxSVMz1sbfFHnzLsZRSqTcrtsxevig2Bu9Dh-Sj10CqIVTlVQgiUyMJaXVO369jBCZptfQHRgolXNDMjG8FqzsTKqw4XA0yVGNOXhJTi7whSBtMzAaaNhdcieAmmGcofsNJdtYBSdMdoDJeSXT1t5ilD1MajOBquUeeTT_A",
       "imageSource": {
         "site": "coupang",
@@ -43549,12 +43537,12 @@
       "coupang": {
         "productId": "6134964612",
         "itemId": "28489466555",
-        "vendorItemId": "96046335155",
+        "vendorItemId": "95349426177",
         "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
         "keyword": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-28",
-        "linkFor": "96046335155"
+        "linkFor": "95349426177"
       },
       "nutrition": null,
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리, 돼지), 동물성 유도단백질(닭, 칠면조), 효모(만난올리고당의 원료), 계란 분말, 사탕무박, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 어유, 차전자피식이섬유, 프락토올리고당, 해조유(DHA의 원료), 금잔화 분말, 아미노산제 합제 (타우린 포함(1.5g)), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제.\n\n※ 본 페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -46468,7 +46456,7 @@
       "category": "dog-food",
       "brand": "스맥",
       "name": "[공식] 스맥 독 볼락 210g 디하이드레이티드 강아지사료 스맥사료",
-      "link": "https://link.coupang.com/a/i6kdg6PbBA",
+      "link": "https://link.coupang.com/a/jQCb8lgjV6",
       "image": "https://ads-partners.coupang.com/image1/LJla9Zpahreks5H9LD_iME2RvrzvzkZUrqe0C-GcLJtPmt_ZMUoMUgrVr8Q3Q0u4iSpPWCcBISia60TTzuuFDGZTrxpVppeFCwt8k99I6QkPris4osmtngeSr177zQ59CrSuSg3wyTrhfmGhA8rS581J5XFPJMvP1SkK34HIeKxIJt3ITQOvqw3IWiXAHuVA94m0_L4ngFBnjeBa9DnIltw3yrLH6QAGHSfA59Gwndv3qeH8e5kX4praDumEEvWlnogMpyqGSXfXobDUJwhjIiGeM-6zzjgQrvCC12tMXkLKKlLjhuyGb1AE606Km2MMbwOyl7_I0SDcfkHvBBo4b86c_gdRp4OA7Xq60Dq-PjH15FK5sdlvutZX9mJWuJStra_18QLSIRjhSH3-1XnuK5ptEV1E9hXmwQdPmSqihccekRi6SeuJ-h4kWVT5QQ6FymR0Yx1Nfz2orGvi7kX5mv9qdJHtwNsdcdHLF49x3qTFPxMH7BreF0wheiEt5s308JE_ZYbmCfqm2XdxuCVdgRWQTw_NpteUzkOoGr07jwA=",
       "imageSource": {
         "site": "coupang",
@@ -46478,12 +46466,12 @@
       "coupang": {
         "productId": "9688556976",
         "itemId": "28975434695",
-        "vendorItemId": "90270779946",
+        "vendorItemId": "71374425236",
         "name": "[공식] 스맥 독 볼락 210g 디하이드레이티드 강아지사료 스맥사료",
         "keyword": "[공식] 스맥 독 볼락 210g 디하이드레이티드 강아지사료 스맥사료",
-        "linkedBy": "discover",
-        "linkedAt": "2026-11-30",
-        "linkFor": "90270779946"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-28",
+        "linkFor": "71374425236"
       },
       "nutrition": null,
       "ingredients": null,
@@ -52737,7 +52725,7 @@
       "category": "dog-food",
       "brand": "소프트",
       "name": "피니키 소프트볼 치킨야채 강아지 건식사료",
-      "link": "https://link.coupang.com/a/jH2DA1Fjgq",
+      "link": "https://link.coupang.com/a/jQCb8K9ldc",
       "image": "https://ads-partners.coupang.com/image1/-Yy1YFxLJKW0PDp3-dhzlIMrA8lnAgs8NxoY7GT3MLEGSRMu5-JW6j4M7nOL0HqqRXc6_ZTq_wtmtVlLpdXrcJ3iiCJ-Vo3Y7X1YQ93rCG3eYfaU9SHPfzuamPKhRzeALFeHiK-lcURmD5ByUppGkKWlPIdT-5UnI7Z4N5y9FFi0RXGUMoiJ7Uw_q-zSBUJogy4YVKA4tOJQe7Ca1hybOrj9b7l2oZXRa5wTZU69t6x7DuItMmh7NkmSe8f5jYb7rAvElWMxCwZtbNOgk9LhHcOFl0e9LH32eGKdz6tlFiP5FHbLlEz26eVlp11cRQ34koexamlTBAFVN2VWv79bKxAGphYVjb0tnRcHDb5PoBZduZXDfqdZBnOtUSV96tzL0GMGj4qRMEwrk2lmJE3rOiSOh55ckLw_cuhayhg6Ut_ZeGAE9Rv6kDY78EQEpGz-O1GT8NK4Nj3Rbz4EPwgWiQ-8jdMuUxoV8CBGi49mtoy2pC-vG59-9aLgjiScqbmoX6A3k_hpFAnJEk5yx7awfqGR4rgRt4_ik4K74TUMdCPfXCyUpaMyDsQm1Zm7_hZN2fOgIFjf0kgb9vTpB5BYwanmhtn-Br8jCojYmvzT",
       "imageSource": {
         "site": "coupang",
@@ -52747,12 +52735,12 @@
       "coupang": {
         "productId": "2203814114",
         "itemId": "3748077333",
-        "vendorItemId": "92521414061",
+        "vendorItemId": "4687336695",
         "name": "피니키 소프트볼 치킨야채 강아지 건식사료, 닭+야채, 1.5kg, 1개",
         "keyword": "피니키 소프트볼 치킨야채 강아지 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-23",
-        "linkFor": "92521414061"
+        "linkedAt": "2026-12-28",
+        "linkFor": "4687336695"
       },
       "nutrition": null,
       "ingredients": null,
@@ -57031,7 +57019,7 @@
       "category": "dog-food",
       "brand": "코스트코",
       "name": "코스트코 커클랜드 프리미엄 애견 사료 15.87kg 시그니춰",
-      "link": "https://link.coupang.com/a/jISNotCbSe",
+      "link": "https://link.coupang.com/a/jQCb8zsgrk",
       "image": "https://ads-partners.coupang.com/image1/fxoy7VxTRYYYUN6DfwyvmueoPZfpo4DRZxfmkv9-FYLutrMdbHlqgkpB6mzmXs3UikUMo8fbPPTb6GEgWvyIrT9cOU0bgRC_HvjlcI4G1UIjeMkctS8_smAp2JdW1lIZ-TuWEjDg7sAwMpnr5Cw7zOMsBGYBhCVRfrGThl2uGMd2Vj-C7JhKocuXKLaP8kj0j5CmGkq2OTL_Ysj7EOXk9rJxfLFqN-8SszVjs3ypVU3bNC7RKgkR0abedtflkCUytXDwzFnS7-dVRy-6clT6nA62uTNvhbTeNL0sQWCl_Ilg2CWv-nvpgtSe_l2pQFYEorNJM27DToii3Oqw08J3ooQSwS-c5UA0cPicUco7vI6HCbStW8OEsrifoVvL3MQ5aKdJTek_xN-TYATDpUeAWGVeUtIIRfXDU8Vy-MlRZxXtGbRxufxm8-Q_Mb5N1evmz7NXVrmYqa27D8ElxUOftRgy0fNXuKkAvPbf_NXltOadyeSqlXHGvIGd1x5DMaycr9qs4ww-x6Z2NEdpOWpK_Mqt8C1YP6Sim_k0Gt6V2sI=",
       "imageSource": {
         "site": "coupang",
@@ -57041,12 +57029,12 @@
       "coupang": {
         "productId": "6372298188",
         "itemId": "20984585998",
-        "vendorItemId": "73534926467",
+        "vendorItemId": "95583387001",
         "name": "코스트코 커클랜드 프리미엄 애견 사료 15.87kg 시그니춰",
         "keyword": "코스트코 커클랜드 프리미엄 애견 사료 15.87kg 시그니춰",
-        "linkedBy": "relink",
-        "linkedAt": "2026-12-24",
-        "linkFor": "73534926467"
+        "linkedBy": "seller",
+        "linkedAt": "2026-12-28",
+        "linkFor": "95583387001"
       },
       "nutrition": null,
       "ingredients": null,
@@ -61379,11 +61367,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-22",
-      "inactive": {
-        "since": "2026-12-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-22"
     },
     {
       "id": "jjbDxQldKu",
