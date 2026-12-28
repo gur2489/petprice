@@ -4921,10 +4921,6 @@
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251038670",
         "name": "스마트하트 나인케어 캣 체형관리",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-25",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -5808,11 +5804,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251128946",
-      "ingredientTriedAt": "2026-12-17",
-      "inactive": {
-        "since": "2026-12-23",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-17"
     },
     {
       "id": "iXOhU7BeDs",
@@ -6103,10 +6095,6 @@
         "url": "https://wooriwa.com/wealtz-cat-salmon/",
         "name": "웰츠 캣 연어",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-24",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6182,10 +6170,6 @@
         "site": "aboutpet",
         "id": "GI251037554",
         "name": "후새 캣 링크스 시니어 7kg"
-      },
-      "inactive": {
-        "since": "2026-12-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -6779,11 +6763,7 @@
         "name": "Small Breed Adult Trout, Salmon & Herring Grain-Free Dry Dog Food"
       },
       "ingredientsEn": "de-boned trout, whole dried egg, potatoes, peas, potato flour, pea flour, flaxseed, canola oil (preserved with mixed tocopherols), natural flavour, de-boned salm on, de-boned herring, coconut oil (preserved with mixed tocopherols), calcium carbonate, pea fibre, apples, monocalcium phosphate, tomato, suncured alfalfa, carrots, pumpkin, sweet potatoes, squash, bananas, blueberries, cranberries, blackberries, pomegranate, papayas, lentils, broccoli, salt, sodium tripolyphosphate, dried chicory root, choline chloride, vitamins (vitamin E supplement, L-ascorbyl-2-polyphosphate (a source of vitamin C), niacin, d-calcium pantothenate, vitamin A supplement, thiamine mononitrate, riboflavin, beta-carotene, vitamin B12 supplement, biotin, pyridoxine hydrochloride, vitamin D3 supplement, folic acid), minerals (ferrous sulphate, zinc proteinate, iron proteinate, selenium yeast, zinc oxide, copper sulphate, manganese proteinate, copper proteinate, manganous oxide, calcium iodate), taurine, dried Lactobacillus acidophilus fermentation product, dried Enterococcus faecium fermentation product, DL-methionine, L-lysine, parsley, peppermint, green tea extract, yucca schidigera extract, dried rosemary",
-      "kcal": 3657,
-      "inactive": {
-        "since": "2026-12-25",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 3657
     },
     {
       "id": "iXOxKraGHY",
@@ -17000,7 +16980,7 @@
         "productId": "8370088449",
         "itemId": "25042578322",
         "vendorItemId": "92047177823",
-        "name": "미우타임즈 더 크랙 두부 오리지널 고양이모래, 7L, 6개, 무향",
+        "name": "미우타임즈 더 크랙 두부 오리지널 고양이모래",
         "keyword": "미우타임즈 더 크랙 두부 오리지널 고양이모래, 7L, 6개, 무향",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -17316,7 +17296,7 @@
         "productId": "6159947850",
         "itemId": "27815156350",
         "vendorItemId": "94930464364",
-        "name": "리스펫 고양이 멀티꼬리잡기 자동 장난감",
+        "name": "리스펫 고양이 멀티꼬리잡기 자동 장난감, 오렌지, 1개",
         "keyword": "리스펫 고양이 멀티꼬리잡기 자동 장난감, 오렌지, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -17596,7 +17576,7 @@
         "productId": "9424144268",
         "itemId": "28012601631",
         "vendorItemId": "94969935558",
-        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 사방 테두리 반려견 방석 사계절용 푹신하고 편안한 강아지 소파, 1개, 진회색",
+        "name": "EHEYCIGA 메모리폼 함유 오르토페딕 사방 테두리 반려견 방석 사계절용 푹신하고 편안한 강아지 소파",
         "keyword": "EHEYCIGA 메모리폼 함유 오르토페딕 사방 테두리 반려견 방석 사계절용 푹신하고 편안한",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -17880,7 +17860,7 @@
         "productId": "9414468417",
         "itemId": "27974371544",
         "vendorItemId": "94932237916",
-        "name": "묘한상점 고양이 수직 L자 스크래쳐 볼 장난감 포함, 1개, 혼합색상",
+        "name": "묘한상점 고양이 수직 L자 스크래쳐 볼 장난감 포함",
         "keyword": "묘한상점 고양이 수직 L자 스크래쳐 볼 장난감 포함, 1개, 혼합색상",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -18219,7 +18199,7 @@
         "productId": "6869974320",
         "itemId": "16431204525",
         "vendorItemId": "90420027890",
-        "name": "네오핏 강아지 에어 X 하네스, 베이지, 1개",
+        "name": "네오핏 강아지 에어 X 하네스",
         "keyword": "네오핏 강아지 에어 X 하네스, 베이지, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -18247,7 +18227,7 @@
         "productId": "7260062122",
         "itemId": "18490083659",
         "vendorItemId": "89393956779",
-        "name": "멍템 강아지 앞섬방지 팔레트 하네스, 파스텔 베이지, 1개",
+        "name": "멍템 강아지 앞섬방지 팔레트 하네스",
         "keyword": "멍템 강아지 앞섬방지 팔레트 하네스, 파스텔 베이지, 1개",
         "linkedBy": "seller",
         "linkedAt": "2026-12-27",
@@ -18951,7 +18931,7 @@
         "productId": "8915480058",
         "itemId": "26048159837",
         "vendorItemId": "93218778164",
-        "name": "초코펫하우스 강아지 마이베이비 오가닉 하우스",
+        "name": "초코펫하우스 강아지 마이베이비 오가닉 하우스, 단일색상, 1개",
         "keyword": "초코펫하우스 강아지 마이베이비 오가닉 하우스",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -19007,7 +18987,7 @@
         "productId": "9664745939",
         "itemId": "28894195552",
         "vendorItemId": "95826665312",
-        "name": "캄파룩 강아지빗 강아지브러쉬 슬리커 개빗, 1개, 그린",
+        "name": "캄파룩 강아지빗 강아지브러쉬 슬리커 개빗",
         "keyword": "캄파룩 강아지빗 강아지브러쉬 슬리커 개빗, 1개, 그린",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -22653,7 +22633,7 @@
         "productId": "9350070260",
         "itemId": "28036261725",
         "vendorItemId": "94993284835",
-        "name": "동원 뉴트리플랜 플러스 전연령 고양이사료 5kg 콤보 3종",
+        "name": "동원 뉴트리플랜 플러스 전연령 고양이사료 5kg 콤보 3종, 3개, 5kg, 닭",
         "keyword": "동원 뉴트리플랜 플러스 전연령 고양이사료 5kg 콤보 3종, 3개, 5kg, 닭",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -24421,7 +24401,7 @@
         "productId": "9749422087",
         "itemId": "29191782473",
         "vendorItemId": "95921707157",
-        "name": "해피랑 뉴진도 대형견 강아지 사료 15kg",
+        "name": "해피랑 뉴진도 대형견 강아지 사료 15kg, 15kg, 1개, 닭+곡물",
         "keyword": "해피랑 뉴진도 대형견 강아지 사료 15kg",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -25735,11 +25715,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-24",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i2lxA8BvxY",
@@ -30155,7 +30131,7 @@
         "productId": "9710293168",
         "itemId": "29052628369",
         "vendorItemId": "95979368166",
-        "name": "펫둥이 오븐베이크 고양이 사료 닭고기맛 2kg, 1개, 2kg, 닭",
+        "name": "펫둥이 오븐베이크 고양이 사료 닭고기맛 2kg",
         "keyword": "펫둥이 오븐베이크 고양이 사료 닭고기맛 2kg, 1개, 2kg, 닭",
         "linkedBy": "seller",
         "linkedAt": "2026-12-21",
@@ -30971,7 +30947,7 @@
         "productId": "4965471166",
         "itemId": "18265777835",
         "vendorItemId": "73876921746",
-        "name": "씨디랩 소프트발란스 속이 편한 강아지 발효사료 1.2kg 피부와 위장 소프트사료",
+        "name": "씨디랩 소프트발란스 속이 편한 강아지 발효사료 1.2kg 피부와 위장 소프트사료, 1.2kg, 1개, 연어",
         "keyword": "씨디랩 소프트발란스 속이 편한 강아지 발효사료 1.2kg 피부와 위장 소프트사료, 1.2k",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -32949,7 +32925,7 @@
         "productId": "9345854659",
         "itemId": "2215962269",
         "vendorItemId": "70213694074",
-        "name": "[데이스포] [펫 파라다이스]에이치시리즈 다이제(장 영양제) 강아지 애견 영양제 250g x3개",
+        "name": "[데이스포] [펫 파라다이스]에이치시리즈 다이제(장 영양제) 강아지 애견 영양제 250g x3개, 장건강/유산균, 250g, 3개",
         "keyword": "[데이스포] [펫 파라다이스]에이치시리즈 다이제(장 영양제) 강아지 애견 영양제 250g ",
         "linkedBy": "discover",
         "linkedAt": "2026-11-28",
@@ -34401,11 +34377,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-25",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57EJymvuu",
@@ -34451,7 +34423,7 @@
         "productId": "9393661428",
         "itemId": "27896829877",
         "vendorItemId": "96248369149",
-        "name": "퓨리펫 고양이 가는 입자 두부모래",
+        "name": "퓨리펫 고양이 가는 입자 두부모래, 무향, 5개, 10L",
         "keyword": "퓨리펫 고양이 가는 입자 두부모래, 무향, 5개, 10L",
         "linkedBy": "seller",
         "linkedAt": "2026-12-28",
@@ -34903,7 +34875,7 @@
         "productId": "9699442161",
         "itemId": "29014367993",
         "vendorItemId": "95942380645",
-        "name": "Feandrea 고양이 위생적 대형 스텐 화장실 사막화 방지 냄새 방지 먼지 방지 후드형 배변통",
+        "name": "Feandrea 고양이 위생적 대형 스텐 화장실 사막화 방지 냄새 방지 먼지 방지 후드형 배변통, 1개, 그레이",
         "keyword": "Feandrea 고양이 위생적 대형 스텐 화장실 사막화 방지 냄새 방지 먼지 방지 후드형 ",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -34931,7 +34903,7 @@
         "productId": "9699449231",
         "itemId": "29014391248",
         "vendorItemId": "95942403187",
-        "name": "Feandrea 고양이 위생적 대형 스텐 화장실 사막화 방지 냄새 방지 먼지 방지 후드형 배변통",
+        "name": "Feandrea 고양이 위생적 대형 스텐 화장실 사막화 방지 냄새 방지 먼지 방지 후드형 배변통, 1개, 라이트 그레이",
         "keyword": "Feandrea 고양이 위생적 대형 스텐 화장실 사막화 방지 냄새 방지 먼지 방지 후드형 ",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -35675,7 +35647,7 @@
         "productId": "7017094826",
         "itemId": "17266620107",
         "vendorItemId": "90116914155",
-        "name": "BAEKOKO 배코코 반딧불 낚시대 고양이 장난감 고양이용품 반려동물용품, BLUE, 1개",
+        "name": "BAEKOKO 배코코 반딧불 낚시대 고양이 장난감 고양이용품 반려동물용품",
         "keyword": "BAEKOKO 배코코 반딧불 낚시대 고양이 장난감 고양이용품 반려동물용품",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -35815,7 +35787,7 @@
         "productId": "9158311473",
         "itemId": "26974624817",
         "vendorItemId": "93943493480",
-        "name": "PAWZ Road 고양이터널 일자형 접이식 캣터널 다묘가정 구멍 토끼 장난감 패브릭 숨숨집 길이130cm",
+        "name": "PAWZ Road 고양이터널 일자형 접이식 캣터널 다묘가정 구멍 토끼 장난감 패브릭 숨숨집 길이130cm, 1개, 그레이",
         "keyword": "PAWZ Road 일자형 접이식 고양이 토끼 장난감 캣터널 패브릭 숨숨집, 길이130cm,",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -35927,7 +35899,7 @@
         "productId": "9507523336",
         "itemId": "28330008693",
         "vendorItemId": "95282408763",
-        "name": "코코포 고양이 숨숨 터널 , 도넛 고양이 숨숨집 대형",
+        "name": "코코포 고양이 숨숨 터널 , 도넛 고양이 숨숨집 대형, 1개, 아이보리",
         "keyword": "코코포 고양이 숨숨 터널 , 도넛 고양이 숨숨집 대형",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -36131,7 +36103,7 @@
         "productId": "9472921670",
         "itemId": "28197186701",
         "vendorItemId": "95151548765",
-        "name": "멍묘인 고양이 창문 해먹 윈도우 캣타워 대형 흡착판 투명 해먹 15kg 하중 캣휠",
+        "name": "멍묘인 고양이 창문 해먹 윈도우 캣타워 대형 흡착판 투명 해먹 15kg 하중 캣휠, 1개, 그레이",
         "keyword": "멍묘인 고양이 창문 해먹 윈도우 캣타워 대형 흡착판 투명 해먹 15kg 하중 캣휠, 1개,",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -36159,7 +36131,7 @@
         "productId": "9813107325",
         "itemId": "28229291713",
         "vendorItemId": "95141954573",
-        "name": "세이펫 창문캣타워 클리어 스크래쳐 창문 캣타워",
+        "name": "세이펫 창문캣타워 클리어 스크래쳐 창문 캣타워, 창문캣타워-트윌론-1SET, 1개",
         "keyword": "세이펫 창문캣타워 클리어 스크래쳐 창문 캣타워, 창문캣타워-트윌론-1SET, 1개",
         "linkedBy": "seller",
         "linkedAt": "2026-12-17",
@@ -36187,7 +36159,7 @@
         "productId": "1977320401",
         "itemId": "3363537669",
         "vendorItemId": "71350271402",
-        "name": "그뤠잇 해먹 윈도우 캣타워",
+        "name": "그뤠잇 해먹 윈도우 캣타워, 베이지아, 1개",
         "keyword": "그뤠잇 해먹 윈도우 캣타워",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -37792,11 +37764,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-27",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i573qTcJRk",
@@ -38782,7 +38750,7 @@
         "productId": "9345785854",
         "itemId": "3345360369",
         "vendorItemId": "71332143745",
-        "name": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량",
+        "name": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량, 1개, 15kg, 닭",
         "keyword": "서울사료 베스트야옹이 15kg 길고양이전용사료 길냥이사료 대용량",
         "linkedBy": "seller",
         "linkedAt": "2026-12-24",
@@ -39053,11 +39021,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i58bBeYUtE",
@@ -40735,11 +40699,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14",
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-14"
     },
     {
       "id": "i6b44gNTFI",
@@ -41119,11 +41079,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b5dHkvNA",
@@ -42249,11 +42205,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6cd0Ycbts",
@@ -42299,7 +42251,7 @@
         "productId": "47837577",
         "itemId": "2325749654",
         "vendorItemId": "70322389009",
-        "name": "애니펫 [펫 파라다이스]올스테이지 프리미엄 강아지 반려(애견)사료 5kg x4개 사료",
+        "name": "애니펫 [펫 파라다이스]올스테이지 프리미엄 강아지 반려(애견)사료 5kg x4개 사료, 5kg, 4개, 뼈/관절강화",
         "keyword": "애니펫 [펫 파라다이스]올스테이지 프리미엄 강아지 반려(애견)사료 5kg x4개 사료, 5",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -43255,7 +43207,7 @@
         "productId": "8595820806",
         "itemId": "2043305688",
         "vendorItemId": "94848413537",
-        "name": "브리더랩 한입에 쿵 20g 강아지 간식",
+        "name": "브리더랩 한입에 쿵 20g 강아지 간식, 연어 소고기, 20g, 20개",
         "keyword": "브리더랩 한입에 쿵 20g 강아지 간식",
         "linkedBy": "seller",
         "linkedAt": "2026-12-15",
@@ -51938,7 +51890,7 @@
         "productId": "9598017421",
         "itemId": "28652416230",
         "vendorItemId": "87734825297",
-        "name": "퓨어버디 강아지 올인원 샴푸 베이비파우더향",
+        "name": "퓨어버디 올인원 샴푸 베이비파우더향",
         "keyword": "퓨어버디 강아지 올인원 샴푸 베이비파우더향",
         "linkedBy": "discover",
         "linkedAt": "2026-12-01",
@@ -51948,11 +51900,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6HAPHkdY4",
@@ -53209,11 +53157,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i8lkEsDioe",
@@ -57526,11 +57470,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-22",
-      "inactive": {
-        "since": "2026-12-24",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-22"
     },
     {
       "id": "ji634x6TCK",
@@ -61261,11 +61201,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jjbDxq4VaK",
