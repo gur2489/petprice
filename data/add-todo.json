@@ -1,13 +1,4 @@
 {
 "catalog": [],
-"queries": [
-{
-"query": "에어드라이 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "에어드라이 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EC%97%90%EC%96%B4%EB%93%9C%EB%9D%BC%EC%9D%B4+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-}
-]
+"queries": []
 }
