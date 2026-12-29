@@ -20047,7 +20047,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i2kW0Ow404",
@@ -20227,7 +20227,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i2kZPdkUSG",
@@ -29272,7 +29272,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-14"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i2lTtfhMmi",
@@ -46927,7 +46927,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i6khQDgIY8",
@@ -48937,7 +48937,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-11-30"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i6ku6VdlYG",
@@ -52558,7 +52558,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8ljUSW89k",
@@ -52615,7 +52615,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8ljU3ogyy",
@@ -52704,7 +52704,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8ljVirQE8",
@@ -52849,7 +52849,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8lj3Z1Suq",
@@ -52939,7 +52939,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8lj4dWN5M",
@@ -52968,7 +52968,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8lj4iLo4G",
@@ -53086,7 +53086,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-15"
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8lj4ECv5E",
@@ -68225,7 +68225,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhAwlN4M0",
@@ -68253,7 +68254,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhAwqSxhs",
@@ -68533,7 +68535,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhAFFabme",
@@ -68813,7 +68816,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhEZ5HkOa",
@@ -68837,11 +68841,32 @@
         "linkedAt": "2026-12-29",
         "linkFor": "96448342076"
       },
-      "nutrition": null,
-      "ingredients": null,
+      "nutrition": {
+        "protein": 29.5,
+        "fat": 10.0,
+        "fiber": 5.0,
+        "ash": 12.0,
+        "calcium": 1.0,
+        "phosphorus": 0.8,
+        "moisture": 12.0
+      },
+      "ingredients": "동물성단백질(건조 분쇄된 닭, 연어, 정어리, 오리), 쌀, 정제닭기름, 가수분해닭고기분(천연향미제), 완두, 비트펄프, 차전자피, 정제어유, 병아리콩, 렌틸콩, 고구마, 아마종실, 셀룰로오스(정제섬유소), 과일&야채믹스(토마토, 비트, 브로콜리, 바나나, 사과, 오렌지, 망고, 당근), DL-메치오닌, 타우린, L-카르니틴, L-라이신, 비타민 C, 프로테아제(단백질분해효소), 유산균(Bacillus subtilis, Bacillus licheniformis, Aspergillus oryzae, Lactobacillus acidophilus, Streptococcus thermophilus, Saccharomyces cerevisiae), 프리바이오틱스(치커리이눌린, 프락토올리고당), 맥주효모, 페뉴그릭추출물, 유카추출물, 인산칼슘, 탄산칼슘, 염화칼륨, 비타민제합제(비타민A, D3, E, B1, B2, B6, B12, 비오틴, 엽산, 판토텐산, 나이아신), 미량광물질류합제(철, 아연, 망간, 구리, 요오드, 코발트, 셀레늄), 탄닌, 천연항산화제(로즈마리추출물, 비타민 E, 구연산, 플라보노이드), 베리믹스(마키베리, 아사이베리, 아로니아) <h2 class=\"elementor-heading-title elementor-size-default\"",
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29",
+      "nutritionSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/anf-6free-gold-indoor-cat-weight-care/",
+        "name": "ANF 식스프리골드 인도어 캣 웨이트케어"
+      },
+      "kcal": 3350,
+      "ingredientSource": {
+        "site": "wooriwa.com",
+        "url": "https://wooriwa.com/anf-6free-gold-indoor-cat-weight-care/",
+        "name": "ANF 식스프리골드 인도어 캣 웨이트케어",
+        "ordered": true
+      }
     },
     {
       "id": "jRhE0aY66C",
@@ -69009,7 +69034,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE0KBToa",
@@ -69037,7 +69063,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE0PRlPU",
@@ -69065,7 +69092,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE8yPfrw",
@@ -69093,7 +69121,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE8FOCwm",
@@ -69121,7 +69150,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE8MgeQu",
@@ -69149,7 +69179,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE8RjuKq",
@@ -69177,7 +69208,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE8WFymW",
@@ -69205,7 +69237,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE820zwi",
@@ -69233,7 +69266,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE88lqyi",
@@ -69261,7 +69295,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE9dY5iS",
@@ -69289,7 +69324,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE9jgRBk",
@@ -69317,7 +69353,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhE9nJh00",
@@ -69345,7 +69382,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhFhuk25k",
@@ -69401,7 +69439,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJsA1xpk",
@@ -69429,7 +69468,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJsGWNhY",
@@ -69457,7 +69497,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJsLWYsm",
@@ -69485,7 +69526,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJsP7NJY",
@@ -69513,7 +69555,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJsVsELY",
@@ -69541,7 +69584,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJs1hjtQ",
@@ -69569,7 +69613,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJs6fpIq",
@@ -69597,7 +69642,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJta2g4O",
@@ -69625,7 +69671,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJthaQLs",
@@ -69653,7 +69700,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJtm3gPs",
@@ -69681,7 +69729,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBi3gUC",
@@ -69709,7 +69758,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBnNism",
@@ -69737,7 +69787,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBs79um",
@@ -69765,7 +69816,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBxDpIG",
@@ -69793,7 +69845,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBDcM9c",
@@ -69821,7 +69874,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBHnCqO",
@@ -69849,7 +69903,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBMqSkK",
@@ -69905,7 +69960,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJBV8Lca",
@@ -69933,7 +69989,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhJB1b056",
@@ -69961,7 +70018,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhKlqMKJh",
@@ -69989,7 +70047,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhKlvP0Dc",
@@ -70017,7 +70076,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRhKlAlgRw",
@@ -70045,7 +70105,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRlyOS8YGy",
@@ -70157,7 +70218,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRlyPf8udM",
@@ -70185,7 +70247,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRlyPlcWIe",
@@ -70213,7 +70276,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRlyPrC7wW",
@@ -70241,7 +70305,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "jRlyPwWlkO",
@@ -70269,7 +70334,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2026-12-29"
     }
   ]
 }
