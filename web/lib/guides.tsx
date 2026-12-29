@@ -9,9 +9,8 @@ export type Guide = {
   body: React.ReactNode;
 };
 
-const P = ({ children }: { children: React.ReactNode }) => <p className="leading-relaxed">{children}</p>;
-const H = ({ children }: { children: React.ReactNode }) => <h2 className="pt-2 text-lg font-extrabold">{children}</h2>;
-const Box = ({ children }: { children: React.ReactNode }) => <div className="rounded-2xl bg-surface-2 p-4 text-sm leading-relaxed">{children}</div>;
+import { Box, H, P } from "./guide-ui";
+import { DATA_GUIDES } from "./guides-data";
 
 export const GUIDES: Guide[] = [
   {
@@ -410,6 +409,8 @@ export const GUIDES: Guide[] = [
     ),
   },
 ];
+
+GUIDES.push(...DATA_GUIDES);
 
 export function getGuide(slug: string): Guide | undefined {
   return GUIDES.find((g) => g.slug === slug);
