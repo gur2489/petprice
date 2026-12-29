@@ -3490,10 +3490,6 @@
         "site": "aboutpet",
         "id": "PI000000102",
         "name": "네츄럴코어 유기농 에코4 슬림다운 작은 입자 6kg"
-      },
-      "inactive": {
-        "since": "2026-12-28",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -3754,11 +3750,7 @@
       "origin": null,
       "note": null,
       "aboutpetId": "GP251077236",
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2026-12-28",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "iXNURlvrPM",
@@ -11682,11 +11674,7 @@
         "name": "헤어볼 케어",
         "ordered": true
       },
-      "kcal": 3745,
-      "inactive": {
-        "since": "2026-12-28",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 3745
     },
     {
       "id": "i2jLj2geeO",
@@ -24087,7 +24075,7 @@
       "category": "cat-food",
       "brand": "퓨리나",
       "name": "퓨리나원 캣 기능성 사료",
-      "link": "https://link.coupang.com/a/jQ90toqYc8",
+      "link": "https://link.coupang.com/a/jRIHXORuoe",
       "image": "https://ads-partners.coupang.com/image1/u31LorQz2vXnPYwLu8prv5115HrhHPkM1IFQxD7yBukGQvAKkSuwip-JWNaQ0Q7kIBJaRnrqnV_omdAw4dZcFsAQdiUKNqflW-S_xANLooOA7IUYmTuhAGzkGg_9zStiKmVTAgm8vwDZR3su558qcXTr9NFtGWfbGP95zOeEmzVemSPoZSCzW2ECrsYol3s24K-B_jVJWiXqsCvpn_V2Mj5A2giBJ62wh3zEQQW7O8JEgxHmI1o_fvf6u4Bq8TVmj-dCl9dA6oiZn3fpKRstHRgous-Cyxwtqp9EPA2GU513gQ1KcWnHEB4JkqkikDWY32Z_v4l-Wq4YBcNFCkOTmUW1Tpic9Dmk8LvK33Y0TVB4JuACVAF8u4v4c8ubv4VieWTqV98vydTl8MxhazHlJTNws36GudRhrHkKlcPZ6FpQLjfhOWYn-Wuoe7qMiUZn8qZnJCK3wkwPha6eLMNWPnf2FSvgAbppZwEpkqH2uG5I3s5rBNw6AbtvTF-REUvegDYfLcFo9ZHZWxZNDbkWtA==",
       "imageSource": {
         "site": "coupang",
@@ -24097,12 +24085,12 @@
       "coupang": {
         "productId": "343851561",
         "itemId": "1092434502",
-        "vendorItemId": "85838164925",
+        "vendorItemId": "5612477492",
         "name": "퓨리나원 캣 기능성 사료",
         "keyword": "퓨리나원 캣 기능성 사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-29",
-        "linkFor": "85838164925",
+        "linkFor": "5612477492",
         "sizeTriedAt": "2026-12-23"
       },
       "nutrition": null,
@@ -29854,7 +29842,7 @@
       "category": "cat-treat",
       "brand": "뉴트리플랜",
       "name": "동원뉴트리플랜 고양이 간식 습식캔",
-      "link": "https://link.coupang.com/a/jQ90B6GMpg",
+      "link": "https://link.coupang.com/a/jRIHX1rGo0",
       "image": "https://ads-partners.coupang.com/image1/zfy5_7Dt6lFf6RuDzdo4DbVKTA5gjNPhYB5u0tnzELTGrtQgmDFsU_VvCFPEr-OCYVTxnCHP2N0LpJhnLqw4duuG0QCGlHkAQC2vdO-aoMp45YnJnYj_vtqBRG0m7BlOpY6EiOlG4Cl7L-6JrZ9vYgH93MHzO8itkUk3T4aC0hrpfPa0hkCSQ4tJLFIT0cmIdunZsx_PxKwMW7cXQxdRE3iIpF-Djy6Rhdi9EK_iP6SiJOR5nN0KttZZyCit8jki0zy6lb9DurG730v2p0ihD9CjjdK-6VcYsJjboz50tCVYOB4fTKbdGGUSH30AcbF_yCGKcdXH7kkdVddMCqo6YvqlBTNBpHCiG5oKroIN2jwKJGaKdtNqjetsC5vCwz9IO9mGXW4XW4yDKPH2SqZPLg0EdqEoHzE1DdSuIjYS-5lBclxLiiaPXclAvbQ99NdAdPry_6e-yyvTUNJOCeljNVU8ZB5CR3J6OSUihPnGmQbtSGqfRpItAAOi6GR-jT0waHfn2AMJdu7Tz2GGgYxNAsaLaGF2k8Vu7EHdYtfiS8fv6MgvOv3-vk0JwGOjMljQCNRGETdlyexozP-zB-yicg==",
       "imageSource": {
         "site": "coupang",
@@ -29864,12 +29852,12 @@
       "coupang": {
         "productId": "6070980773",
         "itemId": "530399464",
-        "vendorItemId": "96486639589",
+        "vendorItemId": "75963689588",
         "name": "동원뉴트리플랜 고양이 간식 습식캔, 혼합맛(참치/치즈), 160g, 24개",
         "keyword": "동원뉴트리플랜 고양이 간식 습식캔",
         "linkedBy": "seller",
         "linkedAt": "2026-12-29",
-        "linkFor": "96486639589"
+        "linkFor": "75963689588"
       },
       "nutrition": null,
       "ingredients": null,
@@ -33714,7 +33702,7 @@
       "category": "dog-food",
       "brand": "풀무원아미오",
       "name": "풀무원아미오 전연령 강아지 자연담은 식단 건식사료",
-      "link": "https://link.coupang.com/a/jQ90CviI3w",
+      "link": "https://link.coupang.com/a/jRIHX8t8do",
       "image": "https://ads-partners.coupang.com/image1/0yd28DJ9NCpVMizm03FPv6vG_MUoiytgXlWm_Khq-FgBCQR5zdVOjOShEUU0myHMbyqcw64PofHefSp7fZGMDf2kZwkocWcNJEYofE0km74ni71R790WvYFCOhWzAjAkfsGkcIRUDelU4NcEcPR3_rDqQydZaecQ2nUnx3PZALJw858QC1jwHMLleZbJcggj5Kgl5pRG3RPOTszPtk17b09Ctu-cim3qYkq0VlAR7chTQ8h-OAKJBZSqbxW7ijUGr6ZK3jEA3I2Df8XWBsJpNbU000fpBPlQqjQfzdXlTYqKpVSEDvQrRks1zlkCdoagJWbf5bSlFXCf0rkMUy-iwYcxwmZpWfeZkR-GyBap7mIKxojbEwJSWdJR4Fg8fig5lB_upo-w3La6m3g2lH_d2oBueWFOmqHKNfYOEYBOjxjYNoXIqIu2P1YpSxIgA9yihfOQddDW2j8Du6mHa-PQkq56ibc8yO9UP3O5bBqvvcaWOx-DypGQ_yFFEkpvy8StOboq1CMTgmiajI5bqfJLnfXxRMIEJHDgHKh6yM7vVfxjpKP2qiD4f6WbEiN1NfQ2ZHW8dOlHRMwh_rp40YU=",
       "imageSource": {
         "site": "coupang",
@@ -33724,13 +33712,13 @@
       "coupang": {
         "productId": "8479224827",
         "itemId": "21967914557",
-        "vendorItemId": "96016365674",
+        "vendorItemId": "89456056059",
         "name": "풀무원아미오 전연령 강아지 자연담은 식단 건식사료",
         "keyword": "풀무원아미오 전연령 강아지 자연담은 식단 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2026-12-29",
         "sizeTriedAt": "2026-12-27",
-        "linkFor": "96016365674"
+        "linkFor": "89456056059"
       },
       "nutrition": null,
       "ingredients": null,
@@ -47282,7 +47270,7 @@
         "productId": "9796416203",
         "itemId": "29349914437",
         "vendorItemId": "94965901568",
-        "name": "로투스 고양이 오븐베이크 로우펫 사료 1kg",
+        "name": "로투스 고양이 오븐베이크 로우펫 사료 1kg, 1kg, 2개, 닭",
         "keyword": "로투스 고양이 오븐베이크 로우펫 사료 1kg, 1kg, 2개, 닭",
         "linkedBy": "discover",
         "linkedAt": "2026-11-30",
@@ -49602,7 +49590,7 @@
         "productId": "9487974942",
         "itemId": "28346370664",
         "vendorItemId": "93195926344",
-        "name": "먹보대장 삼겹살스테이크, 대용량 강아지간식",
+        "name": "먹보대장 삼겹살스테이크, 대용량 강아지간식, 1개, Sk치킨슬라이스",
         "keyword": "먹보대장 삼겹살스테이크, 대용량 강아지간식",
         "linkedBy": "seller",
         "linkedAt": "2026-12-24",
@@ -53140,7 +53128,7 @@
         "productId": "9220843346",
         "itemId": "27247547888",
         "vendorItemId": "94106255111",
-        "name": "아타스 캣 프리미엄 고양이 습식 간식 그레인프리 캔, 80g",
+        "name": "아타스 캣 프리미엄 고양이 습식 간식 그레인프리 캔, 80g, 혼합(참치/오카카/가다랑어포), 80g, 24개",
         "keyword": "아타스 캣 프리미엄 고양이 습식 간식 그레인프리 캔, 80g, 혼합(참치/오카카/가다랑어포",
         "linkedBy": "discover",
         "linkedAt": "2026-12-02",
@@ -58803,7 +58791,7 @@
       "category": "dog-goods",
       "brand": "요기쏘",
       "name": "요기쏘 강아지 대형 높이조절 식기 2구",
-      "link": "https://link.coupang.com/a/jQ94N2qKia",
+      "link": "https://link.coupang.com/a/jRIHYdrZw4",
       "image": "https://ads-partners.coupang.com/image1/8GcDJyp4s6NhG_QO8MG1pvRm3yinA8jptMEK92j1UdTuRYSVOnjlTm3sbqMS_oUX3l4osS_Fj-o5cNHT9WGbC76tpoI-3OKws1MoPwBlVJ1TfSJF7ewX1ztBD56akwd9d7_4LsLCPA8MjcsKDNETZ-61aV2XGTcdOXEkL3ijFFiw3ecmi02FqL2lhBBgOP618P1xjdOJc7mxxcaAnyTBK3MUgCG9snS-ffEC2Cdc3rh_Uxv88aBbUDgCU5WtvZoIsXmsoXRLOPxS83-JtVBeB5IdmaUv2izs67Ik0aqPowuwqcHg5f8Drk5Q-4ZcYHuRqYdZCeaPGbJZ2xTYdNhscdsC9V_9t_RsY-BQuLEb9DY8BZPC34uOBvmcZqeCy6_mla5f74QRuKKL5OPy0Kxpcp3abAEU_N0nY2TATpYOudLbB_Wi5EwXdl-kMYsW_ODLpZuhO6b4aw8RcwWJ-uO1UxRFdbOgoVjb7SA6YzCj2HD4OqJW5Ie1qB46jgs_-SDKtAsfJsV5jOh1r8NLJp6zQUbvPDT8AF6Y3huuw4EGTPJZx9dSfrgBWPbQo3uY243vgE0zHZAVZFUXCGJ6Y57a24PUoZO0iT6xk22_y9-NsKIxEFi1UQ6j",
       "imageSource": {
         "site": "coupang",
@@ -58813,12 +58801,12 @@
       "coupang": {
         "productId": "6210619937",
         "itemId": "24948638526",
-        "vendorItemId": "89676109659",
+        "vendorItemId": "94226926018",
         "name": "요기쏘 강아지 대형 높이조절 식기 2구",
         "keyword": "요기쏘 강아지 대형 높이조절 식기 2구",
         "linkedBy": "seller",
         "linkedAt": "2026-12-29",
-        "linkFor": "89676109659"
+        "linkFor": "94226926018"
       },
       "nutrition": null,
       "ingredients": null,
@@ -59713,7 +59701,7 @@
       "category": "cat-food",
       "brand": "테이스트오브더와일드",
       "name": "테이스트오브더와일드 프레이 전연령용 LID 고양이 건식 사료",
-      "link": "https://link.coupang.com/a/jQSBjU0Usm",
+      "link": "https://link.coupang.com/a/jRIHXICjwO",
       "image": "https://ads-partners.coupang.com/image1/iMbAV_gNrPOphRjQiCdHG3aTPvtEnaY3AFYUfPAMlqtg52xl-kdi4hF54Mpz-_b2YfMkSfgBckpfSakeAPci1E5dGt6V38lv5bXv3PmtecKUawXVhexGsX1PV4OWA0hKqvEeL0fazft_RrUKxLcvaAsPpmSNbdAQatb7NcZzgr9A3MmrZ67SbqYGBB7Vt-M8BaRXPFZSNFH1eU-TmApbZ0cUxDP4WcFdnaXSk21J7GXM5XcK02crd1o_tEqzyqiser-ztbI83uvIDlHeepa-1ErzJrjEABeIcQiJQBc0PJO6aFRJTa_HvBBmd59pZKJsV8_OJfss0F5qNEIG92Sx6vdt2umexOW39JUCsZUyS40WYBFnQ4VL7UmIZKE30nGs9V2X0kF-F4PQCiulLV-M9A6sgv_sstu7lEhbO25R1fnFRWsKWQp03yK1QeWS686zaCn8EVjd4DWtDI-s4qyKuka7HSiFQpAyxLZrBcZAZG6aDzJRfDjOEg4M7e5vK0qtQ9aPR6hKjIQGdorHqcABNtHy5XuiBeqBVv5fFoQoI19C1jyU",
       "imageSource": {
         "site": "coupang",
@@ -59723,12 +59711,12 @@
       "coupang": {
         "productId": "7612327652",
         "itemId": "2584250386",
-        "vendorItemId": "95669956936",
+        "vendorItemId": "96090740117",
         "name": "테이스트오브더와일드 프레이 전연령용 LID 고양이 건식 사료",
         "keyword": "테이스트오브더와일드 프레이 전연령용 LID 고양이 건식 사료",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-28",
-        "linkFor": "95669956936",
+        "linkedAt": "2026-12-29",
+        "linkFor": "96090740117",
         "sizeTriedAt": "2026-12-23"
       },
       "nutrition": null,
@@ -60366,7 +60354,7 @@
         "productId": "9705839311",
         "itemId": "29036990299",
         "vendorItemId": "96060647818",
-        "name": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제, 1개, 장건강/유산균, 30정",
+        "name": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제",
         "keyword": "포웰 강아지 유산균 300억 17종 프로바이오틱스 영양제",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -62166,7 +62154,7 @@
         "productId": "9711571867",
         "itemId": "29056954320",
         "vendorItemId": "95983519761",
-        "name": "포웰 강아지 관절 영양제 슬개골 연골 뼈 강화 글루코사민, 1개, 관절, 30회분",
+        "name": "포웰 강아지 관절 영양제 슬개골 연골 뼈 강화 글루코사민",
         "keyword": "포웰 강아지 관절 영양제 슬개골 연골 뼈 강화 글루코사민",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -62226,7 +62214,7 @@
         "productId": "8595583995",
         "itemId": "6464114625",
         "vendorItemId": "94267611177",
-        "name": "옵티펫 강아지 츄어블 영양제",
+        "name": "옵티펫 강아지 츄어블 영양제, 60정, 눈물개선/눈건강, 1개",
         "keyword": "옵티펫 강아지 츄어블 영양제, 60정, 눈물개선/눈건강, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -62380,7 +62368,7 @@
         "productId": "8783282917",
         "itemId": "25556894118",
         "vendorItemId": "94540253157",
-        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호",
+        "name": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, 1개, 눈물개선/눈건강, 250정",
         "keyword": "하우펫 헬스케어 아이즈 눈 강아지 영양제 250g 알러지예방 가수분해 눈물억제 시력보호, ",
         "linkedBy": "discover",
         "linkedAt": "2026-12-08",
@@ -64129,7 +64117,7 @@
         "productId": "8966077115",
         "itemId": "26239030439",
         "vendorItemId": "95739579977",
-        "name": "Star Fun고양이후드형화장실대형 항균, 1개, 회백색",
+        "name": "Star Fun고양이후드형화장실대형 항균",
         "keyword": "Star Fun고양이후드형화장실대형 항균, 1개, 회백색",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -64185,7 +64173,7 @@
         "productId": "9773275014",
         "itemId": "29255232894",
         "vendorItemId": "96175984746",
-        "name": "NEDMEE 고양이 사발 미끄럼 방지 초대형 반폐쇄 서랍형 고양이 화장실 SP-16, 1개, 화이트",
+        "name": "NEDMEE 고양이 사발 미끄럼 방지 초대형 반폐쇄 서랍형 고양이 화장실 SP-16",
         "keyword": "NEDMEE 고양이 사발 미끄럼 방지 초대형 반폐쇄 서랍형 고양이 화장실 SP-16",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -64549,7 +64537,7 @@
         "productId": "7785650599",
         "itemId": "21051809921",
         "vendorItemId": "91045234136",
-        "name": "펫카 강아지 6페이지 노즈워크북, 1개, 혼합색상",
+        "name": "펫카 강아지 6페이지 노즈워크북",
         "keyword": "펫카 강아지 6페이지 노즈워크북, 1개, 혼합색상",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -64885,7 +64873,7 @@
         "productId": "9715089024",
         "itemId": "29069599334",
         "vendorItemId": "95995840666",
-        "name": "사이잘삼 고양이 스크래쳐 매트 거실 발톱갈이 카페트",
+        "name": "사이잘삼 고양이 스크래쳐 매트 거실 발톱갈이 카페트, 1개, 브라운",
         "keyword": "사이잘삼 고양이 스크래쳐 매트 거실 발톱갈이 카페트, 1개, 브라운",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -64913,7 +64901,7 @@
         "productId": "9470951952",
         "itemId": "28189634359",
         "vendorItemId": "95144128014",
-        "name": "LemonU 사이잘삼 원단 고양이 스크래쳐 고양이 장난감 고양이 스크래쳐 대형 61*41*9cm",
+        "name": "LemonU 사이잘삼 원단 고양이 스크래쳐 고양이 장난감 고양이 스크래쳐 대형 61*41*9cm, 1개, 단색",
         "keyword": "LemonU 사이잘삼 원단 고양이 스크래쳐 고양이 장난감 고양이 스크래쳐 대형 61*41*",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -64997,7 +64985,7 @@
         "productId": "9285578845",
         "itemId": "28107506248",
         "vendorItemId": "96161033690",
-        "name": "키루에 대형 캣타워 원목 대형 고양이 점프대 튼튼한 다기능 직조 캣타워, 밀도판, 1개",
+        "name": "키루에  대형 캣타워 MDF 테이블 대형 고양이 점프대 튼튼한 다기능 직조 캣타워",
         "keyword": "키루에 대형 캣타워 원목 대형 고양이 점프대 튼튼한 다기능 직조 캣타워, 밀도판, 1개",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -65025,7 +65013,7 @@
         "productId": "9296064070",
         "itemId": "27534949660",
         "vendorItemId": "94499510168",
-        "name": "포조이 캣타워 캣폴 튼튼한 다기능 고양이 캣타워 원목 대형 멀티 클라이밍 놀이터 링트리, 1개, 화이트",
+        "name": "포조이 캣타워 캣폴 튼튼한 다기능 고양이 캣타워 원목 대형 멀티 클라이밍 놀이터 링트리",
         "keyword": "포조이 캣타워 캣폴 튼튼한 다기능 고양이 캣타워 원목 대형 멀티 클라이밍 놀이터 링트리, ",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -66687,7 +66675,7 @@
         "productId": "8261928694",
         "itemId": "23914144853",
         "vendorItemId": "90897627923",
-        "name": "뉴트리나 프라임 골드플러스 15kg 강아지 애견 개사료 진도 진돗개 대형견사료, 1개, 닭, 15kg",
+        "name": "뉴트리나 프라임 골드플러스 15kg 강아지 애견 개사료 진도 진돗개 대형견사료",
         "keyword": "뉴트리나 프라임 골드플러스 15kg 강아지 애견 개사료 진도 진돗개 대형견사료, 1개, 닭",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -66774,7 +66762,7 @@
         "productId": "9749422079",
         "itemId": "29191782441",
         "vendorItemId": "96085024945",
-        "name": "해피랑 뉴히트 대용량 대형견 강아지 사료 15kg, 15kg, 1개, 닭+곡물",
+        "name": "해피랑 뉴히트 대용량 대형견 강아지 사료 15kg",
         "keyword": "해피랑 뉴히트 대용량 대형견 강아지 사료 15kg",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -67908,7 +67896,7 @@
       "category": "cat-treat",
       "brand": "냥슬아치",
       "name": "냥슬아치 고양이 츄르짜개 스푼 4종",
-      "link": "https://link.coupang.com/a/jRcTjsxz2a",
+      "link": "https://link.coupang.com/a/jRIHYhCOOG",
       "image": "https://ads-partners.coupang.com/image1/MDtlF6EkEEGh8OaXMA9mmDNHMKMzJMwFt0JbSYnEAjZbmHBYOS-qqMnTkvn6avVScb2S-2pOrLWqCqfyli7xqRDu2YCLXvUqHMdfXuuBeHZDtMdyoL60X5kQMbYabr9G_5QhlLXpGt8ak-iIF29HRftH_kRMou3CmDMLwac0jkc0zRQYHnlAPWKB_iuXzHpwAovob-AkcO655H6pyzCbAUMmoekPNimwVmiCVCavP7RLz7rmXB4e9dlS-nRi1Z_pEux3N_7_Gr3RUbbrwG-BEaF_oFyVbj-9lLyjS34p3_p3Echq4piwD5VBiLw82OJggNT3pxkhxxNDOkKIuUpsP34fofv9LpECBQ1p_Nl8_cqFiPspBpTgwO8KC9ZLw7syGLKX1ha75-KPVloXN8jw2UopwCqWymVngfpvuOquBjOkQJkuuU_79M3u6x9nS1nktHb43arSZD5mA99aSIxE7zF1NaRjrM-Lvt4bCn9RhraFqnJvqKd5oU484fh_ELtir1e3hje0qkASB3ouh6ezEJIqStTTGBPwTlKp-IWBJ7K8KxK6",
       "imageSource": {
         "site": "coupang",
@@ -67918,12 +67906,12 @@
       "coupang": {
         "productId": "9884180777",
         "itemId": "29614135151",
-        "vendorItemId": "96516476171",
+        "vendorItemId": "96516476176",
         "name": "냥슬아치 고양이 츄르짜개 스푼 4종",
         "keyword": "냥슬아치 고양이 츄르짜개 스푼 4종",
-        "linkedBy": "discover",
+        "linkedBy": "seller",
         "linkedAt": "2026-12-29",
-        "linkFor": "96516476171"
+        "linkFor": "96516476176"
       },
       "nutrition": null,
       "ingredients": null,
@@ -69831,7 +69819,7 @@
         "productId": "8789577823",
         "itemId": "25581420556",
         "vendorItemId": "92572377885",
-        "name": "노견 강아지 피부 영양제 알러지 보충제 반려견 핀란드 오메가3 뉴트롤린 시니어 260ml, 1개",
+        "name": "노견 강아지 피부 영양제 알러지 보충제 반려견 핀란드 오메가3 뉴트롤린 시니어 260ml",
         "keyword": "노견 강아지 피부 영양제 알러지 보충제 반려견 핀란드 오메가3 뉴트롤린 시니어 260ml,",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
@@ -70027,7 +70015,7 @@
         "productId": "9688294654",
         "itemId": "28974445702",
         "vendorItemId": "95686944870",
-        "name": "Just Try 강아지 멀티비타민 영양제 종합영양 면역 건강",
+        "name": "Just Try 강아지 멀티비타민 영양제 종합영양 면역 건강, 1개, 종합영양제, 300정",
         "keyword": "Just Try 강아지 멀티비타민 영양제 종합영양 면역 건강, 1개, 종합영양제, 300정",
         "linkedBy": "discover",
         "linkedAt": "2026-12-29",
