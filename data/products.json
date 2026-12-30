@@ -3498,10 +3498,6 @@
         "site": "aboutpet",
         "id": "PI000000102",
         "name": "네츄럴코어 유기농 에코4 슬림다운 작은 입자 6kg"
-      },
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -4608,10 +4604,6 @@
         "site": "www.naturalcore.co.kr",
         "url": "https://www.naturalcore.co.kr/product/%EC%97%90%EC%BD%942-%EB%8D%95/21/",
         "name": "에코2 오리"
-      },
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -12432,11 +12424,7 @@
         "name": "페르시안 어덜트",
         "ordered": true
       },
-      "kcal": 4136,
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 4136
     },
     {
       "id": "i2j4PUCaWa",
@@ -25714,10 +25702,6 @@
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/fussy-2531",
         "name": "캣 엑시전트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -42702,11 +42686,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6cjm0gPNA",
@@ -51886,11 +51866,7 @@
         "name": "페르시안 어덜트",
         "ordered": true
       },
-      "kcal": 4136,
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 4136
     },
     {
       "id": "i8la7FHDwW",
@@ -60733,11 +60709,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-22",
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-22"
     },
     {
       "id": "jjbDxBB7MO",
