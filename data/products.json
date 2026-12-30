@@ -33102,11 +33102,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "i3S87GmmgC",
@@ -70205,7 +70201,7 @@
         "productId": "9771285183",
         "itemId": "29247844391",
         "vendorItemId": "96383149371",
-        "name": "에어드라이 강아지 눈물 닭가슴살 사료",
+        "name": "허즈 전연령 강아지 레시피 건조사료",
         "keyword": "에어드라이 강아지 눈물 닭가슴살 사료",
         "linkedBy": "discover",
         "linkedAt": "2026-12-30",
