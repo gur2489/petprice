@@ -78,5 +78,14 @@
 "url": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%9F%BC%ED%8E%AB+%EC%86%8C%ED%94%84%ED%8A%B8+%ED%81%B4%EB%A1%9C%EB%B2%84+%ED%9E%99%EC%95%A4%EC%A1%B0%EC%9D%B8%ED%8A%B8"
 }
 ],
-"queries": []
+"queries": [
+{
+"query": "그린벨 강아지 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%B0%EB%B2%A8+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
+},
+{
+"query": "그린벨 고양이 사료",
+"url": "https://www.coupang.com/np/search?q=%EA%B7%B8%EB%A6%B0%EB%B2%A8+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
+}
+]
 }
