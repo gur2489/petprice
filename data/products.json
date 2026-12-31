@@ -5670,10 +5670,6 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251100076",
         "name": "로얄캐닌 비숑 프리제 어덜트 (건식)"
-      },
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -29602,11 +29598,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "i2lX69RHFd",
@@ -32400,11 +32392,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-29",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mgLvtY8y",
@@ -40089,11 +40077,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-26",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6bYYBE2Sa",
@@ -44807,11 +44791,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6gfMIwJoG",
@@ -52505,11 +52485,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-30",
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-30"
     },
     {
       "id": "i90bmlgtAO",
@@ -52834,11 +52810,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-23",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZqzEQdmC",
@@ -60908,11 +60880,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-22",
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-22"
     },
     {
       "id": "jjbHRlzIL6",
@@ -62416,10 +62384,6 @@
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/x-small-adult-1003",
         "name": "엑스스몰 어덜트",
         "ordered": true
-      },
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -64448,11 +64412,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jRchejbzpY",
@@ -65669,11 +65629,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "jRczVhFfX2",
