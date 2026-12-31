@@ -136,10 +136,6 @@
         "linkedAt": "2027-01-01",
         "sizeTriedAt": "2026-11-29",
         "linkFor": "94769234202"
-      },
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -584,10 +580,6 @@
         "site": "aboutpet",
         "id": "GI251050969",
         "name": "[최대7천원쿠폰] 아카나 바운티풀 캐치 캣 4.5kg"
-      },
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -15325,11 +15317,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2ksuLRFgy",
@@ -32361,11 +32349,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2mgLvtY8y",
@@ -40146,11 +40130,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6bYYWiADs",
@@ -51452,10 +51432,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/cats/products/retail-products/indoor-long-hair-2549",
         "name": "인도어 롱헤어"
-      },
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -79504,7 +79480,7 @@
         "productId": "9670507295",
         "itemId": "28913870503",
         "vendorItemId": "95845695374",
-        "name": "인네이처 그린 고양이캔 습식간식",
+        "name": "인네이처 그린 고양이캔 습식간식, 24개, 85g, 닭+참치",
         "keyword": "인네이처 그린 고양이캔 습식간식",
         "linkedBy": "discover",
         "linkedAt": "2027-01-01",
@@ -79649,6 +79625,202 @@
         "linkedBy": "discover",
         "linkedAt": "2027-01-01",
         "linkFor": "88599794067"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4M6irRY",
+      "category": "dog-food",
+      "brand": "네츄럴코어",
+      "name": "네츄럴코어 전연령 강아지 에코플러스3 건식사료, 연어, 7kg, 1개",
+      "link": "https://link.coupang.com/a/jWj4M6irRY",
+      "image": "https://ads-partners.coupang.com/image1/2WZEA_zx5-_WFhI42TiA2BsWgh239P76eZDKLK8jF-Uf4qlo275Gnal5DQyfCkaDFZCQyx89vIV0FUEs_X4LzKD4SGKoNSvHIf6VtZ7TzIfWzmFyxoSu9YQy0yoQNcyPYYsexdq_epQ1QuXV42iDvegHGFbwAV1D69fERvuDzEyENKVvxxiLrumF8xKxbJ8R1ssqgKfePPJCAXGleQrHyCN2RXMwABdgkZue9ghNZr-_4x7-GXnqsGK1p0egHAhdR2QCuVxkMNKBgh743rTeLZhIVlr7sDdNIQfHWfTXhosKVrJUYaEkdJYkNaaurfs_34Dib2_ZuqsIbj-FCHdx4a9_j6z7V7MGuy9n7gFYD5qJod8vVyuqT0pWcTMsogBfMeWaore7NMu8tVBhdRCQAgog-MA1I527mGOoCa3b2eSU2ntTu7sNSTtUnXi4mCLO52Q0SRi9Dgb4oa529GSManqrND_fUQiP6JfRDid0ZMhNTj-iDqSsM286W9FwKEjczHipwVDgW2yM86_TOjLWGMsr4g==",
+      "imageSource": {
+        "site": "coupang",
+        "id": "45474762",
+        "name": "네츄럴코어 전연령 강아지 에코플러스3 건식사료, 연어, 7kg, 1개"
+      },
+      "coupang": {
+        "productId": "45474762",
+        "itemId": "162514324",
+        "vendorItemId": "95507252145",
+        "name": "네츄럴코어 전연령 강아지 에코플러스3 건식사료, 연어, 7kg, 1개",
+        "keyword": "네츄럴코어 전연령 강아지 에코플러스3 건식사료, 연어, 7kg, 1개",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "95507252145"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4NdmMTs",
+      "category": "dog-food",
+      "brand": "그린벨",
+      "name": "느루펫 그린벨 6kg 치킨&연어 강아지사료",
+      "link": "https://link.coupang.com/a/jWj4NdmMTs",
+      "image": "https://ads-partners.coupang.com/image1/j233FveJmrv6XJuLj7y9gqMZwNYPvldp2-NhienXMRZv257iGkiIv3IFQNlXX47_BVzDMiAaA2ibBY4LaVMxcnAGqNPKajpSgVz9M-sRR9PvqPcViOaeWjv3feZPlvO3AI1nqdNDVqnviDfzu98zDSVteAk5cOHTmJIF78H2Zg55d1N7E2lBzWbiGolmHiQGV7OwFMj7SyCv3S6fVf9In4z64WiV0GGv_wjb6obWioZoroKnQWL0ZBg1_O2lofkKke6eIfHiCh0tMYXXTerroGYpJe3RfwWhaFL40wiuggk9DIbNe2qxj9A5lXBpLbsU_8HSS79uu8UnU8Zfww0Hi99rwIsgUtUgpdUYPnpVRNlcrerSbLw6hk7Dbr6nfj3vvequTmuWj2yp37dIC8qN6QO6VonPdh37Oj4oI9m7-ZFM2a5_Cs3yeL92UD9iIfqLVyEENwpUOhGPW37FmByBPUryvtx3_WdKed5bNSvpItbBFJBu-QqVZUiehCmxPte3Kb-6kKfLvsjyL0k8BpOwVA-R4qnrFD0nxKIIRlTiRYGSbQ==",
+      "imageSource": {
+        "site": "coupang",
+        "id": "7154940838",
+        "name": "느루펫 그린벨 6kg 치킨&연어 강아지사료"
+      },
+      "coupang": {
+        "productId": "7154940838",
+        "itemId": "28290165174",
+        "vendorItemId": "94179504296",
+        "name": "느루펫 그린벨 6kg 치킨&연어 강아지사료",
+        "keyword": "느루펫 그린벨 6kg 치킨&연어 강아지사료",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "94179504296"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4NhpebA",
+      "category": "dog-food",
+      "brand": "그린벨",
+      "name": "닥터그린벨 덕 강아지 사료 피부 관절 가수분해",
+      "link": "https://link.coupang.com/a/jWj4NhpebA",
+      "image": "https://ads-partners.coupang.com/image1/Piro58PJCWIVikaqPs6WGrhWkbdBCLP_NWHIn7F6kke9yHtfw1VaYXxhyOfhDsL6Rjgfi4n4__bV-7Q6J8XDhBZK0oBwhB1Api10ESYTjZu0PCJeD9D6G8P56DXLtanfOlOgKAG83LTHdNL9nc51HTTSSbfQIT5WIRurymhWplAiG2iPXLNzmLudkT8ZscPlymVAuem4nCCkmYlLlF32Zg08l-nJaWoceJuXFWjGMrtbG50vnTem148MH7DVB7AnCGoQdzKGww3nEOimlBa__mV4hCWuibmQudPUHB-W4nLsS36SRmTCzcL72EybVb2th4qxqSWn7Ju4kkH7f6zt3LX8RbaST1y7VD4c-Waq2_y0czJAIxm7DkBRHs0NIzgnSYzwlQDB3oCnX5Hf1VI84FblFXlz_oHWReBIe_-X2KkycsH2vbqoj9BN7l8mkJcOX477b1CM-Q3g_NA6dvbYwC31Kx8jVZNnRuFV84O9_RpXL7CpYaJhAaQN7VU8k4BG6UPLpb9th0tS-2wpGTKZ3MLJnrPVEp11QeVwknwcFL2tMs4CoVSd8EstqgJfR29hT3SbmoPWt6lZPLmtswHuACweyGY7",
+      "imageSource": {
+        "site": "coupang",
+        "id": "7143824634",
+        "name": "닥터그린벨 덕 강아지 사료 피부 관절 가수분해"
+      },
+      "coupang": {
+        "productId": "7143824634",
+        "itemId": "17945154795",
+        "vendorItemId": "81071370752",
+        "name": "닥터그린벨 덕 강아지 사료 피부 관절 가수분해",
+        "keyword": "닥터그린벨 덕 강아지 사료 피부 관절 가수분해",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "81071370752"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4Nl2Pdc",
+      "category": "dog-food",
+      "brand": "그린벨",
+      "name": "닥터그린벨 도그 강아지 사료 저알러지 피부 건식사료",
+      "link": "https://link.coupang.com/a/jWj4Nl2Pdc",
+      "image": "https://ads-partners.coupang.com/image1/oAdNUbFiy44-juyKoP7Svc4dOYz16wbZ2AdFafr11MTj_ZrT1tox0v7cGaZz0kiC1x_38YWM849x0FTbKztVC0eRvglEpc1ovOsNBUFCgEsXcMhbkHMeBuse6HLRf2IdlDR1aDBHnVNM9Ll-EjKi0lKa5LCNhigagcRT0579TiDcyrD7gAniVZ1i0C7FWgclO89Z6k57JFOB7yH8ZAHZp42dfaQ9pKEhZRVh9t-ldxCfn7KHpOo0_FsCmzCz0OEhAKGWHnBrF_iL2XG4xGs7ZAivZ9jN81k_2iO37IzS4yTTI1P2aaq9dWYHcXmQ_PIrpNaOnfxYPCCj19dpHAV3XhmSPlGdfqixHp_D1U0eO0iFa8RPEXrBKdbvxDzL5LDIDpj-E5fsYJtekPChCkuXQru3a-qct2EdI15na6zkuHSEaHW-fhwiEKfKPbGuup6bZgHEB7hJsVsX9pVD9g3zQ6jbNbiwwUW-FTzLdnMzcAvtZ-Z-CzdFgFIEjwUvMUyi5TpQjBDYeh4GEjKHJBuxuwNhy5quaZtMYoDjjlNFkEGjGIg=",
+      "imageSource": {
+        "site": "coupang",
+        "id": "8308377841",
+        "name": "닥터그린벨 도그 강아지 사료 저알러지 피부 건식사료"
+      },
+      "coupang": {
+        "productId": "8308377841",
+        "itemId": "23971913868",
+        "vendorItemId": "84936550702",
+        "name": "닥터그린벨 도그 강아지 사료 저알러지 피부 건식사료",
+        "keyword": "닥터그린벨 도그 강아지 사료 저알러지 피부 건식사료",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "84936550702"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4Nq1amG",
+      "category": "cat-food",
+      "brand": "그린벨",
+      "name": "그린벨고양이사료5kg 고양이 설사 변비 사료토예방 건식사료",
+      "link": "https://link.coupang.com/a/jWj4Nq1amG",
+      "image": "https://ads-partners.coupang.com/image1/fe9mVUlMSxqHfU1dfQMISRTEi03-964gQqR0ph1Bm7n_jN576bWHqmqEWYo7jq4TNswYhu4DNXxlFvEjZfrAVtkqbj9vnVwQb7DWgsGAUcIQFMc5gXj-EL2LNk_0HPKLdrCeoTbFBT_btiYH1eAbQ7wFC2ZrDolnsHTDtqLN3Zr6QvbTYN9fGNE-uTstlmCXx3357DCWT3uNz4eudhMKrNjTOXfGQr-KuKHcX11NOlpgK-DeuFftZJQiTfqdM1bex_OrsMkpj8hGFA8W4C7Jl_VGgtJVRYQi-unRymDvY1w8Oo4mRKveSM49cxh_N5zX7vM-w0XrsNwAZVZk4Aa833S1StOP1imMJs7d_jIWwVkwnFXU6jb-f40KkW2oxO8GcGyvTqedfuq6Wp44J7FMe_TYzec5riXt1At_MPE2jgp40uDsArXVQASNklACSf2GVWF32de4Y7mUnNyorg5KTuxrWz6_HIiwpUjR3WRFMtl5m4-W6IfqIFd2HcLirotMldL_dLPuzXCP0qx2GLBrSUBfkmeMB-5aA4CZt8dleW6LtvCmBbpQ2YOUlQ==",
+      "imageSource": {
+        "site": "coupang",
+        "id": "1399287240",
+        "name": "그린벨고양이사료5kg 고양이 설사 변비 사료토예방 건식사료"
+      },
+      "coupang": {
+        "productId": "1399287240",
+        "itemId": "24960348428",
+        "vendorItemId": "86158671215",
+        "name": "그린벨고양이사료5kg 고양이 설사 변비 사료토예방 건식사료",
+        "keyword": "그린벨고양이사료5kg 고양이 설사 변비 사료토예방 건식사료",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "86158671215"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4NwFvJQ",
+      "category": "cat-food",
+      "brand": "그린벨",
+      "name": "내츄럴큐브 그린벨 씨푸드 캣 기능성 사료",
+      "link": "https://link.coupang.com/a/jWj4NwFvJQ",
+      "image": "https://ads-partners.coupang.com/image1/0V5qvIIBVclY6HQP0dZfs7Jw6fBaAERi4u_M95kkUfltMzNWAf0HUdHWNlCxpOkWt0u2Wb8nJwEz9LM4cGDEvWIfDxadwRDfGBWj9XfoMrQ6v664QQG3Ko8zo5mbrj2Is4pZI0_OYq8r2dsMYm_s2nHsVxwlYIl1MyNChLimBX_8ml849Rhd5ky8vohaJPYLwO5wWZyQiac6R2c6u1Y0r2i1OJlAZpyk93DEENL-w38qoXUpblvpo-TQEnrFmdKpiiGpE1w16SzJS-iII2cFQ1q1i6HeSqRvpdNAZHQEV80G6XrsZkp55QmuJgo7cuYPtJHQqgJeSWV6Konuf_4EInyN41_TdspQXWqq2aqLiF5Ov6LTZBv5UVcjXuYUxnfb-R9j_JVJ5niCpfql1Ne6ZGgngEyU3TjNuL-jYB1Ssyf2n6lU3nMW4p14txx0M1_eEUlRriyYRAfOG1AHHUcQ3wJtyrh82ZtnPuZHM2z9xg7dAasqW5jjfrriAJVmAhDEbI6WCCtG2_kI-atw5sQQbfpU6AgcLUwTx8o_wSU3L--2714=",
+      "imageSource": {
+        "site": "coupang",
+        "id": "1762977960",
+        "name": "내츄럴큐브 그린벨 씨푸드 캣 기능성 사료"
+      },
+      "coupang": {
+        "productId": "1762977960",
+        "itemId": "3002470282",
+        "vendorItemId": "91995250718",
+        "name": "내츄럴큐브 그린벨 씨푸드 캣 기능성 사료",
+        "keyword": "내츄럴큐브 그린벨 씨푸드 캣 기능성 사료",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "91995250718"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
+    },
+    {
+      "id": "jWj4NByKqa",
+      "category": "cat-food",
+      "brand": "그린벨",
+      "name": "닥터그린벨 캣 고양이 사료 가수분해 저알러지 대용량",
+      "link": "https://link.coupang.com/a/jWj4NByKqa",
+      "image": "https://ads-partners.coupang.com/image1/Dn_-5pUlfAcw5ZKqDnQTjfMWSYHbcJbtQDaanprdcyn0hVjoBygjn5bKJ4dKvizHZYXgxsln0vN2rqGTfZA_c94sRfAqtH4bsYXUNfCDUzsnZIMoBW-JUg-WgjuV36jNeUSHmKjgkkZJslKLbbtBwfAnCfRtBj6le7WO-U8BQgqQKW2S0sNkz9ArZVnsnnsmi3FQJPLrGX001YzKzCTkiNxMhkwRC1OdlwjfETV1DB18lCz67OQkxWowxIXxDMqFHkYXYRwtG3748gu9xz2xSzKl4Cc3EDxdmd5joABp_8dv2HEfT5icKvtsRpJmvYbC6ZNzpc_b6VrvFX7K9bAG4uOgjxY4lm7HxESomc3I20b2E8FbE67gvRGgUkhDxmbymOve6J42yZdpFbd-9IXuO3FS_95QAC200YRsQrYqDU7u1ocO6K4-T5SmfpB2Y5-etmULmmZChm24dzulmeQRfjzPLCtmKxBA1CKw-uVheYXSen_K3S1JcXo3Zbv4FcvU-voRYIEFLy2Bxi64yMs80-npXQ7iI1W6UVeF_vK6reWBQkzn",
+      "imageSource": {
+        "site": "coupang",
+        "id": "9345896353",
+        "name": "닥터그린벨 캣 고양이 사료 가수분해 저알러지 대용량"
+      },
+      "coupang": {
+        "productId": "9345896353",
+        "itemId": "20428714570",
+        "vendorItemId": "96181529046",
+        "name": "닥터그린벨 캣 고양이 사료 가수분해 저알러지 대용량",
+        "keyword": "닥터그린벨 캣 고양이 사료 가수분해 저알러지 대용량",
+        "linkedBy": "discover",
+        "linkedAt": "2027-01-01",
+        "linkFor": "96181529046"
       },
       "nutrition": null,
       "ingredients": null,
