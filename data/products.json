@@ -79120,6 +79120,34 @@
       "age": null,
       "origin": null,
       "note": null
+    },
+    {
+      "id": "jU9bYzIxJQ",
+      "category": "cat-treat",
+      "brand": "간식",
+      "name": "연안부두 고양이트릿 대용량 트릿 국내산 동결건조간식, 100g, 1개, 북어",
+      "link": "https://link.coupang.com/a/jU9bYzIxJQ",
+      "image": "https://ads-partners.coupang.com/image1/5caENNh-K3edi59d5dtTXSkSHhaKVvZptuygoB14yTs_b9N31WBJkBd2dwyG78f27Cu5GW_FnOqVWnBftpnP-qHcEJz7X22BIvxfEfhjB3dDezjFxXEMGE0sV-EZiF4GC5-b5tJoH3E-nhHIMpFtsZOEXAYjWd2-FTRMBp4W_nIGtK_sN2ezXkrsO7qBNBNiyVH0yrzz5ifhuIVLxfhnTIymzrXm5iTipR_lpp9Qci5VkmzUTXHFLJPlFA0kIPUQgQo59o3HvNPfdGhVUYfKfNsyoJbX-PA_y9A-icj47hMlPkRj89418f0NY70frT0E7xDOEglBH7PSdZmm5M5eYmNp1NRj3czXVFik4sThx9mH_WHEvQ-N60DMKIFKeULSrxrOhaSatfrgL3SEUpFVAFlHBEa15nSyZ2R0cZIr5l88ZTz2tuZu9-T4SCrvr6F1k25JhMhQhQ99_jTSJGLjDrB9gRMJMr92hQ-v0RIEoz-3WecWUXXySVIHp3ayq_2uNHhknpPARE03CgJFbrCIg_4XN_DvPIw=",
+      "imageSource": {
+        "site": "coupang",
+        "id": "8596063143",
+        "name": "연안부두 고양이트릿 대용량 트릿 국내산 동결건조간식, 100g, 1개, 북어"
+      },
+      "coupang": {
+        "productId": "8596063143",
+        "itemId": "24750832423",
+        "vendorItemId": "88891336284",
+        "name": "연안부두 고양이트릿 대용량 트릿 국내산 동결건조간식, 100g, 1개, 북어",
+        "keyword": "연안부두 고양이트릿 대용량 트릿 국내산 동결건조간식, 100g, 1개, 북어",
+        "linkedBy": "discover",
+        "linkedAt": "2026-12-31",
+        "linkFor": "88891336284"
+      },
+      "nutrition": null,
+      "ingredients": null,
+      "age": null,
+      "origin": null,
+      "note": null
     }
   ]
 }

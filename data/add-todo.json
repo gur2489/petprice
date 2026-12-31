@@ -57,14 +57,5 @@
 "url": "https://www.coupang.com/np/search?q=%EB%B9%85%EC%8A%A4%EB%B9%84+%EB%9F%AC%EB%B8%94+LID+%EA%B1%B4%EC%82%AC%EB%A3%8C+%ED%8F%AC%ED%81%AC"
 }
 ],
-"queries": [
-{
-"query": "라노바 강아지 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EB%85%B8%EB%B0%94+%EA%B0%95%EC%95%84%EC%A7%80+%EC%82%AC%EB%A3%8C"
-},
-{
-"query": "라노바 고양이 사료",
-"url": "https://www.coupang.com/np/search?q=%EB%9D%BC%EB%85%B8%EB%B0%94+%EA%B3%A0%EC%96%91%EC%9D%B4+%EC%82%AC%EB%A3%8C"
-}
-]
+"queries": []
 }
