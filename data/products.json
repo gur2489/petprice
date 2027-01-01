@@ -29212,11 +29212,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "i2lX7lJ6DA",
@@ -40435,11 +40431,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6b9xgbgc0",
@@ -41799,11 +41791,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i6cjmHwIY8",
@@ -79432,7 +79420,7 @@
         "productId": "9807837227",
         "itemId": "29371467916",
         "vendorItemId": "96283593671",
-        "name": "브프캣레드 길고양이사료 길냥이사료 500g, 4개, 500g, 고구마",
+        "name": "브프캣레드 길고양이사료 길냥이사료 500g",
         "keyword": "브프캣레드 길고양이사료 길냥이사료 500g, 4개, 500g, 고구마",
         "linkedBy": "discover",
         "linkedAt": "2027-01-02",
