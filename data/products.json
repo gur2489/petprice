@@ -15613,11 +15613,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i2kwWG6uuO",
@@ -79264,7 +79260,7 @@
         "productId": "9743130148",
         "itemId": "29164035034",
         "vendorItemId": "96086016519",
-        "name": "슈퍼인 물결 급수기 고양이정수기 저소음 고양이급수기",
+        "name": "슈퍼인 물결 급수기 고양이정수기 저소음 고양이급수기, 1개, 화이트, USB",
         "keyword": "슈퍼인 물결 급수기 고양이정수기 저소음 고양이급수기, 1개, 화이트, USB",
         "linkedBy": "discover",
         "linkedAt": "2027-01-02",
