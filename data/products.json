@@ -5643,10 +5643,6 @@
         "site": "aboutpet-image",
         "url": "https://aboutpet.co.kr/goods/indexGoodsDetail?goodsId=GI251100076",
         "name": "로얄캐닌 비숑 프리제 어덜트 (건식)"
-      },
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -32158,11 +32154,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "i2mh5cgE1I",
@@ -34582,11 +34574,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "i57MtsemaW",
@@ -51120,11 +51108,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-29",
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-29"
     },
     {
       "id": "i8ljVirQE8",
@@ -53189,11 +53173,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPOHNam",
@@ -79308,7 +79288,7 @@
         "productId": "9743130148",
         "itemId": "29164035034",
         "vendorItemId": "96086016519",
-        "name": "슈퍼인 물결 급수기 고양이정수기 저소음 고양이급수기, 1개, 화이트, USB",
+        "name": "슈퍼인 물결 급수기 고양이정수기 저소음 고양이급수기",
         "keyword": "슈퍼인 물결 급수기 고양이정수기 저소음 고양이급수기, 1개, 화이트, USB",
         "linkedBy": "discover",
         "linkedAt": "2027-01-02",
