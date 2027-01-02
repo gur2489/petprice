@@ -79298,7 +79298,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2027-01-02"
     },
     {
       "id": "jXXf7ypThY",
@@ -79326,7 +79327,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2027-01-02"
     },
     {
       "id": "jXXf7Bo2w0",
@@ -79354,7 +79356,8 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null
+      "note": null,
+      "ingredientTriedAt": "2027-01-02"
     }
   ]
 }
