@@ -6962,10 +6962,6 @@
         "site": "aboutpet",
         "id": "PI000005738",
         "name": "레오나르도 그레인프리 폴트리 1.8kg"
-      },
-      "inactive": {
-        "since": "2026-12-14",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -11999,11 +11995,7 @@
         "name": "페르시안 어덜트",
         "ordered": true
       },
-      "kcal": 4136,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 4136
     },
     {
       "id": "i2j4P4MY8a",
@@ -12193,10 +12185,6 @@
         "site": "www.royalcanin.com",
         "url": "https://www.royalcanin.com/kr/dogs/products/retail-products/medium-adult-3004",
         "name": "미디엄 어덜트"
-      },
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
       }
     },
     {
@@ -13873,7 +13861,7 @@
       "category": "cat-treat",
       "brand": "이나바",
       "name": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
-      "link": "https://link.coupang.com/a/jUHfZasYM0",
+      "link": "https://link.coupang.com/a/jYZnPIy9PE",
       "image": "https://image15.coupangcdn.com/image/retail/images/70652565278571-e4409ae2-26b6-4c07-9bf2-fcbb298b3fa4.jpg",
       "imageSource": {
         "site": "coupang",
@@ -13883,12 +13871,12 @@
       "coupang": {
         "productId": "4802816",
         "itemId": "20133062372",
-        "vendorItemId": "94844123454",
+        "vendorItemId": "72336425356",
         "name": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p, 참치, 560g, 1개",
         "keyword": "챠오츄르 고양이 이나바 버라이어티 짜먹는 간식 40p",
         "linkedBy": "seller",
-        "linkedAt": "2026-12-31",
-        "linkFor": "94844123454"
+        "linkedAt": "2027-01-02",
+        "linkFor": "72336425356"
       },
       "nutrition": null,
       "ingredients": null,
@@ -32123,7 +32111,7 @@
       "category": "dog-supplement",
       "brand": "데이스포",
       "name": "데이스포 강아지 에이치시리즈 영양제",
-      "link": "https://link.coupang.com/a/jYivMT7OKW",
+      "link": "https://link.coupang.com/a/jYZnPTen3Q",
       "image": "https://ads-partners.coupang.com/image1/Pd3EUMk6Lgc17xNOPVk9w3l3xm2_cmaFN2aFRAUfpHVyKoFeVC2ILpuaeBTFi0ff47fu419yJov51ni8uk7udG-ifYRLTcMCEz4YJX3LeI4_21ltzngq2FHQ6N6t4LPt7sXfVVG52qNeZ8U8eZ3nL700s327XuPNw57d3twIBppjLOhN1pvidJQu3awfJpffUuIQjmE5In7W0lvMzMJfEDZuGw8OrE19mwhvFWDFfPhfHk_87QZ5nVeQtVqqFRH7OaJI2wTsWRUGRuyFlo3h1BYsasiyOVWaTTQtzSZz2OEtOSh7DSCc-EJLKttGGpDAgZeEcG-zhhStTFIl5bJwJyRzEoj9BVmpVsfWrzZ0uF0nZe_9lwiFQzi5QRP6bOpeaIrrHy4G4njwWKSyaVmaZQzD693ayWQJ58FtsAGpo8gd3dH7nz7AUUKojIb2ZpCbA9kkQ9FnAbNMMZrRmBZ8DwECgqtFkuhLxRea9wrG9t2zUhU1D81QT6o5a9VLS01cd6uW4tr7USslfFCQnsl_uS16WsJ2SYwfLF3I44_n2SpuMg==",
       "imageSource": {
         "site": "coupang",
@@ -32133,13 +32121,13 @@
       "coupang": {
         "productId": "276997564",
         "itemId": "544839866",
-        "vendorItemId": "4427478886",
+        "vendorItemId": "93527112513",
         "name": "데이스포 강아지 에이치시리즈 영양제, 뼈/관절강화, 500g, 1개",
         "keyword": "데이스포 강아지 에이치시리즈 영양제",
         "linkedBy": "seller",
         "linkedAt": "2027-01-02",
         "sizeTriedAt": "2026-11-28",
-        "linkFor": "4427478886"
+        "linkFor": "93527112513"
       },
       "nutrition": null,
       "ingredients": null,
@@ -42430,7 +42418,7 @@
       "category": "dog-food",
       "brand": "로얄캐닌",
       "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
-      "link": "https://link.coupang.com/a/jWBhA3UppI",
+      "link": "https://link.coupang.com/a/jYZnPNpYgS",
       "image": "https://ads-partners.coupang.com/image1/tuP6anzf2UXRA9UFtkgDgk46WJIFLdkIo6lU_YrH8TY0LGOXR7VeS2_G1hGn6pEA_yQRa6HUKj3OJn--Hrw74yzLsyy09czevP0reywT8QxHFbiKxEGjs8cyf0cG-TnW7r47gNVX9YW_TfQobXpMnfhAQwuL81v8zBEd7NbJGj6yAHJ0kZ1sbqjHryWxA07Adb-OT73otEhMa7731tKyCU09wqUIj6wrweh2ziQamI_mS_I3NIeX_ahGC67Kobc9MQ7RZB2HfnUOlNaVys2GrEMoGLMflCTHDopsBNu-P-OEc05mnZAOb2bHahkONafaAoGvt4o4IjstqGOsJWivrJDRd9sB3HEi0_Xl4ajZ0LtcEJVYEYMeLam8uPQ4osbqhj7EdE7MxxxSVMz1sbfFHnzLsZRSqTcrtsxevig2Bu9Dh-Sj10CqIVTlVQgiUyMJaXVO369jBCZptfQHRgolXNDMjG8FqzsTKqw4XA0yVGNOXhJTi7whSBtMzAaaNhdcieAmmGcofsNJdtYBSdMdoDJeSXT1t5ilD1MajOBquUeeTT_A",
       "imageSource": {
         "site": "coupang",
@@ -42440,12 +42428,12 @@
       "coupang": {
         "productId": "6134964612",
         "itemId": "28489466555",
-        "vendorItemId": "96046335155",
+        "vendorItemId": "95349426177",
         "name": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료, 장건강/유산균, 1.5kg, 1개",
         "keyword": "로얄캐닌 강아지 가스트로인테스티널 로우펫 스몰독 건식사료",
         "linkedBy": "seller",
-        "linkedAt": "2027-01-01",
-        "linkFor": "96046335155"
+        "linkedAt": "2027-01-02",
+        "linkFor": "95349426177"
       },
       "nutrition": null,
       "ingredients": "쌀가루, 육분(닭), 옥수수가루, 동물성 지방(닭, 오리, 돼지), 동물성 유도단백질(닭, 칠면조), 효모(만난올리고당의 원료), 계란 분말, 사탕무박, 대두유, 분말셀룰로오스, 혼합광물질류 합제, 어유, 차전자피식이섬유, 프락토올리고당, 해조유(DHA의 원료), 금잔화 분말, 아미노산제 합제 (타우린 포함(1.5g)), 비타민 A, 비타민 D3, 철, 요오드, 구리, 망간, 아연, 셀레늄, 제올라이트, 소르빈산칼륨, 항산화제.\n\n※ 본 페이지의 정보는 로얄캐닌 글로벌에서 제시되는 기본 정보로서, 국내 사료관리법에 따른 제품 표시사항과 일부 다를 수 있습니다. 관련한 문의 사항은 로얄캐닌코리아 고객상담실 (080-041-5161)로 연락해 주시기 바랍니다.",
@@ -51066,7 +51054,7 @@
       "category": "dog-food",
       "brand": "소프트",
       "name": "피니키 소프트볼 치킨야채 강아지 건식사료",
-      "link": "https://link.coupang.com/a/jYivMZkB2G",
+      "link": "https://link.coupang.com/a/jYZnPYKifk",
       "image": "https://ads-partners.coupang.com/image1/-Yy1YFxLJKW0PDp3-dhzlIMrA8lnAgs8NxoY7GT3MLEGSRMu5-JW6j4M7nOL0HqqRXc6_ZTq_wtmtVlLpdXrcJ3iiCJ-Vo3Y7X1YQ93rCG3eYfaU9SHPfzuamPKhRzeALFeHiK-lcURmD5ByUppGkKWlPIdT-5UnI7Z4N5y9FFi0RXGUMoiJ7Uw_q-zSBUJogy4YVKA4tOJQe7Ca1hybOrj9b7l2oZXRa5wTZU69t6x7DuItMmh7NkmSe8f5jYb7rAvElWMxCwZtbNOgk9LhHcOFl0e9LH32eGKdz6tlFiP5FHbLlEz26eVlp11cRQ34koexamlTBAFVN2VWv79bKxAGphYVjb0tnRcHDb5PoBZduZXDfqdZBnOtUSV96tzL0GMGj4qRMEwrk2lmJE3rOiSOh55ckLw_cuhayhg6Ut_ZeGAE9Rv6kDY78EQEpGz-O1GT8NK4Nj3Rbz4EPwgWiQ-8jdMuUxoV8CBGi49mtoy2pC-vG59-9aLgjiScqbmoX6A3k_hpFAnJEk5yx7awfqGR4rgRt4_ik4K74TUMdCPfXCyUpaMyDsQm1Zm7_hZN2fOgIFjf0kgb9vTpB5BYwanmhtn-Br8jCojYmvzT",
       "imageSource": {
         "site": "coupang",
@@ -51076,12 +51064,12 @@
       "coupang": {
         "productId": "2203814114",
         "itemId": "3748077333",
-        "vendorItemId": "4687336695",
+        "vendorItemId": "96037271633",
         "name": "피니키 소프트볼 치킨야채 강아지 건식사료, 닭+야채, 1.5kg, 1개",
         "keyword": "피니키 소프트볼 치킨야채 강아지 건식사료",
         "linkedBy": "seller",
         "linkedAt": "2027-01-02",
-        "linkFor": "4687336695"
+        "linkFor": "96037271633"
       },
       "nutrition": null,
       "ingredients": null,
@@ -53177,11 +53165,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jiZAPUqFQy",
@@ -55787,11 +55771,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "ji63Um5Kb6",
@@ -55911,11 +55891,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-22",
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-22"
     },
     {
       "id": "ji634x6TCK",
@@ -59215,11 +59191,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-22",
-      "inactive": {
-        "since": "2027-01-01",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-22"
     },
     {
       "id": "ji7pzT5RL2",
@@ -61212,11 +61184,7 @@
         "name": "미디엄 퍼피",
         "ordered": true
       },
-      "kcal": 4125,
-      "inactive": {
-        "since": "2026-12-11",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "kcal": 4125
     },
     {
       "id": "jj3WZWdN3k",
@@ -62690,11 +62658,7 @@
       "ingredients": null,
       "age": null,
       "origin": null,
-      "note": null,
-      "inactive": {
-        "since": "2026-12-31",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "note": null
     },
     {
       "id": "jRb8KsQAKq",
@@ -64590,11 +64554,7 @@
       "age": null,
       "origin": null,
       "note": null,
-      "ingredientTriedAt": "2026-12-28",
-      "inactive": {
-        "since": "2026-12-30",
-        "reason": "쿠팡 검색에서 찾지 못함"
-      }
+      "ingredientTriedAt": "2026-12-28"
     },
     {
       "id": "jRcpwKR2js",
